@@ -56,11 +56,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 1,
-    "transitive_dependents": 108,
-    "betweenness": 0.012,
+    "transitive_dependents": 111,
+    "betweenness": 0.0112,
     "cross_domain_reach": 3,
-    "rank_sum": 184,
-    "rank": 32
+    "rank_sum": 194,
+    "rank": 36
    }
   },
   {
@@ -107,11 +107,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 102,
-    "betweenness": 0.052,
+    "transitive_dependents": 105,
+    "betweenness": 0.0493,
     "cross_domain_reach": 3,
-    "rank_sum": 144,
-    "rank": 16
+    "rank_sum": 149,
+    "rank": 18
    }
   },
   {
@@ -150,11 +150,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 23,
-    "betweenness": 0.0269,
+    "transitive_dependents": 24,
+    "betweenness": 0.0257,
     "cross_domain_reach": 3,
-    "rank_sum": 183,
-    "rank": 29
+    "rank_sum": 189,
+    "rank": 30
    }
   },
   {
@@ -190,8 +190,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 409,
-    "rank": 129
+    "rank_sum": 421,
+    "rank": 133
    }
   },
   {
@@ -224,11 +224,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 1,
-    "transitive_dependents": 108,
-    "betweenness": 0.0035,
+    "transitive_dependents": 112,
+    "betweenness": 0.0024,
     "cross_domain_reach": 1,
-    "rank_sum": 312,
-    "rank": 86
+    "rank_sum": 326,
+    "rank": 90
    }
   },
   {
@@ -262,11 +262,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 106,
-    "betweenness": 0.0017,
+    "transitive_dependents": 110,
+    "betweenness": 0.0024,
     "cross_domain_reach": 1,
-    "rank_sum": 321,
-    "rank": 91
+    "rank_sum": 324,
+    "rank": 88
    }
   },
   {
@@ -282,12 +282,14 @@
    ],
    "dependents": [
     "bidirectional",
+    "creaturely-access",
     "elasticity",
     "epistemic-boundary",
     "epistemic-levels",
     "global-coherence",
     "mathematics",
-    "not-proof"
+    "not-proof",
+    "proof-senses"
    ],
    "cross_domain_relations": [],
    "evidence": [],
@@ -309,11 +311,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 12,
-    "betweenness": 0.0543,
+    "transitive_dependents": 16,
+    "betweenness": 0.0723,
     "cross_domain_reach": 3,
-    "rank_sum": 167,
-    "rank": 25
+    "rank_sum": 161,
+    "rank": 20
    }
   },
   {
@@ -348,11 +350,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 97,
-    "betweenness": 0.002,
+    "transitive_dependents": 98,
+    "betweenness": 0.0016,
     "cross_domain_reach": 2,
-    "rank_sum": 239,
-    "rank": 56
+    "rank_sum": 251,
+    "rank": 58
    }
   },
   {
@@ -387,11 +389,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 4,
-    "transitive_dependents": 1,
-    "betweenness": 0.0021,
+    "transitive_dependents": 2,
+    "betweenness": 0.0032,
     "cross_domain_reach": 1,
-    "rank_sum": 370,
-    "rank": 117
+    "rank_sum": 366,
+    "rank": 112
    }
   },
   {
@@ -426,11 +428,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 1,
-    "transitive_dependents": 18,
-    "betweenness": 0.0155,
+    "transitive_dependents": 21,
+    "betweenness": 0.0162,
     "cross_domain_reach": 1,
-    "rank_sum": 294,
-    "rank": 81
+    "rank_sum": 298,
+    "rank": 79
    }
   },
   {
@@ -463,11 +465,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 9,
-    "betweenness": 0.0034,
+    "transitive_dependents": 12,
+    "betweenness": 0.0029,
     "cross_domain_reach": 1,
-    "rank_sum": 348,
-    "rank": 101
+    "rank_sum": 359,
+    "rank": 106
    }
   },
   {
@@ -500,11 +502,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 8,
+    "transitive_dependents": 11,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 370,
-    "rank": 118
+    "rank_sum": 379,
+    "rank": 123
    }
   },
   {
@@ -523,6 +525,8 @@
    "dependents": [
     "bidirectional",
     "bridge",
+    "central-question",
+    "equal-standards",
     "not-proof",
     "qualitative-plausibility"
    ],
@@ -544,11 +548,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 6,
-    "transitive_dependents": 7,
-    "betweenness": 0.1724,
+    "transitive_dependents": 10,
+    "betweenness": 0.1468,
     "cross_domain_reach": 3,
     "rank_sum": 147,
-    "rank": 17
+    "rank": 16
    }
   },
   {
@@ -586,11 +590,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 7,
-    "betweenness": 0.0625,
+    "transitive_dependents": 8,
+    "betweenness": 0.0706,
     "cross_domain_reach": 3,
     "rank_sum": 190,
-    "rank": 36
+    "rank": 32
    }
   },
   {
@@ -629,10 +633,10 @@
    "metrics": {
     "prerequisite_depth": 3,
     "transitive_dependents": 2,
-    "betweenness": 0.0301,
+    "betweenness": 0.0271,
     "cross_domain_reach": 2,
-    "rank_sum": 234,
-    "rank": 53
+    "rank_sum": 244,
+    "rank": 54
    }
   },
   {
@@ -667,10 +671,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 8,
-    "betweenness": 0.0224,
+    "transitive_dependents": 11,
+    "betweenness": 0.0176,
     "cross_domain_reach": 2,
-    "rank_sum": 221,
+    "rank_sum": 228,
     "rank": 46
    }
   },
@@ -704,11 +708,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 10,
-    "betweenness": 0.0017,
+    "transitive_dependents": 13,
+    "betweenness": 0.0015,
     "cross_domain_reach": 1,
-    "rank_sum": 363,
-    "rank": 115
+    "rank_sum": 373,
+    "rank": 118
    }
   },
   {
@@ -744,11 +748,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 4,
-    "transitive_dependents": 9,
-    "betweenness": 0.0101,
+    "transitive_dependents": 12,
+    "betweenness": 0.0087,
     "cross_domain_reach": 1,
-    "rank_sum": 295,
-    "rank": 82
+    "rank_sum": 307,
+    "rank": 83
    }
   },
   {
@@ -784,11 +788,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 5,
-    "transitive_dependents": 8,
-    "betweenness": 0.0063,
+    "transitive_dependents": 11,
+    "betweenness": 0.0064,
     "cross_domain_reach": 1,
-    "rank_sum": 314,
-    "rank": 87
+    "rank_sum": 318,
+    "rank": 86
    }
   },
   {
@@ -805,7 +809,8 @@
     "inferential-logic"
    ],
    "dependents": [
-    "coherence-factor"
+    "coherence-factor",
+    "proof-senses"
    ],
    "cross_domain_relations": [],
    "evidence": [],
@@ -825,10 +830,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 7,
-    "transitive_dependents": 2,
-    "betweenness": 0.0219,
+    "transitive_dependents": 3,
+    "betweenness": 0.0241,
     "cross_domain_reach": 2,
-    "rank_sum": 214,
+    "rank_sum": 212,
     "rank": 44
    }
   },
@@ -867,10 +872,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 3,
-    "betweenness": 0.0085,
+    "betweenness": 0.007,
     "cross_domain_reach": 2,
-    "rank_sum": 257,
-    "rank": 62
+    "rank_sum": 268,
+    "rank": 65
    }
   },
   {
@@ -908,10 +913,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 28,
-    "betweenness": 0.0349,
+    "transitive_dependents": 31,
+    "betweenness": 0.0316,
     "cross_domain_reach": 2,
-    "rank_sum": 188,
+    "rank_sum": 193,
     "rank": 35
    }
   },
@@ -927,7 +932,9 @@
     "epistemic-levels",
     "global-coherence"
    ],
-   "dependents": [],
+   "dependents": [
+    "equal-standards"
+   ],
    "cross_domain_relations": [],
    "evidence": [],
    "scripture_bounds": [],
@@ -946,11 +953,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 7,
-    "transitive_dependents": 0,
-    "betweenness": 0.0098,
+    "transitive_dependents": 1,
+    "betweenness": 0.0083,
     "cross_domain_reach": 2,
-    "rank_sum": 266,
-    "rank": 66
+    "rank_sum": 261,
+    "rank": 60
    }
   },
   {
@@ -995,10 +1002,10 @@
    "metrics": {
     "prerequisite_depth": 6,
     "transitive_dependents": 92,
-    "betweenness": 0.1342,
+    "betweenness": 0.1227,
     "cross_domain_reach": 3,
-    "rank_sum": 113,
-    "rank": 5
+    "rank_sum": 116,
+    "rank": 7
    }
   },
   {
@@ -1034,7 +1041,7 @@
     "transitive_dependents": 93,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 322,
+    "rank_sum": 332,
     "rank": 92
    }
   },
@@ -1070,10 +1077,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 94,
-    "betweenness": 0.0129,
+    "betweenness": 0.0103,
     "cross_domain_reach": 2,
-    "rank_sum": 183,
-    "rank": 30
+    "rank_sum": 201,
+    "rank": 38
    }
   },
   {
@@ -1118,10 +1125,10 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 84,
-    "betweenness": 0.0936,
+    "betweenness": 0.0849,
     "cross_domain_reach": 3,
-    "rank_sum": 113,
-    "rank": 6
+    "rank_sum": 114,
+    "rank": 5
    }
   },
   {
@@ -1160,9 +1167,9 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 6,
-    "betweenness": 0.0267,
+    "betweenness": 0.0257,
     "cross_domain_reach": 3,
-    "rank_sum": 176,
+    "rank_sum": 177,
     "rank": 28
    }
   },
@@ -1195,10 +1202,10 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 0,
-    "betweenness": 0.0074,
+    "betweenness": 0.0062,
     "cross_domain_reach": 1,
-    "rank_sum": 355,
-    "rank": 104
+    "rank_sum": 365,
+    "rank": 109
    }
   },
   {
@@ -1240,10 +1247,10 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 81,
-    "betweenness": 0.0654,
+    "betweenness": 0.0622,
     "cross_domain_reach": 2,
-    "rank_sum": 128,
-    "rank": 10
+    "rank_sum": 133,
+    "rank": 11
    }
   },
   {
@@ -1277,9 +1284,9 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 0,
-    "betweenness": 0.0022,
+    "betweenness": 0.002,
     "cross_domain_reach": 2,
-    "rank_sum": 293,
+    "rank_sum": 299,
     "rank": 80
    }
   },
@@ -1315,10 +1322,10 @@
    "metrics": {
     "prerequisite_depth": 17,
     "transitive_dependents": 0,
-    "betweenness": 0.0175,
+    "betweenness": 0.0162,
     "cross_domain_reach": 1,
-    "rank_sum": 273,
-    "rank": 71
+    "rank_sum": 278,
+    "rank": 70
    }
   },
   {
@@ -1369,9 +1376,9 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 72,
-    "betweenness": 0.1093,
+    "betweenness": 0.1045,
     "cross_domain_reach": 2,
-    "rank_sum": 117,
+    "rank_sum": 119,
     "rank": 9
    }
   },
@@ -1409,10 +1416,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 65,
-    "betweenness": 0.0046,
+    "betweenness": 0.0043,
     "cross_domain_reach": 1,
-    "rank_sum": 267,
-    "rank": 67
+    "rank_sum": 275,
+    "rank": 68
    }
   },
   {
@@ -1453,10 +1460,10 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 67,
-    "betweenness": 0.0528,
+    "betweenness": 0.0505,
     "cross_domain_reach": 2,
-    "rank_sum": 132,
-    "rank": 11
+    "rank_sum": 135,
+    "rank": 13
    }
   },
   {
@@ -1492,9 +1499,9 @@
    "metrics": {
     "prerequisite_depth": 11,
     "transitive_dependents": 64,
-    "betweenness": 0.0063,
+    "betweenness": 0.0056,
     "cross_domain_reach": 1,
-    "rank_sum": 257,
+    "rank_sum": 266,
     "rank": 63
    }
   },
@@ -1540,10 +1547,10 @@
    "metrics": {
     "prerequisite_depth": 12,
     "transitive_dependents": 61,
-    "betweenness": 0.1158,
+    "betweenness": 0.1084,
     "cross_domain_reach": 3,
     "rank_sum": 87,
-    "rank": 1
+    "rank": 2
    }
   },
   {
@@ -1589,10 +1596,10 @@
    "metrics": {
     "prerequisite_depth": 13,
     "transitive_dependents": 56,
-    "betweenness": 0.0725,
+    "betweenness": 0.0645,
     "cross_domain_reach": 2,
-    "rank_sum": 109,
-    "rank": 4
+    "rank_sum": 115,
+    "rank": 6
    }
   },
   {
@@ -1642,10 +1649,10 @@
    "metrics": {
     "prerequisite_depth": 15,
     "transitive_dependents": 50,
-    "betweenness": 0.0498,
+    "betweenness": 0.0472,
     "cross_domain_reach": 2,
-    "rank_sum": 115,
-    "rank": 8
+    "rank_sum": 119,
+    "rank": 10
    }
   },
   {
@@ -1682,10 +1689,10 @@
    "metrics": {
     "prerequisite_depth": 18,
     "transitive_dependents": 0,
-    "betweenness": 0.001,
+    "betweenness": 0.0009,
     "cross_domain_reach": 2,
-    "rank_sum": 271,
-    "rank": 70
+    "rank_sum": 278,
+    "rank": 71
    }
   },
   {
@@ -1727,8 +1734,8 @@
     "transitive_dependents": 2,
     "betweenness": 0.0004,
     "cross_domain_reach": 2,
-    "rank_sum": 262,
-    "rank": 65
+    "rank_sum": 268,
+    "rank": 66
    }
   },
   {
@@ -1770,10 +1777,10 @@
    "metrics": {
     "prerequisite_depth": 16,
     "transitive_dependents": 6,
-    "betweenness": 0.0313,
+    "betweenness": 0.0304,
     "cross_domain_reach": 2,
-    "rank_sum": 160,
-    "rank": 20
+    "rank_sum": 165,
+    "rank": 23
    }
   },
   {
@@ -1807,10 +1814,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 51,
-    "betweenness": 0.0054,
+    "betweenness": 0.0051,
     "cross_domain_reach": 1,
-    "rank_sum": 269,
-    "rank": 68
+    "rank_sum": 278,
+    "rank": 72
    }
   },
   {
@@ -1848,10 +1855,10 @@
    "metrics": {
     "prerequisite_depth": 14,
     "transitive_dependents": 51,
-    "betweenness": 0.0022,
+    "betweenness": 0.0017,
     "cross_domain_reach": 1,
-    "rank_sum": 269,
-    "rank": 69
+    "rank_sum": 281,
+    "rank": 74
    }
   },
   {
@@ -1892,10 +1899,10 @@
    "metrics": {
     "prerequisite_depth": 16,
     "transitive_dependents": 43,
-    "betweenness": 0.0586,
+    "betweenness": 0.0539,
     "cross_domain_reach": 2,
-    "rank_sum": 114,
-    "rank": 7
+    "rank_sum": 118,
+    "rank": 8
    }
   },
   {
@@ -1929,10 +1936,10 @@
    "metrics": {
     "prerequisite_depth": 14,
     "transitive_dependents": 0,
-    "betweenness": 0.0013,
+    "betweenness": 0.0011,
     "cross_domain_reach": 1,
-    "rank_sum": 361,
-    "rank": 111
+    "rank_sum": 370,
+    "rank": 116
    }
   },
   {
@@ -1970,10 +1977,10 @@
    "metrics": {
     "prerequisite_depth": 17,
     "transitive_dependents": 0,
-    "betweenness": 0.0062,
+    "betweenness": 0.0059,
     "cross_domain_reach": 1,
-    "rank_sum": 325,
-    "rank": 94
+    "rank_sum": 332,
+    "rank": 93
    }
   },
   {
@@ -2007,10 +2014,10 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 31,
-    "betweenness": 0.0188,
+    "betweenness": 0.0151,
     "cross_domain_reach": 1,
-    "rank_sum": 256,
-    "rank": 60
+    "rank_sum": 269,
+    "rank": 67
    }
   },
   {
@@ -2046,10 +2053,10 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 30,
-    "betweenness": 0.0075,
+    "betweenness": 0.0071,
     "cross_domain_reach": 2,
-    "rank_sum": 213,
-    "rank": 43
+    "rank_sum": 214,
+    "rank": 45
    }
   },
   {
@@ -2088,10 +2095,10 @@
    "metrics": {
     "prerequisite_depth": 17,
     "transitive_dependents": 28,
-    "betweenness": 0.0485,
+    "betweenness": 0.0474,
     "cross_domain_reach": 1,
-    "rank_sum": 193,
-    "rank": 38
+    "rank_sum": 197,
+    "rank": 37
    }
   },
   {
@@ -2125,8 +2132,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 362,
-    "rank": 113
+    "rank_sum": 369,
+    "rank": 114
    }
   },
   {
@@ -2162,9 +2169,9 @@
    "metrics": {
     "prerequisite_depth": 18,
     "transitive_dependents": 25,
-    "betweenness": 0.0215,
+    "betweenness": 0.0233,
     "cross_domain_reach": 2,
-    "rank_sum": 132,
+    "rank_sum": 134,
     "rank": 12
    }
   },
@@ -2197,8 +2204,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 367,
-    "rank": 116
+    "rank_sum": 374,
+    "rank": 120
    }
   },
   {
@@ -2235,10 +2242,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 26,
-    "betweenness": 0.0173,
+    "betweenness": 0.0156,
     "cross_domain_reach": 2,
-    "rank_sum": 170,
-    "rank": 26
+    "rank_sum": 174,
+    "rank": 27
    }
   },
   {
@@ -2295,10 +2302,10 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 22,
-    "betweenness": 0.1691,
-    "cross_domain_reach": 2,
-    "rank_sum": 96,
-    "rank": 3
+    "betweenness": 0.1909,
+    "cross_domain_reach": 3,
+    "rank_sum": 68,
+    "rank": 1
    }
   },
   {
@@ -2330,10 +2337,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0043,
+    "betweenness": 0.0046,
     "cross_domain_reach": 1,
-    "rank_sum": 317,
-    "rank": 89
+    "rank_sum": 321,
+    "rank": 87
    }
   },
   {
@@ -2369,9 +2376,9 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0135,
+    "betweenness": 0.0137,
     "cross_domain_reach": 1,
-    "rank_sum": 276,
+    "rank_sum": 281,
     "rank": 75
    }
   },
@@ -2407,8 +2414,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 356,
-    "rank": 106
+    "rank_sum": 363,
+    "rank": 108
    }
   },
   {
@@ -2444,10 +2451,10 @@
    "metrics": {
     "prerequisite_depth": 12,
     "transitive_dependents": 13,
-    "betweenness": 0.0013,
+    "betweenness": 0.0011,
     "cross_domain_reach": 1,
-    "rank_sum": 314,
-    "rank": 88
+    "rank_sum": 325,
+    "rank": 89
    }
   },
   {
@@ -2484,10 +2491,10 @@
    "metrics": {
     "prerequisite_depth": 12,
     "transitive_dependents": 3,
-    "betweenness": 0.0025,
+    "betweenness": 0.0022,
     "cross_domain_reach": 1,
-    "rank_sum": 339,
-    "rank": 97
+    "rank_sum": 349,
+    "rank": 99
    }
   },
   {
@@ -2522,8 +2529,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 395,
-    "rank": 124
+    "rank_sum": 402,
+    "rank": 127
    }
   },
   {
@@ -2567,10 +2574,10 @@
    "metrics": {
     "prerequisite_depth": 13,
     "transitive_dependents": 12,
-    "betweenness": 0.0684,
+    "betweenness": 0.0645,
     "cross_domain_reach": 2,
-    "rank_sum": 141,
-    "rank": 13
+    "rank_sum": 147,
+    "rank": 17
    }
   },
   {
@@ -2604,8 +2611,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 399,
-    "rank": 126
+    "rank_sum": 406,
+    "rank": 130
    }
   },
   {
@@ -2650,10 +2657,10 @@
    "metrics": {
     "prerequisite_depth": 14,
     "transitive_dependents": 1,
-    "betweenness": 0.0381,
+    "betweenness": 0.0305,
     "cross_domain_reach": 1,
-    "rank_sum": 273,
-    "rank": 72
+    "rank_sum": 283,
+    "rank": 77
    }
   },
   {
@@ -2688,9 +2695,9 @@
    "metrics": {
     "prerequisite_depth": 15,
     "transitive_dependents": 0,
-    "betweenness": 0.0199,
+    "betweenness": 0.0149,
     "cross_domain_reach": 2,
-    "rank_sum": 231,
+    "rank_sum": 240,
     "rank": 51
    }
   },
@@ -2723,10 +2730,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 3,
-    "betweenness": 0.0108,
+    "betweenness": 0.0105,
     "cross_domain_reach": 2,
-    "rank_sum": 236,
-    "rank": 54
+    "rank_sum": 240,
+    "rank": 52
    }
   },
   {
@@ -2765,10 +2772,10 @@
    "metrics": {
     "prerequisite_depth": 17,
     "transitive_dependents": 23,
-    "betweenness": 0.0137,
+    "betweenness": 0.014,
     "cross_domain_reach": 2,
-    "rank_sum": 159,
-    "rank": 19
+    "rank_sum": 161,
+    "rank": 21
    }
   },
   {
@@ -2802,9 +2809,9 @@
    "metrics": {
     "prerequisite_depth": 18,
     "transitive_dependents": 1,
-    "betweenness": 0.0026,
+    "betweenness": 0.0027,
     "cross_domain_reach": 2,
-    "rank_sum": 256,
+    "rank_sum": 261,
     "rank": 61
    }
   },
@@ -2846,9 +2853,9 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 6,
-    "betweenness": 0.0122,
+    "betweenness": 0.0118,
     "cross_domain_reach": 2,
-    "rank_sum": 228,
+    "rank_sum": 232,
     "rank": 48
    }
   },
@@ -2889,9 +2896,9 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 4,
-    "betweenness": 0.0064,
+    "betweenness": 0.0061,
     "cross_domain_reach": 2,
-    "rank_sum": 252,
+    "rank_sum": 258,
     "rank": 59
    }
   },
@@ -2925,10 +2932,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 0,
-    "betweenness": 0.0022,
+    "betweenness": 0.002,
     "cross_domain_reach": 1,
-    "rank_sum": 396,
-    "rank": 125
+    "rank_sum": 404,
+    "rank": 128
    }
   },
   {
@@ -2966,9 +2973,9 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.1069,
+    "betweenness": 0.0781,
     "cross_domain_reach": 3,
-    "rank_sum": 143,
+    "rank_sum": 146,
     "rank": 15
    }
   },
@@ -3010,10 +3017,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 9,
-    "betweenness": 0.0162,
+    "betweenness": 0.0161,
     "cross_domain_reach": 2,
-    "rank_sum": 147,
-    "rank": 18
+    "rank_sum": 152,
+    "rank": 19
    }
   },
   {
@@ -3051,10 +3058,10 @@
    "metrics": {
     "prerequisite_depth": 21,
     "transitive_dependents": 7,
-    "betweenness": 0.0116,
+    "betweenness": 0.0104,
     "cross_domain_reach": 2,
-    "rank_sum": 165,
-    "rank": 24
+    "rank_sum": 171,
+    "rank": 26
    }
   },
   {
@@ -3088,9 +3095,9 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 0,
-    "betweenness": 0.0127,
+    "betweenness": 0.0117,
     "cross_domain_reach": 3,
-    "rank_sum": 200,
+    "rank_sum": 206,
     "rank": 41
    }
   },
@@ -3135,10 +3142,10 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 13,
-    "betweenness": 0.0613,
+    "betweenness": 0.0576,
     "cross_domain_reach": 3,
-    "rank_sum": 89,
-    "rank": 2
+    "rank_sum": 94,
+    "rank": 3
    }
   },
   {
@@ -3177,10 +3184,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0353,
+    "betweenness": 0.033,
     "cross_domain_reach": 2,
-    "rank_sum": 203,
-    "rank": 42
+    "rank_sum": 204,
+    "rank": 40
    }
   },
   {
@@ -3219,10 +3226,10 @@
    "metrics": {
     "prerequisite_depth": 18,
     "transitive_dependents": 15,
-    "betweenness": 0.0059,
+    "betweenness": 0.0055,
     "cross_domain_reach": 2,
-    "rank_sum": 199,
-    "rank": 40
+    "rank_sum": 207,
+    "rank": 42
    }
   },
   {
@@ -3256,10 +3263,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 2,
-    "betweenness": 0.0063,
+    "betweenness": 0.0059,
     "cross_domain_reach": 1,
-    "rank_sum": 291,
-    "rank": 79
+    "rank_sum": 302,
+    "rank": 81
    }
   },
   {
@@ -3294,10 +3301,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 7,
-    "betweenness": 0.0084,
+    "betweenness": 0.0079,
     "cross_domain_reach": 2,
-    "rank_sum": 191,
-    "rank": 37
+    "rank_sum": 192,
+    "rank": 34
    }
   },
   {
@@ -3334,9 +3341,9 @@
    "metrics": {
     "prerequisite_depth": 21,
     "transitive_dependents": 6,
-    "betweenness": 0.0063,
+    "betweenness": 0.006,
     "cross_domain_reach": 2,
-    "rank_sum": 198,
+    "rank_sum": 202,
     "rank": 39
    }
   },
@@ -3381,9 +3388,9 @@
    "metrics": {
     "prerequisite_depth": 22,
     "transitive_dependents": 5,
-    "betweenness": 0.048,
+    "betweenness": 0.0472,
     "cross_domain_reach": 2,
-    "rank_sum": 141,
+    "rank_sum": 143,
     "rank": 14
    }
   },
@@ -3418,8 +3425,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 361,
-    "rank": 112
+    "rank_sum": 368,
+    "rank": 113
    }
   },
   {
@@ -3460,10 +3467,10 @@
    "metrics": {
     "prerequisite_depth": 23,
     "transitive_dependents": 2,
-    "betweenness": 0.0278,
+    "betweenness": 0.0266,
     "cross_domain_reach": 2,
-    "rank_sum": 163,
-    "rank": 21
+    "rank_sum": 166,
+    "rank": 24
    }
   },
   {
@@ -3499,9 +3506,9 @@
    "metrics": {
     "prerequisite_depth": 24,
     "transitive_dependents": 0,
-    "betweenness": 0.01,
+    "betweenness": 0.009,
     "cross_domain_reach": 2,
-    "rank_sum": 228,
+    "rank_sum": 232,
     "rank": 49
    }
   },
@@ -3540,10 +3547,10 @@
    "metrics": {
     "prerequisite_depth": 11,
     "transitive_dependents": 3,
-    "betweenness": 0.0121,
+    "betweenness": 0.0114,
     "cross_domain_reach": 2,
-    "rank_sum": 241,
-    "rank": 57
+    "rank_sum": 247,
+    "rank": 56
    }
   },
   {
@@ -3579,10 +3586,10 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 8,
-    "betweenness": 0.0095,
+    "betweenness": 0.0091,
     "cross_domain_reach": 2,
-    "rank_sum": 257,
-    "rank": 64
+    "rank_sum": 262,
+    "rank": 62
    }
   },
   {
@@ -3617,9 +3624,9 @@
    "metrics": {
     "prerequisite_depth": 14,
     "transitive_dependents": 5,
-    "betweenness": 0.0118,
+    "betweenness": 0.0114,
     "cross_domain_reach": 2,
-    "rank_sum": 228,
+    "rank_sum": 232,
     "rank": 50
    }
   },
@@ -3652,10 +3659,10 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 6,
-    "betweenness": 0.0034,
+    "betweenness": 0.0031,
     "cross_domain_reach": 1,
-    "rank_sum": 358,
-    "rank": 109
+    "rank_sum": 365,
+    "rank": 110
    }
   },
   {
@@ -3693,10 +3700,10 @@
    "metrics": {
     "prerequisite_depth": 18,
     "transitive_dependents": 4,
-    "betweenness": 0.0118,
+    "betweenness": 0.0142,
     "cross_domain_reach": 2,
-    "rank_sum": 216,
-    "rank": 45
+    "rank_sum": 207,
+    "rank": 43
    }
   },
   {
@@ -3730,10 +3737,10 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 0,
-    "betweenness": 0.0092,
+    "betweenness": 0.0059,
     "cross_domain_reach": 2,
-    "rank_sum": 323,
-    "rank": 93
+    "rank_sum": 340,
+    "rank": 95
    }
   },
   {
@@ -3771,8 +3778,8 @@
     "transitive_dependents": 1,
     "betweenness": 0.0012,
     "cross_domain_reach": 2,
-    "rank_sum": 345,
-    "rank": 99
+    "rank_sum": 351,
+    "rank": 101
    }
   },
   {
@@ -3807,10 +3814,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 1,
-    "betweenness": 0.0013,
+    "betweenness": 0.0015,
     "cross_domain_reach": 2,
-    "rank_sum": 355,
-    "rank": 105
+    "rank_sum": 362,
+    "rank": 107
    }
   },
   {
@@ -3846,8 +3853,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 2,
-    "rank_sum": 409,
-    "rank": 130
+    "rank_sum": 416,
+    "rank": 131
    }
   },
   {
@@ -3883,7 +3890,7 @@
     "transitive_dependents": 8,
     "betweenness": 0.0003,
     "cross_domain_reach": 2,
-    "rank_sum": 304,
+    "rank_sum": 310,
     "rank": 85
    }
   },
@@ -3920,9 +3927,9 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 9,
-    "betweenness": 0.0129,
+    "betweenness": 0.0127,
     "cross_domain_reach": 2,
-    "rank_sum": 184,
+    "rank_sum": 191,
     "rank": 33
    }
   },
@@ -3955,9 +3962,9 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.005,
+    "betweenness": 0.0047,
     "cross_domain_reach": 2,
-    "rank_sum": 290,
+    "rank_sum": 294,
     "rank": 78
    }
   },
@@ -3997,10 +4004,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 7,
-    "betweenness": 0.0421,
+    "betweenness": 0.0428,
     "cross_domain_reach": 2,
-    "rank_sum": 164,
-    "rank": 22
+    "rank_sum": 166,
+    "rank": 25
    }
   },
   {
@@ -4038,10 +4045,10 @@
    "metrics": {
     "prerequisite_depth": 22,
     "transitive_dependents": 6,
-    "betweenness": 0.0293,
+    "betweenness": 0.0306,
     "cross_domain_reach": 2,
     "rank_sum": 164,
-    "rank": 23
+    "rank": 22
    }
   },
   {
@@ -4075,8 +4082,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 372,
-    "rank": 120
+    "rank_sum": 379,
+    "rank": 124
    }
   },
   {
@@ -4112,11 +4119,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 6,
-    "betweenness": 0.0183,
+    "transitive_dependents": 7,
+    "betweenness": 0.0174,
     "cross_domain_reach": 2,
-    "rank_sum": 284,
-    "rank": 77
+    "rank_sum": 282,
+    "rank": 76
    }
   },
   {
@@ -4153,11 +4160,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 4,
-    "transitive_dependents": 4,
-    "betweenness": 0.016,
+    "transitive_dependents": 5,
+    "betweenness": 0.0171,
     "cross_domain_reach": 2,
-    "rank_sum": 282,
-    "rank": 76
+    "rank_sum": 280,
+    "rank": 73
    }
   },
   {
@@ -4191,9 +4198,9 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 1,
-    "betweenness": 0.001,
+    "betweenness": 0.0013,
     "cross_domain_reach": 2,
-    "rank_sum": 352,
+    "rank_sum": 353,
     "rank": 103
    }
   },
@@ -4227,10 +4234,10 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 0,
-    "betweenness": 0.0018,
+    "betweenness": 0.0017,
     "cross_domain_reach": 2,
-    "rank_sum": 371,
-    "rank": 119
+    "rank_sum": 375,
+    "rank": 121
    }
   },
   {
@@ -4262,10 +4269,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 0,
-    "betweenness": 0.0095,
+    "betweenness": 0.007,
     "cross_domain_reach": 2,
-    "rank_sum": 362,
-    "rank": 114
+    "rank_sum": 373,
+    "rank": 119
    }
   },
   {
@@ -4304,10 +4311,10 @@
    "metrics": {
     "prerequisite_depth": 5,
     "transitive_dependents": 1,
-    "betweenness": 0.0129,
+    "betweenness": 0.0128,
     "cross_domain_reach": 3,
-    "rank_sum": 244,
-    "rank": 58
+    "rank_sum": 250,
+    "rank": 57
    }
   },
   {
@@ -4339,8 +4346,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 2,
-    "rank_sum": 401,
-    "rank": 127
+    "rank_sum": 405,
+    "rank": 129
    }
   },
   {
@@ -4375,10 +4382,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 1,
-    "betweenness": 0.0075,
+    "betweenness": 0.0068,
     "cross_domain_reach": 2,
-    "rank_sum": 302,
-    "rank": 83
+    "rank_sum": 306,
+    "rank": 82
    }
   },
   {
@@ -4414,10 +4421,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 2,
-    "betweenness": 0.0127,
+    "betweenness": 0.0123,
     "cross_domain_reach": 2,
-    "rank_sum": 275,
-    "rank": 74
+    "rank_sum": 277,
+    "rank": 69
    }
   },
   {
@@ -4453,8 +4460,8 @@
     "transitive_dependents": 2,
     "betweenness": 0.0005,
     "cross_domain_reach": 2,
-    "rank_sum": 333,
-    "rank": 96
+    "rank_sum": 338,
+    "rank": 94
    }
   },
   {
@@ -4491,10 +4498,10 @@
    "metrics": {
     "prerequisite_depth": 12,
     "transitive_dependents": 1,
-    "betweenness": 0.0065,
+    "betweenness": 0.0061,
     "cross_domain_reach": 1,
-    "rank_sum": 345,
-    "rank": 100
+    "rank_sum": 354,
+    "rank": 104
    }
   },
   {
@@ -4527,10 +4534,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0081,
+    "betweenness": 0.0078,
     "cross_domain_reach": 1,
-    "rank_sum": 339,
-    "rank": 98
+    "rank_sum": 342,
+    "rank": 97
    }
   },
   {
@@ -4563,10 +4570,10 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 0,
-    "betweenness": 0.0009,
+    "betweenness": 0.001,
     "cross_domain_reach": 1,
-    "rank_sum": 391,
-    "rank": 123
+    "rank_sum": 397,
+    "rank": 126
    }
   },
   {
@@ -4603,8 +4610,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 2,
-    "rank_sum": 374,
-    "rank": 121
+    "rank_sum": 378,
+    "rank": 122
    }
   },
   {
@@ -4640,10 +4647,10 @@
    "metrics": {
     "prerequisite_depth": 23,
     "transitive_dependents": 0,
-    "betweenness": 0.002,
+    "betweenness": 0.0019,
     "cross_domain_reach": 1,
-    "rank_sum": 359,
-    "rank": 110
+    "rank_sum": 365,
+    "rank": 111
    }
   },
   {
@@ -4677,8 +4684,155 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 491,
-    "rank": 132
+    "rank_sum": 501,
+    "rank": 136
+   }
+  },
+  {
+   "id": "creaturely-access",
+   "term": "Creaturely accessibility",
+   "definition": "Created observers investigate reality from within it: empirical access is mediated by consequential relations compatible with creaturely reception (T-C-R). Instruments extend reception without giving access to intrinsic constitution; inference and revelation are distinct routes.",
+   "epistemic_category": "RS working hypothesis (epistemic) + ontological inference",
+   "research_maturity": "working",
+   "domain": "method",
+   "prerequisites": [
+    "desc-not-ont"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 2",
+   "reactivation_points": [
+    "Ch 7",
+    "Ch 16"
+   ],
+   "example_needed": "a gravitational-wave detector is a better receiver, not a view from outside",
+   "common_misunderstanding": "that what is unobserved is unreal or unknowable; that instruments give access to constitution",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 2,
+   "decomposable": true,
+   "context_load_hint": 9,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 4,
+    "transitive_dependents": 0,
+    "betweenness": 0.0416,
+    "cross_domain_reach": 2,
+    "rank_sum": 340,
+    "rank": 96
+   }
+  },
+  {
+   "id": "proof-senses",
+   "term": "Four senses of proof; the ontological proof fallacy",
+   "definition": "Formal proof, empirical demonstration, ontological inference, exhaustive ontological proof; no account possesses the fourth and it is no threshold. The fallacy: from accurate description of behaviour to established ultimate ontology.",
+   "epistemic_category": "philosophical",
+   "research_maturity": "working",
+   "domain": "method",
+   "prerequisites": [
+    "desc-not-ont",
+    "not-proof"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 2",
+   "reactivation_points": [
+    "Ch 10",
+    "App C"
+   ],
+   "example_needed": "Newton to Einstein: predictive success, explanatory scope and ontology are different questions",
+   "common_misunderstanding": "that rejecting exhaustive proof means nothing can be established; that scientists generally commit the fallacy",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": false,
+   "context_load_hint": 10,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 8,
+    "transitive_dependents": 0,
+    "betweenness": 0.0116,
+    "cross_domain_reach": 2,
+    "rank_sum": 350,
+    "rank": 100
+   }
+  },
+  {
+   "id": "equal-standards",
+   "term": "One epistemic standard for every ontology",
+   "definition": "Every account is asked the same questions (observed, described, inferred, assumed, unexplained, accessible, integrated); no proof threshold for one account alone; no immunity for theological premises; reproducibility for empirical claims only.",
+   "epistemic_category": "methodological principle",
+   "research_maturity": "settled",
+   "domain": "method",
+   "prerequisites": [
+    "bidirectional",
+    "global-coherence"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 2",
+   "reactivation_points": [
+    "Ch 10",
+    "Ch 16"
+   ],
+   "example_needed": "the seven questions of Chapter 2",
+   "common_misunderstanding": "that RS must meet a standard rivals are excused; that theological premises exempt RS from criticism",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": true,
+   "context_load_hint": 10,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 8,
+    "transitive_dependents": 0,
+    "betweenness": 0.0065,
+    "cross_domain_reach": 2,
+    "rank_sum": 371,
+    "rank": 117
+   }
+  },
+  {
+   "id": "central-question",
+   "term": "The central question",
+   "definition": "What account most coherently explains why this entire arrangement exists as the particular, mutually enabling whole that it is? More fundamental than whether a system could operate.",
+   "epistemic_category": "methodological principle",
+   "research_maturity": "settled",
+   "domain": "method",
+   "prerequisites": [
+    "anticipatory-coherence",
+    "global-coherence"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 2",
+   "reactivation_points": [
+    "Ch 10",
+    "Ch 16"
+   ],
+   "example_needed": "light suited to eyes, bodies suited to agency",
+   "common_misunderstanding": "that the question is only whether the system works",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": false,
+   "context_load_hint": 10,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 7,
+    "transitive_dependents": 0,
+    "betweenness": 0.0,
+    "cross_domain_reach": 2,
+    "rank_sum": 442,
+    "rank": 135
    }
   },
   {
@@ -4693,6 +4847,7 @@
     "creator-creature"
    ],
    "dependents": [
+    "central-question",
     "discontinuity-unity",
     "human-ac",
     "suitability",
@@ -4721,11 +4876,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 4,
-    "transitive_dependents": 7,
-    "betweenness": 0.0829,
+    "transitive_dependents": 8,
+    "betweenness": 0.0815,
     "cross_domain_reach": 3,
-    "rank_sum": 184,
-    "rank": 34
+    "rank_sum": 185,
+    "rank": 29
    }
   },
   {
@@ -4764,8 +4919,8 @@
     "transitive_dependents": 1,
     "betweenness": 0.0077,
     "cross_domain_reach": 1,
-    "rank_sum": 385,
-    "rank": 122
+    "rank_sum": 392,
+    "rank": 125
    }
   },
   {
@@ -4812,10 +4967,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 15,
-    "betweenness": 0.0539,
+    "transitive_dependents": 16,
+    "betweenness": 0.0514,
     "cross_domain_reach": 3,
-    "rank_sum": 183,
+    "rank_sum": 189,
     "rank": 31
    }
   },
@@ -4850,10 +5005,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 0,
-    "betweenness": 0.0048,
+    "betweenness": 0.0045,
     "cross_domain_reach": 2,
-    "rank_sum": 401,
-    "rank": 128
+    "rank_sum": 418,
+    "rank": 132
    }
   },
   {
@@ -4890,8 +5045,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 499,
-    "rank": 133
+    "rank_sum": 515,
+    "rank": 137
    }
   },
   {
@@ -4926,17 +5081,17 @@
    "metrics": {
     "prerequisite_depth": 23,
     "transitive_dependents": 4,
-    "betweenness": 0.0052,
+    "betweenness": 0.0055,
     "cross_domain_reach": 2,
-    "rank_sum": 237,
+    "rank_sum": 244,
     "rank": 55
    }
   },
   {
    "id": "non-emergence",
    "term": "Non-emergence principle",
-   "definition": "Emergence is permitted within each domain; the defining capabilities of a later creative domain do not emerge from the earlier ones. Denies sufficiency, not mechanism.",
-   "epistemic_category": "author's metaphysical thesis",
+   "definition": "Emergence is permitted within each domain; the defining capabilities of a later creative domain do not emerge from the earlier ones; a distinct creative act introduces what was not already generable. Concerns origin, not operation or formation.",
+   "epistemic_category": "author's theological/metaphysical premise",
    "research_maturity": "working",
    "domain": "theology",
    "prerequisites": [
@@ -4957,8 +5112,8 @@
     "Ch 15",
     "Ch 16"
    ],
-   "example_needed": "how a woodlouse moves versus where integrated agency comes from",
-   "common_misunderstanding": "that it denies biology's mechanisms; that it needs a vital fluid; that it settles the history of kinds",
+   "example_needed": "how a woodlouse moves versus where its repertoire comes from",
+   "common_misunderstanding": "that it denies biology's mechanisms; that it awaits proof that every alternative is impossible; that it needs a vital fluid",
    "conceptual_difficulty": 4,
    "abstraction_level": 5,
    "simultaneously_interacting_concepts": 3,
@@ -4968,16 +5123,16 @@
    "metrics": {
     "prerequisite_depth": 24,
     "transitive_dependents": 3,
-    "betweenness": 0.0446,
-    "cross_domain_reach": 2,
-    "rank_sum": 173,
-    "rank": 27
+    "betweenness": 0.0646,
+    "cross_domain_reach": 3,
+    "rank_sum": 101,
+    "rank": 4
    }
   },
   {
    "id": "closure",
-   "term": "Admissible closure and irreducibility",
-   "definition": "Cl(C): everything a domain's capabilities can produce by its own admissible operations over any history; K irreducible if K ∉ Cl(C); capability sets fixed independently to avoid circularity. Defines the thesis; is not evidence for it.",
+   "term": "Configuration and capability closure",
+   "definition": "Conf(C): configurations reachable with capabilities C under admissible rules; Cap(C): capabilities those configurations realise; a repertoire R is introduced when its integration ⟨R⟩ ∉ Cap(C). Constituents may be shared. Clarifies the premise; proves nothing; sets no research requirement.",
    "epistemic_category": "working definition (formal)",
    "research_maturity": "working",
    "domain": "physical",
@@ -4994,7 +5149,7 @@
     "App E"
    ],
    "example_needed": "Appendix E.11",
-   "common_misunderstanding": "that a tidy definition proves a discontinuity; that failing to find a derivation proves irreducibility",
+   "common_misunderstanding": "one closure mixing capabilities and configurations; a demand to compute closures or disprove every mechanism",
    "conceptual_difficulty": 4,
    "abstraction_level": 5,
    "simultaneously_interacting_concepts": 3,
@@ -5004,10 +5159,10 @@
    "metrics": {
     "prerequisite_depth": 25,
     "transitive_dependents": 0,
-    "betweenness": 0.0086,
+    "betweenness": 0.012,
     "cross_domain_reach": 2,
-    "rank_sum": 273,
-    "rank": 73
+    "rank_sum": 267,
+    "rank": 64
    }
   },
   {
@@ -5043,16 +5198,16 @@
    "metrics": {
     "prerequisite_depth": 25,
     "transitive_dependents": 1,
-    "betweenness": 0.0053,
+    "betweenness": 0.0055,
     "cross_domain_reach": 1,
-    "rank_sum": 302,
+    "rank_sum": 308,
     "rank": 84
    }
   },
   {
    "id": "suitability",
-   "term": "Suitability without sufficiency",
-   "definition": "B1 is anticipatorily suitable for B2 and B3 (they can operate within its possibilities) without being sufficient for them (it does not contain their defining capabilities).",
+   "term": "Sufficient to support, not to originate",
+   "definition": "B1 is anticipatorily suitable for B2 and B3: sufficient to support them (they operate within its possibilities), not sufficient to originate their defining capabilities.",
    "epistemic_category": "ontological inference",
    "research_maturity": "working",
    "domain": "physical",
@@ -5081,18 +5236,18 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 0,
-    "betweenness": 0.01,
+    "betweenness": 0.0118,
     "cross_domain_reach": 2,
-    "rank_sum": 351,
+    "rank_sum": 352,
     "rank": 102
    }
   },
   {
    "id": "macro-agency",
-   "term": "Macroscale integrated agency (B2)",
-   "definition": "Organism-level integrated sensing and response, navigation, locomotion and handling, adaptive behaviour, kind-specific design, sustained organismic identity, consequential ecological participation. Provisional; scale as an entry point, not a ruler.",
-   "epistemic_category": "RS working hypothesis (author's provisional category)",
-   "research_maturity": "frontier",
+   "term": "Macroscale integrated agency (B2 repertoire)",
+   "definition": "An integrated, holistically coherent repertoire of animate capabilities (structures, joints and musculature, locomotion, perception and navigation, coordinated sensing and movement, adaptive behaviour, reproduction and continuity, ecological consequence), expressed in different selections by different creatures.",
+   "epistemic_category": "theological interpretation (author)",
+   "research_maturity": "working",
    "domain": "theology",
    "prerequisites": [
     "bara-acts",
@@ -5112,8 +5267,8 @@
     "Ch 10",
     "Ch 11"
    ],
-   "example_needed": "a woodlouse running from the light while the root stays",
-   "common_misunderstanding": "that B2 is motion, sensing, complexity or size; that sponges refute it",
+   "example_needed": "a kangaroo's jump; an eagle, a dolphin and a woodlouse expressing different selections",
+   "common_misunderstanding": "a checklist every animal must meet; one mechanism or substance; motion, sensing or size",
    "conceptual_difficulty": 3,
    "abstraction_level": 4,
    "simultaneously_interacting_concepts": 3,
@@ -5123,16 +5278,16 @@
    "metrics": {
     "prerequisite_depth": 21,
     "transitive_dependents": 0,
-    "betweenness": 0.0057,
+    "betweenness": 0.0065,
     "cross_domain_reach": 1,
-    "rank_sum": 356,
-    "rank": 107
+    "rank_sum": 357,
+    "rank": 105
    }
   },
   {
    "id": "tcr-domains",
    "term": "T-C-R across the three domains",
-   "definition": "One grammar through registration (B1), perception (B2) and interpretation (B3); novelty shows as what a receiver can receive, integrate and make consequential. The acts are not T, C and R. Gives interoperability between domains its common form; receiver compatibility is explained by anticipatory coherence; explains no novel capability.",
+   "definition": "One grammar through registration (B1), organismic perception and environmental interpretation (B2) and reflective interpretation (B3); novelty shows as what a receiver can receive, integrate and make consequential. The acts are not T, C and R. Gives interoperability between domains its common form; receiver compatibility is explained by anticipatory coherence; explains no novel capability.",
    "epistemic_category": "RS working hypothesis (interpretive)",
    "research_maturity": "frontier",
    "domain": "physical",
@@ -5164,9 +5319,9 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 1,
-    "betweenness": 0.0331,
+    "betweenness": 0.0318,
     "cross_domain_reach": 2,
-    "rank_sum": 225,
+    "rank_sum": 229,
     "rank": 47
    }
   },
@@ -5202,10 +5357,10 @@
    "metrics": {
     "prerequisite_depth": 13,
     "transitive_dependents": 0,
-    "betweenness": 0.0037,
+    "betweenness": 0.0036,
     "cross_domain_reach": 1,
-    "rank_sum": 411,
-    "rank": 131
+    "rank_sum": 422,
+    "rank": 134
    }
   },
   {
@@ -5243,10 +5398,10 @@
    "metrics": {
     "prerequisite_depth": 21,
     "transitive_dependents": 1,
-    "betweenness": 0.0142,
+    "betweenness": 0.0128,
     "cross_domain_reach": 2,
-    "rank_sum": 233,
-    "rank": 52
+    "rank_sum": 243,
+    "rank": 53
    }
   },
   {
@@ -5282,10 +5437,10 @@
    "metrics": {
     "prerequisite_depth": 22,
     "transitive_dependents": 0,
-    "betweenness": 0.0036,
+    "betweenness": 0.0034,
     "cross_domain_reach": 2,
-    "rank_sum": 319,
-    "rank": 90
+    "rank_sum": 330,
+    "rank": 91
    }
   },
   {
@@ -5321,10 +5476,10 @@
    "metrics": {
     "prerequisite_depth": 24,
     "transitive_dependents": 0,
-    "betweenness": 0.0045,
+    "betweenness": 0.0043,
     "cross_domain_reach": 1,
-    "rank_sum": 357,
-    "rank": 108
+    "rank_sum": 369,
+    "rank": 115
    }
   },
   {
@@ -5361,8 +5516,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0009,
     "cross_domain_reach": 2,
-    "rank_sum": 331,
-    "rank": 95
+    "rank_sum": 342,
+    "rank": 98
    }
   }
  ],
@@ -7553,6 +7708,66 @@
    "source": "dependency-types",
    "type": "SCRIPTURALLY_BOUNDED_BY",
    "target": "S-eph110"
+  },
+  {
+   "source": "creaturely-access",
+   "type": "REQUIRES",
+   "target": "desc-not-ont"
+  },
+  {
+   "source": "proof-senses",
+   "type": "REQUIRES",
+   "target": "not-proof"
+  },
+  {
+   "source": "proof-senses",
+   "type": "REQUIRES",
+   "target": "desc-not-ont"
+  },
+  {
+   "source": "equal-standards",
+   "type": "REQUIRES",
+   "target": "bidirectional"
+  },
+  {
+   "source": "equal-standards",
+   "type": "REQUIRES",
+   "target": "global-coherence"
+  },
+  {
+   "source": "central-question",
+   "type": "REQUIRES",
+   "target": "global-coherence"
+  },
+  {
+   "source": "central-question",
+   "type": "REQUIRES",
+   "target": "anticipatory-coherence"
+  },
+  {
+   "source": "tcr",
+   "type": "EXPLAINS",
+   "target": "creaturely-access"
+  },
+  {
+   "source": "creaturely-access",
+   "type": "SUPPORTS",
+   "target": "knowing-coherence"
+  },
+  {
+   "source": "proof-senses",
+   "type": "CONSTRAINS",
+   "target": "non-emergence"
+  },
+  {
+   "source": "equal-standards",
+   "type": "CONSTRAINS",
+   "target": "non-emergence"
+  },
+  {
+   "source": "anticipatory-coherence",
+   "type": "EXPLAINS",
+   "target": "central-question"
   }
  ]
 }

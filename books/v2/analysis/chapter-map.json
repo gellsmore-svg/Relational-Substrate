@@ -860,6 +860,34 @@
    "reactivate": [
     "App E"
    ]
+  },
+  "creaturely-access": {
+   "first": "Ch 2",
+   "reactivate": [
+    "Ch 7",
+    "Ch 16"
+   ]
+  },
+  "proof-senses": {
+   "first": "Ch 2",
+   "reactivate": [
+    "Ch 10",
+    "App C"
+   ]
+  },
+  "equal-standards": {
+   "first": "Ch 2",
+   "reactivate": [
+    "Ch 10",
+    "Ch 16"
+   ]
+  },
+  "central-question": {
+   "first": "Ch 2",
+   "reactivate": [
+    "Ch 10",
+    "Ch 16"
+   ]
   }
  }
 }

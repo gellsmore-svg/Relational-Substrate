@@ -6,8 +6,6 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Admissibility.** Whether a transition is possible at all within created physical order: a hard boundary of the possible. Not to be confused with moral permission. Chapter 13 distinguishes physical, operational and moral admissibility; unqualified, the word means physical. (Ch 4)
 
-**Admissible closure (closure).** Everything a domain's capabilities can produce through the domain's own admissible operations, deterministic or stochastic, composed recursively, over any history. Emergence within a domain stays inside its closure. A working definition in a formal model (Appendix E.11), not evidence about nature. (Ch 10)
-
 **Alignment.** Fitting the order a thing or person is made for. In persons, a moral and relational condition, not a physical measurement. (Ch 13)
 
 **Anticipatory coherence.** In the author's definition, "the intentional constitution of present capabilities, constraints and relationships in view of an intended future whole". Applied to creation, the author's premise that God constituted earlier domains from their inception in view of later ones and of creation's culmination, so that coherence belongs to the creative intention and not only to created reality. *Human anticipatory coherence* is its finite, derivative counterpart in persons: conceiving a good end, reasoning back to what it needs, and working toward it accountably; the author proposes it as an expression of the image of God. Not retrocausality, and not creation from nothing. (Ch 1, Ch 4, Ch 12)
@@ -24,7 +22,7 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Cadence.** The ordered pattern or relative spacing of opportunities or events, regular or not. The *opportunity cadence* (when actualisation could occur) and the *actualisation cadence* (when it does) can differ. Measured time compares one cadence with a reference cadence. (Ch 6)
 
-**Capability; capability domain.** A capability is a kind of consequential operation available to configurations in a domain: what they can be, receive, integrate and make consequential. It is not a substance. A capability domain is what a creative act introduces, together with everything before it. Distinct from an *order* of organisation, which is a level within the grammar of emergence: orders are climbed within a domain, and domains are not reached by climbing orders. (Ch 8, Ch 10)
+**Capability; repertoire; capability domain.** A capability is a kind of consequential operation available to configurations in a domain: what they can be, receive, integrate and make consequential. It is not a substance. A repertoire is a set of capabilities realised together as an integrated whole, not one indivisible operation. A capability domain is what a creative act introduces, together with everything before it. Distinct from an *order* of organisation, which is a level within the grammar of emergence: orders are climbed within a domain, and domains are not reached by climbing orders. (Ch 8, Ch 10, Ch 11)
 
 **Carrier.** Whatever bears the dependency that preserves a distinction at a given stage: in manifest cases a wave, a current, a fire, a record, a chain of local interactions. Carriers may be substituted without loss, provided the relevant distinction is preserved. At the most primitive level the relation itself may be the carrier. (Ch 7)
 
@@ -42,6 +40,8 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Competitive clearance.** One sense of "enabling": a change that removes competing alternatives, so that another event becomes the likelier next one without its own rate or possibility changing. The project's model reports call this "opportunity". (Ch 7)
 
+**Configuration closure; capability closure.** The *configuration closure* of a set of capabilities is every configuration and actualisation reachable with them under a domain's admissible rules, over any history. The *capability closure* is every capability those configurations can realise under the same rules. Emergence within a domain stays inside its capability closure. Working definitions in a formal model (Appendix E.11), which clarify a premise and do not prove it. (Ch 10)
+
 **Constrained stochastic actualisation.** The Relational Substrate hypothesis that what becomes actual is stochastic in the ontic sense: which admissible option occurs is not uniquely determined by the preceding created configuration and its governing relations, though it is weighted by tendency and shaped by constraint. The openness is relative to created determination and does not imply that God lacks knowledge of the outcome. (Ch 5)
 
 **Constraint, explicitly and implicitly intrinsic.** *Explicitly intrinsic* constraints belong to the primitive created order, fixed for creaturely operation. *Implicitly intrinsic* constraints follow necessarily from a configuration once it is actual, even if it arose by chance. (Ch 4)
@@ -53,6 +53,8 @@ Each term is used in this book in the single sense given here. The chapter in br
 **Corruption.** Distortion of good order: wrongdoing, which is wrong in itself, together with its entrenchment as misalignment persists and spreads without being restored. Parasitic, with no being of its own. (Ch 14)
 
 **Created runtime order.** Creation as operating: the non-conscious created relational order that expresses itself materially, distinguished from creation's origin in God's act. It is not all that exists; souls and spiritual creatures are created but are not part of it. The term is borrowed from computing, but creation is not a computer. (Ch 3)
+
+**Creaturely accessibility.** The principle that created observers investigate reality from within it, so that empirical access is mediated by consequential relations compatible with their reception (in the book's proposal, T-C-R). Instruments extend reception without giving access to intrinsic constitution. Inference and revelation reach further by other routes. (Ch 2, Ch 7)
 
 **Determinism.** Given a complete preceding configuration and the governing relations that apply to it, exactly one subsequent configuration follows. Necessary constraint is not determinism. See also *effective* and *mathematical determinism*. (Ch 5, Ch 9)
 
@@ -90,13 +92,13 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Invariant.** A quantity or feature left unchanged by a set of transformations. One carrier or certificate of identity, not necessarily all of it. (Ch 6)
 
-**Irreducible capability; creative boundary.** A capability is irreducible relative to a domain if it lies outside that domain's admissible closure. A creative boundary is the passage from a domain's capabilities to those capabilities plus an irreducible one. Working definitions; that B2 and B3 are such boundaries is the author's thesis. (Ch 10)
+**Irreducible repertoire; creative introduction.** A repertoire is irreducible relative to a domain if its integration lies outside that domain's capability closure, even where some of its constituents lie inside it. A creative introduction adds such a repertoire to a domain's capabilities. That B2 and B3 are creative introductions is the author's premise. (Ch 10)
 
 **Joint process.** How chance events are related to one another, as distinct from the chance of each event alone (its *marginal* probability). Equal marginals do not imply the same joint process or the same behaviour of the whole. (Ch 9)
 
 **Logic; reasoning; relational inference.** Logic is the necessary relational structure of consistency, implication, exclusion and possibility. Reasoning is its application, which can be done well or badly. At higher orders, reasoning about represented relationships is relational inference. (Ch 2, Ch 12)
 
-**Macroscale integrated agency.** The author's provisional description of the capability introduced at B2: creatures that sense and respond as integrated organisms and act on their world at the scale they move through, with navigation, locomotion and handling, adaptive behaviour, kind-specific design, sustained organismic identity and a consequential part in ecosystems. Not motion, sensing, complexity or size as such; its boundary cases (sponges, sessile adults, colonial forms) are open. (Ch 11)
+**Macroscale integrated agency.** The author's name for the repertoire introduced at B2: an integrated, holistically coherent range of animate capabilities, including specialised bodily structures, joints and musculature, locomotion, perception and navigation, coordinated sensing and movement, adaptive behaviour, reproduction and organismic continuity, and a consequential part in ecosystems. Different creatures express different selections of it; it is not a checklist, a single mechanism or a substance. (Ch 11)
 
 **Manifestation.** Created order presenting itself to other things: detectable and encounterable. A physical matter, distinct from anyone's awareness of it. (Ch 6)
 
@@ -112,9 +114,11 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Metaphysical elasticity.** Assigning additional, insufficiently justified properties to an explanatory entity whenever they are needed to preserve an interpretation, without acknowledging the added assumptions or evidential burden. Colloquially, the *Harry Potter problem*. (Ch 2)
 
-**Non-emergence (principle).** The author's thesis that emergence is permitted within each domain, but the defining capabilities of a later creative domain do not emerge from the earlier ones. Stated with *ontological discontinuity within teleological unity* and *distinct in origin, irreducible in capability, inseparable in intended function*. It denies the sufficiency of earlier capabilities for later ones, not the mechanisms by which later capabilities operate. (Ch 10)
+**Non-emergence (principle).** The author's theological and metaphysical premise that emergence is permitted within each domain, but the defining capabilities of a later creative domain do not emerge from the earlier ones: a distinct creative act introduces what was not already generable. Stated with *ontological discontinuity within teleological unity* and *distinct in origin, irreducible in capability, inseparable in intended function*. It concerns origin, not operation or formation, and it is a premise reasoned from, not a conclusion awaiting proof that every alternative is impossible. (Ch 10)
 
 **Ontology.** An account of what must be there for described behaviour to be possible. Distinct from description. (Ch 2)
+
+**Ontological proof fallacy.** The step from "we have an increasingly accurate description of observable behaviour" to "we have established the ultimate intrinsic ontology responsible for it". It rests on an assumption of exhaustive accessibility, which is itself metaphysical. Not attributed to scientists in general. (Ch 2)
 
 **Ontological discontinuity within teleological unity.** The creative domains differ in what they are fundamentally able to do, and the later is not the unfolding of the earlier; yet all belong to one intention and were constituted together for one end. (Ch 10)
 
@@ -128,7 +132,7 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Possibility, constrained.** The book's working reading of T0: what created order is capable of, meaning the configurations and transitions that can occur at all, together with how they are weighted. A way of speaking, not a realm. (Ch 4)
 
-**Proof.** Sufficient warrant, under declared premises, scope and constraints, for an inferred relation to serve as a coherence factor in further reasoning. Formal proof is conclusive relative to its axioms. Proof is never possession of the whole truth. (Ch 2)
+**Proof.** Used without qualification: sufficient warrant, under declared premises, scope and constraints, for an inferred relation to serve as a coherence factor in further reasoning. Proof is never possession of the whole truth. Four senses are distinguished: *formal proof*, conclusive derivation from stated axioms and rules; *empirical demonstration*, strong evidence under stated conditions and measurement assumptions; *ontological inference*, reasoning about ultimate constitution from evidence that may not determine it uniquely; and *exhaustive ontological proof*, a claim to have established ultimate reality conclusively, which no account possesses and which is not a threshold for legitimate inquiry. (Ch 2)
 
 **Projection (coarse-graining).** A description that maps several distinct underlying states onto one visible state. It can hide distinctions that later matter. (Ch 6, Ch 9)
 
@@ -156,7 +160,7 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Succession.** The directed relational order of actual consequence: this, then that, because of this. On the author's premise it is fundamental and prior to any measurement of it. Distinct from *gathering*. (In the project's models, a model exhibits direction only with a non-gradient tendency or a one-way rule; that is a fact about models.) (Ch 6)
 
-**Suitability; sufficiency.** A domain is *suitable* for a capability when that capability can operate on and through what the domain makes possible; it would be *sufficient* if it could produce the capability itself. The physical order is anticipatorily suitable for animate creatures and persons without being sufficient for them. (Ch 4)
+**Sufficient to support; sufficient to originate.** A domain is sufficient to support a capability when that capability can operate through what the domain makes possible; it would be sufficient to originate it if it could produce the capability itself. The physical order is anticipatorily suitable for animate creatures and persons: sufficient to support them, not sufficient to originate them. (Ch 4)
 
 **T0.** The book's label for whatever conditions actualisation. That much is a firm commitment. What kind of thing T0 is remains open; "constrained possibility" is the working reading (Appendix E). T0 is created and belongs to what B1 introduces; it is not B0. (Ch 4)
 

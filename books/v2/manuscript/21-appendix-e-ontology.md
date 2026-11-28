@@ -36,7 +36,7 @@ CREATION / CREATED ORDER                                   ......... reality
 │     persistent, spatially individuated, manipulable identity (E.9)
 ├── material organisation: sound, waves, chords, melodies  ......... reality; organisation of material carriers (E.9)
 ├── life: sustained, self-repairing organisation            ......... category (formed within B1; shared by all living things)
-├── animate agency: macroscale integrated agency            ......... capability introduced at B2 (E.11)
+├── animate agency: macroscale integrated agency            ......... repertoire introduced at B2 (E.11)
 ├── embodied personhood: dust, breath, living soul          ......... category (and theological reality); creaturely persons introduced at B3
 ├── moral agency and consequence                            ......... category
 ├── corruption: parasitic misalignment, not ultimate        ......... condition of creation (theological reality)
@@ -173,14 +173,14 @@ A definition is not a claim, so it takes no status. Where the register lists one
 | The three places mark three creative introductions of capability (B1, B2, B3) | Scriptural/theological constraint (the author's interpretation; the lexicon is consistent with it and does not entail it) |
 | **B0**: the absence of the created material and perceptual order; not the absence of God, spiritual reality or divine intention; not T0 | Working definition |
 | B1 introduces physical existence and its foundational relational capabilities | Scriptural/theological constraint (the author's interpretation) |
-| B2 introduces **macroscale integrated agency** | RS working hypothesis (the author's provisional category; boundary open) |
+| B2 introduces an integrated repertoire of animate capability (**macroscale integrated agency**) | Scriptural/theological constraint (the author's interpretation) |
 | B3 introduces human personal, relational, spiritual and morally accountable agency; personhood as such is deeper than B3 | Scriptural/theological constraint (the author's interpretation) |
 | Categories (kinds of reality) and capability domains (what creative acts introduce) are distinct and cut across each other | Ontological inference |
 | Life as sustained organisation is formed within B1 (Genesis 1:11-12; 1:30) | Ontological inference (from the author's reading; recorded for confirmation) |
-| **Non-emergence**: emergence is permitted within each domain; the defining capabilities of a later domain do not emerge from the earlier ones | Scriptural/theological constraint (the author's metaphysical thesis about creation, held as a premise; not an RS mechanism) |
-| **Capability**, **admissible closure**, **irreducibility**, **creative boundary** | Working definitions (formal; not evidence) |
+| **Non-emergence**: emergence is permitted within each domain; the defining capabilities of a later domain do not emerge from the earlier ones | Scriptural/theological constraint (the author's theological and metaphysical premise; not an RS mechanism) |
+| **Capability**, **repertoire**, **configuration closure**, **capability closure**, **creative introduction** | Working definitions (formal; clarify the premise, do not prove it) |
 | Ontological discontinuity within teleological unity; distinct in origin, irreducible in capability, inseparable in intended function | Ontological inference (from the author's premises) |
-| Suitability without sufficiency: B1 is fitted to B2 and B3 without containing their defining capabilities | Ontological inference |
+| Sufficient to support, not sufficient to originate: B1 supports B2 and B3 without originating their defining capabilities | Ontological inference |
 | Holistic mutual coherence under asymmetric ontological dependence | Ontological inference |
 | Six kinds of relation among domains: ontological origin, capability dependency, operational enablement, relational interoperability, teleological orientation, consequential interaction | Ontological inference (no new primitive) |
 | T-C-R runs through all three domains; the novelty at each boundary shows as what a receiver can receive, integrate and make consequential | RS working hypothesis (interpretive development) |
@@ -195,9 +195,22 @@ A definition is not a claim, so it takes no status. Where the register lists one
 | The Fall corrupts the orientation of B3 capabilities without removing them | Scriptural/theological constraint (inference) |
 | Creative introduction and post-Fall realignment rest on one principle: the primitive order is fixed for creatures, not for the Creator | Ontological inference (from E.10) |
 | Redemption fulfils the original intention without erasing history; resurrection inaugurates the fulfilment | Scriptural/theological constraint (inference) |
-| How the non-emergence thesis meets evolutionary accounts of the origin of animal agency and human capacities | Open question (cross-domain interface; E.11) |
-| The membership criterion for B2 | Open question (E.11) |
+| How the non-emergence premise is set beside evolutionary accounts of the origin of animal and human capacities | Open question (at the levels of sufficiency and ultimate interpretation; E.11) |
+| Which organisms express which parts of the B2 repertoire | Open question (subordinate, biological) |
 | Three creative acts and the Triune Creator | Outside the status vocabulary: a theological reflection, not relied on |
+| **Revision 2.8.1 entries** | |
+| Creaturely empirical access is mediated by consequential relations compatible with creaturely reception | RS working hypothesis (the epistemic consequence of T-C-R) |
+| Instruments extend reception; they do not give access to intrinsic constitution | Ontological inference |
+| Empirical access, inference and revelation are distinct routes to knowledge | Ontological inference |
+| "Ontological inquiry is the recursive refinement of our understanding towards greater global coherence, under conditions of incomplete and potentially irreducible epistemic access. Its objective is not possession of exhaustive proof, but increasingly warranted understanding." | Working definition (the author's foundational principle) |
+| Four senses of proof: formal proof, empirical demonstration, ontological inference, exhaustive ontological proof | Working definition |
+| No ontology possesses exhaustive ontological proof, and it is not a threshold for legitimate ontological inquiry | Ontological inference |
+| The **ontological proof fallacy**: from an increasingly accurate description of observable behaviour to an established ultimate ontology | Rejected (the inference) |
+| One epistemic standard for every ontology: no proof threshold imposed on one account alone, and no immunity for theological premises | Methodological principle |
+| Experimental reproducibility is required of empirical claims, not of every metaphysical proposition | Methodological principle |
+| Coherence is not certainty; it is a logical rationale contributing to inferential precision | Ontological inference |
+| The central question: what account most coherently explains why this entire arrangement exists as the particular, mutually enabling whole that it is | Methodological principle |
+| Animals interpret their environment operationally; B3 interpretation is reflective, conceptual and accountable | Ontological inference (the author's distinction) |
 
 ## E.3 T0
 
@@ -306,10 +319,13 @@ There may be others. Scripture's language of heavens stretched out provokes ques
 - Anticipatory coherence is not retrocausality. The future does not act on the past; the intention that includes the future is prior.
 - The distribution of *bara* does not by itself establish three introductions of capability. *Bara*, *asah* and *yatsar* are not three dictionary boxes.
 - Emergence within a domain is not evidence that a new domain emerges. Orders of organisation are not capability domains.
-- The formal model of closure is not evidence that nature contains the discontinuities it defines, and the failure to find a derivation is not proof of irreducibility.
+- The formal model of configuration and capability closure clarifies a premise. It is not evidence about nature, and it sets no research requirement.
 - Creative introduction needs no vital fluid, special substance or invented microphysics.
-- Macroscale integrated agency is not motion, sensing, complexity or size.
-- Suitability is not sufficiency. The physical order is fitted to animate creatures and persons without containing them.
+- Macroscale integrated agency is not one mechanism, substance or anatomical feature, nor a checklist every animal must meet, nor motion, sensing, complexity or size.
+- Sufficient to support is not sufficient to originate. The physical order is fitted to animate creatures and persons without originating them.
+- Observation through T-C-R is not exhaustive access to ontology, and what is not observed is not thereby unreal or unknowable.
+- Coherence is not certainty.
+- No ontology, this one included, is required to supply exhaustive ontological proof, and none is exempt from evidence, logic or criticism.
 - The three creative acts are not Transmit, Carry and Receive. A shared grammar is not a shared mechanism or nature.
 - Determination of the theatre is not determination of the play. Ontological stochasticity is not moral freedom, and the book settles no account of divine foreknowledge.
 - Human anticipatory coherence is not creation from nothing, and animal planning is not denied.
@@ -345,7 +361,7 @@ Revision 2.6 adopts the entries below. Their source is an ontological brief supp
 - **Material organisation.** A real configuration, pattern or process instantiated through material reality, whose organisational identity need not be an additional, independently material entity. A sound wave is the paradigm. Four things are kept apart: the material carrier, its organised activity, the identity of the organisation, and the mathematical description.
 - **Organisational individuals.** Some material organisations acquire entity-like individuality: a solitary wave on a canal, a vortex ring, a magnetic skyrmion. Where that individuality belongs to an organisation of a distinct material carrier, the book classes it as *material organisation with entity-like individuality*, not as an additional material entity. This is a clarifying rule, not a widening of the definition. These cases are also the closest observable analogy to Proposition B.
 - **Regime.** Whether instances of a kind count as material individuals can depend on the regime. A single electron held in a trap is individuated and relocatable. Electrons sharing one collective state in a metal are not separately individuated. Materiality belongs first to individuated configurations, and only derivatively to kinds.
-- **Two emergences.** *Emergence within matter*, of higher-order identities from organised matter, is observed everywhere. *Emergence of matter*, of material individuality from a created order that is not itself material, is the RS working hypothesis. The first does not demonstrate the second. The author's remark that "matter begets matter" names the observed regularity of material continuity and composition. It does not assert that matter must ultimately come from prior matter. Pair production, in which radiation near a nucleus produces an electron and a positron, shows material individuals arising from what physics itself distinguishes from matter. That is consistent with B and does not establish it, since a field ontology describes it equally well. Both emergences belong to the physical domain introduced at B1. Whether a new capability domain can emerge from an earlier one is a third question, answered negatively by the author's thesis of non-emergence (E.11).
+- **Two emergences.** *Emergence within matter*, of higher-order identities from organised matter, is observed everywhere. *Emergence of matter*, of material individuality from a created order that is not itself material, is the RS working hypothesis. The first does not demonstrate the second. The author's remark that "matter begets matter" names the observed regularity of material continuity and composition. It does not assert that matter must ultimately come from prior matter. Pair production, in which radiation near a nucleus produces an electron and a positron, shows material individuals arising from what physics itself distinguishes from matter. That is consistent with B and does not establish it, since a field ontology describes it equally well. Both emergences belong to the physical domain introduced at B1. Whether a new capability domain can emerge from an earlier one is a third question, answered negatively by the author's premise of non-emergence (E.11).
 
 **Three propositions (Chapter 3).** Definitions stay fixed throughout.
 
@@ -436,7 +452,7 @@ Revision 2.7 adopts the entries below. Their source is the author's research con
 
 ## E.11 Anticipatory coherence and the three creative acts (adopted in revision 2.8)
 
-Revision 2.8 adopts the entries below. Their source is the author's brief of 28 November 2026 (`prompts/v2.8-anticipatory-coherence-brief.md`), which states them as the author's accepted working positions. The integration is recorded in `analysis/v2.8-integration-record.md` and challenged in `analysis/v2.8-coherence-assessment.md`. Nothing here is presented as established by the wording of Scripture alone, by science, or by the formal definitions it uses.
+Revision 2.8 adopts the entries below. Their source is the author's brief of 28 November 2026 (`prompts/v2.8-anticipatory-coherence-brief.md`), which states them as the author's accepted working positions. The integration is recorded in `analysis/v2.8-integration-record.md` and challenged in `analysis/v2.8-coherence-assessment.md`. Nothing here is presented as established by the wording of Scripture alone, by science, or by the formal definitions it uses. Revision 2.8.1 (brief of 28 November 2026, `prompts/v2.8.1-refinement-brief.md`) corrected the formal model to keep capabilities and configurations apart, described B2 as an integrated repertoire instead of a category with disputed boundaries, and restated non-emergence as the author's premise rather than a thesis awaiting proof. It also added the epistemic entries listed at the end of E.2.
 
 **Anticipatory coherence (Chapters 1, 2, 4, 16).** *Working definition (the author's):* the intentional constitution of present capabilities, constraints and relationships in view of an intended future whole. *Premise:* creation exhibits it comprehensively. God established reality with complete knowledge of its intended culmination, including the capabilities later creative acts would introduce. Earlier domains were therefore constituted from their inception in view of later ones, not adapted to them afterwards. Coherence is a property of creative intention, not only of created reality: the created order is coherent because its capabilities and relationships were established within one comprehensive intention. This is purpose-directed, mutually enabling coherence, stronger than compatibility or integration after the fact. Texts the author reads: Isaiah 45:18; Isaiah 46:9-10; Acts 17:24-28; Colossians 1:16; Hebrews 1:2.
 
@@ -458,7 +474,7 @@ These are not opposed causal flows. The first is the structure of a purpose; the
 | --- | --- | --- | --- |
 | B0 | before Genesis 1:1 | Nothing: B0 is the absence of the created material and perceptual order. It is not the absence of God, of spiritual reality or of divine intention, and it is not a state of creation, a realm or a time | Working definition (conceptual reference) |
 | B1 | Genesis 1:1 | Physical existence and its foundational relational capabilities: material existence, physical interaction, relational actualisation, persistence, coherent organisation. The relational substrate, T0, constrained stochastic actualisation and T-C-R at physical depth belong here | The author's interpretation of the text; the domain's contents carry the statuses given in E.2–E.10 |
-| B2 | Genesis 1:21 | Macroscale integrated agency: organism-level integrated sensing and response; navigation; locomotion and handling, with specialised structures and their control; adaptive behaviour; kind-specific design; sustained organismic identity; consequential participation in ecosystems | The author's interpretation; provisional category |
+| B2 | Genesis 1:21 | Macroscale integrated agency: an integrated, holistically coherent repertoire of animate capabilities, including specialised morphological structures; skeletal and joint arrangements and musculoskeletal systems; locomotion (walking, jumping, swimming, flight); environmental perception and navigation; integrated sensory and motor coordination; organism-level adaptive behaviour; reproduction and organismic continuity; ecological participation and wide-ranging environmental consequence; interdependent bodily systems sustaining integrated action. Different creatures express different selections; it is not a checklist | The author's interpretation |
 | B3 | Genesis 1:27 | Human personal, relational, spiritual and morally accountable agency: self-understanding, moral responsibility, deliberate interpretation of meaning, personal relationship and communication, conscience, purposeful making, reflective anticipatory coherence, the calling to know and answer God, the image of God | The author's interpretation. Personhood as such is deeper than B3 (God is personal); B3 introduces creaturely, embodied persons |
 
 **B0 is not T0.** T0 is created and conditions actualisation within created order; it belongs to what B1 introduces. B0 is the absence of that order. The labels are never interchanged.
@@ -467,30 +483,40 @@ These are not opposed causal flows. The first is the structure of a purpose; the
 
 **Categories and domains.** Categories (material, living, personal, moral, spiritual) are kinds of reality; capability domains are what creative acts introduce. They cut across each other. Life as sustained organisation, in plants, fungi and micro-organisms and in the cells of animals and persons, is formed within B1 (Genesis 1:11-12; 1:30). That placement is an ontological inference from the author's reading and is recorded for the author's confirmation. The spiritual and moral order is not a created domain at all: it is prior in being and purpose (E.10), and B3 introduces creatures able to take part in it.
 
-**Formal model: closure and irreducibility (Chapter 10).** The definitions are chosen to block a circular argument. The circular form would be: "B2's capability is whatever B1 cannot produce", together with "B1 cannot produce B2's capability". To avoid it, each capability set is fixed first, by description, and the thesis then claims something about it.
+**Formal model: configurations and capabilities (Chapter 10; corrected in revision 2.8.1).** Revision 2.8 defined a single closure as "everything that can be actualised" from a capability set and then asked whether a capability belonged to it. That mixed two types of thing. The model now keeps three apart:
 
-- A **capability** is a kind of consequential operation available to configurations in a domain: what they can be, receive, integrate and make consequential. A capability is not a substance.
-- A domain's **capability set** *C* is specified independently of the thesis under test. For B1 it is what physics and chemistry describe; for B2 and B3 it is the lists in the table above.
-- The **admissible closure** Cl(*C*) is everything that can be actualised from *C* by the domain's own admissible operations, deterministic or stochastic, composed recursively under the grammar of emergence (E.9), over any history.
-- **Emergence within the domain** is the actualisation of members of Cl(*C*) not already in *C*. **Formation** is any actualisation within Cl(*C*), whether by ordinary runtime process or by God's formative work within the domain.
-- A capability *K* is **irreducible relative to *C*** if *K* ∉ Cl(*C*).
-- A **creative boundary** is the passage from *C* to *C* ∪ *K*, where *K* is irreducible relative to *C*.
-- **Suitability** of a domain for a capability *K* means that *K* can operate on and through configurations in its closure. **Sufficiency** would mean *K* ∈ Cl(*C*).
+1. **capabilities**: kinds of consequential operation, what something can receive, integrate and do. They are not substances. Sets of capabilities are written *C*; a repertoire introduced at a creative act is written *R*.
+2. **configurations and actualisations**: particular arrangements and events, such as a crystal, a living cell, a woodlouse at one moment, or a single jump.
+3. the domain's **admissible rules** (E.3), under which configurations change.
 
-The author's structure is then:
+Definitions:
+
+- **Configuration closure** Conf(*C*): the configurations and actualisations reachable using the capabilities in *C*, under the domain's admissible rules, deterministic or stochastic, composed recursively under the grammar of emergence (E.9), over any history. It is a set of configurations.
+- **Capability closure** Cap(*C*): the capabilities realisable by configurations in Conf(*C*), operating under the same rules. It is a set of capabilities, and *C* ⊆ Cap(*C*).
+- **Emergence within a domain**: capabilities in Cap(*C*) that are not already in *C*, with the configurations that realise them. A living cell's capacity to repair itself is an example within B1; a society's capacity for law is an example within B3. Permitted.
+- **Formation**: any actualisation within Conf(*C*), whether by ordinary runtime process or by God's formative work within the domain.
+- **Repertoire**: a set of capabilities realised together as an integrated whole. ⟨*R*⟩ denotes the integration: the members available to one creature as coordinated capability. A repertoire is not one indivisible primitive operation, and its constituents need not each be irreducible.
+- **Creative introduction**: the passage from *C* to *C* ∪ *R*, where ⟨*R*⟩ ∉ Cap(*C*).
+
+Each repertoire is fixed first by description (B1 by physics and chemistry; B2 and B3 by the lists in the table above), and the premise then claims something about it. That blocks the circular form "B2's repertoire is whatever B1 cannot produce" together with "B1 cannot produce B2's repertoire".
 
 ```text
-C1 = capabilities introduced at B1
-C2 = C1 ∪ K2,  K2 ∉ Cl(C1)        B2: macroscale integrated agency
-C3 = C2 ∪ K3,  K3 ∉ Cl(C2)        B3: personal, moral and spiritual agency
+types      C, R: sets of capabilities    Conf(C): set of configurations    Cap(C): set of capabilities
 
-cumulative:               C1 ⊂ C2 ⊂ C3   and   Cl(C1) ⊆ Cl(C2) ⊆ Cl(C3)
-within-domain emergence:  members of Cl(Cn) not in Cn
-suitability:              K2 operates on Cl(C1);  K3 operates on Cl(C2)
-not sufficiency:          K2 ∉ Cl(C1);  K3 ∉ Cl(C2)
+C1                         capabilities introduced at B1
+C2 = C1 ∪ R2               R2: the integrated animate repertoire (B2)
+C3 = C2 ∪ R3               R3: personal, moral and spiritual agency (B3)
+
+within-domain emergence    Cap(Cn) \ Cn                                   permitted
+non-emergence (premise)    ⟨R2⟩ ∉ Cap(C1);   ⟨R3⟩ ∉ Cap(C2)
+shared constituents        some r ∈ R2 lie in Cap(C1): motion, chemical sensing, elastic storage
+cumulative                 C1 ⊂ C2 ⊂ C3;   Cap(C1) ⊆ Cap(C2) ⊆ Cap(C3)
+sufficient to support      R2 is exercised through configurations obeying B1's admissible rules
+not sufficient to          ⟨R2⟩ ∉ Cap(C1)
+  originate
 ```
 
-The definitions state what the non-emergence thesis means and what would count against it: a demonstration that K2 ∈ Cl(C1), or K3 ∈ Cl(C2), with every scaffold and target declared, as the project's research method requires ("emergence without smuggling"). They do not show that K2 ∉ Cl(C1) in nature. Closure cannot be computed in practice, so the thesis is metaphysical: answerable in principle, not decidable by the formalism. Failure to find a derivation is not proof of irreducibility. **Status:** working definitions (formal). The two non-membership statements are the author's metaphysical thesis.
+The definitions clarify the premise. They do not prove ultimate ontology, and they set no research requirement: nothing in the book depends on computing Conf or Cap, or on showing that no conceivable mechanism could realise ⟨R2⟩. How the creative act stands to the configurations through which R2 operates, whether by making reachable what B1 admits but cannot reach or by adding to what is admissible, the model leaves open. **Status:** working definitions (formal). The two non-membership statements express the author's theological and metaphysical premise.
 
 **Principles (Chapters 4 and 10).**
 
@@ -498,7 +524,7 @@ The definitions state what the non-emergence thesis means and what would count a
 - *Ontological discontinuity within teleological unity:* the domains differ in what they are fundamentally able to do, and they belong to one intention.
 - *Distinct in origin, irreducible in capability, inseparable in intended function.*
 - *Holistic mutual coherence under asymmetric ontological dependence:* each domain depends on those before it for its possibilities, while all were shaped together by one intention.
-- *Suitability without sufficiency:* the physical order is fitted to animate creatures and persons without containing their defining capabilities.
+- *Sufficient to support, not sufficient to originate:* the physical order supports animate creatures and persons without originating their defining capabilities; likewise B2 for B3.
 
 **Relations among the domains (Chapter 16).** Six kinds of relation hold at once. No new primitive is added: every node already appears in E.1, and every relation names one the book already uses.
 
@@ -514,7 +540,7 @@ consequential interaction    any domain ──▶ any domain       (wrong done b
 
 Capability dependency and operational enablement run in the order of realisation. Teleological orientation runs in the order of intention. Interoperability and consequential interaction run in every direction. The structure is neither a stack nor a tree.
 
-**T-C-R across the domains (Chapter 7).** The grammar runs through all three: *registration* (B1), *perception* (B2), *interpretation* (B3). The novelty at each boundary shows as what a receiver can receive, integrate and make consequential, which joins receiver compatibility (E.4), the identity coherer (E.4) and recursive T-C-R. The three acts do not correspond to Transmit, Carry and Receive. The shared grammar gives interoperability between domains its common form; why receivers on each side are compatible with what reaches them is explained by anticipatory coherence, not by the grammar. Neither explains the domains' novel capabilities. **Status:** RS working hypothesis (interpretive development, not a physical theory).
+**T-C-R across the domains (Chapter 7).** The grammar runs through all three: *registration* and consequential interaction (B1); integrated organismic *perception*, environmental interpretation and adaptive action (B2); *reflective interpretation*, meaning reflective understanding, conceptual interpretation, moral judgment and responsible personal agency (B3). Animal behaviour is not treated as mechanical, and awareness is not assumed to begin at B3. The novelty at each boundary shows as what a receiver can receive, integrate and make consequential, which joins receiver compatibility (E.4), the identity coherer (E.4) and recursive T-C-R. The three acts do not correspond to Transmit, Carry and Receive. The shared grammar gives interoperability between domains its common form; why receivers on each side are compatible with what reaches them is explained by anticipatory coherence, not by the grammar. Neither explains the domains' novel capabilities. **Status:** RS working hypothesis (interpretive development, not a physical theory).
 
 **A theatre of stochasticity (Chapters 5 and 13).** In the author's phrase, creation is "a deterministically created theatre of stochasticity". God's creative acts determine capabilities and constraints, the theatre; within them actualisation is constrained-stochastic, and persons act. *Determined* here is not the determinism of E.10, in which a configuration admits exactly one successor. Ontological stochasticity is not moral freedom. The created order is purposefully constituted to accommodate genuine consequential choice, and its ultimate purpose, on the author's interpretation, is the possibility of a free and meaningful personal response to God through Christ (John 3:16-21). General revelation through creation (Romans 1:19-20) is distinct from, and ordered toward, particular revelation in Christ. **Status:** the author's theological interpretation. It settles no account of freedom or of divine foreknowledge.
 
@@ -524,15 +550,13 @@ Capability dependency and operational enablement run in the order of realisation
 
 **Trinitarian reflection (Chapter 16).** Three creative acts issue in one inseparable created reality. Its correspondence with the Triune Creator is offered as a suggestive theological reflection only. The structures differ: the divine Persons are coequal and coeternal, one in being; the domains are created, ordered and unequally dependent. Number proves nothing.
 
-**Open questions added in revision 2.8.**
+**Open questions (added in revision 2.8; revised in 2.8.1).**
 
-- Whether membership of B2 is fixed by an organism-level criterion, by lineage, or by both. Sponges, sessile adults, colonial organisms and large, agile single-celled organisms mark the boundary.
-- What distinguishes B2's agency from engineered control realised in machines. The present answer, the agency of a living organism acting for its own maintenance and kind, needs sharpening.
 - Whether B2 perception involves awareness, and of what kind (compare E.10: "whether other kinds of consciousness fit the architecture").
 - Whether the author's position on post-Fall animal mortality concerns the death of B2 creatures (*nephesh hayyah*) specifically. The fossil-record interface (E.10) remains open either way.
-- How the non-emergence thesis meets evolutionary accounts of the origin of animal agency and human capacities. The disagreement concerns sufficiency and origin, not mechanism; it is named, not resolved.
-- What kind of non-membership K2 ∉ Cl(C1) is. Three readings are open: (a) a *reachability barrier*, in which the configurations that realise B2 are admissible in B1 but unreachable by B1's processes from any B1 history, so that the creative act actualises what B1 admits and cannot reach (compare total admissibility and current reachability, E.3); (b) an *extension of admissibility*, in which B2 adds explicitly intrinsic constraints the primitive order did not contain; (c) a capability lying partly beyond the created runtime order, as B3's personal capacities do. The formal model is neutral among them.
-- How closure is to be specified for B2 and B3 in practice, and whether adjacent-transition research (E.9) can bear on it.
+- How the non-emergence premise is best set beside evolutionary accounts of the origin of animal and human capacities. Chapter 10 distinguishes five levels: observations, theoretical explanation, historical reconstruction, inference to sufficient mechanism, and ultimate interpretation. The disagreement lies at the last two and has not been settled empirically.
 - How God's comprehensive intention relates to the occurrence of the Fall. This is left to the traditions.
 
-**Not adopted.** Physical retrocausality. Any identification of B0 with T0. Any one-to-one dictionary mapping of *bara*, *asah* and *yatsar*. Any use of the formal model as evidence of discontinuity in nature. Any vital fluid, special substance or invented microphysics for creative introduction. Locomotion, sensing, complexity or size as the criterion of B2. Any correspondence between B1, B2, B3 and Transmit, Carry, Receive. Any claim that stochastic openness proves libertarian freedom. Any inference from the tidiness of the framework to divine design. Any argument for the Trinity from the number of creative acts. Any new ontological primitive added to make the diagram symmetrical.
+*Subordinate research questions, not defects in the model:* which organisms express which parts of the B2 repertoire; how the repertoire differs from engineered control in machines.
+
+**Not adopted.** Physical retrocausality. Any identification of B0 with T0. Any one-to-one dictionary mapping of *bara*, *asah* and *yatsar*. Any use of the formal model as evidence of discontinuity in nature. Any vital fluid, special substance or invented microphysics for creative introduction. Any single anatomical or behavioural characteristic, or any checklist, as the test of B2. Locomotion, sensing, complexity or size as its criterion. Any demand that the non-emergence premise wait on proof that no conceivable mechanism could realise B2. Any requirement to compute closures. Any correspondence between B1, B2, B3 and Transmit, Carry, Receive. Any claim that stochastic openness proves libertarian freedom. Any inference from the tidiness of the framework to divine design. Any argument for the Trinity from the number of creative acts. Any new ontological primitive added to make the diagram symmetrical.

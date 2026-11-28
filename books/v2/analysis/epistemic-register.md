@@ -257,13 +257,13 @@ Source: the author's research conversations of 31 October 2026, reached through 
 | BA2 | The three places mark three creative introductions of capability (B1, B2, B3) | theological-inference (author's interpretation) | — | Ch 1, Ch 11, Ch 12 | three *bara* as kinds of reality only (v2.7) |
 | BA3 | B0 is the absence of created material and perceptual order; not T0 | working definition | — | Ch 1, Ch 4 | — |
 | BA4 | Life as sustained organisation formed within B1 | ontological (inference from BA2; for author confirmation) | M | Ch 1, Ch 10, Ch 11 | life as a single category marked by *bara* at 1:21 (v2.7) |
-| NE1 | Non-emergence: defining capabilities of later domains not derivable from earlier | author's metaphysical thesis | — | Ch 10, App E.11 | "it emerges from a base that already has its form" (v2.7 Ch 10) |
-| NE2 | Closure and irreducibility (formal); define the thesis, do not evidence it | mathematical (definition) | H | Ch 10, App E.11 | — |
+| NE1 | Non-emergence: defining capabilities of later domains not derivable from earlier; a distinct creative act introduces what was not already generable | theological/metaphysical premise (author; revised from "thesis" in v2.8.1) | — | Ch 10, App E.11 | "it emerges from a base that already has its form" (v2.7); a universal impossibility-proof framing (v2.8) |
+| NE2 | Configuration closure and capability closure (formal); repertoire integration ⟨R⟩; clarify the premise, set no research requirement | mathematical (definition) | H | Ch 10, App E.11 | single closure mixing capabilities and configurations (v2.8) |
 | NE3 | Ontological discontinuity within teleological unity; distinct, irreducible, inseparable | ontological | M | Ch 10, Ch 16 | — |
-| NE4 | Non-emergence versus evolutionary accounts of origin of animal agency and human capacities | open question (named interface) | — | Ch 10, Ch 11, App E.11 | — |
-| B2a | Macroscale integrated agency as B2's capability | RS-working-hypothesis (author's provisional category) | L | Ch 11 | — |
-| B2b | B2 membership criterion (sponges, sessile adults, colonial forms) | open question | — | Ch 11, App E.11 | — |
-| TD1 | T-C-R across three domains; novelty as what a receiver can receive, integrate and make consequential | RS-working-hypothesis (interpretive) | L | Ch 7 | — |
+| NE4 | Non-emergence beside evolutionary accounts: disagreement at the levels of sufficiency and ultimate interpretation, not observation | open question (interface) | — | Ch 10, App E.11 | — |
+| B2a | B2 as an integrated, holistically coherent repertoire of animate capabilities (macroscale integrated agency), expressed in different selections | theological interpretation (author) | — | Ch 11 | provisional category with boundary-case emphasis (v2.8) |
+| B2b | Which organisms express which parts of the B2 repertoire | open question (subordinate, biological) | — | App E.11 | membership criterion presented as a conceptual defect (v2.8) |
+| TD1 | T-C-R across three domains: registration (B1); organismic perception, environmental interpretation, adaptive action (B2); reflective interpretation (B3) | RS-working-hypothesis (interpretive) | L | Ch 7 | "the blackbird does not interpret" (v2.8) |
 | TS1 | Creation as a deterministically created theatre of stochasticity; stochasticity is not freedom | theological interpretation (author); philosophical | M | Ch 5, Ch 13 | — |
 | TS2 | Creation's ultimate purpose: free and meaningful personal response to God through Christ | theological interpretation (author) | — | Ch 13 | — |
 | IM1 | Reflective, accountable anticipatory coherence distinctive of B3 and an expression of the image | theological interpretation (author) | — | Ch 12 | image as broad relational status only (v2.7) |
@@ -274,3 +274,11 @@ Source: the author's research conversations of 31 October 2026, reached through 
 | FR3 | Redemption fulfils the original intention without erasing history | theological-inference | M | Ch 15 | — |
 | FA4 | Scope of FA2: death of B2 creatures specifically? | open question (for author) | — | Ch 14, App E.11 | — |
 | TR1 | Three creative acts and the Trinity | speculative (reflection; not relied on) | S | Ch 16 | — |
+| EP1 | Creaturely empirical access is mediated by consequential relations compatible with creaturely reception | RS-working-hypothesis (epistemic consequence of T-C-R) | M | Ch 2, Ch 7, Ch 16 | — |
+| EP2 | Instruments extend reception without giving access to intrinsic constitution; empirical access, inference and revelation distinct | philosophical | H | Ch 2, Ch 7 | — |
+| EP3 | Ontological inquiry as recursive refinement toward global coherence under incomplete, potentially irreducible access; aim is warranted understanding | working definition (author's foundational principle) | — | Ch 2 | — |
+| EP4 | Four senses of proof; no exhaustive ontological proof claimed or required | philosophical | H | Ch 2, App C | — |
+| EP5 | Ontological proof fallacy (exhaustive accessibility is a metaphysical assumption) | philosophical | H | Ch 2 | — |
+| EP6 | One epistemic standard for every ontology; reproducibility for empirical claims only | methodological | H | Ch 2, Ch 10, Ch 16, Preface | RS judged by a proof threshold not applied to rivals (risk in v2.8 framing) |
+| EP7 | Coherence is not certainty; a logical rationale contributing to inferential precision | philosophical | H | Ch 2 | — |
+| EP8 | Central question: why this arrangement exists as the particular, mutually enabling whole it is | methodological | — | Preface, Ch 2, Ch 10, Ch 16 | — |

@@ -89,7 +89,7 @@ Human purposes and God's are joined in a similar way. "A man's heart deviseth hi
 > `For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.`
 > *Ephesians 2:10*
 
-The works were prepared beforehand, and the people walk in them. Scripture holds the two together without explaining how, and Christian traditions explain the relation differently. The book does not choose between them. It notes the shape: divine anticipatory purpose and genuine human walking are not rivals. A theatre built for response is one in which both the Maker's intention and the creature's act count. **Status:** that creation is constituted to make genuine relational response possible, and that its ultimate purpose is personal response to God through Christ, is the author's theological interpretation. It does not show that any particular account of freedom or of divine foreknowledge is correct.
+The works were prepared beforehand, and the people walk in them. Scripture holds the two together without explaining how, and Christian traditions explain the relation differently. The book does not choose between them. It notes the shape: divine anticipatory purpose and genuine human walking are not rivals. A theatre built for response is one in which both the Maker's intention and the creature's act count. **Status:** the author's theological interpretation; it settles no account of freedom or of divine foreknowledge.
 
 ## Time as moral opportunity
 

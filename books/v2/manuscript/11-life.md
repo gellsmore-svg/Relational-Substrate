@@ -18,7 +18,7 @@ On the fifth and sixth:
 
 The plants are brought forth by the earth at God's word, and the text does not use *bara*. The creatures of the waters and the air are brought forth too, but here the text says that God *created* them: the first *bara* since the first verse. Here too the phrase *nephesh hayyah*, "living creature", appears for the first time: "the moving creature that hath life", "every living creature that moveth". These are the first creatures God blesses. The land animals of the sixth day are brought forth and made with no new *bara*. On the author's reading they are formed within the kind of life created the day before. And when God gives food, the text keeps the two apart: "every green herb" is given to the creatures "wherein there is life" (Genesis 1:30).
 
-So there are two things to explain. One is **life** in the sense every living thing shares, plants, fungi and micro-organisms included: organisation that maintains, repairs and reproduces itself. The other is what the author calls **macroscale integrated agency**, which the second creative act introduces: creatures that perceive, move and act in their world as unified agents. The chapter takes them in that order. **Status:** the text distinguishes the two. Reading the fifth-day *bara* as the introduction of a new capability is the author's interpretation (Chapter 1). Placing the shared life of plants within the physical domain is an inference from that reading.
+So there are two things to explain. One is **life** in the sense every living thing shares, plants, fungi and micro-organisms included: organisation that maintains, repairs and reproduces itself. The other is the repertoire of animate capability that the second creative act introduces, which the author calls **macroscale integrated agency**: creatures that perceive, move and act in their world as unified agents. The chapter takes them in that order. The text distinguishes the two. Reading the fifth-day *bara* as the introduction of new capability is the interpretation set out in Chapter 1, and placing the shared life of plants within the physical domain follows from it.
 
 ## Life is given
 
@@ -88,38 +88,31 @@ The book takes this directedness to be real. It is not imposed on the living thi
 
 The psalmist praises God for his formation in the womb. The language is of God's work, yet it is the ordinary process of development the psalmist describes. God's directing of a living thing's formation does not compete with the formation; it works through it.
 
-## A second threshold: macroscale integrated agency
+## A second threshold: the repertoire of animate life
 
 Watch the woodlouse when the stone comes up. It does not merely persist. It turns from the light, hurries across the soil, finds a crack, and is gone. The root beside it is just as alive, and it stays where it is.
 
-The author's name for what the woodlouse has and the root lacks is **macroscale integrated agency**, the capability the second creative act introduces. Each word carries part of the meaning. *Integrated*: the creature senses and responds as one organism, its senses, nerves and muscles coordinated into a single response, not a collection of separately reacting parts. *Agency*: it acts on its world. It navigates, pursues, avoids, feeds, mates, builds and defends, and its actions have consequences for the world around it. *Macroscale*: it does all this at the scale of the world it moves through, where stones, paths, water and other creatures are things to use, avoid or contest. Gathered together, the marks are these:
+What the woodlouse shows is not one new mechanism. It is a whole repertoire of capability working together, and on the author's reading that repertoire is what the second creative act introduced. The physical order (B1) provides a reality able to support it. The second act (B2) introduces an entirely new, holistically coherent repertoire of creaturely capabilities. The author's name for it is **macroscale integrated agency**. It is *integrated* because the creature senses and acts as one organism. It is *agency* because the creature acts on its world, with consequences. And it is *macroscale* because it acts at the scale of the world it moves through, where stones, paths, water and other creatures are things to use, avoid or contest.
 
-- an integrated body plan and form;
-- coordinated sensing and response at the level of the whole organism;
-- navigation through space;
-- locomotion and handling of the physical world, with specialised structures for movement and their control;
-- adaptive behaviour;
-- designs and behaviours particular to each kind;
-- reproduction, and a sustained identity as an organism;
-- a consequential part in the life of an ecosystem.
+The repertoire includes:
 
-The phrase is provisional, and it is easy to misread in two directions.
+- specialised structures of body and limb;
+- skeletal and joint arrangements, and the muscles that move them;
+- locomotion: walking, jumping, swimming and flight;
+- perception of the environment, and navigation through it;
+- sensing and movement coordinated by the whole organism;
+- adaptive behaviour at the level of the organism;
+- reproduction, and continuity as an organism;
+- a part in the life of an ecosystem, with wide-ranging consequences for it;
+- interdependent bodily systems that together sustain integrated action.
 
-The first misreading takes B2 to be the first appearance of movement, sensing or complexity. It is not. Bacteria swim, and steer toward food by alternating straight runs with random tumbles. A slime mould, a single giant cell, can find the shortest path through a maze to reach food. Plants turn toward light, and a Venus flytrap shuts in a fraction of a second. Life before and beside animals is responsive and intricate. What the author proposes as new is not motion but a *kind* of agency: a whole organism acting as one, at the scale of the world it shares with other such creatures.
+This is not a checklist that every animal must satisfy. It is the repertoire available within the domain. An eagle, a kangaroo, a dolphin and a woodlouse each express a different selection and combination of it. A box of children's building bricks gives the idea. A set of components, and the ways they fit together, can support a great many different constructions, and no single construction uses every piece. The analogy maps one thing: the difference between creating the available repertoire and the many formations realised within it. It does not mean that living creatures are assembled from fixed modules, and it does not by itself establish design.
 
-The second misreading takes scale to mean size. It does not. The author uses scale as a way in, not as a ruler. Genesis 1:21 includes "great whales" and also "every living creature that moveth, which the waters brought forth abundantly", small creatures as well as great. Some animals are smaller than the largest single-celled organisms. The question is the kind of agency an animal has, not the size of its body.
+Take the kangaroo. Its jump is not simply motion. It is the integrated achievement of specialised joints, the geometry of its skeleton, its musculature, tendons that store energy on landing and return it in the next bound, the senses and balance that keep it upright at speed, and the whole animal choosing where to go. Every one of those mechanical interactions is physical, and biomechanics describes them well. The author's claim is that the coherent creaturely repertoire expressed through them belongs to B2. That is a claim about where the domain came from, not a denial of biomechanics.
 
-Nor is integrated agency the same as integrated control. Engineers now build machines that sense and move through the world as single, coordinated wholes. But a machine has no sustained organisation of its own: it does not live, maintain itself or reproduce, and its ends are given to it by its makers. The capability B2 introduced belongs to living organisms acting for their own maintenance and kind. Exactly what distinguishes that agency from engineered control is a question the framework still has to sharpen (Appendix E).
+The same distinction shows what the repertoire is not. It is not the first appearance of movement, sensing or complexity. Bacteria swim and steer, a slime mould can find its way through a maze, and plants turn toward light. Life before and beside animals is responsive and intricate, and none of that is the repertoire of animate creatures. Nor does an adult animal that stays fixed in place, such as a sponge or a barnacle, count against it. A creature may belong to a domain while expressing only part of its possibilities, sometimes only at one stage of life. Nor is scale a matter of size: Genesis 1:21 includes "great whales" and also "every living creature that moveth". Which organisms express which parts of the repertoire is a good question for biology. It is not a defect in the account of the domain.
 
-Real cases test the boundary, and they should be faced, not avoided. Sponges are animals by lineage and biology, yet they have no nerves and no muscle cells of the usual kind, and the adults stay fixed in one place. Even so, some sponges contract their whole bodies in slow, coordinated movements, and their larvae swim. Corals and barnacles live fixed lives as adults after a free-swimming start. A Portuguese man-of-war acts as a whole built from many specialised individuals. None of these collapses the category, because three things need to be kept apart:
-
-1. the creation of a new capability domain;
-2. the formation, within it, of varied structures and creaturely designs, some of which express its capabilities fully, some partly, and some only at one stage of life;
-3. the integration of those creatures into a working ecosystem.
-
-A sessile adult is a formation within the domain, not a refutation of it. But the cases show where a rigorous criterion is still needed. Whether membership of B2 is fixed by an organism-level test, by lineage, or by some combination of the two, the framework does not yet say, and the book records the question as open (Appendix E).
-
-B2 depends deeply on B1. A woodlouse is chemistry through and through. Its nerves are chains of transmission of the kind Chapter 7 described, its muscles turn chemical energy into force, and every one of its cells lives by the sustained organisation described earlier in this chapter. Take away the physical order and nothing of it remains. Yet the author holds that its defining capability, integrated agency at the scale of its world, is not derivable from B1 alone (Chapter 10). Biology describes how that agency operates, and nothing here disputes the description. The thesis concerns what kind of capability it is and where it came from, and Chapter 10 named where it meets mainstream accounts of animal origins. **Status:** the marks are observed. Gathering them into one capability, and its introduction at B2, are the author's provisional category and thesis.
+B2 depends on B1 throughout. A woodlouse is chemistry through and through. Its nerves are chains of transmission of the kind Chapter 7 described, its muscles turn chemical energy into force, and every one of its cells lives by the sustained organisation described earlier in this chapter. Take away the physical order and nothing of it remains. The physical order is sufficient to support animate life. On the author's premise it is not sufficient to originate it: the repertoire is introduced, not derived (Chapter 10). Biology describes how the repertoire operates and how its many forms are realised, and nothing here disputes the description.
 
 The second domain also looks forward. On the author's premise it was constituted with the third in view.
 
@@ -132,7 +125,7 @@ The animals are brought to the man "to see what he would call them". Creatures t
 
 Two boundaries close the chapter.
 
-Life is not a special substance or force added to matter, a "vital spark" outside the order of created physical reality. On the relational account, living things are built from the same created order as stones, and their life is the most demanding coordination of that order's possibilities. There is no hidden life-fluid. Nor is the agency of animate creatures a substance. What the second creative act introduced was a capability, realised in bodies built from the same created order, not a fluid poured into them.
+Life is not a special substance or force added to matter, a "vital spark" outside the order of created physical reality. On the relational account, living things are built from the same created order as stones, and their life is the most demanding coordination of that order's possibilities. There is no hidden life-fluid. Nor is the agency of animate creatures a substance. What the second creative act introduced was a repertoire of capability, realised in bodies built from the same created order, not a fluid poured into them.
 
 Nor is life *nothing but* chemistry. Organisation is real and explanatory, and the living whole is a genuine unity, not a heap. More importantly, Scripture insists that life is given and sustained by God. The account of living organisation describes how life operates. It does not make life self-explaining. The breath that God sends forth and takes away (Psalm 104:29-30) is not one more chemical in the cell.
 
