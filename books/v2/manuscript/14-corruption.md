@@ -9,8 +9,8 @@ Scripture does not soften the reality of corruption:
 > `Wherefore, as by one man sin entered into the world, and death by sin; and so death passed upon all men, for that all have sinned.`
 > *Romans 5:12*
 
-> `For the creature was made subject to vanity, not willingly, but by reason of him who hath subjected the same in hope… For we know that the whole creation groaneth and travaileth in pain together until now.`
-> *Romans 8:20, 22*
+> `For the creature was made subject to vanity, not willingly, but by reason of him who hath subjected the same in hope, Because the creature itself also shall be delivered from the bondage of corruption into the glorious liberty of the children of God. For we know that the whole creation groaneth and travaileth in pain together until now.`
+> *Romans 8:20-22*
 
 These texts rule out two opposite mistakes. One treats disorder as ultimate, so that goodness is a temporary illusion in a world that is finally chaos or cruelty. The other treats disorder as superficial, a minor malfunction that a serious account of reality can largely ignore. Scripture allows neither. Creation is good, real and meaningful. Corruption is also real, grievous and historically consequential.
 
@@ -31,6 +31,8 @@ Three things need to be kept apart here.
 
 *The mechanism, which is open.* The author's thesis is that God realigned the primitives themselves, the explicitly intrinsic constraints of Chapter 4: the conditions of the primitive order, fixed for every creature but not for its Creator. Two other readings belong in view. God may have changed settings within a primitive order that otherwise stayed as it was. Or he may have brought about a new state of creation under its original constraints, so that the new conditions follow as implicitly intrinsic constraints. These are different claims, and they would explain different things. Genesis describes none of them. Appendix E records them as a research question.
 
+The principle behind the author's thesis is the one that underlies the three creative acts. The primitive order is fixed for every creature and not for its Creator. At the second and third creative acts God introduced capabilities the earlier creation did not contain. After the Fall, on the author's reading, he realigned the conditions of the order he had made. Neither is something a creature produces, and neither is the system adjusting itself. Both are acts of the Creator on what he made.
+
 The author also holds that the realignment brought animal death into the world, which was not part of creation's original conditions. Genesis 3:21 is part of the reasoning:
 
 > `Unto Adam also and to his wife did the LORD God make coats of skins, and clothed them.`
@@ -38,7 +40,9 @@ The author also holds that the realignment brought animal death into the world, 
 
 The verse says that God made coats of skins and clothed the man and the woman. That the skins mark the first death, cover shame and anticipate sacrifice is the author's theological reading; the text names no lamb, no rite and no first death. And the position meets a real difficulty. The fossil record shows animal death in rock strata that the conventional chronology dates long before humans. The book's own standard (Chapter 2) does not allow that interface to be ignored. It states the author's position, names the conflict with the conventional chronology as an open problem, and does not resolve it here.
 
-One consequence holds on every reading of the mechanism. The subjection of creation is God's act, and God's acts are not corrupt. Corruption, as the previous section described it, is parasitic: a distortion with no being of its own. The futility to which creation was subjected is a judgment, coherent and purposed, and given "in hope". Corruption suffered in the higher orders of creation does not mean that its primitive order has become incoherent.
+The framework of Chapter 11 sharpens one question about that position without answering it. Genesis distinguishes the creatures "wherein there is life", *nephesh hayyah*, from the green plants given them for food (Genesis 1:30). If the author's position concerns the death of those creatures, the creatures of the second creative act, it does not concern the eating of plants or the turnover of microscopic life, which Genesis 1:29-30 already takes for granted. Whether the position is to be read with that scope is recorded as an open question (Appendix E). Either way the conflict with the fossil record remains, because the record includes the deaths of animals in the full sense.
+
+One consequence holds on every reading of the mechanism. The subjection of creation is God's act, and God's acts are not corrupt. Corruption, as the previous section described it, is parasitic: a distortion with no being of its own. The futility to which creation was subjected is a judgment, coherent and purposed, and given "in hope". Corruption suffered in the higher orders of creation does not mean that its primitive order has become incoherent. And the intention of Chapter 1 still looks forward. A judgment given in hope is ordered toward a restoration not yet seen, and in the same scene as the curse comes the word about the woman's seed (Genesis 3:15), which Christian tradition has long read as the first promise of the gospel. The comprehensive intention is not abandoned at the Fall. Chapter 15 asks how it is fulfilled.
 
 Nor does every suffering follow from the sufferer's own sin. Asked whose sin had made a man blind, Jesus answered:
 
@@ -46,6 +50,26 @@ Nor does every suffering follow from the sufferer's own sin. Asked whose sin had
 > *John 9:3*
 
 Creation's subjection is the condition of all. It is not a ledger of each.
+
+## A capability turned
+
+The original coherence of creation did not mean that every creature would use its agency rightly. A theatre made for genuine response (Chapter 13) is one in which refusal is possible, and Scripture records that refusal happened. The Fall did not remove the capabilities of the third creative act. After the flood, Scripture still grounds the protection of human life in the image: "for in the image of God made he man" (Genesis 9:6). What the Fall corrupted is the orientation of those capabilities. Human beings kept the capacity to conceive, design and pursue a future. They turned it.
+
+Genesis gives the turning a precise word:
+
+> `And GOD saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.`
+> *Genesis 6:5*
+
+The word rendered "imagination" is *yetser*, from the same root as *yatsar*, the verb used when God *formed* the man from the dust. God formed, and the human heart forms too: it devises, shapes and intends. And it can form what is "only evil continually". The capacity of Chapter 12 is still there and still working. What it forms has gone wrong.
+
+Babel shows the same capacity at the scale of a people:
+
+> `And they said, Go to, let us build us a city and a tower, whose top may reach unto heaven; and let us make us a name, lest we be scattered abroad upon the face of the whole earth. And the LORD came down to see the city and the tower, which the children of men builded. And the LORD said, Behold, the people is one, and they have all one language; and this they begin to do: and now nothing will be restrained from them, which they have imagined to do.`
+> *Genesis 11:4-6*
+
+Every element of anticipatory coherence is present: a future conceived, "a city and a tower, whose top may reach unto heaven"; a people organised and united by one language; the work begun. God's own verdict is that "nothing will be restrained from them, which they have imagined to do". The plan was coherent. What was wrong with it was its end: "let us make us a name". It is Scripture's plainest case of the point made in Chapter 12, that consistency is not goodness. Epistemological coherence can serve moral incoherence, and the more capable the planner, the more harm the plan can do.
+
+The grammar of transmission goes on working through all of this, which is why the sections below can use it as a lens. Distinctions are still sent, carried and received. What is understood, intended, communicated or acted on becomes distorted.
 
 ## Corruption as persisting misalignment
 
@@ -80,7 +104,7 @@ Corruption can also be a failure of *reception*. Chapter 7 distinguished arrival
 > `And now, because ye have done all these works, saith the LORD, and I spake unto you, rising up early and speaking, but ye heard not; and I called you, but ye answered not.`
 > *Jeremiah 7:13*
 
-To hear and not heed, to be warned and not change, to be loved and not respond: these are failures of reception, in which a difference that should have become a consequence in someone was refused. The image will matter in the next chapter, because restoration includes the restoring of reception: ears opened, hearts softened, a word that comes "not … unto you in word only, but also in power" (1 Thessalonians 1:5).
+To hear and not heed, to be warned and not change, to be loved and not respond: these are failures of reception, in which a difference that should have become a consequence in someone was refused. The image will matter in the next chapter, because restoration includes the restoring of reception: ears opened, hearts softened, a gospel that "came not unto you in word only, but also in power" (1 Thessalonians 1:5).
 
 These lenses are offered because they sometimes help us see a pattern Scripture already describes, not because they explain it. A vocabulary that tried to describe every sin in the same technical phrase would trivialise sin.
 

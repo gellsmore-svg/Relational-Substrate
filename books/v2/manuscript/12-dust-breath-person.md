@@ -18,9 +18,11 @@ Genesis 2 shows the inner structure of that act:
 
 The sequence is exact. First a body is *formed*, and it is formed from *dust*, the same material as the rest of the earth. Then *breath* is imparted, life given directly by God. Then the result: a *living soul*, a living person.
 
-The word "dust" is not decoration. Humanity is not made from some special heavenly substance set apart from the rest of creation. It is formed from the same created order as the soil, the stone and the woodlouse. That is why the curse after the Fall can say "dust thou art, and unto dust shalt thou return" (Genesis 3:19), and why the psalmist can say that God "knoweth our frame; he remembereth that we are dust" (Psalm 103:14). In the terms of this book, the human body belongs fully to the relational physical order of Chapters 3 to 9 and to the living order of Chapter 11. It is a configuration in the substrate, persisting by constrained chance and coordinated relation, alive by the sustained organisation that every living thing shares.
+Two details of the Hebrew sharpen this. Humanity receives all three of the verbs Chapter 1 described: God says "Let us *make*", Genesis 1:27 says three times that he *created*, and Genesis 2:7 says that he *formed*. And the phrase translated "living soul" is *nephesh hayyah*, the phrase Genesis has already used of the animals (1:20-24) and uses of them again in 2:19. Later it speaks of "the breath of life" in every creature on dry land (7:22). So the human being is, among other things, a living creature in the full sense of Chapter 11, sharing the capabilities of the second creative act. What marks the third is not that phrase. It is the image of God (1:26-27), the personal act Genesis 2:7 narrates, God himself breathing into the one he has formed, and the address and calling that follow.
 
-But dust alone is not a person. The breath comes from God, and the living soul is the outcome of formed dust and imparted breath together. What distinguishes humanity from the rest of creation lies in what God has made it to be, and not in its material: an image-bearing, conscious, responsible person called into relation with him.
+The word "dust" is not decoration. Humanity is not made from some special heavenly substance set apart from the rest of creation. It is formed from the same created order as the soil, the stone and the woodlouse. That is why the curse after the Fall can say "dust thou art, and unto dust shalt thou return" (Genesis 3:19), and why the psalmist can say that God "knoweth our frame; he remembereth that we are dust" (Psalm 103:14). In the terms of this book, the human body belongs fully to the relational physical order of Chapters 3 to 9 and to the living and animate order of Chapter 11. It is a configuration in the substrate, persisting by constrained chance and coordinated relation, alive by the sustained organisation that every living thing shares, and agile with the integrated agency it shares with animals.
+
+But dust alone is not a person. The breath comes from God, and the living soul is the outcome of formed dust and imparted breath together. What distinguishes humanity from the rest of creation lies in what God has made it to be, and not in its material: an image-bearing, conscious, responsible person called into relation with him. On the author's thesis, the defining capabilities of a person are not derived from the dust, nor from animal life however rich (Chapter 10). Awareness of oneself, moral responsibility, the deliberate interpretation of meaning, personal relationship and communication, conscience, purposeful making, and the calling to know and answer God are what the third creative act introduced. That act was not the first appearance of personhood in reality, since God is personal. It was the creation of persons in a creaturely, embodied mode, within the material order, as the following sections explain.
 
 ## Embodiment is good
 
@@ -86,7 +88,7 @@ The book's position here is scriptural. The one who finally receives the seeing 
 
 Yet the knowing is itself something that happens. When you recognise the stone, a distinction received from the world is related to what you already know, and you know something you did not. In the terms of Chapter 7, observation supplies a distinction and inference receives it. The recognition is an actual event in a person, not a commentary standing outside the world, and much of it happens without deliberate attention: you recognise a friend's voice before you think about it. Persons can also hold in view what is not yet actual and choose among alternatives. A choice actualises one configuration rather than another, and its consequences pass into the world like any others: you pick up the stone, and it is somewhere it would not otherwise have been. So knowing and choosing are not on a higher floor of reality than physical change. In the person, what is known is real, and so is the knowing. Reasoning about represented relationships of this kind the book calls **relational inference**.
 
-None of this makes created order a knower. It is not conscious, and it did not become capable of consciousness by growing complex. Creaturely personhood is where two kinds of reality meet by design: a non-conscious created order, coherent and fitted to bear consequence, and a conscious capacity for relation to God, given with the breath of Genesis 2:7.
+None of this makes created order a knower. It is not conscious, and it did not become capable of consciousness by growing complex. Creaturely personhood is where two kinds of reality meet by design: a non-conscious created order, coherent and fitted to bear consequence, and a conscious capacity for relation to God, given in the creative act that Genesis 1:27 calls creation in God's image and Genesis 2:7 narrates as God's own breath.
 
 ## Image, calling and relation
 
@@ -99,6 +101,52 @@ The book's reading is broad and, it hopes, non-sectarian. The image of God is no
 
 This verse speaks to Israel, but its pattern reveals something about personal identity in general. What makes a person *this* person, and not another, is not finally a configuration of dust, however stable. It is known, called and named by God.
 
+## The image and the making of futures
+
+One expression of the image deserves more attention than it usually receives, and the author regards it as central. Chapter 4 described God's creating as anticipatory: reality constituted in view of an intended whole, the end informing the beginning. Human beings can do something that resembles this, in a finite and dependent way. Jesus took it for granted:
+
+> `For which of you, intending to build a tower, sitteth not down first, and counteth the cost, whether he have sufficient to finish it? Lest haply, after he hath laid the foundation, and is not able to finish it, all that behold it begin to mock him, Saying, This man began to build, and was not able to finish.`
+> *Luke 14:28-30*
+
+The builder begins with a tower that does not yet exist. He works out what it will take, reasons back from the finished tower to the foundation and the cost, and only then begins. That is the shape of human anticipatory coherence. A person can:
+
+1. conceive a desired future that does not yet exist;
+2. understand the relationships that future would require;
+3. reason backwards to the conditions that would make it possible;
+4. establish capabilities and constraints to match: tools, skills, rules, structures;
+5. carry the purpose out progressively, through meaningful action;
+6. evaluate, correct and refine what has been made.
+
+Scripture treats this as a gift of God. Of the craftsman chosen to build the tabernacle it says:
+
+> `And the LORD spake unto Moses, saying, See, I have called by name Bezaleel the son of Uri, the son of Hur, of the tribe of Judah: And I have filled him with the spirit of God, in wisdom, and in understanding, and in knowledge, and in all manner of workmanship, To devise cunning works, to work in gold, and in silver, and in brass, And in cutting of stones, to set them, and in carving of timber, to work in all manner of workmanship.`
+> *Exodus 31:1-5*
+
+"To devise cunning works": to design. The first human tasks in Eden have the same shape. The man is put into the garden "to dress it and to keep it" (Genesis 2:15), and the animals are brought to him "to see what he would call them" (Genesis 2:19): the cultivation of a world toward what it can become, and the naming that makes it understood.
+
+This is not creation from nothing. Every human design works with what is given, within capabilities and constraints its maker did not make, and depends at every point on the order God upholds. It is a finite, derivative expression of purposeful creative agency. But it is real. The Creator has made a world in which creatures can themselves make with intention.
+
+Is it distinctively human? Care is needed here, because animals plan, and Scripture says so:
+
+> `Go to the ant, thou sluggard; consider her ways, and be wise: Which having no guide, overseer, or ruler, Provideth her meat in the summer, and gathereth her food in the harvest.`
+> *Proverbs 6:6-8*
+
+Western scrub jays store food in places where they will need it the next morning, and great apes carry a tool to the place where they will use it hours later. Many animals learn, anticipate and solve problems with remarkable skill. The book denies none of this. What the author proposes as distinctive is not anticipation as such but its human form. It is held in concepts, so that a person can design the design: think about the plan and its reasons, and change both. It is accountable, so that a person can ask whether the intended future is good and must answer for it. It can be communicated, taught and shared, so that many people over a century can build one cathedral. And it seeks the coherence of the whole, asking how this purpose fits with every other. The ant gathers in summer; it does not ask whether its gathering is just. Jeremiah draws the line exactly: "Yea, the stork in the heaven knoweth her appointed times; and the turtle and the crane and the swallow observe the time of their coming; but my people know not the judgment of the LORD" (Jeremiah 8:7). The contrast is not between knowing nothing and knowing something. It is between knowing the times and being answerable for judgment. **Status:** that reflective, morally accountable anticipatory coherence is distinctive of the third domain, and a finite expression of the image of God, is the author's theological proposition. The observations of animal behaviour are empirical, and the book does not dispute them.
+
+This reading also draws together the historic readings of the image listed above. Reason grasps the relationships a purpose needs. Dominion establishes capabilities and constraints, the care and cultivation of a world. Relationship is what the purpose is for, and what makes it answerable. On the author's reading, the image includes the capacity to make in view of a good end, held within the calling to know God and to answer to him.
+
+## Three coherences
+
+Chapter 2 distinguished the coherence of reality from the coherence of an account. The image adds a third.
+
+- **Ontological coherence** is the relational constitution of reality: the way created things hang together because they were made within one intention.
+- **Epistemological coherence** is the human recognition of that order, and the recursive refinement of understanding toward it.
+- **Moral coherence** is the responsible orientation of a person's agency toward truth, goodness and right relationship: with God, with others, and with the creation the person is set within.
+
+They are connected, and they are not identical. A person can understand the world well and act wickedly, and a plan can be perfectly consistent and still evil. Logical consistency is not moral goodness. Nor does moral goodness wait for a complete theory of the world: the widow who gave her two mites (Mark 12:42-44) may have known little of how coins are struck. Yet the three are not unrelated. Each concerns relations held together rightly, and each reaches toward the One in whom, on the author's premise, all coherence is one: true logic, inseparable from the personal nature of God (Chapter 2).
+
+That is why the author proposes that human coherence-seeking is itself an expression of the image. Coherence is not merely a method human beings invented for analysing systems. A creature made by a God whose creating is coherent, and made to know him, may be expected to seek coherence: to look for how things fit, to be troubled by contradiction, to delight when scattered facts fall into place, and to want its knowing and its acting to agree. On this reading, the method of this book is not an arbitrary choice. It is a finite and fallible exercise of something human beings were made for. That is also why the misuse of the capacity matters so much, and Chapter 14 asks what happens when it is turned. **Status:** the three distinctions are ontological inferences. That coherence-seeking expresses the image of God is the author's theological proposition.
+
 ## The identity of a person
 
 Chapter 6 proposed that physical things remain the same kind of thing by remaining within their relevant equivalence class through change, and the same individual through a continuing, history-bearing lineage. Human persons persist through bodily change in a way that resembles this. Much of the material of your body is replaced over the years, while you remain you. Your character, memories and commitments carry your history in your present, much as Chapter 6 suggested configuration can carry memory.
@@ -109,4 +157,4 @@ The resemblance is real and illuminating. It shows why personal identity does no
 
 The chapter can end where Chapter 10 left the argument. Human beings live lives saturated with relation: they are born into families, formed by others, bound by promises, called to love, held responsible, and addressed by God. On an object-first picture of the physical world, that relational life would sit uneasily on a foundation of sealed things. On the relational picture, the human person, formed from dust that is itself relational at its base, is at home in creation. The person is not reducible to the dust. The dust is simply the kind of order in which persons can live.
 
-That is the place of humanity in this ontology: continuous in form with the whole creation, distinct in kind from everything else in it, and uniquely related to its Creator. It also brings the book to the question every serious account of persons must eventually face. If persons are responsible, what are they responsible *for*? What is it for something to be allowed, or right, or wrong? That is the subject of the next chapter.
+That is the place of humanity in this ontology: continuous in form with the whole creation, distinct in kind from everything else in it, and uniquely related to its Creator. On the author's reading it is also the culmination in view of which the earlier creation was made: persons able to know God and to answer him. It also brings the book to the question every serious account of persons must eventually face. If persons are responsible, what are they responsible *for*? What is it for something to be allowed, or right, or wrong? That is the subject of the next chapter.

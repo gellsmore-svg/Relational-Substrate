@@ -4,7 +4,7 @@
 
 *A Scripture-first account of a relational creation: how physical order, life, persons, corruption and restoration belong to one world without collapsing into one kind of thing.*
 
-Second edition, revision 2.7, October 2026. Companion volumes: *The Relational Substrate* (technical), *A Coherent World* (general), *How to Hug the Right Tree* (devotional).
+Second edition, revision 2.8, November 2026. Companion volumes: *The Relational Substrate* (technical), *A Coherent World* (general), *How to Hug the Right Tree* (devotional).
 
 ---
 
@@ -21,6 +21,8 @@ The book's answer is that created physical reality is *relational* from its foun
 
 The book calls that grammar transmit, carry, receive, and comes to treat it as a candidate form of consequential relation itself.
 
+One further idea joins the whole. Genesis 1 uses its verb for divine creating at three places only: at the beginning, at the appearance of living creatures that move, and at the making of humanity. The author reads these as three creative acts, each introducing something the earlier creation could not produce by itself, and holds that the whole was constituted from the beginning in view of where it was going. The book calls this *anticipatory coherence*. On this account coherence is not only something inquirers find in the world. It belongs to the intention that made the world, and human beings, made in God's image, show a finite form of it whenever they conceive a good end and work toward it.
+
 Scripture governs the whole. The book begins where the Bible begins, with God creating a world that is really there, and it lets the biblical distinctions between Creator and creature, dust and breath, body and person, corruption and restoration set boundaries the ontology must respect. A relation-first world does not turn morality into physics or persons into patterns. It does mean that the moral and personal life Scripture describes is not bolted onto a world that has no room for it.
 
 ## How the argument is judged
@@ -35,6 +37,6 @@ No set of measurements could display the deepest structure of created reality di
 
 The book is written for an intelligent reader with no specialist training in physics, philosophy or theology who is willing to think carefully. Each technical term is explained where it is first needed. The opening chapter introduces one ordinary scene, seeing a stone in daylight, which returns throughout as a common reference point.
 
-This is revision 2.7 of the second edition. The first edition rested on specific mechanisms that later work did not support. The second rebuilds the book on more foundational ideas, and Appendix B records what changed and why. The research behind the book is the work of one author, carried out with extensive computational and AI-assisted exploration. Its records are public, and Appendix B notes what they do and do not show.
+This is revision 2.8 of the second edition. The first edition rested on specific mechanisms that later work did not support. The second rebuilds the book on more foundational ideas, and Appendix B records what changed and why. The research behind the book is the work of one author, carried out with extensive computational and AI-assisted exploration. Its records are public, and Appendix B notes what they do and do not show.
 
 A free electronic edition of this book is available, offered as an open intellectual contribution to encourage reading, sharing and honest discussion. Updated versions and related materials can be found through the project website at <https://relational-substrate.blogspot.com/> and the public research repository at <https://github.com/gellsmore-svg/Relational-Substrate>.

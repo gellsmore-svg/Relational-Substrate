@@ -64,6 +64,33 @@ Scripture presents human beings as genuinely able to choose, and as held respons
 
 One observation falls within this book's own subject. A world of constrained possibility, in which actualisation is not fixed in advance at every level (Chapter 5), does not settle the question of human freedom in either direction. Constrained chance is not freedom. A coin toss is not a choice, and the book makes no claim that human agency is a matter of molecular chance. Physics cannot settle whether the will is free, and the relational ontology does not try to. Agency belongs to persons, in their own category.
 
+## A theatre made for response
+
+Chapter 5 called creation, in the author's phrase, "a deterministically created theatre of stochasticity": a stage whose capabilities and constraints God determined, on which outcomes are not all fixed in advance by created configuration. This is where the image of Chapter 12 does its work, and where the limits of the phrase matter most.
+
+The previous section has already drawn the first line: constrained chance is not freedom. Ontological stochasticity and moral freedom belong to different categories, and the book does not run them together. What the author proposes is something else. The created order is purposefully constituted to accommodate genuine consequential choice. It does not mechanically fix, from its own prior configuration, how a person will respond. It makes room for persons, with the capacities of the third creative act, to act within it and to have their acts make a real difference. Whether that requires that a person could have done otherwise, as some traditions hold, the book leaves where the previous section left it. The claim concerns what kind of stage this is, not which account of freedom is right.
+
+Why build such a stage? The author's answer is theological, and it gives the whole creation its point. The ultimate purpose of creation is meaningful relationship between God and humanity: the possibility of a free and meaningful personal response to God through Jesus Christ. John's Gospel states the matter in terms of light, belief and judgment:
+
+> `For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life. For God sent not his Son into the world to condemn the world; but that the world through him might be saved. He that believeth on him is not condemned: but he that believeth not is condemned already, because he hath not believed in the name of the only begotten Son of God. And this is the condemnation, that light is come into the world, and men loved darkness rather than light, because their deeds were evil. For every one that doeth evil hateth the light, neither cometh to the light, lest his deeds should be reproved. But he that doeth truth cometh to the light, that his deeds may be made manifest, that they are wrought in God.`
+> *John 3:16-21*
+
+Everything in the passage is relational. God loves and gives. He "sent not his Son into the world to condemn the world; but that the world through him might be saved". Belief is not an achievement but a response to a person, "the only begotten Son of God". And judgment is described as what happens when light meets those who prefer darkness: "light is come into the world, and men loved darkness rather than light". The one who "doeth truth cometh to the light". Response is real, and so is refusal. On the author's reading, creation is constituted so that this response can genuinely be made: neither forced by the stage, nor impossible on it.
+
+The created order speaks even before Christ is named. Paul says of the things that are made:
+
+> `Because that which may be known of God is manifest in them; for God hath shewed it unto them. For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made, even his eternal power and Godhead; so that they are without excuse:`
+> *Romans 1:19-20*
+
+Chapter 1 called this representation: creation made to disclose something of its Maker, instructing without being conscious that it does. Order, beauty, proportion, intelligibility, a world suited to the creatures in it, its richness, and the wonder it provokes are, on the author's reading, purposeful features of an environment that communicates something of the One who made it. Paul draws the moral consequence at once: "so that they are without excuse". The disclosure makes response accountable. Yet what creation shows is not all that God has to show. It shows "his eternal power and Godhead". It does not show the cross. That particular revelation comes in the Son, "whom he hath appointed heir of all things, by whom also he made the worlds" (Hebrews 1:2). General revelation through creation and particular revelation in Christ are distinct, and the first is ordered toward the second: the Word through whom all things were made is the Light that came into the world (John 1:3-9).
+
+Human purposes and God's are joined in a similar way. "A man's heart deviseth his way: but the LORD directeth his steps" (Proverbs 16:9). The heart really devises, in the sense of Chapter 12, and the LORD really directs. The same chapter of Proverbs says that the lot is cast and its disposing is the LORD's (Chapter 5): chance and choice alike stand within his governance, and neither is thereby abolished. Paul goes further:
+
+> `For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.`
+> *Ephesians 2:10*
+
+The works were prepared beforehand, and the people walk in them. Scripture holds the two together without explaining how, and Christian traditions explain the relation differently. The book does not choose between them. It notes the shape: divine anticipatory purpose and genuine human walking are not rivals. A theatre built for response is one in which both the Maker's intention and the creature's act count. **Status:** that creation is constituted to make genuine relational response possible, and that its ultimate purpose is personal response to God through Christ, is the author's theological interpretation. It does not show that any particular account of freedom or of divine foreknowledge is correct.
+
 ## Time as moral opportunity
 
 Agency is exercised in time, and Scripture speaks of time in a way the physicist does not:

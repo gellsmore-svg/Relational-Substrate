@@ -125,6 +125,8 @@ Two kinds of emergence must be kept apart here. **Emergence within matter**, in 
 
 The author's remark that "matter begets matter" belongs with the first kind. It names a regularity everyone observes: material things come from, and are composed of, other material things. It does not assert that matter must ultimately come from prior matter. Physics has an instructive edge case. When energetic radiation passes close to an atomic nucleus, it can produce an electron and its antiparticle where there was no matter before. Material individuals arise from radiation, which physics itself distinguishes from matter. That fits Proposition B, and it does not establish it, because an ontology of fundamental fields describes it equally well.
 
+A third distinction will matter later. Both kinds of emergence just described happen within the physical domain that Chapter 1 assigned to the first creative act. Chapter 10 asks a different question: whether the defining capabilities of creatures that perceive and act, and of persons, could emerge from that domain at all. The author's answer is that they could not. Emergence, however rich, happens within a domain. It does not produce a new one.
+
 The book's central ontological question can now be put exactly. **How does a configuration of something that is not itself material acquire persistent, manipulable individuality?** That materiality is such an acquisition is the author's premise. How it happens has not been shown. The question is coherent, it fits what is observed, and it can be investigated. Chapter 8 asks how such individuality could arise.
 
 Scripture speaks of creaturely form as given and shaped:

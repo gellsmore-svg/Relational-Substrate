@@ -15,6 +15,8 @@ So the healing of creation cannot be expected from creation's own resources. If 
 
 The One through whom all things were made (Colossians 1:16) and in whom all things consist (1:17) is the One through whom all things are reconciled. Redemption is not alien to creation. It is the Creator's answer to the wounding of his own work. But it is *his* answer. It is not a process inside the substrate, a self-correction of physical order, or the outworking of some law of nature.
 
+Scripture's own vocabulary says the same. When the psalmist asks for renewal, he uses the verb of Genesis 1: "Create in me a clean heart, O God; and renew a right spirit within me" (Psalm 51:10). A clean heart is not something a corrupted heart can derive from its own resources, any more than the defining capability of a later creative domain can be derived from an earlier one (Chapter 10). Renewal is a creative act. The principle that governs the three acts of Genesis 1 governs redemption too: what God introduces is not the system repairing itself.
+
 This is why Chapter 4 insisted that God is not one more cause among the causes of the world, and that the book offers no account of the manner of God's action in miracles, providence or redemption. The relational ontology describes created runtime order: how things ordinarily persist, transmit and change. God's redeeming work is not ordinary runtime process. The resurrection of Christ was not an unusually improbable configuration of the substrate. It was an act of the Creator. When Scripture records miracles, the book receives them as Scripture records them. It does not explain them as hidden physics, and it does not explain them away.
 
 ## Hope must be real
@@ -30,8 +32,8 @@ Scripture's hope is not that souls might escape a ruined world. It is that God w
 > `Nevertheless we, according to his promise, look for new heavens and a new earth, wherein dwelleth righteousness.`
 > *2 Peter 3:13*
 
-> `The wolf also shall dwell with the lamb, and the leopard shall lie down with the kid; and the calf and the young lion and the fatling together; and a little child shall lead them… They shall not hurt nor destroy in all my holy mountain: for the earth shall be full of the knowledge of the LORD, as the waters cover the sea.`
-> *Isaiah 11:6, 9*
+> `The wolf also shall dwell with the lamb, and the leopard shall lie down with the kid; and the calf and the young lion and the fatling together; and a little child shall lead them. And the cow and the bear shall feed; their young ones shall lie down together: and the lion shall eat straw like the ox. And the sucking child shall play on the hole of the asp, and the weaned child shall put his hand on the cockatrice' den. They shall not hurt nor destroy in all my holy mountain: for the earth shall be full of the knowledge of the LORD, as the waters cover the sea.`
+> *Isaiah 11:6-9*
 
 The scope is not modest, and it is not only human. *The creature itself* is delivered. *All things* are reconciled. *New heavens and a new earth* are promised. What corruption has fragmented, the wolf and the lamb, is brought together. What destroys is removed. The earth is filled with the knowledge of God.
 
@@ -117,8 +119,8 @@ Second, restoration is costly. At the scale of a single life it costs repentance
 > `For when we were yet without strength, in due time Christ died for the ungodly.`
 > *Romans 5:6*
 
-> `Forasmuch as ye know that ye were not redeemed with corruptible things, as silver and gold… But with the precious blood of Christ, as of a lamb without blemish and without spot: Who verily was foreordained before the foundation of the world, but was manifest in these last times for you,`
-> *1 Peter 1:18-20*
+> `Forasmuch as ye know that ye were not redeemed with corruptible things, as silver and gold, from your vain conversation received by tradition from your fathers; But with the precious blood of Christ, as of a lamb without blemish and without spot: Who verily was foreordained before the foundation of the world, but was manifest in these last times for you, Who by him do believe in God, that raised him up from the dead, and gave him glory; that your faith and hope might be in God.`
+> *1 Peter 1:18-21*
 
 The cost was known and accepted before it was paid. Scripture states the foreordination. The author reads it as a real and irrevocable commitment made before creation, concerning an event within its history: a decision, not a forecast. And because God knows every wrong completely, what was paid for was known exactly. That is a way of speaking about the completeness of his knowledge, not a price that could be counted.
 
@@ -139,9 +141,27 @@ Yet the creation in which that command stood had already been pronounced good wi
 
 A genuine moral choice was present in a creation that contained no actualised evil. So moral agency does not need evil as one of its ingredients, and the good creation was complete without it. What restoration achieves after the Fall is God's answer to evil that did occur, not the fulfilment of a plan that needed it. Whether humanity, had it obeyed, would have come to know good and evil in some other and rightful way is an interesting theological possibility. The text does not say so, and this book offers it only as speculation.
 
+## The intention fulfilled
+
+Chapter 1 proposed that creation was constituted from the beginning in view of its intended culmination: persons in relationship with God. The Fall seemed to put that culmination out of reach. Scripture's answer is that it did not, because redemption belonged to the intention from the start:
+
+> `Having made known unto us the mystery of his will, according to his good pleasure which he hath purposed in himself: That in the dispensation of the fulness of times he might gather together in one all things in Christ, both which are in heaven, and which are on earth; even in him:`
+> *Ephesians 1:9-10*
+
+God's purpose is to "gather together in one all things in Christ". That is not a repair plan drawn up after the damage. Grace "was given us in Christ Jesus before the world began" (2 Timothy 1:9). The kingdom the righteous inherit was "prepared for you from the foundation of the world" (Matthew 25:34). And Christ himself was "foreordained before the foundation of the world" (1 Peter 1:20, above). The comprehensive creative intention included redemption.
+
+That needs a careful statement, because an error lies on each side. One says the Fall was part of the plan in the sense that God needed it. The book has already rejected that: evil was not necessary, and the good creation was complete without it. The other says that redemption is a second plan, adopted when the first failed. Scripture's language of what was prepared "before the foundation of the world" rules that out. The traditions describe in different ways how God's eternal purpose relates to the occurrence of the Fall, and the book does not settle the question. What it holds is this. The culmination God intended is reached through redemption, not abandoned for it, and it is reached without erasing the history through which it comes.
+
+Resurrection is where the fulfilment begins:
+
+> `But now is Christ risen from the dead, and become the firstfruits of them that slept. For since by man came death, by man came also the resurrection of the dead. For as in Adam all die, even so in Christ shall all be made alive. But every man in his own order: Christ the firstfruits; afterward they that are Christ's at his coming.`
+> *1 Corinthians 15:20-23*
+
+A firstfruit is the first of the harvest, gathered and offered as the pledge of the rest. Christ's resurrection is not an isolated wonder. It inaugurates the fulfilment of the intended created order: the first of a new creation that will include "they that are Christ's at his coming", and, as Romans 8 says, the creation that groans with them. What is restored in persons is the image itself. Paul describes the new self as "renewed in knowledge after the image of him that created him" (Colossians 3:10), and as the new man "which after God is created in righteousness and true holiness" (Ephesians 4:24). Knowledge renewed, the coherence of understanding; righteousness and holiness, the coherence of the moral life; both "after the image", in relation to their source. The three coherences of Chapter 12 are restored together. **Status:** that redemption fulfils the original creative intention without erasing history is a theological inference from these texts. How God's eternal purpose relates to the Fall remains a question the traditions answer differently.
+
 ## Consummation, not return
 
-Scripture's hope is therefore not simply the restoration of Eden. It is consummation: a creation in which corruption has been judged, paid for and removed, and in which creatures whose alignment with God has been tested and freely chosen are confirmed in it. Death is not merely postponed; it is swallowed up:
+Scripture's hope is therefore not simply the restoration of Eden. It is consummation: a creation in which corruption has been judged, paid for and removed, and in which creatures whose alignment with God has been tested and freely chosen are confirmed in it. In the terms of Chapter 1, it is the order of intention reaching the end it had in view from the beginning, by way of the history that actually happened. Death is not merely postponed; it is swallowed up:
 
 > `So when this corruptible shall have put on incorruption, and this mortal shall have put on immortality, then shall be brought to pass the saying that is written, Death is swallowed up in victory.`
 > *1 Corinthians 15:54*
