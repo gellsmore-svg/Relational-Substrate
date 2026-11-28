@@ -8,7 +8,7 @@ Drafting rule: every term below is used **only** in the stated sense. Where ordi
 | relational substrate (substrate) | the proposed created relational order within which physical things are constituted and act | matter, ether, field, God, soul, a second world | Ch 3 |
 | runtime | created order as operating; ordinary physical process | software execution; "God's operating system" | Ch 3 |
 | T0 | whatever conditions actualisation (minimal commitment); ontology open; working reading: constrained possibility | a realm, store or second world; the July ladder's "substrate at rest" | Ch 4, App E |
-| T1 / actualisation, actuality | the coming-to-be of one admissible configuration; actuality carries its own history | creation from nothing (that is *bara*, a divine act) | Ch 4 |
+| T1 / actualisation, actuality | the coming-to-be of one admissible configuration; actuality carries its own history | a divine creative act (Ch 1: *bara* is not simply "creation from nothing") | Ch 4 |
 | manifestation (T2 label retired in v2.1) | created order presenting itself to other things; physical, distinct from awareness | an explanation of consciousness | Ch 6 |
 | admissible / admissibility | whether a transition is possible at all (physical layer). In Ch 13 it is qualified as *physical*, *operational* or *moral* admissibility, and the unqualified word then always means physical | morally permitted | Ch 4 |
 | tendency | relative likelihood among admissible transitions | necessity; desire | Ch 4 |
@@ -75,5 +75,21 @@ Drafting rule: every term below is used **only** in the stated sense. Where ordi
 | time / time as moral opportunity | ordering of actualisation directed by consequence, measured by comparing cadences / time's significance for persons relative to capacity, conditions and history | two kinds of time; a clock unit of moral opportunity | Ch 6, Ch 13 |
 | beauty | apprehensible expression of the relational patterns of goodness, spiritual in origin | symmetry; preference | Ch 16 |
 | wonder | creaturely response to coherence intelligible yet exceeding present comprehension | ignorance; the end of inquiry | Ch 16 |
+| anticipatory coherence | the author's definition: the intentional constitution of present capabilities, constraints and relationships in view of an intended future whole; applied to creation, the author's premise | retrocausality; adaptation after the fact; a proof of design | Ch 1, Ch 4 |
+| human anticipatory coherence | the finite, derivative human counterpart: conceive, understand, reason back, establish, realise, evaluate; proposed as an expression of the image | creation from nothing; anticipation as such (animals anticipate) | Ch 12 |
+| order of creative intention / order of creative realisation | culmination informing earlier requirements (B3 → B2 → B1) / coming-to-be from the foundation (B0 → B1 → B2 → B3) | two opposed causal flows; time running backwards | Ch 1, Ch 4 |
+| B0 | the absence of the created material and perceptual order | T0; a state, realm or time; the absence of God | Ch 1 |
+| B1, B2, B3; creative act | the author's reading of the three *bara* places of Genesis 1, introducing physical existence, macroscale integrated agency and human persons | "level", "layer", "stage of emergence"; T, C and R | Ch 1 |
+| *bara*, *asah*, *yatsar* | create, make, form; overlapping verbs, *bara* taking only God as subject in Genesis 1's form | three dictionary boxes | Ch 1 |
+| creation / formation / ontology | introduction of new capability / shaping within a domain / what kind of reality results | synonyms | Ch 1 |
+| capability; capability domain | a kind of consequential operation (not a substance); what a creative act introduces, cumulatively | *order* of organisation (a level in the grammar of emergence); category | Ch 8, Ch 10 |
+| admissible closure; irreducible capability; creative boundary | formal working definitions (App E.11) | evidence of discontinuity | Ch 10 |
+| non-emergence | the author's thesis: emergence within domains; defining capabilities of later domains not derivable from earlier | denial of biological mechanism; a vital fluid | Ch 10 |
+| ontological discontinuity within teleological unity | domains differ in fundamental capability and belong to one intention | disconnection; one kind at different complexities | Ch 10 |
+| suitability / sufficiency | fitted so that a capability can operate within a domain's possibilities / able to produce the capability | interchangeable | Ch 4 |
+| macroscale integrated agency | the author's provisional description of B2's capability | motion; sensing; complexity; body size | Ch 11 |
+| registration / perception / interpretation | reception in B1 / organism-level integrated reception in B2 / meaningful, accountable reception in B3 | conscious perception in B1; interpretation by animals | Ch 7 |
+| theatre of stochasticity ("deterministically created") | creative acts determine capabilities and constraints; outcomes not all fixed | Ch 5 *determinism* (exactly one successor); moral freedom | Ch 5, Ch 13 |
+| ontological / epistemological / moral coherence | coherence of reality / of understanding / of responsible agency | synonyms; consistency as goodness | Ch 2, Ch 12 |
 
 **Avoided first-edition terms:** closure knot (the technical volume only); five operations A–E; T1A–T1D2; dialect; Model B; exponential reduction (used once, lower-case, in Ch 2); containment note.

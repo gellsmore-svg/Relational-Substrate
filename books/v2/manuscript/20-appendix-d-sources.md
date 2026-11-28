@@ -4,6 +4,11 @@ Scripture is quoted from the King James Version throughout.
 
 ## Chapter notes
 
+**Chapter 1.**
+
+- On *bara*, *asah* and *yatsar*: F. Brown, S. R. Driver and C. A. Briggs, *A Hebrew and English Lexicon of the Old Testament* (Clarendon Press, 1906), and L. Koehler and W. Baumgartner, *The Hebrew and Aramaic Lexicon of the Old Testament* (Brill, 1994–2000), each under the verbs. The counts given (five occurrences of *bara* at three places in Genesis 1) can be checked in any Hebrew concordance. That the three places mark three creative introductions of capability is the author's interpretation, not a claim of the lexicons.
+- On *nephesh hayyah* ("living creature", "living soul"): Genesis 1:20, 21, 24, 30; 2:7, 19.
+
 **Chapter 2.**
 
 - On GPS relativistic corrections (about 38 microseconds per day): N. Ashby, "Relativity in the Global Positioning System", *Living Reviews in Relativity* 6 (2003).
@@ -32,6 +37,7 @@ Scripture is quoted from the King James Version throughout.
 
 - The constraint laboratory's Generation 001 report and charter are in the project repository, branch `research/constraint-lab-v0.1`, under `constraint-lab/reports/` and `constraint-lab/docs/`.
 - On forbidding, favouring and persisting absence in the Gravity/Time programme: `gravity-time/docs/ontology-proposals.md` (OP-4, OP-14, OP-15) and `gravity-time/reports/gt-e3-report.md`.
+- On the suitability of the physical environment for life, the classic statement is L. J. Henderson, *The Fitness of the Environment* (Macmillan, 1913). The book cites it for the observation, not for any argument from it to design; Chapter 2 explains why the inference does not run in that direction.
 
 **Chapter 5.**
 
@@ -82,9 +88,16 @@ Scripture is quoted from the King James Version throughout.
 
 - On powers (dispositional) ontologies: the *Stanford Encyclopedia of Philosophy* entry "Dispositions". On the Humean mosaic view: D. Lewis, *Philosophical Papers* vol. II (Oxford University Press, 1986), introduction. On emergence: the *Stanford Encyclopedia of Philosophy* entry "Emergent Properties".
 
+**Chapter 11.**
+
+- On bacterial chemotaxis by runs and tumbles: H. C. Berg and D. A. Brown, "Chemotaxis in *Escherichia coli* analysed by three-dimensional tracking", *Nature* 239, 500–504 (1972).
+- On a slime mould finding the shortest path through a maze: T. Nakagaki, H. Yamada and Á. Tóth, "Maze-solving by an amoeboid organism", *Nature* 407, 470 (2000).
+- On sponges, which have no neurons yet show coordinated behaviour: S. P. Leys, "Elements of a 'nervous system' in sponges", *Journal of Experimental Biology* 218, 581–591 (2015).
+
 **Chapter 12.**
 
 - On the "hard problem" of consciousness: D. Chalmers, "Facing up to the problem of consciousness", *Journal of Consciousness Studies* 2 (1995).
+- On animal planning: C. R. Raby, D. M. Alexis, A. Dickinson and N. S. Clayton, "Planning for the future by western scrub-jays", *Nature* 445, 919–921 (2007); N. J. Mulcahy and J. Call, "Apes save tools for future use", *Science* 312, 1038–1040 (2006).
 
 ## Intellectual debts
 
@@ -108,6 +121,6 @@ These are offered as contributions within the tradition, not departures from it.
 
 ## A note on method
 
-This framework was developed with substantial help from AI systems, including ChatGPT and Codex (OpenAI), Claude (Anthropic) and Grok (xAI). They were used for surveying literature across physics, philosophy, biology and theology, for building and running the computational experiments, for testing the framework's internal coherence, and in drafting. The second edition was restructured with the help of an explicit concept-dependency analysis and a readability review, revision 2.4 followed a full human reading of the finished book, revision 2.6 developed an ontological brief written by the author, and revision 2.7 integrated the author's research conversations of 31 October 2026. Those conversations reached the book through assistant-prepared summaries; their content was settled by the author's own recorded decisions, and the full transcripts are not in the repository. Agreement among the AI systems was never counted as independent evidence, since they share training material and were sometimes shown one another's output. The records are kept with the manuscript in the project repository. There is one human author. The AI systems were tools of analysis and drafting, not members of a research team.
+This framework was developed with substantial help from AI systems, including ChatGPT and Codex (OpenAI), Claude (Anthropic) and Grok (xAI). They were used for surveying literature across physics, philosophy, biology and theology, for building and running the computational experiments, for testing the framework's internal coherence, and in drafting. The second edition was restructured with the help of an explicit concept-dependency analysis and a readability review, revision 2.4 followed a full human reading of the finished book, revision 2.6 developed an ontological brief written by the author, revision 2.7 integrated the author's research conversations of 31 October 2026, and revision 2.8 developed the author's brief on anticipatory coherence and the three creative acts of Genesis 1. Those conversations reached the book through assistant-prepared summaries; their content was settled by the author's own recorded decisions, and the full transcripts are not in the repository. Agreement among the AI systems was never counted as independent evidence, since they share training material and were sometimes shown one another's output. The records are kept with the manuscript in the project repository. There is one human author. The AI systems were tools of analysis and drafting, not members of a research team.
 
 What was not delegated is judgement. The positions retained in the book were evaluated, challenged and selected by the author. Where AI assistance produced a claim, it was checked against sources and against the research record, not accepted on trust. Several first-edition claims were withdrawn in this edition precisely because that checking found them unsupported. The honest description of the process is a collaboration between human reasoning and machine-assisted research and synthesis, with responsibility for coherence, theological containment and final judgement kept in human hands.

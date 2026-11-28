@@ -249,4 +249,28 @@ Source: the author's research conversations of 31 October 2026, reached through 
 | FA2 | Animal mortality introduced by the post-Fall realignment | theological interpretation (author, 31 Oct 2026) | — | Ch 14, Ch 15 | Ch 15 neutrality (v2.6) |
 | FA3 | Relation of FA2 to the fossil record's conventional chronology | open question (named, not resolved, by author's decision) | — | Ch 14, App E.10 | — |
 | BE1 | Beauty as expression of the patterns of goodness; wonder | theological premise; working definitions | — | Ch 16 | — |
-
+| AC1 | Anticipatory coherence (author's definition); creation constituted in view of its culmination | theological premise (author); working definition | — | Ch 1, Ch 4, App E.11 | — |
+| AC2 | Coherence is a property of creative intention, not only of created reality | theological premise (author) | — | Ch 2, Ch 16 | coherence treated only as a property of accounts and of reality |
+| AC3 | Orders of intention and realisation distinct; not retrocausal | ontological | H | Ch 1, Ch 4 | — |
+| AC4 | Suitability without sufficiency; holistic mutual coherence under asymmetric dependence | ontological | M | Ch 4, Ch 10 | — |
+| BA1 | *Bara* five times at three places in Genesis 1; overlaps with *asah* and *yatsar* | observational (textual) | H | Ch 1, App C | "three uses"; "used only with God as subject" unqualified (v2.7) |
+| BA2 | The three places mark three creative introductions of capability (B1, B2, B3) | theological-inference (author's interpretation) | — | Ch 1, Ch 11, Ch 12 | three *bara* as kinds of reality only (v2.7) |
+| BA3 | B0 is the absence of created material and perceptual order; not T0 | working definition | — | Ch 1, Ch 4 | — |
+| BA4 | Life as sustained organisation formed within B1 | ontological (inference from BA2; for author confirmation) | M | Ch 1, Ch 10, Ch 11 | life as a single category marked by *bara* at 1:21 (v2.7) |
+| NE1 | Non-emergence: defining capabilities of later domains not derivable from earlier | author's metaphysical thesis | — | Ch 10, App E.11 | "it emerges from a base that already has its form" (v2.7 Ch 10) |
+| NE2 | Closure and irreducibility (formal); define the thesis, do not evidence it | mathematical (definition) | H | Ch 10, App E.11 | — |
+| NE3 | Ontological discontinuity within teleological unity; distinct, irreducible, inseparable | ontological | M | Ch 10, Ch 16 | — |
+| NE4 | Non-emergence versus evolutionary accounts of origin of animal agency and human capacities | open question (named interface) | — | Ch 10, Ch 11, App E.11 | — |
+| B2a | Macroscale integrated agency as B2's capability | RS-working-hypothesis (author's provisional category) | L | Ch 11 | — |
+| B2b | B2 membership criterion (sponges, sessile adults, colonial forms) | open question | — | Ch 11, App E.11 | — |
+| TD1 | T-C-R across three domains; novelty as what a receiver can receive, integrate and make consequential | RS-working-hypothesis (interpretive) | L | Ch 7 | — |
+| TS1 | Creation as a deterministically created theatre of stochasticity; stochasticity is not freedom | theological interpretation (author); philosophical | M | Ch 5, Ch 13 | — |
+| TS2 | Creation's ultimate purpose: free and meaningful personal response to God through Christ | theological interpretation (author) | — | Ch 13 | — |
+| IM1 | Reflective, accountable anticipatory coherence distinctive of B3 and an expression of the image | theological interpretation (author) | — | Ch 12 | image as broad relational status only (v2.7) |
+| IM2 | Animals anticipate and plan | observational / scientific-consensus | H | Ch 12 | — |
+| IM3 | Ontological, epistemological and moral coherence connected, not identical | philosophical | H | Ch 2, Ch 12 | — |
+| FR1 | The Fall corrupts orientation of B3 capabilities without removing them | theological-inference | M | Ch 14 | — |
+| FR2 | Creative introduction and post-Fall realignment share one principle | ontological (from FA1) | M | Ch 14, App E.11 | — |
+| FR3 | Redemption fulfils the original intention without erasing history | theological-inference | M | Ch 15 | — |
+| FA4 | Scope of FA2: death of B2 creatures specifically? | open question (for author) | — | Ch 14, App E.11 | — |
+| TR1 | Three creative acts and the Trinity | speculative (reflection; not relied on) | S | Ch 16 | — |

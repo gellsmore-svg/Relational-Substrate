@@ -4,7 +4,7 @@
 
 *A Scripture-first account of a relational creation: how physical order, life, persons, corruption and restoration belong to one world without collapsing into one kind of thing.*
 
-Second edition, revision 2.7, October 2026. Companion volumes: *The Relational Substrate* (technical), *A Coherent World* (general), *How to Hug the Right Tree* (devotional).
+Second edition, revision 2.8, November 2026. Companion volumes: *The Relational Substrate* (technical), *A Coherent World* (general), *How to Hug the Right Tree* (devotional).
 
 ---
 
@@ -21,6 +21,8 @@ The book's answer is that created physical reality is *relational* from its foun
 
 The book calls that grammar transmit, carry, receive, and comes to treat it as a candidate form of consequential relation itself.
 
+One further idea joins the whole. Genesis 1 uses its verb for divine creating at three places only: at the beginning, at the appearance of living creatures that move, and at the making of humanity. The author reads these as three creative acts, each introducing something the earlier creation could not produce by itself, and holds that the whole was constituted from the beginning in view of where it was going. The book calls this *anticipatory coherence*. On this account coherence is not only something inquirers find in the world. It belongs to the intention that made the world, and human beings, made in God's image, show a finite form of it whenever they conceive a good end and work toward it.
+
 Scripture governs the whole. The book begins where the Bible begins, with God creating a world that is really there, and it lets the biblical distinctions between Creator and creature, dust and breath, body and person, corruption and restoration set boundaries the ontology must respect. A relation-first world does not turn morality into physics or persons into patterns. It does mean that the moral and personal life Scripture describes is not bolted onto a world that has no room for it.
 
 ## How the argument is judged
@@ -35,7 +37,7 @@ No set of measurements could display the deepest structure of created reality di
 
 The book is written for an intelligent reader with no specialist training in physics, philosophy or theology who is willing to think carefully. Each technical term is explained where it is first needed. The opening chapter introduces one ordinary scene, seeing a stone in daylight, which returns throughout as a common reference point.
 
-This is revision 2.7 of the second edition. The first edition rested on specific mechanisms that later work did not support. The second rebuilds the book on more foundational ideas, and Appendix B records what changed and why. The research behind the book is the work of one author, carried out with extensive computational and AI-assisted exploration. Its records are public, and Appendix B notes what they do and do not show.
+This is revision 2.8 of the second edition. The first edition rested on specific mechanisms that later work did not support. The second rebuilds the book on more foundational ideas, and Appendix B records what changed and why. The research behind the book is the work of one author, carried out with extensive computational and AI-assisted exploration. Its records are public, and Appendix B notes what they do and do not show.
 
 A free electronic edition of this book is available, offered as an open intellectual contribution to encourage reading, sharing and honest discussion. Updated versions and related materials can be found through the project website at <https://relational-substrate.blogspot.com/> and the public research repository at <https://github.com/gellsmore-svg/Relational-Substrate>.
 
@@ -107,28 +109,43 @@ The distinction cuts both ways. Created things are not divine, so nothing in cre
 > `For by him were all things created, that are in heaven, and that are in earth, visible and invisible, whether they be thrones, or dominions, or principalities, or powers: all things were created by him, and for him: And he is before all things, and by him all things consist.`
 > *Colossians 1:16-17*
 
-> `God that made the world and all things therein, seeing that he is Lord of heaven and earth, dwelleth not in temples made with hands… For in him we live, and move, and have our being.`
-> *Acts 17:24, 28*
-
 "By him all things consist" means that all things hold together in him. Creation is coherent because it is held. This does not mean God is a part of creation, or that creation is a part of God. It means creation's coherence is never self-generated. Whatever the deepest physical order turns out to be, it is upheld, moment by moment, by the One who made it.
 
 This boundary will be tested later, because the Relational Substrate is proposed as the deepest created order of the physical world. A deepest created order can easily be mistaken for something more than created. It can be imagined as a cosmic mind, a world-soul, or a quiet substitute for God. Scripture closes that door before the proposal is even stated. The substrate, if it exists, is a creature. It is not divine essence, not a rival principle, not intelligent in itself, and not the source of its own order.
 
-## Kinds of reality
+## Three creative acts
 
-Genesis does more than say that God made a world. It describes a world with distinct kinds of reality in it.
+Genesis does more than say that God made a world. It describes a world with distinct kinds of reality in it, and it marks where new kinds begin.
 
-The opening chapter is marked by three uses of the Hebrew verb *bara*, "create", the verb used only with God as subject. It appears at the beginning of everything (Genesis 1:1). It appears again when animate creaturely life appears: "God created great whales, and every living creature that moveth" (Genesis 1:21). And it appears a third time, three times in one verse, when humanity is made:
+Three Hebrew verbs carry the account. God *created* (*bara*). God *made* (*asah*): the firmament, the lights, the beasts of the earth, and at the end "every thing that he had made" (Genesis 1:7, 16, 25, 31). And in Genesis 2, God *formed* (*yatsar*) the man from the dust of the ground, and the beasts and birds out of the ground (Genesis 2:7, 19). It would be convenient if these were three dictionary boxes, one for making from nothing, one for making from something, one for shaping. They are not. Scripture uses them side by side of a single work: "I have created him for my glory, I have formed him; yea, I have made him" (Isaiah 43:7). Humanity receives all three in Genesis 1 and 2. Two things do set *bara* apart. In the verbal form used in Genesis 1, the Old Testament never gives it any subject but God. And it never names a material out of which the thing is created. The verb is not reserved for a single moment, either. It is used of creatures that God brings into being generation after generation (Psalm 104:30), and of a clean heart (Psalm 51:10).
+
+Within Genesis 1 itself, *bara* is used sparingly: five times, at three places. It appears at the beginning of everything (Genesis 1:1). It appears again when the waters bring forth "the moving creature that hath life": "God created great whales, and every living creature that moveth" (Genesis 1:21). And it appears three times in a single verse when humanity is made:
 
 > `So God created man in his own image, in the image of God created he him; male and female created he them.`
 > *Genesis 1:27*
 
-The book does not rest its argument on a single Hebrew word. But the pattern the text shows is clear. Creation is not one flat category in which everything is the same sort of thing at different sizes. There is the material world. There is living creaturely life. There is humanity, made in the image of God. Genesis 2 shows the inner structure of that last threshold:
+Everything else in the chapter is told in other words: God divides, gathers, calls, says "Let the earth bring forth", and makes.
+
+The author reads this pattern as marking three distinct creative acts. Each introduces into creation a kind of capability that what came before did not contain and could not produce by itself.
+
+- **B1 (Genesis 1:1)** introduces physical existence and its foundational relational capabilities: the possibility of material things, of interaction, of persistence and of coherent organisation. Chapters 3 to 9 explore this domain.
+- **B2 (Genesis 1:21)** introduces what the author calls **macroscale integrated agency**: creatures that sense, move through and act on their world as unified agents. Chapter 11 explains the phrase and tests it.
+- **B3 (Genesis 1:27)** introduces human persons, made in the image of God and able to know, to answer for what they do, and to respond to their Maker. Chapter 12 takes this up.
+
+The B stands for *bara*. One more label marks the starting point. **B0** names the absence of the created material and perceptual order: what there is not, before Genesis 1:1. It does not mean the absence of God, of spiritual reality or of God's intention, all of which Scripture places before and beyond the material creation. Nor is B0 a state of creation, or a "nothing" with properties of its own. Chapter 4 will introduce a different label, T0, for whatever conditions what happens within created order. T0 belongs to what B1 brings into being. B0 is the absence of all of it. The two are never interchangeable.
+
+**Status:** the distribution of the verbs is in the text. That the three places mark three introductions of new capability is the author's interpretation. The Hebrew is consistent with it and does not establish it by itself, because *bara* is not a technical term for one kind of act.
+
+The reading separates three questions that are easily run together. The first is *creation*: what God brings into being that was not there before, in the strong sense the three places mark. The second is *formation*: how what exists is divided, gathered, shaped, filled and brought forth within what has been created. Most of Genesis 1 is formation. The land animals of Genesis 1:24-25, for example, are "brought forth" and "made" within the kind of life created at 1:21. The third is *ontology*: what kind of reality results. The questions overlap, since humanity is both created and "formed of the dust", but they are not the same question, and they have different answers.
+
+Creation, then, is not one flat category in which everything is the same sort of thing at different sizes. Genesis 2 shows the inner structure of the last threshold:
 
 > `And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.`
 > *Genesis 2:7*
 
 Dust, breath and living soul: a body formed from the same material as the rest of creation, life imparted by God, and a living person who is more than the dust and yet not separable from it in this life. Chapter 12 will return to this verse at length. For now the point is simpler. Scripture distinguishes kinds of reality, which the book will call **categories**. The material is one category. The living is another, built on the material but not reducible to it. The personal is another. The spiritual is another. And God is not a category within creation at all, but its Creator.
+
+Categories and creative acts are not the same list. There are more kinds of reality than there are creative acts. Plants are living things, yet Genesis brings them forth with no *bara* (Genesis 1:11-12). It also separates the creatures "wherein there is life" from "every green herb" given to them for food (Genesis 1:30); the Hebrew phrase there, *nephesh hayyah*, "living creature", is first used of the creatures of 1:20-21. And the moral and spiritual orders are not the product of any of the three acts. On the author's premise they are prior to the material creation in being and purpose (Chapter 3). The three acts say where new capability enters the created order. The categories say what kinds of reality there are. Chapters 10 and 11 show how the two fit together.
 
 Categories matter because the argument of this book has a particular risk. It will claim that physical reality is relational at its foundation, and later that relation also runs through life, persons, morality and redemption. A careless reader, or a careless author, could slide from "relation appears everywhere" to "everything is the same kind of thing". That slide would be a serious error, and Scripture itself shows why.
 
@@ -168,9 +185,32 @@ Language like this sits uneasily with the habit of imagining space as an empty c
 
 Beginning here also gives inquiry its focus. An inquiry that treats every conceivable account of origins as equally likely has nowhere to start; beginning from one Creator and one created order narrows the field to what can actually be investigated.
 
+## One intention, progressively realised
+
+The three acts come in order: the physical world first, then animate creatures, then humanity. It would be easy to read that order as improvisation, each stage added when the last was finished and the earlier stages adapted afterwards to what came next. Scripture points the other way.
+
+> `For thus saith the LORD that created the heavens; God himself that formed the earth and made it; he hath established it, he created it not in vain, he formed it to be inhabited: I am the LORD; and there is none else.`
+> *Isaiah 45:18*
+
+All three verbs appear together here, and the purpose is stated outright. The earth was formed "to be inhabited". Its founding had its inhabitants in view. Elsewhere God speaks of himself as the one who knows the end before it comes:
+
+> `Remember the former things of old: for I am God, and there is none else; I am God, and there is none like me, Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure:`
+> *Isaiah 46:9-10*
+
+Paul, speaking in Athens, puts the same thought in terms of history and response:
+
+> `God that made the world and all things therein, seeing that he is Lord of heaven and earth, dwelleth not in temples made with hands; Neither is worshipped with men's hands, as though he needed any thing, seeing he giveth to all life, and breath, and all things; And hath made of one blood all nations of men for to dwell on all the face of the earth, and hath determined the times before appointed, and the bounds of their habitation; That they should seek the Lord, if haply they might feel after him, and find him, though he be not far from every one of us: For in him we live, and move, and have our being; as certain also of your own poets have said, For we are also his offspring.`
+> *Acts 17:24-28*
+
+God set "the times before appointed, and the bounds of their habitation", so that people "should seek the Lord". The ordering of the world serves a relationship. Colossians 1:16, quoted above, says the same in four words: all things were created "by him, and for him".
+
+The author names the pattern **anticipatory coherence**: "the intentional constitution of present capabilities, constraints and relationships in view of an intended future whole". Applied to creation, it means that God established reality with complete knowledge of what it was for, including what the later creative acts would introduce. The earlier creation was not patched afterwards to fit the later. It was constituted from the beginning with the later in view.
+
+Two orders therefore have to be told apart. In the **order of creative intention**, the intended culmination, persons in relationship with God, shapes what the earlier creation must be able to bear: B3 informs B2, and both inform B1. In the **order of creative realisation**, creation comes to be from its foundation upward: from B0, through B1 and B2, to B3. These are not two causal flows pulling against each other, and nothing here means that the future reaches back and alters the past. The first is the order of a purpose. The second is the order in which the purpose is carried out. An architect's drawing of the finished house comes before the foundations are poured, and it decides how deep they go, but the house is still built from the ground up. **Status:** the texts are Isaiah's and Paul's. That they disclose a structure running through all three creative acts is the author's theological premise. Chapter 4 develops it, and Chapter 2 asks what it means for knowing.
+
 ## The questions the book will answer
 
-Return to the stone on the path. Scripture has told us that the stone and the light and the one who sees them all belong to a real, created, ordered, dependent world. It has told us that the world is not God, that it holds together in Christ, and that its deepest order is not necessarily visible. It has told us that creation contains distinct kinds of reality, which may share forms of relation without sharing a nature.
+Return to the stone on the path. Scripture has told us that the stone and the light and the one who sees them all belong to a real, created, ordered, dependent world. It has told us that the world is not God, that it holds together in Christ, and that its deepest order is not necessarily visible. It has told us that creation contains distinct kinds of reality, which may share forms of relation without sharing a nature. And on the author's reading it has told us that the scene holds three creative acts at once: the stone and the light belong to the first; the eye that takes the light up into a living creature's perception, a capability humans share with animals, belongs to the second; and the person who sees belongs to the third. The first was made with the others in view.
 
 That is the frame. It does not yet tell us what the stone is, how the light reaches us, or why the stone will still be a stone tomorrow. Those questions belong together, because the same world answers them all, and any account of the stone must also leave room for the one who sees it and for everything Scripture says about that person. To ask them well, one more thing is needed first. We need to be clear about the difference between describing how something behaves and knowing what it is, and about how human beings come to know anything at all when the deepest things cannot simply be seen. That is the work of the next chapter.
 
@@ -303,6 +343,14 @@ Behind this ordinary practice lies a distinction the book will need. **Logic** i
 
 Two words in that definition carry the weight. *Partial*: the doctor's diagnosis is genuine knowledge, and it is not everything. *Recursive*: a later finding can revise a conclusion, the assumptions behind it, and sometimes the question itself. Observation, measurement, experiment, mathematics, philosophical argument and the reading of Scripture are not routes running beside inference. They are what inference works with. And because revision can reach even the book's own foundational commitments, one distinction stays fixed: revising an account of coherence is never revising the coherence of what God has made.
 
+## Coherence in the making
+
+One more step joins this account of knowing to the creation of Chapter 1. If true logic belongs to God's own nature, and God created with one comprehensive intention, then coherence is not first something inquirers discover in a world already assembled. It belongs to the intention that constituted the world. The created order hangs together because its capabilities and relationships were established within a single purpose, each fitted to the others from the start. That is stronger than *compatibility*, in which parts merely avoid contradicting one another. It is stronger than *integration after the fact*, in which independently made parts are brought to work together. It is coherence that is **purpose-directed and mutually enabling**. On the author's premise, coherence is not merely a property of created reality. It is a property of the creative intention that constitutes reality.
+
+Two kinds of coherence now need names. **Ontological coherence** is the hanging-together of reality itself: the way created things are constituted in relation to one another and to their purpose. **Epistemological coherence** is the hanging-together of an account: human recognition of that order, and the recursive refinement of understanding that inferential logic describes. They are connected, because the second aims at the first. They are not the same, as the sentence just above insists. Chapter 12 adds a third, moral coherence, and asks why creatures should seek coherence at all.
+
+This gives the book's method a ground. If reality was constituted within one intention, global coherence is what a faithful account of it should expect to find. An account that leaves physics, life, persons and morality in sealed compartments is suspect for that reason. Two cautions keep the point honest. First, what is grounded is the *expectation* that reality is coherent, not the truth of any account that happens to be coherent: coherence is still not truth, as the next section says. Second, the argument runs from the premise to the expectation, not backwards. That a framework is tidy, this book's included, is no evidence that the world was designed. The design is a theological premise received from Scripture. The tidiness of any human framework is something to be tested. **Status:** theological premise (the coherence of creative intention); working definitions (ontological and epistemological coherence).
+
 ## What observation decides, and what it cannot
 
 Coherence is not truth. A worldview can be internally coherent and false; a detailed and consistent story about a flat Earth is still wrong. The book says this once, here, and takes it as read from now on. Observation constrains ontology powerfully, and in three ways.
@@ -371,6 +419,8 @@ An ontology of wholly self-contained objects cannot take it for free. If each th
 
 A relation-first ontology answers directly. Things are constituted within one created relational order, so they inherit their compatibility from it. Interoperability is not a coincidence to be explained after the objects are in place. It is what being constituted within the same relations means. An object-first ontology has to recover that common grammar somewhere else.
 
+Later chapters meet a second kind of interoperability. Animate creatures take up the light and pressure of the physical world into their own perception and movement, and persons take up both into knowledge and speech. Common constitution explains why physical things fit one another. Fit between kinds of creature that were not derived from one another (Chapter 1) needs a further explanation. Chapter 4 calls it anticipatory coherence, and Chapter 7 traces the grammar the kinds share.
+
 The comparison is qualitative, in the sense of Chapter 2, and conditional. *If* each kind's capacities were specified independently of every other kind's, their exact matching would be a coincidence, and an account that needs such coincidences is less plausible than one that does not. No number can be put on this, because there is no defensible way to count the alternatives. None is needed for the ordering, provided the assumption it rests on is stated.
 
 ## Three propositions
@@ -431,17 +481,19 @@ Physics has moved in a consonant direction, away from instantaneous action at a 
 
 One more term is needed. The book speaks of **created runtime order**, borrowing a word from computing, where a program can be considered as written or as running. Creation can likewise be considered in its origin, the creative act by which it exists at all, or in its ongoing operation, the ordinary unfolding of physical process. *Runtime* names the second. The created runtime order is the operating, non-conscious created order that expresses itself materially. It is not everything that exists. God is not part of it, and souls and spiritual creatures, though created, are not members of it; what lies beyond it may lie beyond creaturely observation (Chapter 2). How the stone falls is a question about runtime order. Why there is a world in which stones fall is a question about creation. The borrowing has a sharp limit. Creation is not a computer, the world is not code, and God is not a programmer who wrote software and stepped away. A better image might be a piece of music, its composition distinguished from its performance, except that here the Composer also upholds every note as it sounds.
 
+In the terms of Chapter 1, the relational substrate and the runtime order it supports belong to what the first creative act, B1, introduced. The later acts do not replace that order. Animate creatures and persons live within it and act through it, with capabilities it does not supply by itself (Chapters 10 to 12).
+
 ## What Scripture requires here
 
 Scripture does not mention a relational substrate. What it does is set requirements that any account of the deep physical order must meet, and the relational proposal is shaped by them.
 
-> `Who being the brightness of his glory, and the express image of his person, and upholding all things by the word of his power…`
-> *Hebrews 1:3*
+> `God, who at sundry times and in divers manners spake in time past unto the fathers by the prophets, Hath in these last days spoken unto us by his Son, whom he hath appointed heir of all things, by whom also he made the worlds; Who being the brightness of his glory, and the express image of his person, and upholding all things by the word of his power, when he had by himself purged our sins, sat down on the right hand of the Majesty on high;`
+> *Hebrews 1:1-3*
 
 > `And he is before all things, and by him all things consist.`
 > *Colossians 1:17*
 
-These texts teach that created order holds together because it is upheld by Christ. They do not say how. But they rule out any account in which the deepest physical order is self-sufficient, self-explaining or divine. The relational proposal accepts that boundary without reservation. If there is a relational substrate, it is a creature. Its coherence is received, not generated. Placing relation, rather than self-standing substance, at the base of created order fits a world whose every part depends on its Creator. Scripture does not teach this ontology. The ontology is consistent with what Scripture teaches about dependence, and bounded by it.
+These texts teach that created order holds together because it is upheld by Christ. Hebrews joins four things in one Person: he made the worlds, he upholds them, he purged sins, and he is "heir of all things". The foundation of creation and its culmination are not two principles but one Lord, a point Chapters 4 and 16 return to. The texts do not say how creation is upheld. But they rule out any account in which the deepest physical order is self-sufficient, self-explaining or divine. The relational proposal accepts that boundary without reservation. If there is a relational substrate, it is a creature. Its coherence is received, not generated. Placing relation, rather than self-standing substance, at the base of created order fits a world whose every part depends on its Creator. Scripture does not teach this ontology. The ontology is consistent with what Scripture teaches about dependence, and bounded by it.
 
 The same texts bear on an older question. Could the deepest order of creation be explained by something beneath it, and that by something beneath that, without end? Each step in such a chain might be intelligible. But offered as the complete ground of creation, the chain is at odds with itself. It is meant to supply the foundation on which everything rests, and at every step it hands that task to the next, so the foundation it requires is never supplied. The author regards a grounding made only of such deferral as internally contradictory, given what a ground has to do. This is a claim about grounding, not about mathematics: an endless sequence of numbers is perfectly consistent, and what fails is the claim of an endless deferral to be an ultimate ground. The relational proposal therefore has a foundation: a primitive created order, specified by its Creator and upheld by him, beneath which there is no further created ground. **Status:** ontological inference, within the book's requirement of foundational grounding and from the scriptural premise.
 
@@ -494,8 +546,8 @@ It is natural to think of constraint as negative: a limit, a fence, a restrictio
 
 Scripture presents created order in exactly these terms. Its account of creation is an account of division and bounding:
 
-> `Who shut up the sea with doors, when it brake forth, as if it had issued out of the womb?… And said, Hitherto shalt thou come, but no further: and here shall thy proud waves be stayed?`
-> *Job 38:8, 11*
+> `Or who shut up the sea with doors, when it brake forth, as if it had issued out of the womb? When I made the cloud the garment thereof, and thick darkness a swaddlingband for it, And brake up for it my decreed place, and set bars and doors, And said, Hitherto shalt thou come, but no further: and here shall thy proud waves be stayed?`
+> *Job 38:8-11*
 
 > `Thou hast set a bound that they may not pass over; that they turn not again to cover the earth.`
 > *Psalm 104:9*
@@ -535,7 +587,7 @@ If nobody inside created order chooses, is the world purposeless? Scripture says
 > `While the earth remaineth, seedtime and harvest, and cold and heat, and summer and winter, and day and night shall not cease.`
 > *Genesis 8:22*
 
-> `Thus saith the LORD, which giveth the sun for a light by day, and the ordinances of the moon and of the stars for a light by night… If those ordinances depart from before me, saith the LORD, then the seed of Israel also shall cease from being a nation before me for ever.`
+> `Thus saith the LORD, which giveth the sun for a light by day, and the ordinances of the moon and of the stars for a light by night, which divideth the sea when the waves thereof roar; The LORD of hosts is his name: If those ordinances depart from before me, saith the LORD, then the seed of Israel also shall cease from being a nation before me for ever.`
 > *Jeremiah 31:35-36*
 
 The order of the heavens is called *ordinances*, and God binds his own faithfulness to it. The regularity of seedtime and harvest is promised. Creation's order is purposed through and through.
@@ -552,9 +604,23 @@ Two older mistakes are avoided. One is the view that God acts in every event as 
 
 One more caution belongs here, and Chapter 15 will develop it. To say that physical order runs without the substrate intending anything is not to say that God's action is confined to the substrate's possibilities. God is not one more cause among the causes of the world. He is the Creator of all its possibilities. The primitive order of creation is fixed for every creature that operates within it. It is not fixed for its Creator. The book makes no claim to describe the manner of God's action in miracles, in providence or in redemption. It describes the ordinary operation of what he has made.
 
+## Possibility shaped in view of the whole
+
+Purpose, then, shapes possibility. Chapter 1 adds something about *how*. On the author's premise of anticipatory coherence, the physical order was not given its shape for its own sake alone. It was constituted in view of capabilities it does not itself contain, which later creative acts would introduce: creatures that perceive and act (B2), and persons who know and answer (B3). The shape of constrained possibility given in the first creative act was set with the whole in view.
+
+Light shows what this means. Light belongs to the physical order, and Genesis gives it on the first day, before there is any eye. Yet consider which light reaches the stone on the path. Much of the Sun's output falls within a narrow band of wavelengths. The air lets that band through while absorbing much of the ultraviolet on one side and parts of the infrared on the other. Clear water, which absorbs most other wavelengths strongly, is most transparent within the same band. Light in that band carries enough energy to change the shape of particular molecules, which is how an eye registers it, and not so much that it tears most molecules apart. That is the band living eyes use, and it is the band in which you see the stone. Nothing in the physics of light requires an eye. But the physical order in which light exists is one in which seeing is possible. On the author's premise that is not a coincidence noticed afterwards. It is part of what the order was made for. **Status:** the physical facts are mainstream; reading them as anticipatory is the author's theological premise. Observations of this kind, discussed since the early twentieth century under the name *the fitness of the environment*, are consistent with the premise. They do not prove it, and the book does not offer them as proof.
+
+The point needs a careful distinction, because it is easy to slide from "made for" to "able to produce". Think of a concert hall built before its orchestra has been formed. Its proportions, materials and acoustics are chosen with the music in view, so that sound will carry, blend and reach every seat. When the orchestra comes, it fits the hall, and it depends on the hall to be heard as it should be. Yet no amount of time in an empty hall produces an orchestra. The hall is **suitable** for the music without being **sufficient** for it. The analogy maps three things: earlier structure constituted in view of later activity; later activity depending on that structure; and the structure not generating the activity. It fails at one point, and the failure matters. A hall's builder and an orchestra's founder are usually different people, and the hall can stand empty for ever. In creation one Creator constitutes the physical order, introduces what comes later, and upholds both.
+
+That is the shape of the book's claim. The physical domain is *anticipatorily suitable* for animate creatures and for persons: they can live and act within its possibilities, and it was constituted so that they could. It is not *sufficient* for them: what is new in them is not stored in it, waiting to unfold. Chapter 10 states this as a principle and tests it.
+
+Two directions, then, run through created order without contradicting each other. *Dependence* runs upward, in the order of realisation. Animate creatures operate within the possibilities of the physical order, and persons within and through both. *Purpose* runs downward, in the order of intention. The physical order was constituted with animate creatures and persons in view, and animate creatures with persons in view. The book calls this **holistic mutual coherence under asymmetric dependence**: each domain depends on those before it for its possibilities, while all were shaped together by one intention. That is more than a sequence of stages, each built on the last. It is more than a set of parts adjusted afterwards to fit. It is one relational whole, progressively realised.
+
+This also places T0. Whatever conditions actualisation is part of what B1 introduced, and its shape was set in view of what B2 and B3 would need. It is not B0, which is the absence of created order altogether (Chapter 1). **Status:** anticipatory coherence is the author's theological premise. The distinction between suitability and sufficiency, and the two directions of dependence and purpose, are ontological inferences from it.
+
 ## The stone, again
 
-The stone on the path, then, is a configuration drawn from a structured space of possibility: the crystal forms its elements admit, the ways its grains could settle, the shapes erosion could leave. That space was shaped by its Creator's purpose. Within it, the stone's actual history unfolded through admissible transitions. Some were weighted more than others, and one history among the admissible ones became actual. How that can be is the subject of the next chapter, which turns to a word that is very easily misunderstood: chance.
+The stone on the path, then, is a configuration drawn from a structured space of possibility: the crystal forms its elements admit, the ways its grains could settle, the shapes erosion could leave. That space was shaped by its Creator's purpose, and shaped in view of more than stones: the light that falls on the stone was fitted, from the beginning, to eyes and to those who would see. Within it, the stone's actual history unfolded through admissible transitions. Some were weighted more than others, and one history among the admissible ones became actual. How that can be is the subject of the next chapter, which turns to a word that is very easily misunderstood: chance.
 
 ---
 
@@ -614,6 +680,12 @@ The casting of lots was the ancient world's paradigm of a chance event, and Isra
 The book draws a theological inference here, and it marks it as one. If created actualisation is constrained-stochastic, then chance is a *created mode of actualisation*. It is part of how a non-agentic creation unfolds within possibilities God has shaped. It is not a rival power, and it is not God's uncertainty. God is not waiting to see how the dice fall. He is the Creator of the dice, of the table, of the probabilities, and of the purposes the whole serves. How divine sovereignty relates in detail to created chance is a question Christian thinkers have pondered for centuries, and this book leaves it where they have. What it affirms is that constrained chance does not compete with the God of Proverbs 16:33.
 
 Four ideas are often run together here and need to be kept apart. *Mathematical randomness* is a property of a description: a model or sequence governed by probabilities. *Ontological stochasticity* is the claim that actualisation itself is open. *Purposelessness* is the claim that nothing is for anything. *Atheism* is the claim that there is no God. None follows from the one before it. The lot cast into the lap is random in the first sense, and perhaps in the second, and Proverbs denies the third and the fourth in the same breath.
+
+## A theatre for chance
+
+The author gathers this chapter into one phrase: creation is "a deterministically created theatre of stochasticity". *Determined* is used there in a different sense from the determinism defined above, and the difference is the point. God's creative acts are deliberate and definite. They determine what capabilities and constraints there are: what can happen, what cannot, and how the possible is weighted. That determination does not, within created order, fix in advance every outcome that will occur inside those constraints. The stage is built exactly as its Maker intends, and the performances on it are not recordings. Determination of the theatre is not determination of the play.
+
+The image has limits, and later chapters depend on them. Chance is not an actor. A coin that lands heads has chosen nothing, and nothing in the physical order chooses (Chapter 4). In a theatre the variety comes from the actors. In the physical order it comes from constrained chance, which is a different thing. Persons, when the book reaches them, do choose, but their choosing is not chance either. Chapter 13 asks what a theatre of chance has to do with genuine moral choice, and why the one does not explain the other. **Status:** the phrase is the author's. The reading of creative acts as fixing capabilities and constraints, not every outcome within created order, is the book's theological interpretation, consistent with Proverbs 16:33.
 
 ## What chance leaves unexplained
 
@@ -747,6 +819,8 @@ This does not make matter less real. It makes its reality a matter of form held 
 Two kinds of emergence must be kept apart here. **Emergence within matter**, in which higher-order identities arise from the organisation of existing matter, is observed everywhere: crystals, flames, solitary waves, cells. **The emergence of matter**, in which material individuality itself is constituted within a created reality that is not material, is Proposition B of Chapter 3. *That* matter is so founded is the author's premise. *How* it is constituted is the book's working hypothesis. The first kind of emergence supplies analogies, constraints and questions for the second, not demonstrations of it. The skyrmion is the closest analogy: a pattern within matter that has acquired persistent, individuated, movable identity. On Proposition B, a material individual would stand to the substrate somewhat as a skyrmion stands to a magnet, except that the substrate is not material, while everything about the skyrmion happens within matter.
 
 The author's remark that "matter begets matter" belongs with the first kind. It names a regularity everyone observes: material things come from, and are composed of, other material things. It does not assert that matter must ultimately come from prior matter. Physics has an instructive edge case. When energetic radiation passes close to an atomic nucleus, it can produce an electron and its antiparticle where there was no matter before. Material individuals arise from radiation, which physics itself distinguishes from matter. That fits Proposition B, and it does not establish it, because an ontology of fundamental fields describes it equally well.
+
+A third distinction will matter later. Both kinds of emergence just described happen within the physical domain that Chapter 1 assigned to the first creative act. Chapter 10 asks a different question: whether the defining capabilities of creatures that perceive and act, and of persons, could emerge from that domain at all. The author's answer is that they could not. Emergence, however rich, happens within a domain. It does not produce a new one.
 
 The book's central ontological question can now be put exactly. **How does a configuration of something that is not itself material acquire persistent, manipulable individuality?** That materiality is such an acquisition is the author's premise. How it happens has not been shown. The question is coherent, it fits what is observed, and it can be investigated. Chapter 8 asks how such individuality could arise.
 
@@ -929,6 +1003,20 @@ Together these show that a relational world is not a frozen lattice in which eve
 
 **Status.** Emission, propagation and absorption are established physics, and T-C-R organises that physics without replacing it. It has not been shown to predict anything the physics does not. That T-C-R is the form of consequential relation itself, reaches to the substrate, is recursive and supplies the right account of cause are working hypotheses. Two things are open. In every model the project has built, the dependencies that carry distinctions were designed, and whether created order generates its own carriers from minimal relations is not known. Nor is the architecture of manifestation.
 
+## One grammar, three domains
+
+Go back to the morning scene once more, and follow the light from the stone through the three creative acts of Chapter 1.
+
+In the physical domain, a distinction at the stone's surface constrains the light, a chain of dependency preserves it, and a molecule at the back of an eye changes shape because of it. That is reception in this chapter's minimal sense: a consequence that depends on the source. A photographic film receives the stone as truly, and so, in its own way, does a leaf. Call this **registration**.
+
+In a living creature that perceives and acts, the chain does not stop at the molecule. A blackbird on the path takes the change up into a whole body's response. It sees the stone as an obstacle, a perch, or cover for a worm, and it hops onto it or round it. The distinction has been received, integrated with countless others, and made consequential at the level of the whole creature acting in its world. Call this **perception**. Whether, and in what sense, a blackbird's perception is accompanied by awareness, the book leaves open (Appendix E).
+
+In a person, the chain is taken up again. You see the stone, recognise it, notice the pale vein, find it beautiful or dull, decide to pick it up, and perhaps tell a child why it is worth keeping. The distinction has become meaning: something interpreted, related to what you know, communicated, and acted on by someone who can answer for the act. Call this **interpretation**. Chapter 12 explains why the one who interprets is not one more stage in the physical chain.
+
+The grammar is the same at each step: a distinction, a preserved dependency, a consequence. What differs is the receiver: **what it is capable of receiving, integrating and making consequential**. That is the book's proposal about where the novelty at each creative boundary shows itself in T-C-R. It draws together three ideas from this chapter. Receiver compatibility already said that what a receiver can register is set by the receiver. The identity coherer already described receivers that reconstruct whole identities from partial arrivals. And recursion means that every receiver is also a source: the person who tells the child why the stone is worth keeping sends its distinction on, transformed into speech.
+
+Three cautions keep the proposal in its place. First, the three creative acts do not correspond to Transmit, Carry and Receive. The whole grammar runs through each domain; what grows is the reach of reception. Second, a common grammar is not a common mechanism or a common nature. Registration in a molecule, perception in a blackbird and interpretation in a person share a form, a structural analogy in the sense of Chapter 1. The molecule does not perceive, and the blackbird does not interpret. Third, the grammar describes the continuity across the boundaries. It does not explain the new capability on the far side of each one. What it does explain is *interoperability between domains*. A creature that perceives can take up the distinctions of the physical world, and a person can take up both, because all three domains share the grammar by which anything becomes consequential to anything else. Chapter 3 explained why physical things fit one another by their common constitution. This is the corresponding explanation of why the domains fit one another, given that, on the author's account, none was derived from another. **Status:** an interpretive development of the RS working hypothesis, not a completed physical theory.
+
 ## T-C-R across categories
 
 The same three-part form appears in physics, in biology, in human conversation and in Scripture. Scripture presents God's word as going out and accomplishing its purpose in those who receive it:
@@ -936,10 +1024,10 @@ The same three-part form appears in physics, in biology, in human conversation a
 > `For as the rain cometh down, and the snow from heaven, and returneth not thither, but watereth the earth, and maketh it bring forth and bud, that it may give seed to the sower, and bread to the eater: So shall my word be that goeth forth out of my mouth: it shall not return unto me void, but it shall accomplish that which I please, and it shall prosper in the thing whereto I sent it.`
 > *Isaiah 55:10-11*
 
-> `How then shall they call on him in whom they have not believed? and how shall they believe in him of whom they have not heard? and how shall they hear without a preacher?… So then faith cometh by hearing, and hearing by the word of God.`
-> *Romans 10:14, 17*
+> `How then shall they call on him in whom they have not believed? and how shall they believe in him of whom they have not heard? and how shall they hear without a preacher? And how shall they preach, except they be sent? as it is written, How beautiful are the feet of them that preach the gospel of peace, and bring glad tidings of good things! But they have not all obeyed the gospel. For Esaias saith, Lord, who hath believed our report? So then faith cometh by hearing, and hearing by the word of God.`
+> *Romans 10:14-17*
 
-Isaiah's image is physical (rain that waters the earth), and its subject is God's word that accomplishes his purpose. Paul traces a sequence of sending, preaching, hearing and believing. The form is unmistakably that of something made available, carried and received. In a creation made by the Word, that likeness is not surprising. Chapter 1's four relations say how far it reaches. It is at least a structural analogy. Whether created consequence was also made to represent something of how God's word works is a question about creation's purpose, which Chapter 16 takes up. It is not identity: God's word is not a physical signal, and faith is not the absorption of light. The physical case does not explain the spiritual one, and the spiritual one is not secretly physical.
+Isaiah's image is physical (rain that waters the earth), and its subject is God's word that accomplishes his purpose. Paul traces a sequence of sending, preaching, hearing and believing, and he notes that not all who heard obeyed: arrival is not yet reception. The form is unmistakably that of something made available, carried and received. In a creation made by the Word, that likeness is not surprising. Chapter 1's four relations say how far it reaches. It is at least a structural analogy. Whether created consequence was also made to represent something of how God's word works is a question about creation's purpose, which Chapter 16 takes up. It is not identity: God's word is not a physical signal, and faith is not the absorption of light. The physical case does not explain the spiritual one, and the spiritual one is not secretly physical.
 
 If anything, the direction of illumination runs the other way. A world made by a God who speaks, and whose word goes out and accomplishes what he purposes, is a world in which it is fitting that even light and sound should be consequential in this way. Physical T-C-R may be one of the ways created order bears the likeness of its Maker.
 
@@ -1059,6 +1147,8 @@ None of this derives gravity, electromagnetism or quantum mechanics from the sim
 One candidate for the transition to material individuality comes from the physics of oscillation. Interacting vibrations can lock their phases, as pendulum clocks on a shared beam fall into step. Coupled modes can trade energy, and cellists know one result as the wolf tone: a note, often near the F or F sharp below middle C, where a string and a strong resonance of the instrument's body couple so tightly that the sound stutters. Nonlinear media can sustain persistent localised patterns: the solitary wave of Chapter 6, and the *oscillons* seen in 1996 in a shaken layer of fine grains, stable peaks that behave like particles and can bind to one another. The question is not whether matter consists of familiar vibrations. It is whether interacting activity can produce persistent, consequential distinctions, and whether identity might reside in *relations among modes*, as a melody's resides in its intervals. The first edition spoke of phase and coupling, and the technical volume's knotted structures remain candidates. **Status:** mechanism candidate. Oscillation is not assumed to be a primitive of the substrate. It is a candidate the author favours, and in a second role as well: as an intrinsic reference cadence by which succession in created order could be compared and measured (Chapter 6). The two roles are separate, and neither makes oscillation the source of succession.
 
 Music shows that higher-order identity emerges within matter. It does not show how matter emerges, and the beauty of the analogy is no reason to blur the two (Chapter 6). Nor is a soul a melody played on a body: persons, as Chapter 12 will show, are a category of their own.
+
+One more boundary belongs here. The grammar of emergence describes how new identities form from capabilities already available: a note from vibration, a phrase from notes, a suite from movements. However many orders it climbs, it does not add a new *kind* of capability. A melody is a new identity in the air. It is not a new power of air. So the book keeps two words apart. An **order** of organisation is a level within the grammar of emergence, such as notes, phrases and movements. A **capability domain** is what a creative act introduces, in the sense of Chapter 1: what the creatures within it are able to receive, integrate and do. Orders are climbed within a domain. Domains are not reached by climbing orders. Chapter 10 states that as a principle.
 
 ## The question that remains
 
@@ -1243,7 +1333,7 @@ The central argument of the book can now be stated in steps:
 
 1. Human life, as we live it and as Scripture describes it, is pervaded by constitutive relation, identity through change, consequence that passes from one person to another, and responsibility.
 2. A physical ontology whose fundamental entities are individuated independently of constitutive relation must introduce constitutive relationality for the first time at some higher level, as a new kind of reality.
-3. A physical ontology in which relation is constitutive at the base already contains the form of these features, so that living, personal and moral relation are continuous in form with the physical order they arise in, while remaining distinct in kind.
+3. A physical ontology in which relation is constitutive at the base already contains the form of these features, so that living, personal and moral relation are continuous in form with the physical order they appear in, while remaining distinct in kind.
 4. Other things being equal, an account with fewer unexplained discontinuities and fewer ad hoc bridge assumptions between its domains is more globally coherent, by the tests of connection and faithful translation.
 5. Therefore, *if* a relation-first picture of physical order is consistent with everything we observe, it is to be preferred on grounds of global coherence.
 
@@ -1266,11 +1356,51 @@ The relational picture does not tell you that you ought to keep your promise. Ch
 
 ## The strongest objection: emergence
 
-The most serious reply runs like this. Nobody claims that promises exist among particles. They *emerge*. Complex arrangements display properties their parts lack: wetness emerges from molecules that are not wet, and life from chemistry that is not alive. Why should constitutive relation not emerge in the same way, from a base without it?
+The most serious reply runs like this. Nobody claims that promises exist among particles. They *emerge*. Complex arrangements display properties their parts lack: wetness emerges from molecules that are not wet, and life from chemistry that is not alive. Why should constitutive relation, or anything else in personal life, not emerge in the same way from a base without it?
 
-The book accepts emergence fully. Chapter 11 will argue that living organisation is genuinely new and genuinely explanatory at its own level. The disagreement is narrower. In familiar cases, what emerges is a new and higher expression of capacities the base already has. Wetness expresses the attraction molecules already have for one another. Life expresses chemistry that already includes catalysis, templating and self-assembly. The question is not whether new properties appear. It is whether the base already contains the *relational resources* that make the emergent structures intelligible.
+The reply runs three questions together, and they need to be separated.
 
-If the base contains entities individuated independently of their relations, whose relations are always something added or exercised, then constitutive relation emerges from a base where nothing is constituted by its relations. That can be asserted, but it is precisely the kind of discontinuity step 2 names. A powers ontology narrows the gap, because powers are already other-directed, and the book counts that as convergence. It does not count it as refutation. The relational picture's claim is a claim of *continuity of structural capacity*: what emerges in living, personal and moral life is new in kind, and it emerges from a base that already has its form. It is not a claim to derive moral truth from physics. That is a more coherent position, and its warrant is comparative: it rests on global coherence.
+The first is how a capability *operates*. A woodlouse's legs move by muscle, its muscles by chemistry, its nerves by chains of electrical change. All of that is physics and chemistry, and biology describes it with growing precision. Nothing in this book disputes a word of it.
+
+The second is what *forms* within a domain once its capabilities are given. Here the book accepts emergence fully. Wetness expresses the attraction molecules already have for one another. Crystals, flames, cells and ecosystems are genuine new organisations, real and explanatory at their own level, and Chapter 8 traced how organisation climbs from order to order. The sustained organisation that every living thing shares expresses capacities the physical domain already has, such as catalysis, templating and self-assembly (Chapter 11). Genesis brings forth plants with "Let the earth bring forth" and no *bara* (Genesis 1:11-12). That fits this reading, though the text says nothing about process.
+
+The third is where a domain's *defining capability comes from*. That question is different from the other two, and an answer to them is not an answer to it. A complete account of how an animal's movements are produced, molecule by molecule, describes how its agency is exercised through matter. It does not thereby show that the capability for integrated agency is something matter alone could have produced. Chapter 6 met the same structure at the foundation of the book. Physics describes the behaviour of material things superbly, and yet the book holds, on the author's premise, that matter is constituted within an order that is not itself material. A complete description of operation in one vocabulary does not settle origin.
+
+On that third question the author's position is definite. The next section states it.
+
+## Ontological discontinuity within teleological unity
+
+The author's principle can be put in one sentence. **Emergence is permitted within each domain, but the defining capabilities of a later creative domain do not emerge from the earlier ones.**
+
+Within the physical domain (B1), structures and higher-order properties develop by the permitted processes of constrained chance and regular law: atoms, crystals, stones and stars, and the sustained organisation of living cells. Within the domain of animate creatures (B2), bodies, behaviours, kinds and ecosystems develop by the processes available there. Within the domain of persons (B3), knowledge, language, culture, technology, institutions and relationships develop through the exercise of human capabilities. All of that is emergence and formation, and the book welcomes it.
+
+But the defining capability of B2, macroscale integrated agency (Chapter 11), is not derivable from B1 alone. And the defining capabilities of B3, personal, moral and spiritual agency (Chapter 12), are not derivable from B2, nor from B1 and B2 together. They required distinct creative introduction.
+
+This does not mean that animals have no physics, or that persons lack what animals have. The domains are **cumulative**: each includes what came before. They are **mutually compatible**: what is introduced later works with and through what was already there. And they are **intrinsically coupled**: an animal's agency is exercised through chemistry, and a person's choice through a body. The discontinuity concerns the origin of a capability. It is not a gap in the physical chain of operation.
+
+The author compresses this into two formulas, and each phrase does work.
+
+*Ontological discontinuity within teleological unity.* The domains differ in what they are fundamentally able to do, and the later is not the unfolding of the earlier: that is the discontinuity. Yet they belong to one intention and were constituted together for one purpose (Chapter 4): that is the unity, *teleological* because it is a unity of end or purpose. Neither cancels the other. Discontinuity without unity would give a world of unconnected kinds, joined by interfaces nobody could explain. Unity without discontinuity would give one kind of thing at different degrees of complexity, the flat world Chapter 1 refused.
+
+*Distinct in origin, irreducible in capability, inseparable in intended function.* Distinct in origin: each domain begins in its own creative act. Irreducible in capability: what is new in it is not a rearrangement of what came before, however sophisticated. Inseparable in intended function: none was made to stand alone. The physical order was made to be lived in by creatures and persons. Animate creatures were made to share a world with persons. Persons were made to act through bodies, among creatures, within a physical world. Take away the earlier domain and the later cannot act. Take away the purpose of the later, and the earlier loses what it was for.
+
+What does "not derivable" mean? Appendix E gives a compact definition, and it can be put plainly. Take everything a domain's capabilities can produce through its own admissible processes, over any history however long: every structure, organisation and higher-order identity that can form. Call that the domain's **closure**. A capability is **irreducible** relative to the domain if it lies outside that closure. The author's thesis is that B2's defining capability lies outside the closure of B1, and B3's outside the closure of B1 and B2 together. The definition says what the thesis means. It does not show that the thesis is true. A tidy definition is not evidence that nature contains the discontinuity it describes.
+
+The definition does make the thesis answerable. It would count against the thesis if the defining capability of a later domain were shown to arise from the earlier domain's capabilities alone, with nothing added that the account failed to declare. The project's own research method already rules out the shortcut that would fake such a result: every scaffold and built-in target must be declared, and imposed structure must never be reported as discovered structure (Appendix B). Equally, the absence of such a derivation is not proof of the thesis. Failing to find something is not finding that it cannot be found.
+
+And it must be said plainly where the thesis meets mainstream science. Mainstream biology holds that animal agency arose from single-celled ancestors, and human capacities from animal ones, by natural processes alone. The author's thesis denies that those processes were sufficient for the defining capabilities, while accepting every mechanism by which those capabilities operate. That is a disagreement about sufficiency and origin, not about any observation, and it is the kind of question that Chapter 2 showed description leaves open. The book states the author's position, names the interface, and does not pretend it is resolved. **Status:** the author's metaphysical thesis. The formal definitions are working definitions. Its relation to evolutionary accounts of origin is an open interface.
+
+Two things the principle does not need should be named. It needs no hidden fluid, no special substance and no invented microphysics. What is introduced is a capability, a new range of what creatures can receive, integrate and do, realised in bodies built from the same created order as everything else. And it takes no position on the history of formation within a domain. How far living kinds have changed over time, and by what means, remains a question on which Christians who share this book's commitments disagree (Chapter 11). The principle concerns where a domain's defining capability comes from, not how the creatures within the domain came to have their particular forms.
+
+## Continuity of form, explained
+
+This changes the shape of the chapter's argument, and strengthens it.
+
+The argument said that a relation-first ontology offers continuity of form from the physical to the personal. That claim stands, but it must not be read as saying that personal life emerges from the physical. It does not. What appears in living, personal and moral life is new in kind, introduced by creative act, and it appears *within* a base that already has its form.
+
+Why should the base have that form at all? Until now the book could only observe the continuity. Anticipatory coherence explains it. The physical order was constituted in view of the creatures and persons who would live in it (Chapter 4). A relational foundation is what that anticipation looks like at the base: an order in which differences become consequences, identities carry their history, and wholes are held together by the relations of their parts, because the persons for whom it was made live by promise, memory and belonging.
+
+The comparison with object-first ontologies sharpens too. Every account must cross the boundaries between physical, animate and personal reality somehow. On the author's thesis, a gap of *capability* lies at each of those boundaries for every ontology, and the book's theology fills it by creative act. An ontology whose fundamental entities are individuated apart from constitutive relation faces a second gap as well, a gap of *form*: constitutive relation has to appear for the first time at some higher level, with nothing in the base fitted to receive it. A relation-first ontology faces only the first gap, because its base is fitted to what is introduced into it. A powers ontology narrows the second gap, since powers are already directed beyond their bearers, and the book counts that as convergence, not refutation. None of this derives moral truth from physics. The position is more coherent than its rivals, and its warrant is comparative: it rests on global coherence.
 
 ## A second case: the poisoned river
 
@@ -1283,8 +1413,8 @@ Scripture speaks of exactly this reach, in which human wrongdoing is received by
 > `Hear the word of the LORD, ye children of Israel: for the LORD hath a controversy with the inhabitants of the land, because there is no truth, nor mercy, nor knowledge of God in the land. By swearing, and lying, and killing, and stealing, and committing adultery, they break out, and blood toucheth blood. Therefore shall the land mourn, and every one that dwelleth therein shall languish, with the beasts of the field, and with the fowls of heaven; yea, the fishes of the sea also shall be taken away.`
 > *Hosea 4:1-3*
 
-> `For the earnest expectation of the creature waiteth for the manifestation of the sons of God. For the creature was made subject to vanity, not willingly, but by reason of him who hath subjected the same in hope… For we know that the whole creation groaneth and travaileth in pain together until now.`
-> *Romans 8:19-20, 22*
+> `For the earnest expectation of the creature waiteth for the manifestation of the sons of God. For the creature was made subject to vanity, not willingly, but by reason of him who hath subjected the same in hope, Because the creature itself also shall be delivered from the bondage of corruption into the glorious liberty of the children of God. For we know that the whole creation groaneth and travaileth in pain together until now.`
+> *Romans 8:19-22*
 
 Hosea's land mourns because of the people's lying and killing. Paul's whole creation groans. Scripture consistently presents human moral life and the created world as bound together, so that wrong done by persons is received in the land, and the redemption of persons concerns the whole creation. The book does not claim that a relational physics *explains* these texts. Their explanation is theological. The claim is that a relational account of the material world sits naturally with the world they describe, while an account of sealed and indifferent objects makes them sound like poetry about a reality that is not really like that.
 
@@ -1294,7 +1424,7 @@ The author goes further. On the author's account the created order is designed t
 
 This argument bears on Christian faith in a particular way.
 
-Scripture describes a world in which relation is fundamental at every level. God makes humanity in his image and declares that it is not good for the man to be alone (Genesis 2:18). He binds himself to his people by covenant. He calls them to love, to keep faith and to bear one another's burdens. In Christ he reconciles "all things unto himself… whether they be things in earth, or things in heaven" (Colossians 1:20). If the physical world were, at bottom, a world in which nothing is constituted by its relations, this scriptural world would rest on a creation of a different kind, and the transition would need explaining. If the physical world is relational from its foundation, created by the God in whom "all things consist", then the relational life Scripture describes is the fulfilment, at its own level, of the grain of the whole creation. That does not prove the gospel. It removes one reason for thinking the gospel must be about a world other than the one we physically inhabit.
+Scripture describes a world in which relation is fundamental at every level. God makes humanity in his image and declares that it is not good for the man to be alone (Genesis 2:18). He binds himself to his people by covenant. He calls them to love, to keep faith and to bear one another's burdens. In Christ he reconciles "all things unto himself; by him, I say, whether they be things in earth, or things in heaven" (Colossians 1:20). If the physical world were, at bottom, a world in which nothing is constituted by its relations, this scriptural world would rest on a creation of a different kind, and the transition would need explaining. If the physical world is relational from its foundation, created by the God in whom "all things consist", then the relational life Scripture describes is the fulfilment, at its own level, of the grain of the whole creation. That does not prove the gospel. It removes one reason for thinking the gospel must be about a world other than the one we physically inhabit.
 
 ## Coherence, error and convergence
 
@@ -1317,11 +1447,13 @@ There is also a reason this matters for global coherence in particular. Global c
 The chapter can now complete what Chapter 1 began. Creation contains distinct categories of reality, and relation appears in each of them differently.
 
 - In the **physical** world, relation is constraint, equivalence, coordination and the carriage of distinctions (Chapters 3 to 9).
-- In the **living** world, it becomes metabolism, signalling, templating and repair (Chapter 11).
+- In the **living** world, it becomes metabolism, signalling, templating and repair, and in animate creatures perception, movement and pursuit (Chapter 11).
 - In the **personal** world, it becomes address and response, knowledge and love, promise and trust (Chapter 12).
 - In the **moral** world, it becomes obligation, rightness and wrong (Chapter 13).
 - In the **spiritual** world, it becomes communion with God.
 - God's relation to creation is that of Creator to creature. It belongs to no category within creation, and every created relation depends on it.
+
+These categories are not the same as the three creative domains of Chapter 1, and the difference matters for what follows. Categories are kinds of reality. Domains mark where new capability enters. The two cut across each other. The living category spans all three domains: a root, a blackbird and a person are all alive. The physical runs through all of them, since animals and persons are embodied. Animate agency belongs to the second domain, and persons share it. Personal and moral agency, as creaturely capacities, belong to the third. The spiritual and moral order itself is not a domain introduced by any of the three acts. On the author's premise it is prior to them all in being and purpose, and persons are created able to take part in it. Figure 5's caption says that the categories are "not layers built one out of another". The principle of the previous sections says the same of the domains.
 
 The same word, *relation*, is used across all these categories, and it is used truly. What runs through them is a continuity of form, not a single nature. The remaining chapters take the categories one at a time, beginning with life, and show how each stands within a relational creation without being swallowed by it.
 
@@ -1329,18 +1461,29 @@ The same word, *relation*, is used across all these categories, and it is used t
 
 # Chapter 11: Life
 
-Turn the stone over. Underneath, in the damp, there is a woodlouse, a pale root, a thread of fungus, perhaps a small seed beginning to split. A moment ago the book was concerned with a lump of mineral. Now it faces things that feed, grow, respond, repair themselves and make more of their own kind.
+Turn the stone over. Underneath, in the damp, there is a woodlouse, a pale root, a thread of fungus, perhaps a small seed beginning to split. A moment ago the book was concerned with a lump of mineral. Now it faces things that feed, grow, respond, repair themselves and make more of their own kind. And one of them, as soon as the light reaches it, runs.
 
-Life is one of the clearest realities in the world, and one of the hardest for any account of reality to place well. Some pictures of the world are confident as long as they deal with inert matter and become hesitant once life appears in earnest. If the relational account is right, life should not need a separate explanatory afterthought. Nor should it be flattened into chemistry that merely happens to be complicated. This chapter asks what life is, within a relational creation, and where Scripture draws its boundaries.
+Life is one of the clearest realities in the world, and one of the hardest for any account of reality to place well. Some pictures of the world are confident as long as they deal with inert matter and become hesitant once life appears in earnest. If the relational account is right, life should not need a separate explanatory afterthought. Nor should it be flattened into chemistry that merely happens to be complicated. This chapter asks what life is, within a relational creation, and where Scripture draws its boundaries. It also reaches the second of Chapter 1's three creative acts.
+
+## Two kinds of life in Genesis 1
+
+Genesis 1 speaks of life twice, and in different ways. On the third day:
+
+> `And God said, Let the earth bring forth grass, the herb yielding seed, and the fruit tree yielding fruit after his kind, whose seed is in itself, upon the earth: and it was so. And the earth brought forth grass, and herb yielding seed after his kind, and the tree yielding fruit, whose seed was in itself, after his kind: and God saw that it was good.`
+> *Genesis 1:11-12*
+
+On the fifth and sixth:
+
+> `And God said, Let the waters bring forth abundantly the moving creature that hath life, and fowl that may fly above the earth in the open firmament of heaven. And God created great whales, and every living creature that moveth, which the waters brought forth abundantly, after their kind, and every winged fowl after his kind: and God saw that it was good. And God blessed them, saying, Be fruitful, and multiply, and fill the waters in the seas, and let fowl multiply in the earth. And the evening and the morning were the fifth day. And God said, Let the earth bring forth the living creature after his kind, cattle, and creeping thing, and beast of the earth after his kind: and it was so. And God made the beast of the earth after his kind, and cattle after their kind, and every thing that creepeth upon the earth after his kind: and God saw that it was good.`
+> *Genesis 1:20-25*
+
+The plants are brought forth by the earth at God's word, and the text does not use *bara*. The creatures of the waters and the air are brought forth too, but here the text says that God *created* them: the first *bara* since the first verse. Here too the phrase *nephesh hayyah*, "living creature", appears for the first time: "the moving creature that hath life", "every living creature that moveth". These are the first creatures God blesses. The land animals of the sixth day are brought forth and made with no new *bara*. On the author's reading they are formed within the kind of life created the day before. And when God gives food, the text keeps the two apart: "every green herb" is given to the creatures "wherein there is life" (Genesis 1:30).
+
+So there are two things to explain. One is **life** in the sense every living thing shares, plants, fungi and micro-organisms included: organisation that maintains, repairs and reproduces itself. The other is what the author calls **macroscale integrated agency**, which the second creative act introduces: creatures that perceive, move and act in their world as unified agents. The chapter takes them in that order. **Status:** the text distinguishes the two. Reading the fifth-day *bara* as the introduction of a new capability is the author's interpretation (Chapter 1). Placing the shared life of plants within the physical domain is an inference from that reading.
 
 ## Life is given
 
-Scripture places life near the centre of creation, and it speaks of it in a particular way. Life is commanded and ordered:
-
-> `And God said, Let the earth bring forth the living creature after his kind, cattle, and creeping thing, and beast of the earth after his kind: and it was so.`
-> *Genesis 1:24*
-
-And life is given, held and sustained by God, not possessed by living things in their own right:
+Whichever life is in view, Scripture speaks of it in a particular way. Life is given, held and sustained by God, not possessed by living things in their own right:
 
 > `The Spirit of God hath made me, and the breath of the Almighty hath given me life.`
 > *Job 33:4*
@@ -1351,7 +1494,7 @@ And life is given, held and sustained by God, not possessed by living things in 
 > `Neither is worshipped with men's hands, as though he needed any thing, seeing he giveth to all life, and breath, and all things.`
 > *Acts 17:25*
 
-The pattern is consistent. Living things are real, active and their own: Genesis says the earth *brings forth* them, and they bring forth after their kind. Yet their life is never self-grounding. It is given, upheld and, in the end, withdrawn by God. The book holds both together. The account of living organisation that follows describes how life operates within created order. It does not describe where life ultimately comes from, which Scripture locates in the gift of God.
+The pattern is consistent. Living things are real, active and their own: Genesis says the earth *brings forth* them, and they bring forth after their kind. Yet their life is never self-grounding. Psalm 104 uses the verb of creation, *bara*, for each new generation of creatures ("they are created"), one reason the book does not treat the verb as a technical term (Chapter 1). It is given, upheld and, in the end, withdrawn by God. The book holds both together. The account of living organisation that follows describes how life operates within created order. It does not describe where life ultimately comes from, which Scripture locates in the gift of God.
 
 ## Life as sustained organisation
 
@@ -1360,6 +1503,8 @@ What distinguishes the woodlouse from the stone? Both are configurations within 
 The stone persists largely by being left alone: its crystal structure is stable, and the changes it ordinarily undergoes do not disturb it. A living thing persists in the opposite way. It is constantly taking in matter and energy, transforming them, and expelling what it no longer needs. A woodlouse is not a fixed collection of molecules. It is a pattern of organisation that keeps re-establishing itself through a continuous flow of material, like the flame of Chapter 6, but enormously more intricate and active. It maintains itself, repairs damage, responds to its surroundings, grows according to a characteristic pattern and reproduces.
 
 So life is **sustained organisation**: persistence that is actively maintained, under many layers of constraint, by the continual work of the living thing itself. In the terms of Chapter 6, a living thing maintains its organised continuity by continually *re-actualising* itself within its relevant equivalence class, where the stone keeps its own largely by being undisturbed, and by actively correcting departures from it. Its continuing individuality also depends on the unbroken history of that living process. A living thing does not merely persist. It works to stay what it is.
+
+This is what the root, the fungus and the woodlouse share. On the reading of Chapter 1 it belongs to the physical domain: the possibilities of chemistry, organised and sustained, brought forth at God's word. Life in this sense is new organisation, not a new kind of capability. It is the most demanding formation the physical order admits.
 
 ## Signals within signals
 
@@ -1383,7 +1528,7 @@ Living things are full of chance at the molecular level. Molecules inside a cell
 
 Yet development is astonishingly reliable. A fertilised egg grows into an organism of its kind, with the right organs in the right places, again and again, despite all the noise. Biologists describe this robustness in terms of feedback, redundancy and buffering, ways in which developing tissues correct for fluctuations rather than amplifying them. In the language of this book, development is a striking case of **constrained chance producing reliable form**. Countless open molecular events, coordinated and constrained by the organisation of the developing body, add up to a characteristic outcome. The pattern of Chapters 5 and 9 appears here in its most impressive form.
 
-Chance also plays a part in variation. The occasional errors in copying are one source of the differences between generations. Scripture's phrase "after his kind" speaks of patterned continuity in living things. Kinds reproduce kinds. It does not speak of rigid sameness. Living order includes both fidelity and variation: if inheritance were total rigidity, life would be lifeless repetition, and if variation were sheer randomness, nothing would be inherited at all. The first edition called this **bounded generativity**, and the phrase is worth keeping. Variation belongs *inside* ordered continuity, within the admissible range that the created order allows. How wide that range is, and how far living kinds have changed over history, are questions on which Christians who share this book's commitments disagree, and the book does not settle them. It claims only that variation is bounded, ordered and real, and that life's capacity to vary is itself part of what God has made.
+Chance also plays a part in variation. The occasional errors in copying are one source of the differences between generations. Scripture's phrase "after his kind" speaks of patterned continuity in living things. Kinds reproduce kinds. It does not speak of rigid sameness. Living order includes both fidelity and variation: if inheritance were total rigidity, life would be lifeless repetition, and if variation were sheer randomness, nothing would be inherited at all. The first edition called this **bounded generativity**, and the phrase is worth keeping. Variation belongs *inside* ordered continuity, within the admissible range that the created order allows. How wide that range is, and how far living kinds have changed over history, are questions on which Christians who share this book's commitments disagree, and the book does not settle them. The principle of Chapter 10 does not settle them either. It concerns where the defining capability of a domain comes from, not how far the forms within the domain have varied. The book claims only that variation is bounded, ordered and real, and that life's capacity to vary is itself part of what God has made.
 
 ## Wholes that are more than their parts
 
@@ -1404,15 +1549,44 @@ The book takes this directedness to be real. It is not imposed on the living thi
 
 The psalmist praises God for his formation in the womb. The language is of God's work, yet it is the ordinary process of development the psalmist describes. God's directing of a living thing's formation does not compete with the formation; it works through it.
 
+## A second threshold: macroscale integrated agency
+
+Watch the woodlouse when the stone comes up. It does not merely persist. It turns from the light, hurries across the soil, finds a crack, and is gone. The root beside it is just as alive, and it stays where it is.
+
+The author's name for what the woodlouse has and the root lacks is **macroscale integrated agency**, the capability the second creative act introduces. Each word carries part of the meaning. *Integrated*: the creature senses and responds as one organism, its senses, nerves and muscles coordinated into a single response, not a collection of separately reacting parts. *Agency*: it acts on its world. It navigates, pursues, avoids, feeds, mates, builds and defends, and its actions have consequences for the world around it. *Macroscale*: it does all this at the scale of the world it moves through, where stones, paths, water and other creatures are things to use, avoid or contest. Gathered together, the marks are these: an integrated body plan and form; coordinated sensing and response at the level of the whole organism; navigation through space; locomotion and handling of the physical world, with specialised structures for movement and their control; adaptive behaviour; designs and behaviours particular to each kind; reproduction and a sustained identity as an organism; and a consequential part in the life of an ecosystem.
+
+The phrase is provisional, and it is easy to misread in two directions.
+
+The first misreading takes B2 to be the first appearance of movement, sensing or complexity. It is not. Bacteria swim, and steer toward food by alternating straight runs with random tumbles. A slime mould, a single giant cell, can find the shortest path through a maze to reach food. Plants turn toward light, and a Venus flytrap shuts in a fraction of a second. Life before and beside animals is responsive and intricate. What the author proposes as new is not motion but a *kind* of agency: a whole organism acting as one, at the scale of the world it shares with other such creatures.
+
+The second misreading takes scale to mean size. It does not. The author uses scale as a way in, not as a ruler. Genesis 1:21 includes "great whales" and also the small "moving creature" that swarms in the waters, and some animals are smaller than the largest single-celled organisms. The question is the kind of agency an animal has, not the size of its body.
+
+Real cases test the boundary, and they should be faced, not avoided. Sponges are animals by lineage and biology, yet they have no nerves and no muscle cells of the usual kind, and the adults stay fixed in one place. Even so, some sponges contract their whole bodies in slow, coordinated movements, and their larvae swim. Corals and barnacles live fixed lives as adults after a free-swimming start. A Portuguese man-of-war acts as a whole built from many specialised individuals. None of these collapses the category, because three things need to be kept apart:
+
+1. the creation of a new capability domain;
+2. the formation, within it, of varied structures and creaturely designs, some of which express its capabilities fully, some partly, and some only at one stage of life;
+3. the integration of those creatures into a working ecosystem.
+
+A sessile adult is a formation within the domain, not a refutation of it. But the cases show where a rigorous criterion is still needed. Whether membership of B2 is fixed by an organism-level test, by lineage, or by some combination of the two, the framework does not yet say, and the book records the question as open (Appendix E).
+
+B2 depends deeply on B1. A woodlouse is chemistry through and through. Its nerves are chains of transmission of the kind Chapter 7 described, its muscles turn chemical energy into force, and every one of its cells lives by the sustained organisation described earlier in this chapter. Take away the physical order and nothing of it remains. Yet the author holds that its defining capability, integrated agency at the scale of its world, is not derivable from B1 alone (Chapter 10). Biology describes how that agency operates, and nothing here disputes the description. The thesis concerns what kind of capability it is and where it came from. Mainstream accounts hold that animal agency arose from single-celled life by natural processes alone. The disagreement there is about sufficiency, and the book names that interface instead of hiding it. **Status:** the marks are observed. Gathering them into one capability, and its introduction at B2, are the author's provisional category and thesis.
+
+The second domain also looks forward. On the author's premise it was constituted with the third in view.
+
+> `And out of the ground the LORD God formed every beast of the field, and every fowl of the air; and brought them unto Adam to see what he would call them: and whatsoever Adam called every living creature, that was the name thereof. And Adam gave names to all cattle, and to the fowl of the air, and to every beast of the field; but for Adam there was not found an help meet for him.`
+> *Genesis 2:19-20*
+
+The animals are brought to the man "to see what he would call them". Creatures that perceive and act are fitted to be perceived, named and understood by persons, to work beside them, and to be cared for by them: "A righteous man regardeth the life of his beast" (Proverbs 12:10). Yet none of them is the companion the man needs, and the passage says so. And the capabilities B2 introduced are the ones human beings use every waking moment: eyes that turn toward what moves, hands that reach and grip, a body that keeps its balance on a rough path. Persons do not merely live alongside animate creation. They live through the capabilities it brought into the world. Distinct in origin, irreducible in capability, inseparable in intended function: Chapter 10's formula describes this relation exactly.
+
 ## What life is not
 
 Two boundaries close the chapter.
 
-Life is not a special substance or force added to matter, a "vital spark" outside the order of created physical reality. On the relational account, living things are built from the same created order as stones, and their life is the most demanding coordination of that order's possibilities. There is no hidden life-fluid.
+Life is not a special substance or force added to matter, a "vital spark" outside the order of created physical reality. On the relational account, living things are built from the same created order as stones, and their life is the most demanding coordination of that order's possibilities. There is no hidden life-fluid. Nor is the agency of animate creatures a substance. What the second creative act introduced was a capability, realised in bodies built from the same created order, not a fluid poured into them.
 
 Nor is life *nothing but* chemistry. Organisation is real and explanatory, and the living whole is a genuine unity, not a heap. More importantly, Scripture insists that life is given and sustained by God. The account of living organisation describes how life operates. It does not make life self-explaining. The breath that God sends forth and takes away (Psalm 104:29-30) is not one more chemical in the cell.
 
-This leaves living things where Genesis places them: real, active, fruitful, ordered after their kinds, and dependent on their Creator for every moment of their life. And it leaves the book at the threshold of the next category, the one Genesis marks with a third act of creation. Among the living things God made is one formed from the dust of the ground, into whose nostrils he breathed the breath of life. The next chapter turns to humanity.
+This leaves living things where Genesis places them: real, active, fruitful, ordered after their kinds, and dependent on their Creator for every moment of their life. And it leaves the book at the third threshold, which Genesis marks with its third act of creation. Among the living things God made is one formed from the dust of the ground, into whose nostrils he breathed the breath of life. The next chapter turns to humanity.
 
 ---
 
@@ -1436,9 +1610,11 @@ Genesis 2 shows the inner structure of that act:
 
 The sequence is exact. First a body is *formed*, and it is formed from *dust*, the same material as the rest of the earth. Then *breath* is imparted, life given directly by God. Then the result: a *living soul*, a living person.
 
-The word "dust" is not decoration. Humanity is not made from some special heavenly substance set apart from the rest of creation. It is formed from the same created order as the soil, the stone and the woodlouse. That is why the curse after the Fall can say "dust thou art, and unto dust shalt thou return" (Genesis 3:19), and why the psalmist can say that God "knoweth our frame; he remembereth that we are dust" (Psalm 103:14). In the terms of this book, the human body belongs fully to the relational physical order of Chapters 3 to 9 and to the living order of Chapter 11. It is a configuration in the substrate, persisting by constrained chance and coordinated relation, alive by the sustained organisation that every living thing shares.
+Two details of the Hebrew sharpen this. Humanity receives all three of the verbs Chapter 1 described: God says "Let us *make*", Genesis 1:27 says three times that he *created*, and Genesis 2:7 says that he *formed*. And the phrase translated "living soul" is *nephesh hayyah*, the phrase Genesis has already used of the animals (1:20-24) and uses of them again in 2:19. Later it speaks of "the breath of life" in every creature on dry land (7:22). So the human being is, among other things, a living creature in the full sense of Chapter 11, sharing the capabilities of the second creative act. What marks the third is not that phrase. It is the image of God (1:26-27), the personal act Genesis 2:7 narrates, God himself breathing into the one he has formed, and the address and calling that follow.
 
-But dust alone is not a person. The breath comes from God, and the living soul is the outcome of formed dust and imparted breath together. What distinguishes humanity from the rest of creation lies in what God has made it to be, and not in its material: an image-bearing, conscious, responsible person called into relation with him.
+The word "dust" is not decoration. Humanity is not made from some special heavenly substance set apart from the rest of creation. It is formed from the same created order as the soil, the stone and the woodlouse. That is why the curse after the Fall can say "dust thou art, and unto dust shalt thou return" (Genesis 3:19), and why the psalmist can say that God "knoweth our frame; he remembereth that we are dust" (Psalm 103:14). In the terms of this book, the human body belongs fully to the relational physical order of Chapters 3 to 9 and to the living and animate order of Chapter 11. It is a configuration in the substrate, persisting by constrained chance and coordinated relation, alive by the sustained organisation that every living thing shares, and agile with the integrated agency it shares with animals.
+
+But dust alone is not a person. The breath comes from God, and the living soul is the outcome of formed dust and imparted breath together. What distinguishes humanity from the rest of creation lies in what God has made it to be, and not in its material: an image-bearing, conscious, responsible person called into relation with him. On the author's thesis, the defining capabilities of a person are not derived from the dust, nor from animal life however rich (Chapter 10). Awareness of oneself, moral responsibility, the deliberate interpretation of meaning, personal relationship and communication, conscience, purposeful making, and the calling to know and answer God are what the third creative act introduced. That act was not the first appearance of personhood in reality, since God is personal. It was the creation of persons in a creaturely, embodied mode, within the material order, as the following sections explain.
 
 ## Embodiment is good
 
@@ -1504,7 +1680,7 @@ The book's position here is scriptural. The one who finally receives the seeing 
 
 Yet the knowing is itself something that happens. When you recognise the stone, a distinction received from the world is related to what you already know, and you know something you did not. In the terms of Chapter 7, observation supplies a distinction and inference receives it. The recognition is an actual event in a person, not a commentary standing outside the world, and much of it happens without deliberate attention: you recognise a friend's voice before you think about it. Persons can also hold in view what is not yet actual and choose among alternatives. A choice actualises one configuration rather than another, and its consequences pass into the world like any others: you pick up the stone, and it is somewhere it would not otherwise have been. So knowing and choosing are not on a higher floor of reality than physical change. In the person, what is known is real, and so is the knowing. Reasoning about represented relationships of this kind the book calls **relational inference**.
 
-None of this makes created order a knower. It is not conscious, and it did not become capable of consciousness by growing complex. Creaturely personhood is where two kinds of reality meet by design: a non-conscious created order, coherent and fitted to bear consequence, and a conscious capacity for relation to God, given with the breath of Genesis 2:7.
+None of this makes created order a knower. It is not conscious, and it did not become capable of consciousness by growing complex. Creaturely personhood is where two kinds of reality meet by design: a non-conscious created order, coherent and fitted to bear consequence, and a conscious capacity for relation to God, given in the creative act that Genesis 1:27 calls creation in God's image and Genesis 2:7 narrates as God's own breath.
 
 ## Image, calling and relation
 
@@ -1517,6 +1693,52 @@ The book's reading is broad and, it hopes, non-sectarian. The image of God is no
 
 This verse speaks to Israel, but its pattern reveals something about personal identity in general. What makes a person *this* person, and not another, is not finally a configuration of dust, however stable. It is known, called and named by God.
 
+## The image and the making of futures
+
+One expression of the image deserves more attention than it usually receives, and the author regards it as central. Chapter 4 described God's creating as anticipatory: reality constituted in view of an intended whole, the end informing the beginning. Human beings can do something that resembles this, in a finite and dependent way. Jesus took it for granted:
+
+> `For which of you, intending to build a tower, sitteth not down first, and counteth the cost, whether he have sufficient to finish it? Lest haply, after he hath laid the foundation, and is not able to finish it, all that behold it begin to mock him, Saying, This man began to build, and was not able to finish.`
+> *Luke 14:28-30*
+
+The builder begins with a tower that does not yet exist. He works out what it will take, reasons back from the finished tower to the foundation and the cost, and only then begins. That is the shape of human anticipatory coherence. A person can:
+
+1. conceive a desired future that does not yet exist;
+2. understand the relationships that future would require;
+3. reason backwards to the conditions that would make it possible;
+4. establish capabilities and constraints to match: tools, skills, rules, structures;
+5. carry the purpose out progressively, through meaningful action;
+6. evaluate, correct and refine what has been made.
+
+Scripture treats this as a gift of God. Of the craftsman chosen to build the tabernacle it says:
+
+> `And the LORD spake unto Moses, saying, See, I have called by name Bezaleel the son of Uri, the son of Hur, of the tribe of Judah: And I have filled him with the spirit of God, in wisdom, and in understanding, and in knowledge, and in all manner of workmanship, To devise cunning works, to work in gold, and in silver, and in brass, And in cutting of stones, to set them, and in carving of timber, to work in all manner of workmanship.`
+> *Exodus 31:1-5*
+
+"To devise cunning works": to design. The first human tasks in Eden have the same shape. The man is put into the garden "to dress it and to keep it" (Genesis 2:15), and the animals are brought to him "to see what he would call them" (Genesis 2:19): the cultivation of a world toward what it can become, and the naming that makes it understood.
+
+This is not creation from nothing. Every human design works with what is given, within capabilities and constraints its maker did not make, and depends at every point on the order God upholds. It is a finite, derivative expression of purposeful creative agency. But it is real. The Creator has made a world in which creatures can themselves make with intention.
+
+Is it distinctively human? Care is needed here, because animals plan, and Scripture says so:
+
+> `Go to the ant, thou sluggard; consider her ways, and be wise: Which having no guide, overseer, or ruler, Provideth her meat in the summer, and gathereth her food in the harvest.`
+> *Proverbs 6:6-8*
+
+Western scrub jays store food in places where they will need it the next morning, and great apes carry a tool to the place where they will use it hours later. Many animals learn, anticipate and solve problems with remarkable skill. The book denies none of this. What the author proposes as distinctive is not anticipation as such but its human form. It is held in concepts, so that a person can design the design: think about the plan and its reasons, and change both. It is accountable, so that a person can ask whether the intended future is good and must answer for it. It can be communicated, taught and shared, so that many people over a century can build one cathedral. And it seeks the coherence of the whole, asking how this purpose fits with every other. The ant gathers in summer; it does not ask whether its gathering is just. Jeremiah draws the line exactly: "Yea, the stork in the heaven knoweth her appointed times; and the turtle and the crane and the swallow observe the time of their coming; but my people know not the judgment of the LORD" (Jeremiah 8:7). The contrast is not between knowing nothing and knowing something. It is between knowing the times and being answerable for judgment. **Status:** that reflective, morally accountable anticipatory coherence is distinctive of the third domain, and a finite expression of the image of God, is the author's theological proposition. The observations of animal behaviour are empirical, and the book does not dispute them.
+
+This reading also draws together the historic readings of the image listed above. Reason grasps the relationships a purpose needs. Dominion establishes capabilities and constraints, the care and cultivation of a world. Relationship is what the purpose is for, and what makes it answerable. On the author's reading, the image includes the capacity to make in view of a good end, held within the calling to know God and to answer to him.
+
+## Three coherences
+
+Chapter 2 distinguished the coherence of reality from the coherence of an account. The image adds a third.
+
+- **Ontological coherence** is the relational constitution of reality: the way created things hang together because they were made within one intention.
+- **Epistemological coherence** is the human recognition of that order, and the recursive refinement of understanding toward it.
+- **Moral coherence** is the responsible orientation of a person's agency toward truth, goodness and right relationship: with God, with others, and with the creation the person is set within.
+
+They are connected, and they are not identical. A person can understand the world well and act wickedly, and a plan can be perfectly consistent and still evil. Logical consistency is not moral goodness. Nor does moral goodness wait for a complete theory of the world: the widow who gave her two mites (Mark 12:42-44) may have known little of how coins are struck. Yet the three are not unrelated. Each concerns relations held together rightly, and each reaches toward the One in whom, on the author's premise, all coherence is one: true logic, inseparable from the personal nature of God (Chapter 2).
+
+That is why the author proposes that human coherence-seeking is itself an expression of the image. Coherence is not merely a method human beings invented for analysing systems. A creature made by a God whose creating is coherent, and made to know him, may be expected to seek coherence: to look for how things fit, to be troubled by contradiction, to delight when scattered facts fall into place, and to want its knowing and its acting to agree. On this reading, the method of this book is not an arbitrary choice. It is a finite and fallible exercise of something human beings were made for. That is also why the misuse of the capacity matters so much, and Chapter 14 asks what happens when it is turned. **Status:** the three distinctions are ontological inferences. That coherence-seeking expresses the image of God is the author's theological proposition.
+
 ## The identity of a person
 
 Chapter 6 proposed that physical things remain the same kind of thing by remaining within their relevant equivalence class through change, and the same individual through a continuing, history-bearing lineage. Human persons persist through bodily change in a way that resembles this. Much of the material of your body is replaced over the years, while you remain you. Your character, memories and commitments carry your history in your present, much as Chapter 6 suggested configuration can carry memory.
@@ -1527,7 +1749,7 @@ The resemblance is real and illuminating. It shows why personal identity does no
 
 The chapter can end where Chapter 10 left the argument. Human beings live lives saturated with relation: they are born into families, formed by others, bound by promises, called to love, held responsible, and addressed by God. On an object-first picture of the physical world, that relational life would sit uneasily on a foundation of sealed things. On the relational picture, the human person, formed from dust that is itself relational at its base, is at home in creation. The person is not reducible to the dust. The dust is simply the kind of order in which persons can live.
 
-That is the place of humanity in this ontology: continuous in form with the whole creation, distinct in kind from everything else in it, and uniquely related to its Creator. It also brings the book to the question every serious account of persons must eventually face. If persons are responsible, what are they responsible *for*? What is it for something to be allowed, or right, or wrong? That is the subject of the next chapter.
+That is the place of humanity in this ontology: continuous in form with the whole creation, distinct in kind from everything else in it, and uniquely related to its Creator. On the author's reading it is also the culmination in view of which the earlier creation was made: persons able to know God and to answer him. It also brings the book to the question every serious account of persons must eventually face. If persons are responsible, what are they responsible *for*? What is it for something to be allowed, or right, or wrong? That is the subject of the next chapter.
 
 ---
 
@@ -1597,6 +1819,33 @@ Scripture presents human beings as genuinely able to choose, and as held respons
 
 One observation falls within this book's own subject. A world of constrained possibility, in which actualisation is not fixed in advance at every level (Chapter 5), does not settle the question of human freedom in either direction. Constrained chance is not freedom. A coin toss is not a choice, and the book makes no claim that human agency is a matter of molecular chance. Physics cannot settle whether the will is free, and the relational ontology does not try to. Agency belongs to persons, in their own category.
 
+## A theatre made for response
+
+Chapter 5 called creation, in the author's phrase, "a deterministically created theatre of stochasticity": a stage whose capabilities and constraints God determined, on which outcomes are not all fixed in advance by created configuration. This is where the image of Chapter 12 does its work, and where the limits of the phrase matter most.
+
+The previous section has already drawn the first line: constrained chance is not freedom. Ontological stochasticity and moral freedom belong to different categories, and the book does not run them together. What the author proposes is something else. The created order is purposefully constituted to accommodate genuine consequential choice. It does not mechanically fix, from its own prior configuration, how a person will respond. It makes room for persons, with the capacities of the third creative act, to act within it and to have their acts make a real difference. Whether that requires that a person could have done otherwise, as some traditions hold, the book leaves where the previous section left it. The claim concerns what kind of stage this is, not which account of freedom is right.
+
+Why build such a stage? The author's answer is theological, and it gives the whole creation its point. The ultimate purpose of creation is meaningful relationship between God and humanity: the possibility of a free and meaningful personal response to God through Jesus Christ. John's Gospel states the matter in terms of light, belief and judgment:
+
+> `For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life. For God sent not his Son into the world to condemn the world; but that the world through him might be saved. He that believeth on him is not condemned: but he that believeth not is condemned already, because he hath not believed in the name of the only begotten Son of God. And this is the condemnation, that light is come into the world, and men loved darkness rather than light, because their deeds were evil. For every one that doeth evil hateth the light, neither cometh to the light, lest his deeds should be reproved. But he that doeth truth cometh to the light, that his deeds may be made manifest, that they are wrought in God.`
+> *John 3:16-21*
+
+Everything in the passage is relational. God loves and gives. He "sent not his Son into the world to condemn the world; but that the world through him might be saved". Belief is not an achievement but a response to a person, "the only begotten Son of God". And judgment is described as what happens when light meets those who prefer darkness: "light is come into the world, and men loved darkness rather than light". The one who "doeth truth cometh to the light". Response is real, and so is refusal. On the author's reading, creation is constituted so that this response can genuinely be made: neither forced by the stage, nor impossible on it.
+
+The created order speaks even before Christ is named. Paul says of the things that are made:
+
+> `Because that which may be known of God is manifest in them; for God hath shewed it unto them. For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made, even his eternal power and Godhead; so that they are without excuse:`
+> *Romans 1:19-20*
+
+Chapter 1 called this representation: creation made to disclose something of its Maker, instructing without being conscious that it does. Order, beauty, proportion, intelligibility, a world suited to the creatures in it, its richness, and the wonder it provokes are, on the author's reading, purposeful features of an environment that communicates something of the One who made it. Paul draws the moral consequence at once: "so that they are without excuse". The disclosure makes response accountable. Yet what creation shows is not all that God has to show. It shows "his eternal power and Godhead". It does not show the cross. That particular revelation comes in the Son, "whom he hath appointed heir of all things, by whom also he made the worlds" (Hebrews 1:2). General revelation through creation and particular revelation in Christ are distinct, and the first is ordered toward the second: the Word through whom all things were made is the Light that came into the world (John 1:3-9).
+
+Human purposes and God's are joined in a similar way. "A man's heart deviseth his way: but the LORD directeth his steps" (Proverbs 16:9). The heart really devises, in the sense of Chapter 12, and the LORD really directs. The same chapter of Proverbs says that the lot is cast and its disposing is the LORD's (Chapter 5): chance and choice alike stand within his governance, and neither is thereby abolished. Paul goes further:
+
+> `For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.`
+> *Ephesians 2:10*
+
+The works were prepared beforehand, and the people walk in them. Scripture holds the two together without explaining how, and Christian traditions explain the relation differently. The book does not choose between them. It notes the shape: divine anticipatory purpose and genuine human walking are not rivals. A theatre built for response is one in which both the Maker's intention and the creature's act count. **Status:** that creation is constituted to make genuine relational response possible, and that its ultimate purpose is personal response to God through Christ, is the author's theological interpretation. It does not show that any particular account of freedom or of divine foreknowledge is correct.
+
 ## Time as moral opportunity
 
 Agency is exercised in time, and Scripture speaks of time in a way the physicist does not:
@@ -1647,8 +1896,8 @@ Scripture does not soften the reality of corruption:
 > `Wherefore, as by one man sin entered into the world, and death by sin; and so death passed upon all men, for that all have sinned.`
 > *Romans 5:12*
 
-> `For the creature was made subject to vanity, not willingly, but by reason of him who hath subjected the same in hope… For we know that the whole creation groaneth and travaileth in pain together until now.`
-> *Romans 8:20, 22*
+> `For the creature was made subject to vanity, not willingly, but by reason of him who hath subjected the same in hope, Because the creature itself also shall be delivered from the bondage of corruption into the glorious liberty of the children of God. For we know that the whole creation groaneth and travaileth in pain together until now.`
+> *Romans 8:20-22*
 
 These texts rule out two opposite mistakes. One treats disorder as ultimate, so that goodness is a temporary illusion in a world that is finally chaos or cruelty. The other treats disorder as superficial, a minor malfunction that a serious account of reality can largely ignore. Scripture allows neither. Creation is good, real and meaningful. Corruption is also real, grievous and historically consequential.
 
@@ -1669,6 +1918,8 @@ Three things need to be kept apart here.
 
 *The mechanism, which is open.* The author's thesis is that God realigned the primitives themselves, the explicitly intrinsic constraints of Chapter 4: the conditions of the primitive order, fixed for every creature but not for its Creator. Two other readings belong in view. God may have changed settings within a primitive order that otherwise stayed as it was. Or he may have brought about a new state of creation under its original constraints, so that the new conditions follow as implicitly intrinsic constraints. These are different claims, and they would explain different things. Genesis describes none of them. Appendix E records them as a research question.
 
+The principle behind the author's thesis is the one that underlies the three creative acts. The primitive order is fixed for every creature and not for its Creator. At the second and third creative acts God introduced capabilities the earlier creation did not contain. After the Fall, on the author's reading, he realigned the conditions of the order he had made. Neither is something a creature produces, and neither is the system adjusting itself. Both are acts of the Creator on what he made.
+
 The author also holds that the realignment brought animal death into the world, which was not part of creation's original conditions. Genesis 3:21 is part of the reasoning:
 
 > `Unto Adam also and to his wife did the LORD God make coats of skins, and clothed them.`
@@ -1676,7 +1927,9 @@ The author also holds that the realignment brought animal death into the world, 
 
 The verse says that God made coats of skins and clothed the man and the woman. That the skins mark the first death, cover shame and anticipate sacrifice is the author's theological reading; the text names no lamb, no rite and no first death. And the position meets a real difficulty. The fossil record shows animal death in rock strata that the conventional chronology dates long before humans. The book's own standard (Chapter 2) does not allow that interface to be ignored. It states the author's position, names the conflict with the conventional chronology as an open problem, and does not resolve it here.
 
-One consequence holds on every reading of the mechanism. The subjection of creation is God's act, and God's acts are not corrupt. Corruption, as the previous section described it, is parasitic: a distortion with no being of its own. The futility to which creation was subjected is a judgment, coherent and purposed, and given "in hope". Corruption suffered in the higher orders of creation does not mean that its primitive order has become incoherent.
+The framework of Chapter 11 sharpens one question about that position without answering it. Genesis distinguishes the creatures "wherein there is life", *nephesh hayyah*, from the green plants given them for food (Genesis 1:30). If the author's position concerns the death of those creatures, the creatures of the second creative act, it does not concern the eating of plants or the turnover of microscopic life, which Genesis 1:29-30 already takes for granted. Whether the position is to be read with that scope is recorded as an open question (Appendix E). Either way the conflict with the fossil record remains, because the record includes the deaths of animals in the full sense.
+
+One consequence holds on every reading of the mechanism. The subjection of creation is God's act, and God's acts are not corrupt. Corruption, as the previous section described it, is parasitic: a distortion with no being of its own. The futility to which creation was subjected is a judgment, coherent and purposed, and given "in hope". Corruption suffered in the higher orders of creation does not mean that its primitive order has become incoherent. And the intention of Chapter 1 still looks forward. A judgment given in hope is ordered toward a restoration not yet seen, and in the same scene as the curse comes the word about the woman's seed (Genesis 3:15), which Christian tradition has long read as the first promise of the gospel. The comprehensive intention is not abandoned at the Fall. Chapter 15 asks how it is fulfilled.
 
 Nor does every suffering follow from the sufferer's own sin. Asked whose sin had made a man blind, Jesus answered:
 
@@ -1684,6 +1937,26 @@ Nor does every suffering follow from the sufferer's own sin. Asked whose sin had
 > *John 9:3*
 
 Creation's subjection is the condition of all. It is not a ledger of each.
+
+## A capability turned
+
+The original coherence of creation did not mean that every creature would use its agency rightly. A theatre made for genuine response (Chapter 13) is one in which refusal is possible, and Scripture records that refusal happened. The Fall did not remove the capabilities of the third creative act. After the flood, Scripture still grounds the protection of human life in the image: "for in the image of God made he man" (Genesis 9:6). What the Fall corrupted is the orientation of those capabilities. Human beings kept the capacity to conceive, design and pursue a future. They turned it.
+
+Genesis gives the turning a precise word:
+
+> `And GOD saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.`
+> *Genesis 6:5*
+
+The word rendered "imagination" is *yetser*, from the same root as *yatsar*, the verb used when God *formed* the man from the dust. God formed, and the human heart forms too: it devises, shapes and intends. And it can form what is "only evil continually". The capacity of Chapter 12 is still there and still working. What it forms has gone wrong.
+
+Babel shows the same capacity at the scale of a people:
+
+> `And they said, Go to, let us build us a city and a tower, whose top may reach unto heaven; and let us make us a name, lest we be scattered abroad upon the face of the whole earth. And the LORD came down to see the city and the tower, which the children of men builded. And the LORD said, Behold, the people is one, and they have all one language; and this they begin to do: and now nothing will be restrained from them, which they have imagined to do.`
+> *Genesis 11:4-6*
+
+Every element of anticipatory coherence is present: a future conceived, "a city and a tower, whose top may reach unto heaven"; a people organised and united by one language; the work begun. God's own verdict is that "nothing will be restrained from them, which they have imagined to do". The plan was coherent. What was wrong with it was its end: "let us make us a name". It is Scripture's plainest case of the point made in Chapter 12, that consistency is not goodness. Epistemological coherence can serve moral incoherence, and the more capable the planner, the more harm the plan can do.
+
+The grammar of transmission goes on working through all of this, which is why the sections below can use it as a lens. Distinctions are still sent, carried and received. What is understood, intended, communicated or acted on becomes distorted.
 
 ## Corruption as persisting misalignment
 
@@ -1718,7 +1991,7 @@ Corruption can also be a failure of *reception*. Chapter 7 distinguished arrival
 > `And now, because ye have done all these works, saith the LORD, and I spake unto you, rising up early and speaking, but ye heard not; and I called you, but ye answered not.`
 > *Jeremiah 7:13*
 
-To hear and not heed, to be warned and not change, to be loved and not respond: these are failures of reception, in which a difference that should have become a consequence in someone was refused. The image will matter in the next chapter, because restoration includes the restoring of reception: ears opened, hearts softened, a word that comes "not … unto you in word only, but also in power" (1 Thessalonians 1:5).
+To hear and not heed, to be warned and not change, to be loved and not respond: these are failures of reception, in which a difference that should have become a consequence in someone was refused. The image will matter in the next chapter, because restoration includes the restoring of reception: ears opened, hearts softened, a gospel that "came not unto you in word only, but also in power" (1 Thessalonians 1:5).
 
 These lenses are offered because they sometimes help us see a pattern Scripture already describes, not because they explain it. A vocabulary that tried to describe every sin in the same technical phrase would trivialise sin.
 
@@ -1808,6 +2081,8 @@ So the healing of creation cannot be expected from creation's own resources. If 
 
 The One through whom all things were made (Colossians 1:16) and in whom all things consist (1:17) is the One through whom all things are reconciled. Redemption is not alien to creation. It is the Creator's answer to the wounding of his own work. But it is *his* answer. It is not a process inside the substrate, a self-correction of physical order, or the outworking of some law of nature.
 
+Scripture's own vocabulary says the same. When the psalmist asks for renewal, he uses the verb of Genesis 1: "Create in me a clean heart, O God; and renew a right spirit within me" (Psalm 51:10). A clean heart is not something a corrupted heart can derive from its own resources, any more than the defining capability of a later creative domain can be derived from an earlier one (Chapter 10). Renewal is a creative act. The principle that governs the three acts of Genesis 1 governs redemption too: what God introduces is not the system repairing itself.
+
 This is why Chapter 4 insisted that God is not one more cause among the causes of the world, and that the book offers no account of the manner of God's action in miracles, providence or redemption. The relational ontology describes created runtime order: how things ordinarily persist, transmit and change. God's redeeming work is not ordinary runtime process. The resurrection of Christ was not an unusually improbable configuration of the substrate. It was an act of the Creator. When Scripture records miracles, the book receives them as Scripture records them. It does not explain them as hidden physics, and it does not explain them away.
 
 ## Hope must be real
@@ -1823,8 +2098,8 @@ Scripture's hope is not that souls might escape a ruined world. It is that God w
 > `Nevertheless we, according to his promise, look for new heavens and a new earth, wherein dwelleth righteousness.`
 > *2 Peter 3:13*
 
-> `The wolf also shall dwell with the lamb, and the leopard shall lie down with the kid; and the calf and the young lion and the fatling together; and a little child shall lead them… They shall not hurt nor destroy in all my holy mountain: for the earth shall be full of the knowledge of the LORD, as the waters cover the sea.`
-> *Isaiah 11:6, 9*
+> `The wolf also shall dwell with the lamb, and the leopard shall lie down with the kid; and the calf and the young lion and the fatling together; and a little child shall lead them. And the cow and the bear shall feed; their young ones shall lie down together: and the lion shall eat straw like the ox. And the sucking child shall play on the hole of the asp, and the weaned child shall put his hand on the cockatrice' den. They shall not hurt nor destroy in all my holy mountain: for the earth shall be full of the knowledge of the LORD, as the waters cover the sea.`
+> *Isaiah 11:6-9*
 
 The scope is not modest, and it is not only human. *The creature itself* is delivered. *All things* are reconciled. *New heavens and a new earth* are promised. What corruption has fragmented, the wolf and the lamb, is brought together. What destroys is removed. The earth is filled with the knowledge of God.
 
@@ -1910,8 +2185,8 @@ Second, restoration is costly. At the scale of a single life it costs repentance
 > `For when we were yet without strength, in due time Christ died for the ungodly.`
 > *Romans 5:6*
 
-> `Forasmuch as ye know that ye were not redeemed with corruptible things, as silver and gold… But with the precious blood of Christ, as of a lamb without blemish and without spot: Who verily was foreordained before the foundation of the world, but was manifest in these last times for you,`
-> *1 Peter 1:18-20*
+> `Forasmuch as ye know that ye were not redeemed with corruptible things, as silver and gold, from your vain conversation received by tradition from your fathers; But with the precious blood of Christ, as of a lamb without blemish and without spot: Who verily was foreordained before the foundation of the world, but was manifest in these last times for you, Who by him do believe in God, that raised him up from the dead, and gave him glory; that your faith and hope might be in God.`
+> *1 Peter 1:18-21*
 
 The cost was known and accepted before it was paid. Scripture states the foreordination. The author reads it as a real and irrevocable commitment made before creation, concerning an event within its history: a decision, not a forecast. And because God knows every wrong completely, what was paid for was known exactly. That is a way of speaking about the completeness of his knowledge, not a price that could be counted.
 
@@ -1932,9 +2207,27 @@ Yet the creation in which that command stood had already been pronounced good wi
 
 A genuine moral choice was present in a creation that contained no actualised evil. So moral agency does not need evil as one of its ingredients, and the good creation was complete without it. What restoration achieves after the Fall is God's answer to evil that did occur, not the fulfilment of a plan that needed it. Whether humanity, had it obeyed, would have come to know good and evil in some other and rightful way is an interesting theological possibility. The text does not say so, and this book offers it only as speculation.
 
+## The intention fulfilled
+
+Chapter 1 proposed that creation was constituted from the beginning in view of its intended culmination: persons in relationship with God. The Fall seemed to put that culmination out of reach. Scripture's answer is that it did not, because redemption belonged to the intention from the start:
+
+> `Having made known unto us the mystery of his will, according to his good pleasure which he hath purposed in himself: That in the dispensation of the fulness of times he might gather together in one all things in Christ, both which are in heaven, and which are on earth; even in him:`
+> *Ephesians 1:9-10*
+
+God's purpose is to "gather together in one all things in Christ". That is not a repair plan drawn up after the damage. Grace "was given us in Christ Jesus before the world began" (2 Timothy 1:9). The kingdom the righteous inherit was "prepared for you from the foundation of the world" (Matthew 25:34). And Christ himself was "foreordained before the foundation of the world" (1 Peter 1:20, above). The comprehensive creative intention included redemption.
+
+That needs a careful statement, because an error lies on each side. One says the Fall was part of the plan in the sense that God needed it. The book has already rejected that: evil was not necessary, and the good creation was complete without it. The other says that redemption is a second plan, adopted when the first failed. Scripture's language of what was prepared "before the foundation of the world" rules that out. The traditions describe in different ways how God's eternal purpose relates to the occurrence of the Fall, and the book does not settle the question. What it holds is this. The culmination God intended is reached through redemption, not abandoned for it, and it is reached without erasing the history through which it comes.
+
+Resurrection is where the fulfilment begins:
+
+> `But now is Christ risen from the dead, and become the firstfruits of them that slept. For since by man came death, by man came also the resurrection of the dead. For as in Adam all die, even so in Christ shall all be made alive. But every man in his own order: Christ the firstfruits; afterward they that are Christ's at his coming.`
+> *1 Corinthians 15:20-23*
+
+A firstfruit is the first of the harvest, gathered and offered as the pledge of the rest. Christ's resurrection is not an isolated wonder. It inaugurates the fulfilment of the intended created order: the first of a new creation that will include "they that are Christ's at his coming", and, as Romans 8 says, the creation that groans with them. What is restored in persons is the image itself. Paul describes the new self as "renewed in knowledge after the image of him that created him" (Colossians 3:10), and as the new man "which after God is created in righteousness and true holiness" (Ephesians 4:24). Knowledge renewed, the coherence of understanding; righteousness and holiness, the coherence of the moral life; both "after the image", in relation to their source. The three coherences of Chapter 12 are restored together. **Status:** that redemption fulfils the original creative intention without erasing history is a theological inference from these texts. How God's eternal purpose relates to the Fall remains a question the traditions answer differently.
+
 ## Consummation, not return
 
-Scripture's hope is therefore not simply the restoration of Eden. It is consummation: a creation in which corruption has been judged, paid for and removed, and in which creatures whose alignment with God has been tested and freely chosen are confirmed in it. Death is not merely postponed; it is swallowed up:
+Scripture's hope is therefore not simply the restoration of Eden. It is consummation: a creation in which corruption has been judged, paid for and removed, and in which creatures whose alignment with God has been tested and freely chosen are confirmed in it. In the terms of Chapter 1, it is the order of intention reaching the end it had in view from the beginning, by way of the history that actually happened. Death is not merely postponed; it is swallowed up:
 
 > `So when this corruptible shall have put on incorruption, and this mortal shall have put on immortality, then shall be brought to pass the saying that is written, Death is swallowed up in victory.`
 > *1 Corinthians 15:54*
@@ -1965,9 +2258,9 @@ What the ontology can do, and has tried to do, is show that this hope is about t
 
 The stone is still on the path. Nothing about it has changed since the first page. What has changed, the book hopes, is how much can be seen in it.
 
-It is a creature, made by God and held by him, not divine and not self-explaining. On the proposal this book has developed, it is a stable form within a created order of relation: real and distinct, but constituted within relation rather than sealed off from it. Its possible forms were bounded and weighted before any became actual, and those bounds were shaped by purpose, though the stone itself intends nothing. Its actual history unfolded by constrained chance. It persists because the changes it undergoes preserve what it is. It comes to you because a difference at its surface constrains the light, is preserved by a chain of dependency, and becomes a consequence in you. Its behaviour, and the light's, is regular enough to be written in exact mathematics, because countless open events, constrained and coordinated, add up to a reliable whole.
+It is a creature, made by God and held by him, not divine and not self-explaining. On the proposal this book has developed, it is a stable form within a created order of relation: real and distinct, but constituted within relation rather than sealed off from it. Its possible forms were bounded and weighted before any became actual, and those bounds were shaped by purpose, though the stone itself intends nothing. Its actual history unfolded by constrained chance. It persists because the changes it undergoes preserve what it is. It comes to you because a difference at its surface constrains the light, is preserved by a chain of dependency, and becomes a consequence in you. Its behaviour, and the light's, is regular enough to be written in exact mathematics, because countless open events, constrained and coordinated, add up to a reliable whole. And the light that brings it to you was given, on the author's reading, with eyes and seeing in view.
 
-And you, who see it, are formed from the same dust, alive by the same gift that gives life to the woodlouse beneath it, and yet a person: known and called by God, answerable for what you do, capable of keeping or breaking a promise, wounded by corruption and offered restoration. You belong to the same world as the stone, and you are not the same kind of thing.
+The woodlouse beneath it belongs to a second kind of creature, alive as the root beside it is alive, but also able to sense its world and act in it as one whole. And you, who see the stone, are formed from the same dust, alive by the same gift, sharing the woodlouse's capacity to perceive and move, and yet a person: known and called by God, answerable for what you do, capable of keeping or breaking a promise, of conceiving a future and working toward it, wounded by corruption and offered restoration. You belong to the same world as the stone, and you are not the same kind of thing.
 
 ## The shape of the whole
 
@@ -1978,6 +2271,30 @@ God creates reality. Created physical order is real, and it is not self-groundin
 Because material reality is relational from its foundation, the physical world does not begin as a scatter of metaphysically isolated objects that must somehow acquire relation later. That matters for global coherence. Life, personhood, morality, consequence, corruption and restoration need not be bolted onto a physical world of a different kind. Yet material, biological, personal and spiritual categories remain genuinely distinct. Relation runs through all of them, and relation across categories does not erase category. The substrate is not the soul. Physical transmission is not divine speech. A law of physics is not a commandment. Creation is not God.
 
 Observation, measurement and successful mathematics strongly constrain what can responsibly be claimed about the physical world. Empirical description alone does not exhaust ontology, and the metaphysical pictures that travel with it are proposals to be tested like any other. Scripture provides the governing frame within which this book seeks coherence. The whole project is an attempt to construct the most globally coherent account available, while remaining honest about observation, mathematics, experiment, metaphysics, uncertainty and revelation.
+
+One thread ties all of this together. On the author's premise, creation exhibits anticipatory coherence: one purposefully constituted reality, progressively realised through three creative acts that are distinct and irreducible, each enabling the next, while the whole is constituted from the beginning in view of its intended culmination. The physical order (B1) was made able to bear creatures that perceive and act (B2), and both were made able to bear persons who know and answer God (B3). Within each domain, emergence and formation are rich and real. Across the boundaries, defining capabilities are introduced, not derived: ontological discontinuity within teleological unity. And because the whole was made within one intention, its coherence is not an accident discovered afterwards. Coherence is not merely a property of created reality. It is a property of the creative intention that constitutes reality. Human beings, made in God's image, show a finite but genuine expression of that same purpose-directed coherence whenever they conceive a good end and work toward it. The Creator has made a reality in which creatures can themselves create with intention, and within which they can freely and meaningfully respond to their Creator.
+
+## Three acts, one world
+
+The relations among the three domains are not a simple stack, each layer resting on the one below, nor a tree branching from a root. They form one relational system, in which several kinds of dependence run at once:
+
+- **ontological origin**: each domain begins in its own creative act;
+- **capability dependency**: each later domain needs the capabilities of the earlier ones in order to exist at all;
+- **operational enablement**: animate agency is exercised through chemistry, and personal choice through a body;
+- **relational interoperability**: a shared grammar lets each domain take up the distinctions of the others (Chapter 7);
+- **teleological orientation**: the earlier domains were constituted in view of the later, and all in view of the culmination (Chapter 4);
+- **consequential interaction**: what happens in any domain can make a difference in the others, as wrongdoing reaches the land, or a poisoned river a village (Chapter 10).
+
+The first runs from the Creator to each domain. The second and third run upward, in the order of realisation. The fifth runs downward, in the order of intention. The fourth and sixth run in every direction. Appendix E draws the system as a graph. Nothing in it adds a new kind of thing to the book's ontology. It names relations among what is already there.
+
+Scripture gives the system its centre, and the centre is a Person:
+
+> `Who is the image of the invisible God, the firstborn of every creature: For by him were all things created, that are in heaven, and that are in earth, visible and invisible, whether they be thrones, or dominions, or principalities, or powers: all things were created by him, and for him: And he is before all things, and by him all things consist. And he is the head of the body, the church: who is the beginning, the firstborn from the dead; that in all things he might have the preeminence. For it pleased the Father that in him should all fulness dwell; And, having made peace through the blood of his cross, by him to reconcile all things unto himself; by him, I say, whether they be things in earth, or things in heaven.`
+> *Colossians 1:15-20*
+
+The one who is "the firstborn of every creature", by whom and for whom all things were created, is also "the beginning, the firstborn from the dead", in whom all things are reconciled. He is "the image of the invisible God", the image in which human beings were made and to which they are renewed (Chapter 15). The foundation of the order of realisation and the end of the order of intention are not two principles. They meet in Christ. This is the deepest form of the teleological unity the book has described: creation, redemption and consummation are one work, held together in the Son.
+
+The author has noticed one further correspondence, and it should be offered with care. Three distinct creative acts issue in one inseparable created reality, and the God who made it is one God in three Persons. The correspondence is suggestive, and Christian thinkers since Augustine have looked for traces of the Trinity in what God made. But the two structures are not the same, and the differences matter more than the likeness. The Father, the Son and the Holy Spirit are coequal and coeternal, one in being: no Person is created, none is later than another, and none is lesser. The three creative domains are created, introduced in order, and unequal in their dependence: the third cannot exist without the second and the first. A matching number proves nothing about the Trinity or about creation. If the correspondence means anything, it is that unity in distinction, many kinds held together without being merged, is the kind of unity one might expect from a Creator whose own life is unity in distinction. **Status:** a suggestive theological reflection, subordinate to the arguments of this book. Nothing rests on it.
 
 ## What kind of confidence this deserves
 
@@ -1990,6 +2307,8 @@ Some of it is observation, measurement and well-tested mathematics. Physics desc
 Some of it is philosophical argument. Description does not by itself settle ontology, and a successful description of consequences does not fix the nature of their cause. Every account starts from assumptions, and none may stretch its entities to fit whatever turns up. Plausibility can be compared rigorously without being turned into numbers. Structural analogy is not identity. And, most importantly, global coherence is a stronger test of a worldview than local success. These the book has argued for, and they stand or fall with the arguments.
 
 And some of it is the Relational Substrate proposal itself: that relation is foundational, that actualisation is constrained chance, that relational equivalence can preserve sameness of kind through change (individual continuity being a further question of lineage), that T-C-R names something basic about how created order is connected, that materiality is emergent, and that identities are organised, carried and cohered through a recursive grammar of emergence. These are hypotheses. The project's models have shown them to be coherent and workable, and they do not show that nature works this way. The models have also marked limits: the simplest relational rules give no account of gravity's effect on clocks (Chapter 9). The book's case for them is the case of Chapter 10: that together they make the whole of what we know hang together better than the alternative, with no gulf between the physical world and the human one.
+
+The account of creation's structure that runs through the book sorts the same way. That creation exhibits anticipatory coherence, that coherence belongs to God's creative intention, and that human coherence-seeking and making with intention express the image of God are the author's theological premises and propositions, read from Scripture and held as such. That the five uses of *bara* in Genesis 1, at three places, mark three introductions of new capability is the author's interpretation. The distribution of the verb is in the text, and the reading is consistent with the Hebrew without being required by it. That the defining capabilities of each domain do not emerge from those before it is the author's metaphysical thesis. It can be stated precisely, it says what would count against it, and it meets mainstream accounts of the origin of animal and human capacities at an interface the book names and does not resolve. *Macroscale integrated agency* is a provisional description, and its boundary cases are open. None of this is offered as demonstrated. What it offers is explanatory reach. It explains why the physical order has the form of what later appears in it, why domains that were not derived from one another nonetheless fit together, and why seeking coherence is not an arbitrary method.
 
 That combination calls for what the first edition called *disciplined confidence*: confidence where the grounds are strong, openness where they are not, and honesty about which is which. Appendix E records the current status of every major claim in one place, together with the questions that remain open and the readings the book rejects.
 
@@ -2030,6 +2349,8 @@ Wisdom is more than technique. A civilisation can learn to calculate brilliantly
 > *Proverbs 24:3-4*
 
 Cleverness can build a tower against the heavens. Wisdom asks first what is being built and why.
+
+Making itself is part of the calling. If the capacity to conceive a future and work toward it is a finite expression of the image of God (Chapter 12), then design, craft, planning, building and teaching are ways of bearing that image. They are to be done well, and they answer for their ends.
 
 And creation is to be cared for, because it is not a stage set for human drama but a creation that groans with us and waits with us for its deliverance. The land mourns when its people lie and kill (Hosea 4:3). It will rejoice when its Lord comes (Psalm 96:12-13).
 
@@ -2075,6 +2396,8 @@ The body of this book builds a positive account and spends little time on altern
 **Cartesian substance dualism.** This view treats mind and body as two separate substances that somehow interact. *Divergence:* Genesis 2:7 presents one living creature formed from dust and breath, not two things yoked together. The book also holds that the inner person is real and not reducible to the body (Chapter 12). It does not offer a theory of how soul and body relate, and Christians hold several.
 
 **Embodiment-constituted personhood.** This view holds that to be a person is simply to be a certain kind of body. *Divergence:* the Trinity (Chapter 12).
+
+**Unrestricted emergentism.** Many naturalist accounts, and some theistic ones, hold that animal agency, mind and personhood arise from physical organisation alone, by natural processes, as ever more complex arrangements of what was already there. *Divergence:* the book accepts emergence within each created domain, and every mechanism by which living and personal capacities operate (Chapters 10 and 11). It holds, as the author's thesis, that the defining capabilities of animate creatures and of persons were introduced by distinct creative acts and are not derivable from what came before (Chapter 10). The disagreement concerns sufficiency and origin, not any observation, and the book names it as an open interface rather than claiming to have settled it.
 
 **Annihilationism and universalism without judgment.** The first holds that death ends the person. The second holds that all will be restored without moral reckoning. *Divergence:* Scripture teaches universal resurrection, to life or to judgment (John 5:28-29; Matthew 25:46).
 
@@ -2145,7 +2468,7 @@ The project has built models in which distinctions, provenance and equivalence a
 
 ## Revisions of this edition
 
-The first edition rested on specific proposed mechanisms (knotted closures in a continuous medium, a closed list of five kinds of change, particular accounts of light and magnetism) that later work did not support; the section below records where each went. The second edition (October 2026) rebuilt the book on more foundational ideas. Revisions 2.1 to 2.3 corrected it against further research and review. Revision 2.4 followed a full human reading: it made global coherence run in both directions, reopened T0, restated T-C-R as the grammar of consequential manifestation, and added Appendix E. Revision 2.5 reduced the reader's load in the Preface and Chapters 1 to 9, gave the book one vocabulary of claim status, adopted the Gravity/Time ontology proposals at model scope (Appendix E.8), and brought this appendix up to date. Revision 2.6 developed an ontological brief written by the author. It fixed a working definition of *material* and distinguished material organisation from material individuals (Chapters 3 and 6). It compared three propositions about matter's foundation (Chapter 3). It admitted qualitative comparison of plausibility, named metaphysical elasticity, and stated the boundary between knowing behaviour and knowing ontology (Chapter 2). It introduced the identity organiser and identity coherer (Chapter 7). It added a chapter on organised identity and the recursive grammar of emergence (Chapter 8), and it assessed the mathematics below. Revision 2.7 integrated the author's research conversations of 31 October 2026, settled by the author's recorded decisions. It stated the book's account of knowing: true and inferential logic, proof as warrant, coherence factors, the anatomy of error and independent convergence (Chapters 2 and 10). It made the non-material origin of matter a theological premise while keeping Proposition B's mechanism a hypothesis (Chapter 3). It added succession, cadence and time (Chapter 6), time as moral opportunity (Chapter 13) and the subjection of creation (Chapter 14). It named four relations across categories (Chapter 1), and it removed restated claims and reflexive disclaimers throughout (Appendix E.10). The working record of each revision is kept with the manuscript in the project repository.
+The first edition rested on specific proposed mechanisms (knotted closures in a continuous medium, a closed list of five kinds of change, particular accounts of light and magnetism) that later work did not support; the section below records where each went. The second edition (October 2026) rebuilt the book on more foundational ideas. Revisions 2.1 to 2.3 corrected it against further research and review. Revision 2.4 followed a full human reading: it made global coherence run in both directions, reopened T0, restated T-C-R as the grammar of consequential manifestation, and added Appendix E. Revision 2.5 reduced the reader's load in the Preface and Chapters 1 to 9, gave the book one vocabulary of claim status, adopted the Gravity/Time ontology proposals at model scope (Appendix E.8), and brought this appendix up to date. Revision 2.6 developed an ontological brief written by the author. It fixed a working definition of *material* and distinguished material organisation from material individuals (Chapters 3 and 6). It compared three propositions about matter's foundation (Chapter 3). It admitted qualitative comparison of plausibility, named metaphysical elasticity, and stated the boundary between knowing behaviour and knowing ontology (Chapter 2). It introduced the identity organiser and identity coherer (Chapter 7). It added a chapter on organised identity and the recursive grammar of emergence (Chapter 8), and it assessed the mathematics below. Revision 2.7 integrated the author's research conversations of 31 October 2026, settled by the author's recorded decisions. It stated the book's account of knowing: true and inferential logic, proof as warrant, coherence factors, the anatomy of error and independent convergence (Chapters 2 and 10). It made the non-material origin of matter a theological premise while keeping Proposition B's mechanism a hypothesis (Chapter 3). It added succession, cadence and time (Chapter 6), time as moral opportunity (Chapter 13) and the subjection of creation (Chapter 14). It named four relations across categories (Chapter 1), and it removed restated claims and reflexive disclaimers throughout (Appendix E.10). Revision 2.8 integrated the author's brief of 28 November 2026 on *anticipatory coherence*. It read the three places where Genesis 1 uses *bara* as three creative acts, introducing physical existence, macroscale integrated agency and human persons, with lexical precision about the verbs (Chapter 1). It held that creation was constituted from the beginning in view of its culmination, so that coherence belongs to creative intention (Chapters 2 and 4). It stated the author's thesis that emergence works within each domain and does not produce the next, reconciling Chapter 10's account of emergence and introducing a formal definition of closure that states the thesis without proving it (Chapter 10; Appendix E.11). It traced Transmit–Carry–Receive across the three domains (Chapter 7), proposed human anticipatory coherence as an expression of the image of God (Chapter 12), and carried the framework through freedom, corruption, restoration and the final synthesis (Chapters 13 to 16). It also completed every block quotation of Scripture that had used an ellipsis. The working record of each revision is kept with the manuscript in the project repository.
 
 Since October 2026 the project's research rounds have followed a stated method the author calls *open-thetical research*: each round is frozen before it runs, weak, null and failed results are recorded alongside positive ones, and the next round is chosen because of what was observed, not to confirm a prediction. Version 1.1 of the method (revision 2.7) adds four things: investigation by whatever method suits the question, not experiment alone; the analysis of a failed candidate into the relation that failed and the elements that remain sound; a test of whether agreeing lines of inquiry are really independent; and the admission of a coherence factor only with its scope, provenance and review triggers recorded, judged on several dimensions together, with no single numerical threshold.
 
@@ -2193,25 +2516,39 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Admissibility.** Whether a transition is possible at all within created physical order: a hard boundary of the possible. Not to be confused with moral permission. Chapter 13 distinguishes physical, operational and moral admissibility; unqualified, the word means physical. (Ch 4)
 
+**Admissible closure (closure).** Everything a domain's capabilities can produce through the domain's own admissible operations, deterministic or stochastic, composed recursively, over any history. Emergence within a domain stays inside its closure. A working definition in a formal model (Appendix E.11), not evidence about nature. (Ch 10)
+
 **Alignment.** Fitting the order a thing or person is made for. In persons, a moral and relational condition, not a physical measurement. (Ch 13)
 
+**Anticipatory coherence.** In the author's definition, "the intentional constitution of present capabilities, constraints and relationships in view of an intended future whole". Applied to creation, the author's premise that God constituted earlier domains from their inception in view of later ones and of creation's culmination, so that coherence belongs to the creative intention and not only to created reality. *Human anticipatory coherence* is its finite, derivative counterpart in persons: conceiving a good end, reasoning back to what it needs, and working toward it accountably; the author proposes it as an expression of the image of God. Not retrocausality, and not creation from nothing. (Ch 1, Ch 4, Ch 12)
+
 **Attractor.** In the mathematics of changing systems, a state or set of states toward which a system tends from a wide range of starting points and to which it returns when disturbed. A reliable outcome is not by itself evidence of one. (Ch 9)
+
+**B0.** The absence of the created material and perceptual order: the starting reference of the order of realisation. Not the absence of God, spiritual reality or divine intention; not a state, realm or time; not T0. (Ch 1)
+
+**B1, B2, B3 (the three creative acts).** The author's reading of the three places where Genesis 1 uses *bara* (1:1; 1:21; 1:27, five occurrences in all). B1 introduces physical existence and its foundational relational capabilities; B2 introduces macroscale integrated agency; B3 introduces human personal, relational, spiritual and morally accountable agency. The domains are cumulative: each includes what came before. An interpretation, consistent with the Hebrew and not entailed by it. (Ch 1)
+
+**Bara; asah; yatsar.** The Hebrew verbs rendered "create", "make" and "form". In the verbal form used in Genesis 1, *bara* takes only God as subject and never names a material; but the three verbs overlap (Isaiah 43:7; 45:18), and *bara* is also used of ongoing and renewing acts (Psalm 104:30; 51:10). They are not three dictionary boxes. (Ch 1)
 
 **Beauty.** The apprehensible expression of the relational patterns of goodness, spiritual in origin, within created material or logical organisation. True beauty depends on goodness. Not reducible to symmetry or to preference. (Ch 16)
 
 **Cadence.** The ordered pattern or relative spacing of opportunities or events, regular or not. The *opportunity cadence* (when actualisation could occur) and the *actualisation cadence* (when it does) can differ. Measured time compares one cadence with a reference cadence. (Ch 6)
 
+**Capability; capability domain.** A capability is a kind of consequential operation available to configurations in a domain: what they can be, receive, integrate and make consequential. It is not a substance. A capability domain is what a creative act introduces, together with everything before it. Distinct from an *order* of organisation, which is a level within the grammar of emergence: orders are climbed within a domain, and domains are not reached by climbing orders. (Ch 8, Ch 10)
+
 **Carrier.** Whatever bears the dependency that preserves a distinction at a given stage: in manifest cases a wave, a current, a fire, a record, a chain of local interactions. Carriers may be substituted without loss, provided the relevant distinction is preserved. At the most primitive level the relation itself may be the carrier. (Ch 7)
 
 **Cause (working account).** A distinction in one relational condition modifying the admissible actualisation, or consequential state, of another through a distinction-preserving dependency: by excluding, admitting or weighting states, constraining correlations, preserving an invariant, or changing later accessibility. A working hypothesis. (Ch 7)
 
-**Category.** A genuinely distinct kind of reality: material, living, personal, moral, spiritual. God is not a category within creation but its Creator. (Ch 1)
+**Category.** A genuinely distinct kind of reality: material, living, personal, moral, spiritual. God is not a category within creation but its Creator. Categories are not capability domains: the two cut across each other, as life spans all three domains. (Ch 1, Ch 10)
 
 **Chaotic.** Deterministic but so sensitive to its starting point that prediction becomes impractical. Distinct from stochastic. (Ch 5)
 
 **Coherence.** Non-contradiction is necessary but not sufficient. Coherence also requires real connection between the parts of an account, valid interfaces where domains meet, meaning kept through explanatory layers and round trips, stability when one domain is repaired, accountable distinctions between kinds of knowing, and preservation of real distinctions. *Local*: a model explains a bounded phenomenon. *Regional*: neighbouring domains integrate. *Global*: the whole account of reality passes these tests together. Global coherence runs both ways: it tests the metaphysics that commonly travels with physics as well as the book's own proposal. Coherence is not the same as truth. (Ch 2, Ch 10)
 
 **Coherence factor.** A relation admitted for reuse in further reasoning because it has sufficient warrant, with its scope, provenance, uncertainties and revision triggers kept visible. A candidate in a finite inquiry, never a constituent of God's knowledge. (Ch 2)
+
+**Coherence: ontological, epistemological, moral.** *Ontological coherence* is the relational constitution of reality, which on the author's premise belongs first to God's creative intention. *Epistemological coherence* is human recognition of that order and the recursive refinement of understanding. *Moral coherence* is the responsible orientation of agency toward truth, goodness and right relationship. Connected, not identical: consistency is not goodness. (Ch 2, Ch 12)
 
 **Competitive clearance.** One sense of "enabling": a change that removes competing alternatives, so that another event becomes the likelier next one without its own rate or possibility changing. The project's model reports call this "opportunity". (Ch 7)
 
@@ -2235,15 +2572,19 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Effective determinism.** Regular, reliable, predictable behaviour at the scale observed, whatever the underlying process. A fact about regularity, not a metaphysical claim. (Ch 9)
 
-**Emergence within matter; emergence of matter.** The first is the rise of higher-order identities from the organisation of existing matter, observed everywhere. The second is the constitution of material individuality within a created order that is not itself material, the book's working hypothesis. The first does not demonstrate the second. (Ch 6)
+**Emergence within matter; emergence of matter.** The first is the rise of higher-order identities from the organisation of existing matter, observed everywhere. The second is the constitution of material individuality within a created order that is not itself material, the book's working hypothesis. The first does not demonstrate the second. Both belong to the physical domain; whether a new capability domain can emerge from an earlier one is a third question (see *non-emergence*). (Ch 6)
 
 **Equivalence class.** All the states that count as "the same" for a given purpose: those that no relevant interaction could tell apart. (Ch 6)
+
+**Formation.** The shaping, dividing, gathering, filling and bringing forth of what exists within a created domain, by ordinary process or by God's formative work, as distinct from the creative introduction of a new capability. Most of Genesis 1 is formation. (Ch 1)
 
 **Gathering.** In the project's models, a time-weighted preference for relation to a reference structure. Distinct from *succession*; neither is gravity. A claim of gathering must name its clock and survive adjustment for density. (Ch 9)
 
 **Handling; perturbation.** Handling relocates or manipulates an identifiable entity while preserving its identity. Perturbation changes the condition, behaviour or configuration of something without relocating a separately identifiable entity. A useful distinction, not a universal classification. (Ch 6)
 
-**Higher-order identity.** A configuration that has acquired recognisable, persistent organisation and functions as a distinguishable whole: it outlasts its constituents against a matched comparison, is consequential as a unit, and can be realised in more than one way. The last stage of the working grammar *distinction → relationship → organisation → higher-order identity*. (Ch 8)
+**Higher-order identity.** A configuration that has acquired recognisable, persistent organisation and functions as a distinguishable whole: it outlasts its constituents against a matched comparison, is consequential as a unit, and can be realised in more than one way. The last stage of the working grammar *distinction → relationship → organisation → higher-order identity*, which works within a capability domain and never produces a new kind of capability. (Ch 8)
+
+**Holistic mutual coherence under asymmetric dependence.** The relation among the creative domains: each depends on those before it for its possibilities (dependence runs in the order of realisation), while all were shaped together by one intention (purpose runs in the order of intention). (Ch 4)
 
 **Identity (of physical things).** Sameness of kind or state: continuity of a thing's relevant equivalence class through admissible change, judged by what reachable future interactions could discriminate. Invariants certify it, and provenance is part of it where it remains consequential. Distinct from *individual continuity*. Personal identity resembles both but is not defined by them. (Ch 6)
 
@@ -2259,9 +2600,13 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Invariant.** A quantity or feature left unchanged by a set of transformations. One carrier or certificate of identity, not necessarily all of it. (Ch 6)
 
+**Irreducible capability; creative boundary.** A capability is irreducible relative to a domain if it lies outside that domain's admissible closure. A creative boundary is the passage from a domain's capabilities to those capabilities plus an irreducible one. Working definitions; that B2 and B3 are such boundaries is the author's thesis. (Ch 10)
+
 **Joint process.** How chance events are related to one another, as distinct from the chance of each event alone (its *marginal* probability). Equal marginals do not imply the same joint process or the same behaviour of the whole. (Ch 9)
 
 **Logic; reasoning; relational inference.** Logic is the necessary relational structure of consistency, implication, exclusion and possibility. Reasoning is its application, which can be done well or badly. At higher orders, reasoning about represented relationships is relational inference. (Ch 2, Ch 12)
+
+**Macroscale integrated agency.** The author's provisional description of the capability introduced at B2: creatures that sense and respond as integrated organisms and act on their world at the scale they move through, with navigation, locomotion and handling, adaptive behaviour, kind-specific design, sustained organismic identity and a consequential part in ecosystems. Not motion, sensing, complexity or size as such; its boundary cases (sponges, sessile adults, colonial forms) are open. (Ch 11)
 
 **Manifestation.** Created order presenting itself to other things: detectable and encounterable. A physical matter, distinct from anyone's awareness of it. (Ch 6)
 
@@ -2277,9 +2622,15 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Metaphysical elasticity.** Assigning additional, insufficiently justified properties to an explanatory entity whenever they are needed to preserve an interpretation, without acknowledging the added assumptions or evidential burden. Colloquially, the *Harry Potter problem*. (Ch 2)
 
+**Non-emergence (principle).** The author's thesis that emergence is permitted within each domain, but the defining capabilities of a later creative domain do not emerge from the earlier ones. Stated with *ontological discontinuity within teleological unity* and *distinct in origin, irreducible in capability, inseparable in intended function*. It denies the sufficiency of earlier capabilities for later ones, not the mechanisms by which later capabilities operate. (Ch 10)
+
 **Ontology.** An account of what must be there for described behaviour to be possible. Distinct from description. (Ch 2)
 
+**Ontological discontinuity within teleological unity.** The creative domains differ in what they are fundamentally able to do, and the later is not the unfolding of the earlier; yet all belong to one intention and were constituted together for one end. (Ch 10)
+
 **Opportunity.** A distinguishable occasion at which present conditions make one or more admissible actualisations available. An opportunity can pass with nothing happening. Distinct from possibility, admissibility and actualisation. (Ch 4)
+
+**Order of creative intention; order of creative realisation.** In intention, the culmination informs what earlier domains must be able to bear (B3 → B2 → B1). In realisation, creation comes to be from its foundation upward (B0 → B1 → B2 → B3). The first is the order of a purpose, the second the order of its carrying out; neither is retrocausal. (Ch 1, Ch 4)
 
 **Persistence.** Continued re-actualisation within the same relevant equivalence class, against some kind of disturbance, over some length of time; for a continuing individual, along an unbroken history. (Ch 6)
 
@@ -2315,13 +2666,17 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Succession.** The directed relational order of actual consequence: this, then that, because of this. On the author's premise it is fundamental and prior to any measurement of it. Distinct from *gathering*. (In the project's models, a model exhibits direction only with a non-gradient tendency or a one-way rule; that is a fact about models.) (Ch 6)
 
-**T0.** The book's label for whatever conditions actualisation. That much is a firm commitment. What kind of thing T0 is remains open; "constrained possibility" is the working reading (Appendix E). (Ch 4)
+**Suitability; sufficiency.** A domain is *suitable* for a capability when that capability can operate on and through what the domain makes possible; it would be *sufficient* if it could produce the capability itself. The physical order is anticipatorily suitable for animate creatures and persons without being sufficient for them. (Ch 4)
+
+**T0.** The book's label for whatever conditions actualisation. That much is a firm commitment. What kind of thing T0 is remains open; "constrained possibility" is the working reading (Appendix E). T0 is created and belongs to what B1 introduces; it is not B0. (Ch 4)
 
 **Structural analogy.** A likeness of form between realities of different kinds. Distinct from *ontological identity*, sameness of kind. (Ch 1)
 
 **Time; time as moral opportunity.** *Time* is the ordering of actualisation, directed by consequence; measured time compares cadences. *Time as moral opportunity* is time's significance for persons, relative to their capacity, conditions and history. Connected levels of one account, not two kinds of time. (Ch 6, Ch 13)
 
 **Tendency.** The relative likelihood of an admissible transition compared with the others. A weighting, not a permission, and not a probability that anyone assigns. (Ch 4)
+
+**Theatre of stochasticity.** The author's description of creation as "a deterministically created theatre of stochasticity": God's creative acts determine capabilities and constraints, while actualisation within them is constrained-stochastic and persons genuinely act. *Determined* here is not the determinism of Ch 5. Stochasticity is not moral freedom. (Ch 5, Ch 13)
 
 **Transmission.** A distinction in one relational condition being capable of constraining something other than itself. The source may or may not be changed in the process. (Ch 7)
 
@@ -2342,6 +2697,11 @@ Each term is used in this book in the single sense given here. The chapter in br
 Scripture is quoted from the King James Version throughout.
 
 ## Chapter notes
+
+**Chapter 1.**
+
+- On *bara*, *asah* and *yatsar*: F. Brown, S. R. Driver and C. A. Briggs, *A Hebrew and English Lexicon of the Old Testament* (Clarendon Press, 1906), and L. Koehler and W. Baumgartner, *The Hebrew and Aramaic Lexicon of the Old Testament* (Brill, 1994–2000), each under the verbs. The counts given (five occurrences of *bara* at three places in Genesis 1) can be checked in any Hebrew concordance. That the three places mark three creative introductions of capability is the author's interpretation, not a claim of the lexicons.
+- On *nephesh hayyah* ("living creature", "living soul"): Genesis 1:20, 21, 24, 30; 2:7, 19.
 
 **Chapter 2.**
 
@@ -2371,6 +2731,7 @@ Scripture is quoted from the King James Version throughout.
 
 - The constraint laboratory's Generation 001 report and charter are in the project repository, branch `research/constraint-lab-v0.1`, under `constraint-lab/reports/` and `constraint-lab/docs/`.
 - On forbidding, favouring and persisting absence in the Gravity/Time programme: `gravity-time/docs/ontology-proposals.md` (OP-4, OP-14, OP-15) and `gravity-time/reports/gt-e3-report.md`.
+- On the suitability of the physical environment for life, the classic statement is L. J. Henderson, *The Fitness of the Environment* (Macmillan, 1913). The book cites it for the observation, not for any argument from it to design; Chapter 2 explains why the inference does not run in that direction.
 
 **Chapter 5.**
 
@@ -2421,9 +2782,16 @@ Scripture is quoted from the King James Version throughout.
 
 - On powers (dispositional) ontologies: the *Stanford Encyclopedia of Philosophy* entry "Dispositions". On the Humean mosaic view: D. Lewis, *Philosophical Papers* vol. II (Oxford University Press, 1986), introduction. On emergence: the *Stanford Encyclopedia of Philosophy* entry "Emergent Properties".
 
+**Chapter 11.**
+
+- On bacterial chemotaxis by runs and tumbles: H. C. Berg and D. A. Brown, "Chemotaxis in *Escherichia coli* analysed by three-dimensional tracking", *Nature* 239, 500–504 (1972).
+- On a slime mould finding the shortest path through a maze: T. Nakagaki, H. Yamada and Á. Tóth, "Maze-solving by an amoeboid organism", *Nature* 407, 470 (2000).
+- On sponges, which have no neurons yet show coordinated behaviour: S. P. Leys, "Elements of a 'nervous system' in sponges", *Journal of Experimental Biology* 218, 581–591 (2015).
+
 **Chapter 12.**
 
 - On the "hard problem" of consciousness: D. Chalmers, "Facing up to the problem of consciousness", *Journal of Consciousness Studies* 2 (1995).
+- On animal planning: C. R. Raby, D. M. Alexis, A. Dickinson and N. S. Clayton, "Planning for the future by western scrub-jays", *Nature* 445, 919–921 (2007); N. J. Mulcahy and J. Call, "Apes save tools for future use", *Science* 312, 1038–1040 (2006).
 
 ## Intellectual debts
 
@@ -2447,7 +2815,7 @@ These are offered as contributions within the tradition, not departures from it.
 
 ## A note on method
 
-This framework was developed with substantial help from AI systems, including ChatGPT and Codex (OpenAI), Claude (Anthropic) and Grok (xAI). They were used for surveying literature across physics, philosophy, biology and theology, for building and running the computational experiments, for testing the framework's internal coherence, and in drafting. The second edition was restructured with the help of an explicit concept-dependency analysis and a readability review, revision 2.4 followed a full human reading of the finished book, revision 2.6 developed an ontological brief written by the author, and revision 2.7 integrated the author's research conversations of 31 October 2026. Those conversations reached the book through assistant-prepared summaries; their content was settled by the author's own recorded decisions, and the full transcripts are not in the repository. Agreement among the AI systems was never counted as independent evidence, since they share training material and were sometimes shown one another's output. The records are kept with the manuscript in the project repository. There is one human author. The AI systems were tools of analysis and drafting, not members of a research team.
+This framework was developed with substantial help from AI systems, including ChatGPT and Codex (OpenAI), Claude (Anthropic) and Grok (xAI). They were used for surveying literature across physics, philosophy, biology and theology, for building and running the computational experiments, for testing the framework's internal coherence, and in drafting. The second edition was restructured with the help of an explicit concept-dependency analysis and a readability review, revision 2.4 followed a full human reading of the finished book, revision 2.6 developed an ontological brief written by the author, revision 2.7 integrated the author's research conversations of 31 October 2026, and revision 2.8 developed the author's brief on anticipatory coherence and the three creative acts of Genesis 1. Those conversations reached the book through assistant-prepared summaries; their content was settled by the author's own recorded decisions, and the full transcripts are not in the repository. Agreement among the AI systems was never counted as independent evidence, since they share training material and were sometimes shown one another's output. The records are kept with the manuscript in the project repository. There is one human author. The AI systems were tools of analysis and drafting, not members of a research team.
 
 What was not delegated is judgement. The positions retained in the book were evaluated, challenged and selected by the author. Where AI assistance produced a claim, it was checked against sources and against the research record, not accepted on trust. Several first-edition claims were withdrawn in this edition precisely because that checking found them unsupported. The honest description of the process is a collaboration between human reasoning and machine-assisted research and synthesis, with responsibility for coherence, theological containment and final judgement kept in human hands.
 
@@ -2466,6 +2834,9 @@ CREATOR  (God; not a category within creation)            ......... theological 
 │   creates, upholds; the Creator–creature distinction is absolute
 ▼
 CREATION / CREATED ORDER                                   ......... reality
+│   constituted in view of its culmination (anticipatory coherence; E.11)
+│   realised through three creative acts: B1 → B2 → B3     ......... theological reality (author's reading)
+│
 ├── the manifest physical world, as met and experienced    ......... reality
 │     stones, light, bodies; detectable and encounterable
 │
@@ -2487,14 +2858,15 @@ CREATION / CREATED ORDER                                   ......... reality
 ├── material individuals: atoms, the stone, the cello      ......... reality; stable relational form (RS interpretation)
 │     persistent, spatially individuated, manipulable identity (E.9)
 ├── material organisation: sound, waves, chords, melodies  ......... reality; organisation of material carriers (E.9)
-├── life: sustained, self-repairing organisation            ......... category
-├── embodied personhood: dust, breath, living soul          ......... category (and theological reality)
+├── life: sustained, self-repairing organisation            ......... category (formed within B1; shared by all living things)
+├── animate agency: macroscale integrated agency            ......... capability introduced at B2 (E.11)
+├── embodied personhood: dust, breath, living soul          ......... category (and theological reality); creaturely persons introduced at B3
 ├── moral agency and consequence                            ......... category
 ├── corruption: parasitic misalignment, not ultimate        ......... condition of creation (theological reality)
 └── restoration, resurrection, consummation                 ......... God's act (theological reality)
 ```
 
-Four cautions govern the map. Relation runs through every category, but relation across categories does not erase category. The arrows from substrate to manifest world are relations of consequence, not a claim that one is transformed into the other. Nothing below the Creator is divine: the substrate, T0, T1, T-C-R, chance, mathematics, information and physical order are all created. And the spiritual and moral order is prior in being and purpose to the material order, which depends on it and represents it (E.10). Dependence is not constitution. The substrate is not spiritual, souls are not configurations of it, and the created runtime order shown here is not all that exists.
+Four cautions govern the map. Relation runs through every category, but relation across categories does not erase category. The arrows from substrate to manifest world are relations of consequence, not a claim that one is transformed into the other. Nothing below the Creator is divine: the substrate, T0, T1, T-C-R, chance, mathematics, information and physical order are all created. And the spiritual and moral order is prior in being and purpose to the material order, which depends on it and represents it (E.10). Dependence is not constitution. The substrate is not spiritual, souls are not configurations of it, and the created runtime order shown here is not all that exists. A fifth caution was added in revision 2.8. The three creative acts (E.11) are not a further layering of this map. They mark where new capability enters creation, they cut across the categories listed here, and the relational substrate, T0, T1 and T-C-R all belong to what the first of them introduced.
 
 ## E.2 Status register
 
@@ -2615,6 +2987,40 @@ A definition is not a claim, so it takes no status. Where the register lists one
 | **Beauty**: the apprehensible expression of the relational patterns of goodness, spiritual in origin, within created organisation | Working definition (the author's) |
 | **Wonder**: a creaturely response to coherence that is intelligible and yet exceeds present comprehension | Working definition |
 | Restoration does not erase history | Scriptural/theological constraint |
+| **Revision 2.8 entries** (E.11) | |
+| **Anticipatory coherence**: the intentional constitution of present capabilities, constraints and relationships in view of an intended future whole | Working definition (the author's) |
+| Creation exhibits anticipatory coherence: earlier domains were constituted from their inception in view of later ones, not adapted to them afterwards | Scriptural/theological constraint (the author's premise) |
+| Coherence is a property of creative intention, not only of created reality | Scriptural/theological constraint (the author's premise; joined to true logic, E.10) |
+| The order of creative intention (B3 → B2 → B1) and the order of creative realisation (B0 → B1 → B2 → B3) are distinct, and neither is retrocausal | Ontological inference |
+| In Genesis 1, *bara* occurs five times at three places (1:1; 1:21; 1:27); it overlaps with *asah* and *yatsar* and is used elsewhere of ongoing and renewing acts | Empirical observation (of the text) |
+| The three places mark three creative introductions of capability (B1, B2, B3) | Scriptural/theological constraint (the author's interpretation; the lexicon is consistent with it and does not entail it) |
+| **B0**: the absence of the created material and perceptual order; not the absence of God, spiritual reality or divine intention; not T0 | Working definition |
+| B1 introduces physical existence and its foundational relational capabilities | Scriptural/theological constraint (the author's interpretation) |
+| B2 introduces **macroscale integrated agency** | RS working hypothesis (the author's provisional category; boundary open) |
+| B3 introduces human personal, relational, spiritual and morally accountable agency; personhood as such is deeper than B3 | Scriptural/theological constraint (the author's interpretation) |
+| Categories (kinds of reality) and capability domains (what creative acts introduce) are distinct and cut across each other | Ontological inference |
+| Life as sustained organisation is formed within B1 (Genesis 1:11-12; 1:30) | Ontological inference (from the author's reading; recorded for confirmation) |
+| **Non-emergence**: emergence is permitted within each domain; the defining capabilities of a later domain do not emerge from the earlier ones | Scriptural/theological constraint (the author's metaphysical thesis about creation, held as a premise; not an RS mechanism) |
+| **Capability**, **admissible closure**, **irreducibility**, **creative boundary** | Working definitions (formal; not evidence) |
+| Ontological discontinuity within teleological unity; distinct in origin, irreducible in capability, inseparable in intended function | Ontological inference (from the author's premises) |
+| Suitability without sufficiency: B1 is fitted to B2 and B3 without containing their defining capabilities | Ontological inference |
+| Holistic mutual coherence under asymmetric ontological dependence | Ontological inference |
+| Six kinds of relation among domains: ontological origin, capability dependency, operational enablement, relational interoperability, teleological orientation, consequential interaction | Ontological inference (no new primitive) |
+| T-C-R runs through all three domains; the novelty at each boundary shows as what a receiver can receive, integrate and make consequential | RS working hypothesis (interpretive development) |
+| A shared grammar explains interoperability between domains, not their novel capabilities | Ontological inference |
+| Creation is "a deterministically created theatre of stochasticity": capabilities and constraints determined, outcomes not all fixed | Scriptural/theological constraint (the author's interpretation) |
+| Ontological stochasticity is not moral freedom | Ontological inference |
+| The ultimate purpose of creation is the possibility of free and meaningful personal response to God through Christ | Scriptural/theological constraint (the author's interpretation) |
+| General revelation through creation is distinct from, and ordered toward, particular revelation in Christ | Scriptural/theological constraint |
+| Reflective, morally accountable anticipatory coherence is distinctive of B3 and a finite expression of the image of God | Scriptural/theological constraint (the author's interpretation) |
+| Animals anticipate, plan and solve problems | Empirical observation |
+| Ontological, epistemological and moral coherence are connected and not identical; consistency is not goodness | Ontological inference |
+| The Fall corrupts the orientation of B3 capabilities without removing them | Scriptural/theological constraint (inference) |
+| Creative introduction and post-Fall realignment rest on one principle: the primitive order is fixed for creatures, not for the Creator | Ontological inference (from E.10) |
+| Redemption fulfils the original intention without erasing history; resurrection inaugurates the fulfilment | Scriptural/theological constraint (inference) |
+| How the non-emergence thesis meets evolutionary accounts of the origin of animal agency and human capacities | Open question (cross-domain interface; E.11) |
+| The membership criterion for B2 | Open question (E.11) |
+| Three creative acts and the Triune Creator | Outside the status vocabulary: a theological reflection, not relied on |
 
 ## E.3 T0
 
@@ -2719,6 +3125,20 @@ There may be others. Scripture's language of heavens stretched out provokes ques
 - Oscillation is not the source of succession. If it is the created reference cadence, it measures succession.
 - History is not kept in a separate ledger, and the created record of consequence is not moral judgment.
 - The theological premise of a non-material origin for matter does not make Proposition B's mechanism an axiom.
+- B0 is not T0. B0 is not a state of creation, a realm or a time.
+- Anticipatory coherence is not retrocausality. The future does not act on the past; the intention that includes the future is prior.
+- The distribution of *bara* does not by itself establish three introductions of capability. *Bara*, *asah* and *yatsar* are not three dictionary boxes.
+- Emergence within a domain is not evidence that a new domain emerges. Orders of organisation are not capability domains.
+- The formal model of closure is not evidence that nature contains the discontinuities it defines, and the failure to find a derivation is not proof of irreducibility.
+- Creative introduction needs no vital fluid, special substance or invented microphysics.
+- Macroscale integrated agency is not motion, sensing, complexity or size.
+- Suitability is not sufficiency. The physical order is fitted to animate creatures and persons without containing them.
+- The three creative acts are not Transmit, Carry and Receive. A shared grammar is not a shared mechanism or nature.
+- Determination of the theatre is not determination of the play. Ontological stochasticity is not moral freedom, and the book settles no account of divine foreknowledge.
+- Human anticipatory coherence is not creation from nothing, and animal planning is not denied.
+- Consistency is not goodness.
+- The tidiness of a framework is not evidence of design.
+- Three creative acts do not prove or model the Trinity.
 
 ## E.8 Gravity, time and persistence in the simplest models (adopted in revision 2.5)
 
@@ -2748,7 +3168,7 @@ Revision 2.6 adopts the entries below. Their source is an ontological brief supp
 - **Material organisation.** A real configuration, pattern or process instantiated through material reality, whose organisational identity need not be an additional, independently material entity. A sound wave is the paradigm. Four things are kept apart: the material carrier, its organised activity, the identity of the organisation, and the mathematical description.
 - **Organisational individuals.** Some material organisations acquire entity-like individuality: a solitary wave on a canal, a vortex ring, a magnetic skyrmion. Where that individuality belongs to an organisation of a distinct material carrier, the book classes it as *material organisation with entity-like individuality*, not as an additional material entity. This is a clarifying rule, not a widening of the definition. These cases are also the closest observable analogy to Proposition B.
 - **Regime.** Whether instances of a kind count as material individuals can depend on the regime. A single electron held in a trap is individuated and relocatable. Electrons sharing one collective state in a metal are not separately individuated. Materiality belongs first to individuated configurations, and only derivatively to kinds.
-- **Two emergences.** *Emergence within matter*, of higher-order identities from organised matter, is observed everywhere. *Emergence of matter*, of material individuality from a created order that is not itself material, is the RS working hypothesis. The first does not demonstrate the second. The author's remark that "matter begets matter" names the observed regularity of material continuity and composition. It does not assert that matter must ultimately come from prior matter. Pair production, in which radiation near a nucleus produces an electron and a positron, shows material individuals arising from what physics itself distinguishes from matter. That is consistent with B and does not establish it, since a field ontology describes it equally well.
+- **Two emergences.** *Emergence within matter*, of higher-order identities from organised matter, is observed everywhere. *Emergence of matter*, of material individuality from a created order that is not itself material, is the RS working hypothesis. The first does not demonstrate the second. The author's remark that "matter begets matter" names the observed regularity of material continuity and composition. It does not assert that matter must ultimately come from prior matter. Pair production, in which radiation near a nucleus produces an electron and a positron, shows material individuals arising from what physics itself distinguishes from matter. That is consistent with B and does not establish it, since a field ontology describes it equally well. Both emergences belong to the physical domain introduced at B1. Whether a new capability domain can emerge from an earlier one is a third question, answered negatively by the author's thesis of non-emergence (E.11).
 
 **Three propositions (Chapter 3).** Definitions stay fixed throughout.
 
@@ -2783,7 +3203,7 @@ Overall: B is preferred on economy and integration, conditional on its unpaid de
 
 **The epistemic boundary (Chapter 2).** Knowledge of consequential behaviour is distinct from knowledge of intrinsic ontology, as a function's outputs are distinct from its implementation. Observability and understanding answer different questions: something may be observed without its mechanism being understood, or understood relationally without a complete mechanism, and what cannot be observed may still be inferred from its consequences. The four respects of accessibility are set out in E.10. Neither "it will all become observable" nor "it is permanently hidden" is assumed. Creaturely knowledge is genuine and not exhaustive.
 
-**The grammar of emergence (Chapter 8).** *Working formulation:* distinction → relationship → organisation → higher-order identity. The order is one of articulation, not of priority in being: a distinction is already relational, and at the lowest order the first two stages may be given together. A configuration counts as a higher-order identity, rather than merely a distinguishable pattern, when three things hold. It persists beyond its own constituents against a matched comparison (E.8). It is consequential as a whole, so that some reachable future responds to it as a unit. And it can be realised in more than one way at the level below. The first edition's criteria for a whole that has crossed "from aggregate to body" (shared coupling, disturbance redistributed through the whole, retained properties no single constituent has) are absorbed here. How a higher-order identity at one order enters the next is **open**. It may be a fifth stage, an interface, the first stage of the next order, or a recursive boundary condition. The working reading is that one identity plays two roles: upward, it is a distinction at the next order; downward, it constrains the relations that sustain it. Constraint shapes *potential* consequentiality; a consequence occurs when a difference is actually made, and T-C-R connects the two. Investigation proceeds by adjacent transitions, one pier at a time, without demanding a derivation of established physics from the simplest relations.
+**The grammar of emergence (Chapter 8).** *Working formulation:* distinction → relationship → organisation → higher-order identity. The order is one of articulation, not of priority in being: a distinction is already relational, and at the lowest order the first two stages may be given together. A configuration counts as a higher-order identity, rather than merely a distinguishable pattern, when three things hold. It persists beyond its own constituents against a matched comparison (E.8). It is consequential as a whole, so that some reachable future responds to it as a unit. And it can be realised in more than one way at the level below. The first edition's criteria for a whole that has crossed "from aggregate to body" (shared coupling, disturbance redistributed through the whole, retained properties no single constituent has) are absorbed here. How a higher-order identity at one order enters the next is **open**. It may be a fifth stage, an interface, the first stage of the next order, or a recursive boundary condition. The working reading is that one identity plays two roles: upward, it is a distinction at the next order; downward, it constrains the relations that sustain it. Constraint shapes *potential* consequentiality; a consequence occurs when a difference is actually made, and T-C-R connects the two. Investigation proceeds by adjacent transitions, one pier at a time, without demanding a derivation of established physics from the simplest relations. The grammar works within a capability domain: it generates new identities from available capabilities, never a new kind of capability (E.11). An *order* of organisation is a level in the grammar; a *capability domain* is what a creative act introduces.
 
 **Mathematical connections (Appendix B).** Synergetics (order parameters, the slaving principle); spectral geometry; coupled and nonlinear oscillation, solitons and oscillons; computational mechanics (causal states); information preservation (redundancy, error correction, lossy coding, provenance); indivisible stochastic processes; quantum field theory. Each supplies constraints, analogies or experimental frameworks. None establishes the substrate.
 
@@ -2836,3 +3256,105 @@ Revision 2.7 adopts the entries below. Their source is the author's research con
 - Whether other kinds of consciousness fit the architecture.
 
 **Not adopted.** Any claim that Genesis describes the microphysics of the realignment. Any identification of moral opportunity with a unit of measured time. Any reading of a coherence factor as a constituent of divine knowledge. Any use of the audit's vector scores as evidence of truth. Any claim that the reconstructed definitions of true randomness and rhythm are transcript quotations.
+
+## E.11 Anticipatory coherence and the three creative acts (adopted in revision 2.8)
+
+Revision 2.8 adopts the entries below. Their source is the author's brief of 28 November 2026 (`prompts/v2.8-anticipatory-coherence-brief.md`), which states them as the author's accepted working positions. The integration is recorded in `analysis/v2.8-integration-record.md` and challenged in `analysis/v2.8-coherence-assessment.md`. Nothing here is presented as established by the wording of Scripture alone, by science, or by the formal definitions it uses.
+
+**Anticipatory coherence (Chapters 1, 2, 4, 16).** *Working definition (the author's):* the intentional constitution of present capabilities, constraints and relationships in view of an intended future whole. *Premise:* creation exhibits it comprehensively. God established reality with complete knowledge of its intended culmination, including the capabilities later creative acts would introduce. Earlier domains were therefore constituted from their inception in view of later ones, not adapted to them afterwards. Coherence is a property of creative intention, not only of created reality: the created order is coherent because its capabilities and relationships were established within one comprehensive intention. This is purpose-directed, mutually enabling coherence, stronger than compatibility or integration after the fact. Texts the author reads: Isaiah 45:18; Isaiah 46:9-10; Acts 17:24-28; Colossians 1:16; Hebrews 1:2.
+
+**Two orders.**
+
+```text
+ORDER OF CREATIVE INTENTION   (logical and purposive)
+  B3: intended culmination ──informs──▶ B2: enabling requirements ──informs──▶ B1: foundational requirements
+
+ORDER OF CREATIVE REALISATION (progressive)
+  B0 ──▶ B1 ──▶ B2 ──▶ B3
+```
+
+These are not opposed causal flows. The first is the structure of a purpose; the second is the order of its realisation. There is no physical retrocausality.
+
+**The creative acts (Chapters 1, 11, 12).**
+
+| Label | Text | What it introduces | Status |
+| --- | --- | --- | --- |
+| B0 | before Genesis 1:1 | Nothing: B0 is the absence of the created material and perceptual order. It is not the absence of God, of spiritual reality or of divine intention, and it is not a state of creation, a realm or a time | Working definition (conceptual reference) |
+| B1 | Genesis 1:1 | Physical existence and its foundational relational capabilities: material existence, physical interaction, relational actualisation, persistence, coherent organisation. The relational substrate, T0, constrained stochastic actualisation and T-C-R at physical depth belong here | The author's interpretation of the text; the domain's contents carry the statuses given in E.2–E.10 |
+| B2 | Genesis 1:21 | Macroscale integrated agency: organism-level integrated sensing and response; navigation; locomotion and handling, with specialised structures and their control; adaptive behaviour; kind-specific design; sustained organismic identity; consequential participation in ecosystems | The author's interpretation; provisional category |
+| B3 | Genesis 1:27 | Human personal, relational, spiritual and morally accountable agency: self-understanding, moral responsibility, deliberate interpretation of meaning, personal relationship and communication, conscience, purposeful making, reflective anticipatory coherence, the calling to know and answer God, the image of God | The author's interpretation. Personhood as such is deeper than B3 (God is personal); B3 introduces creaturely, embodied persons |
+
+**B0 is not T0.** T0 is created and conditions actualisation within created order; it belongs to what B1 introduces. B0 is the absence of that order. The labels are never interchanged.
+
+**Lexical precision.** In Genesis 1, *bara* occurs five times at three verse locations (1:1; 1:21; 1:27 three times). In the verbal form used there it takes only God as its subject and never names a material. It overlaps with *asah*, "make", and *yatsar*, "form" (Genesis 1:26-27; 2:3; 2:7; 2:19; Isaiah 43:7; 45:18). It is used beyond Genesis 1 of ongoing and renewing acts (Psalm 104:30; Psalm 51:10). The B-reading is a structural interpretation of Genesis 1, consistent with the lexicon and not entailed by it. Genesis 2:7's "living soul" (*nephesh hayyah*) is the phrase used of animals in 1:20-24 and 2:19; what marks B3 is the image (1:26-27), the personal inbreathing, and address and calling.
+
+**Categories and domains.** Categories (material, living, personal, moral, spiritual) are kinds of reality; capability domains are what creative acts introduce. They cut across each other. Life as sustained organisation, in plants, fungi and micro-organisms and in the cells of animals and persons, is formed within B1 (Genesis 1:11-12; 1:30). That placement is an ontological inference from the author's reading and is recorded for the author's confirmation. The spiritual and moral order is not a created domain at all: it is prior in being and purpose (E.10), and B3 introduces creatures able to take part in it.
+
+**Formal model: closure and irreducibility (Chapter 10).** The definitions are chosen to block a circular argument. The circular form would be: "B2's capability is whatever B1 cannot produce", together with "B1 cannot produce B2's capability". To avoid it, each capability set is fixed first, by description, and the thesis then claims something about it.
+
+- A **capability** is a kind of consequential operation available to configurations in a domain: what they can be, receive, integrate and make consequential. A capability is not a substance.
+- A domain's **capability set** *C* is specified independently of the thesis under test. For B1 it is what physics and chemistry describe; for B2 and B3 it is the lists in the table above.
+- The **admissible closure** Cl(*C*) is everything that can be actualised from *C* by the domain's own admissible operations, deterministic or stochastic, composed recursively under the grammar of emergence (E.9), over any history.
+- **Emergence within the domain** is the actualisation of members of Cl(*C*) not already in *C*. **Formation** is any actualisation within Cl(*C*), whether by ordinary runtime process or by God's formative work within the domain.
+- A capability *K* is **irreducible relative to *C*** if *K* ∉ Cl(*C*).
+- A **creative boundary** is the passage from *C* to *C* ∪ *K*, where *K* is irreducible relative to *C*.
+- **Suitability** of a domain for a capability *K* means that *K* can operate on and through configurations in its closure. **Sufficiency** would mean *K* ∈ Cl(*C*).
+
+The author's structure is then:
+
+```text
+C1 = capabilities introduced at B1
+C2 = C1 ∪ K2,  K2 ∉ Cl(C1)        B2: macroscale integrated agency
+C3 = C2 ∪ K3,  K3 ∉ Cl(C2)        B3: personal, moral and spiritual agency
+
+cumulative:               C1 ⊂ C2 ⊂ C3   and   Cl(C1) ⊆ Cl(C2) ⊆ Cl(C3)
+within-domain emergence:  members of Cl(Cn) not in Cn
+suitability:              K2 operates on Cl(C1);  K3 operates on Cl(C2)
+not sufficiency:          K2 ∉ Cl(C1);  K3 ∉ Cl(C2)
+```
+
+The definitions state what the non-emergence thesis means and what would count against it: a demonstration that K2 ∈ Cl(C1), or K3 ∈ Cl(C2), with every scaffold and target declared, as the project's research method requires ("emergence without smuggling"). They do not show that K2 ∉ Cl(C1) in nature. Closure cannot be computed in practice, so the thesis is metaphysical: answerable in principle, not decidable by the formalism. Failure to find a derivation is not proof of irreducibility. **Status:** working definitions (formal). The two non-membership statements are the author's metaphysical thesis.
+
+**Principles (Chapters 4 and 10).**
+
+- *Non-emergence:* emergence is permitted within each domain; the defining capabilities of a later domain do not emerge from the earlier ones.
+- *Ontological discontinuity within teleological unity:* the domains differ in what they are fundamentally able to do, and they belong to one intention.
+- *Distinct in origin, irreducible in capability, inseparable in intended function.*
+- *Holistic mutual coherence under asymmetric ontological dependence:* each domain depends on those before it for its possibilities, while all were shaped together by one intention.
+- *Suitability without sufficiency:* the physical order is fitted to animate creatures and persons without containing their defining capabilities.
+
+**Relations among the domains (Chapter 16).** Six kinds of relation hold at once. No new primitive is added: every node already appears in E.1, and every relation names one the book already uses.
+
+```text
+ontological origin           CREATOR ──▶ B1     CREATOR ──▶ B2     CREATOR ──▶ B3
+capability dependency        B1 ──▶ B2 ──▶ B3                (the later needs the earlier to exist)
+operational enablement       B1 ──▶ B2 ──▶ B3                (the later acts through the earlier)
+teleological orientation     B1 ◀── B2 ◀── B3 ◀── culmination: persons in relationship
+                                                             with God, through Christ
+relational interoperability  B1 ◀──▶ B2 ◀──▶ B3,  B1 ◀──▶ B3  (shared T-C-R grammar)
+consequential interaction    any domain ──▶ any domain       (wrong done by persons reaches the land)
+```
+
+Capability dependency and operational enablement run in the order of realisation. Teleological orientation runs in the order of intention. Interoperability and consequential interaction run in every direction. The structure is neither a stack nor a tree.
+
+**T-C-R across the domains (Chapter 7).** The grammar runs through all three: *registration* (B1), *perception* (B2), *interpretation* (B3). The novelty at each boundary shows as what a receiver can receive, integrate and make consequential, which joins receiver compatibility (E.4), the identity coherer (E.4) and recursive T-C-R. The three acts do not correspond to Transmit, Carry and Receive. The shared grammar explains interoperability between domains. It does not explain their novel capabilities. **Status:** RS working hypothesis (interpretive development, not a physical theory).
+
+**A theatre of stochasticity (Chapters 5 and 13).** In the author's phrase, creation is "a deterministically created theatre of stochasticity". God's creative acts determine capabilities and constraints, the theatre; within them actualisation is constrained-stochastic, and persons act. *Determined* here is not the determinism of E.10, in which a configuration admits exactly one successor. Ontological stochasticity is not moral freedom. The created order is purposefully constituted to accommodate genuine consequential choice, and its ultimate purpose, on the author's interpretation, is the possibility of a free and meaningful personal response to God through Christ (John 3:16-21). General revelation through creation (Romans 1:19-20) is distinct from, and ordered toward, particular revelation in Christ. **Status:** the author's theological interpretation. It settles no account of freedom or of divine foreknowledge.
+
+**Human anticipatory coherence (Chapter 12).** The author's proposition: reflective, morally accountable anticipatory coherence is distinctive of B3 and a finite, derivative expression of the image of God. It has six moments: conceive a future; understand the relations it requires; reason backwards to enabling conditions; establish capabilities and constraints; realise progressively; evaluate and refine (Luke 14:28-30; Exodus 31:1-5). It is not creation from nothing. Animal anticipation and planning are acknowledged (Proverbs 6:6-8; Jeremiah 8:7; observed food-caching and tool-saving). What is proposed as distinctive is anticipation held in concepts, accountable for its ends, communicable, and oriented to the coherence of the whole. Three coherences are distinguished: *ontological* (the relational constitution of reality), *epistemological* (human recognition and recursive refinement of understanding) and *moral* (responsible orientation toward truth, goodness and right relationship). They are connected and not identical. Logical consistency is not moral goodness.
+
+**Fall and restoration (Chapters 14 and 15).** The Fall corrupts the orientation of B3 capabilities without removing them (Genesis 6:5, where "imagination" is *yetser*, from the root of *yatsar*; Genesis 9:6; Genesis 11:4-6). God's creative introductions at B2 and B3 and his realignment of primitive conditions after the Fall (E.10) rest on one principle: the primitive order is fixed for creatures, not for the Creator. Judgment is given "in hope" (Romans 8:20). Redemption fulfils the original comprehensive intention without erasing history (Ephesians 1:9-10; 2 Timothy 1:9; Matthew 25:34; 1 Peter 1:20). Resurrection inaugurates the fulfilment (1 Corinthians 15:20-23). The image is renewed in knowledge, righteousness and holiness (Colossians 3:10; Ephesians 4:24). Renewal is a creative act (Psalm 51:10), not the system repairing itself.
+
+**Trinitarian reflection (Chapter 16).** Three creative acts issue in one inseparable created reality. Its correspondence with the Triune Creator is offered as a suggestive theological reflection only. The structures differ: the divine Persons are coequal and coeternal, one in being; the domains are created, ordered and unequally dependent. Number proves nothing.
+
+**Open questions added in revision 2.8.**
+
+- Whether membership of B2 is fixed by an organism-level criterion, by lineage, or by both. Sponges, sessile adults, colonial organisms and large, agile single-celled organisms mark the boundary.
+- Whether B2 perception involves awareness, and of what kind (compare E.10: "whether other kinds of consciousness fit the architecture").
+- Whether the author's position on post-Fall animal mortality concerns the death of B2 creatures (*nephesh hayyah*) specifically. The fossil-record interface (E.10) remains open either way.
+- How the non-emergence thesis meets evolutionary accounts of the origin of animal agency and human capacities. The disagreement concerns sufficiency and origin, not mechanism; it is named, not resolved.
+- Whether B2's novelty lies within the created runtime order, as an addition to its explicitly intrinsic constraints, or partly beyond it, as B3's personal capacities do.
+- How closure is to be specified for B2 and B3 in practice, and whether adjacent-transition research (E.9) can bear on it.
+- How God's comprehensive intention relates to the occurrence of the Fall. This is left to the traditions.
+
+**Not adopted.** Physical retrocausality. Any identification of B0 with T0. Any one-to-one dictionary mapping of *bara*, *asah* and *yatsar*. Any use of the formal model as evidence of discontinuity in nature. Any vital fluid, special substance or invented microphysics for creative introduction. Locomotion, sensing, complexity or size as the criterion of B2. Any correspondence between B1, B2, B3 and Transmit, Carry, Receive. Any claim that stochastic openness proves libertarian freedom. Any inference from the tidiness of the framework to divine design. Any argument for the Trinity from the number of creative acts. Any new ontological primitive added to make the diagram symmetrical.

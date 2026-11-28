@@ -6,25 +6,39 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Admissibility.** Whether a transition is possible at all within created physical order: a hard boundary of the possible. Not to be confused with moral permission. Chapter 13 distinguishes physical, operational and moral admissibility; unqualified, the word means physical. (Ch 4)
 
+**Admissible closure (closure).** Everything a domain's capabilities can produce through the domain's own admissible operations, deterministic or stochastic, composed recursively, over any history. Emergence within a domain stays inside its closure. A working definition in a formal model (Appendix E.11), not evidence about nature. (Ch 10)
+
 **Alignment.** Fitting the order a thing or person is made for. In persons, a moral and relational condition, not a physical measurement. (Ch 13)
 
+**Anticipatory coherence.** In the author's definition, "the intentional constitution of present capabilities, constraints and relationships in view of an intended future whole". Applied to creation, the author's premise that God constituted earlier domains from their inception in view of later ones and of creation's culmination, so that coherence belongs to the creative intention and not only to created reality. *Human anticipatory coherence* is its finite, derivative counterpart in persons: conceiving a good end, reasoning back to what it needs, and working toward it accountably; the author proposes it as an expression of the image of God. Not retrocausality, and not creation from nothing. (Ch 1, Ch 4, Ch 12)
+
 **Attractor.** In the mathematics of changing systems, a state or set of states toward which a system tends from a wide range of starting points and to which it returns when disturbed. A reliable outcome is not by itself evidence of one. (Ch 9)
+
+**B0.** The absence of the created material and perceptual order: the starting reference of the order of realisation. Not the absence of God, spiritual reality or divine intention; not a state, realm or time; not T0. (Ch 1)
+
+**B1, B2, B3 (the three creative acts).** The author's reading of the three places where Genesis 1 uses *bara* (1:1; 1:21; 1:27, five occurrences in all). B1 introduces physical existence and its foundational relational capabilities; B2 introduces macroscale integrated agency; B3 introduces human personal, relational, spiritual and morally accountable agency. The domains are cumulative: each includes what came before. An interpretation, consistent with the Hebrew and not entailed by it. (Ch 1)
+
+**Bara; asah; yatsar.** The Hebrew verbs rendered "create", "make" and "form". In the verbal form used in Genesis 1, *bara* takes only God as subject and never names a material; but the three verbs overlap (Isaiah 43:7; 45:18), and *bara* is also used of ongoing and renewing acts (Psalm 104:30; 51:10). They are not three dictionary boxes. (Ch 1)
 
 **Beauty.** The apprehensible expression of the relational patterns of goodness, spiritual in origin, within created material or logical organisation. True beauty depends on goodness. Not reducible to symmetry or to preference. (Ch 16)
 
 **Cadence.** The ordered pattern or relative spacing of opportunities or events, regular or not. The *opportunity cadence* (when actualisation could occur) and the *actualisation cadence* (when it does) can differ. Measured time compares one cadence with a reference cadence. (Ch 6)
 
+**Capability; capability domain.** A capability is a kind of consequential operation available to configurations in a domain: what they can be, receive, integrate and make consequential. It is not a substance. A capability domain is what a creative act introduces, together with everything before it. Distinct from an *order* of organisation, which is a level within the grammar of emergence: orders are climbed within a domain, and domains are not reached by climbing orders. (Ch 8, Ch 10)
+
 **Carrier.** Whatever bears the dependency that preserves a distinction at a given stage: in manifest cases a wave, a current, a fire, a record, a chain of local interactions. Carriers may be substituted without loss, provided the relevant distinction is preserved. At the most primitive level the relation itself may be the carrier. (Ch 7)
 
 **Cause (working account).** A distinction in one relational condition modifying the admissible actualisation, or consequential state, of another through a distinction-preserving dependency: by excluding, admitting or weighting states, constraining correlations, preserving an invariant, or changing later accessibility. A working hypothesis. (Ch 7)
 
-**Category.** A genuinely distinct kind of reality: material, living, personal, moral, spiritual. God is not a category within creation but its Creator. (Ch 1)
+**Category.** A genuinely distinct kind of reality: material, living, personal, moral, spiritual. God is not a category within creation but its Creator. Categories are not capability domains: the two cut across each other, as life spans all three domains. (Ch 1, Ch 10)
 
 **Chaotic.** Deterministic but so sensitive to its starting point that prediction becomes impractical. Distinct from stochastic. (Ch 5)
 
 **Coherence.** Non-contradiction is necessary but not sufficient. Coherence also requires real connection between the parts of an account, valid interfaces where domains meet, meaning kept through explanatory layers and round trips, stability when one domain is repaired, accountable distinctions between kinds of knowing, and preservation of real distinctions. *Local*: a model explains a bounded phenomenon. *Regional*: neighbouring domains integrate. *Global*: the whole account of reality passes these tests together. Global coherence runs both ways: it tests the metaphysics that commonly travels with physics as well as the book's own proposal. Coherence is not the same as truth. (Ch 2, Ch 10)
 
 **Coherence factor.** A relation admitted for reuse in further reasoning because it has sufficient warrant, with its scope, provenance, uncertainties and revision triggers kept visible. A candidate in a finite inquiry, never a constituent of God's knowledge. (Ch 2)
+
+**Coherence: ontological, epistemological, moral.** *Ontological coherence* is the relational constitution of reality, which on the author's premise belongs first to God's creative intention. *Epistemological coherence* is human recognition of that order and the recursive refinement of understanding. *Moral coherence* is the responsible orientation of agency toward truth, goodness and right relationship. Connected, not identical: consistency is not goodness. (Ch 2, Ch 12)
 
 **Competitive clearance.** One sense of "enabling": a change that removes competing alternatives, so that another event becomes the likelier next one without its own rate or possibility changing. The project's model reports call this "opportunity". (Ch 7)
 
@@ -48,15 +62,19 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Effective determinism.** Regular, reliable, predictable behaviour at the scale observed, whatever the underlying process. A fact about regularity, not a metaphysical claim. (Ch 9)
 
-**Emergence within matter; emergence of matter.** The first is the rise of higher-order identities from the organisation of existing matter, observed everywhere. The second is the constitution of material individuality within a created order that is not itself material, the book's working hypothesis. The first does not demonstrate the second. (Ch 6)
+**Emergence within matter; emergence of matter.** The first is the rise of higher-order identities from the organisation of existing matter, observed everywhere. The second is the constitution of material individuality within a created order that is not itself material, the book's working hypothesis. The first does not demonstrate the second. Both belong to the physical domain; whether a new capability domain can emerge from an earlier one is a third question (see *non-emergence*). (Ch 6)
 
 **Equivalence class.** All the states that count as "the same" for a given purpose: those that no relevant interaction could tell apart. (Ch 6)
+
+**Formation.** The shaping, dividing, gathering, filling and bringing forth of what exists within a created domain, by ordinary process or by God's formative work, as distinct from the creative introduction of a new capability. Most of Genesis 1 is formation. (Ch 1)
 
 **Gathering.** In the project's models, a time-weighted preference for relation to a reference structure. Distinct from *succession*; neither is gravity. A claim of gathering must name its clock and survive adjustment for density. (Ch 9)
 
 **Handling; perturbation.** Handling relocates or manipulates an identifiable entity while preserving its identity. Perturbation changes the condition, behaviour or configuration of something without relocating a separately identifiable entity. A useful distinction, not a universal classification. (Ch 6)
 
-**Higher-order identity.** A configuration that has acquired recognisable, persistent organisation and functions as a distinguishable whole: it outlasts its constituents against a matched comparison, is consequential as a unit, and can be realised in more than one way. The last stage of the working grammar *distinction → relationship → organisation → higher-order identity*. (Ch 8)
+**Higher-order identity.** A configuration that has acquired recognisable, persistent organisation and functions as a distinguishable whole: it outlasts its constituents against a matched comparison, is consequential as a unit, and can be realised in more than one way. The last stage of the working grammar *distinction → relationship → organisation → higher-order identity*, which works within a capability domain and never produces a new kind of capability. (Ch 8)
+
+**Holistic mutual coherence under asymmetric dependence.** The relation among the creative domains: each depends on those before it for its possibilities (dependence runs in the order of realisation), while all were shaped together by one intention (purpose runs in the order of intention). (Ch 4)
 
 **Identity (of physical things).** Sameness of kind or state: continuity of a thing's relevant equivalence class through admissible change, judged by what reachable future interactions could discriminate. Invariants certify it, and provenance is part of it where it remains consequential. Distinct from *individual continuity*. Personal identity resembles both but is not defined by them. (Ch 6)
 
@@ -72,9 +90,13 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Invariant.** A quantity or feature left unchanged by a set of transformations. One carrier or certificate of identity, not necessarily all of it. (Ch 6)
 
+**Irreducible capability; creative boundary.** A capability is irreducible relative to a domain if it lies outside that domain's admissible closure. A creative boundary is the passage from a domain's capabilities to those capabilities plus an irreducible one. Working definitions; that B2 and B3 are such boundaries is the author's thesis. (Ch 10)
+
 **Joint process.** How chance events are related to one another, as distinct from the chance of each event alone (its *marginal* probability). Equal marginals do not imply the same joint process or the same behaviour of the whole. (Ch 9)
 
 **Logic; reasoning; relational inference.** Logic is the necessary relational structure of consistency, implication, exclusion and possibility. Reasoning is its application, which can be done well or badly. At higher orders, reasoning about represented relationships is relational inference. (Ch 2, Ch 12)
+
+**Macroscale integrated agency.** The author's provisional description of the capability introduced at B2: creatures that sense and respond as integrated organisms and act on their world at the scale they move through, with navigation, locomotion and handling, adaptive behaviour, kind-specific design, sustained organismic identity and a consequential part in ecosystems. Not motion, sensing, complexity or size as such; its boundary cases (sponges, sessile adults, colonial forms) are open. (Ch 11)
 
 **Manifestation.** Created order presenting itself to other things: detectable and encounterable. A physical matter, distinct from anyone's awareness of it. (Ch 6)
 
@@ -90,9 +112,15 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Metaphysical elasticity.** Assigning additional, insufficiently justified properties to an explanatory entity whenever they are needed to preserve an interpretation, without acknowledging the added assumptions or evidential burden. Colloquially, the *Harry Potter problem*. (Ch 2)
 
+**Non-emergence (principle).** The author's thesis that emergence is permitted within each domain, but the defining capabilities of a later creative domain do not emerge from the earlier ones. Stated with *ontological discontinuity within teleological unity* and *distinct in origin, irreducible in capability, inseparable in intended function*. It denies the sufficiency of earlier capabilities for later ones, not the mechanisms by which later capabilities operate. (Ch 10)
+
 **Ontology.** An account of what must be there for described behaviour to be possible. Distinct from description. (Ch 2)
 
+**Ontological discontinuity within teleological unity.** The creative domains differ in what they are fundamentally able to do, and the later is not the unfolding of the earlier; yet all belong to one intention and were constituted together for one end. (Ch 10)
+
 **Opportunity.** A distinguishable occasion at which present conditions make one or more admissible actualisations available. An opportunity can pass with nothing happening. Distinct from possibility, admissibility and actualisation. (Ch 4)
+
+**Order of creative intention; order of creative realisation.** In intention, the culmination informs what earlier domains must be able to bear (B3 → B2 → B1). In realisation, creation comes to be from its foundation upward (B0 → B1 → B2 → B3). The first is the order of a purpose, the second the order of its carrying out; neither is retrocausal. (Ch 1, Ch 4)
 
 **Persistence.** Continued re-actualisation within the same relevant equivalence class, against some kind of disturbance, over some length of time; for a continuing individual, along an unbroken history. (Ch 6)
 
@@ -128,13 +156,17 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Succession.** The directed relational order of actual consequence: this, then that, because of this. On the author's premise it is fundamental and prior to any measurement of it. Distinct from *gathering*. (In the project's models, a model exhibits direction only with a non-gradient tendency or a one-way rule; that is a fact about models.) (Ch 6)
 
-**T0.** The book's label for whatever conditions actualisation. That much is a firm commitment. What kind of thing T0 is remains open; "constrained possibility" is the working reading (Appendix E). (Ch 4)
+**Suitability; sufficiency.** A domain is *suitable* for a capability when that capability can operate on and through what the domain makes possible; it would be *sufficient* if it could produce the capability itself. The physical order is anticipatorily suitable for animate creatures and persons without being sufficient for them. (Ch 4)
+
+**T0.** The book's label for whatever conditions actualisation. That much is a firm commitment. What kind of thing T0 is remains open; "constrained possibility" is the working reading (Appendix E). T0 is created and belongs to what B1 introduces; it is not B0. (Ch 4)
 
 **Structural analogy.** A likeness of form between realities of different kinds. Distinct from *ontological identity*, sameness of kind. (Ch 1)
 
 **Time; time as moral opportunity.** *Time* is the ordering of actualisation, directed by consequence; measured time compares cadences. *Time as moral opportunity* is time's significance for persons, relative to their capacity, conditions and history. Connected levels of one account, not two kinds of time. (Ch 6, Ch 13)
 
 **Tendency.** The relative likelihood of an admissible transition compared with the others. A weighting, not a permission, and not a probability that anyone assigns. (Ch 4)
+
+**Theatre of stochasticity.** The author's description of creation as "a deterministically created theatre of stochasticity": God's creative acts determine capabilities and constraints, while actualisation within them is constrained-stochastic and persons genuinely act. *Determined* here is not the determinism of Ch 5. Stochasticity is not moral freedom. (Ch 5, Ch 13)
 
 **Transmission.** A distinction in one relational condition being capable of constraining something other than itself. The source may or may not be changed in the process. (Ch 7)
 

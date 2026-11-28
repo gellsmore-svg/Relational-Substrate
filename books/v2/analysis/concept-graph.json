@@ -7,6 +7,7 @@
   "CAN_REVEAL",
   "CARRIES",
   "CONSEQUENTIAL_FOR",
+  "CONSTRAINED_BY",
   "CONSTRAINS",
   "DISTINGUISHES",
   "EVIDENCED_BY",
@@ -32,6 +33,7 @@
    "domain": "method",
    "prerequisites": [],
    "dependents": [
+    "bara-acts",
     "creation-real",
     "creator-creature"
    ],
@@ -54,11 +56,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 1,
-    "transitive_dependents": 91,
-    "betweenness": 0.0169,
-    "cross_domain_reach": 2,
-    "rank_sum": 167,
-    "rank": 28
+    "transitive_dependents": 108,
+    "betweenness": 0.0116,
+    "cross_domain_reach": 3,
+    "rank_sum": 186,
+    "rank": 32
    }
   },
   {
@@ -72,6 +74,7 @@
     "scripture"
    ],
    "dependents": [
+    "anticipatory-coherence",
     "category",
     "purpose-upstream",
     "substrate",
@@ -104,10 +107,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 88,
-    "betweenness": 0.0485,
+    "transitive_dependents": 102,
+    "betweenness": 0.0518,
     "cross_domain_reach": 3,
-    "rank_sum": 130,
+    "rank_sum": 143,
     "rank": 14
    }
   },
@@ -122,6 +125,7 @@
     "scripture"
    ],
    "dependents": [
+    "bara-acts",
     "darkness",
     "runtime"
    ],
@@ -146,11 +150,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 7,
-    "betweenness": 0.0248,
+    "transitive_dependents": 23,
+    "betweenness": 0.0262,
     "cross_domain_reach": 3,
-    "rank_sum": 179,
-    "rank": 37
+    "rank_sum": 185,
+    "rank": 31
    }
   },
   {
@@ -186,8 +190,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 353,
-    "rank": 113
+    "rank_sum": 409,
+    "rank": 129
    }
   },
   {
@@ -220,11 +224,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 1,
-    "transitive_dependents": 96,
-    "betweenness": 0.0059,
+    "transitive_dependents": 108,
+    "betweenness": 0.0035,
     "cross_domain_reach": 1,
-    "rank_sum": 264,
-    "rank": 74
+    "rank_sum": 311,
+    "rank": 86
    }
   },
   {
@@ -258,11 +262,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 94,
-    "betweenness": 0.0019,
+    "transitive_dependents": 106,
+    "betweenness": 0.0017,
     "cross_domain_reach": 1,
-    "rank_sum": 274,
-    "rank": 78
+    "rank_sum": 320,
+    "rank": 91
    }
   },
   {
@@ -306,10 +310,10 @@
    "metrics": {
     "prerequisite_depth": 3,
     "transitive_dependents": 12,
-    "betweenness": 0.0585,
+    "betweenness": 0.0542,
     "cross_domain_reach": 3,
-    "rank_sum": 145,
-    "rank": 19
+    "rank_sum": 168,
+    "rank": 25
    }
   },
   {
@@ -344,11 +348,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 85,
-    "betweenness": 0.0029,
+    "transitive_dependents": 97,
+    "betweenness": 0.002,
     "cross_domain_reach": 2,
-    "rank_sum": 201,
-    "rank": 43
+    "rank_sum": 238,
+    "rank": 55
    }
   },
   {
@@ -384,10 +388,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 1,
-    "betweenness": 0.0023,
+    "betweenness": 0.0021,
     "cross_domain_reach": 1,
-    "rank_sum": 323,
-    "rank": 103
+    "rank_sum": 369,
+    "rank": 116
    }
   },
   {
@@ -422,11 +426,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 1,
-    "transitive_dependents": 17,
-    "betweenness": 0.0128,
+    "transitive_dependents": 18,
+    "betweenness": 0.0155,
     "cross_domain_reach": 1,
-    "rank_sum": 268,
-    "rank": 75
+    "rank_sum": 293,
+    "rank": 80
    }
   },
   {
@@ -460,10 +464,10 @@
    "metrics": {
     "prerequisite_depth": 2,
     "transitive_dependents": 9,
-    "betweenness": 0.0031,
+    "betweenness": 0.0034,
     "cross_domain_reach": 1,
-    "rank_sum": 301,
-    "rank": 88
+    "rank_sum": 348,
+    "rank": 101
    }
   },
   {
@@ -499,8 +503,8 @@
     "transitive_dependents": 8,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 318,
-    "rank": 98
+    "rank_sum": 372,
+    "rank": 118
    }
   },
   {
@@ -541,10 +545,10 @@
    "metrics": {
     "prerequisite_depth": 6,
     "transitive_dependents": 7,
-    "betweenness": 0.1606,
+    "betweenness": 0.1726,
     "cross_domain_reach": 3,
-    "rank_sum": 130,
-    "rank": 15
+    "rank_sum": 149,
+    "rank": 17
    }
   },
   {
@@ -582,11 +586,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 6,
-    "betweenness": 0.0741,
+    "transitive_dependents": 7,
+    "betweenness": 0.0625,
     "cross_domain_reach": 3,
-    "rank_sum": 165,
-    "rank": 25
+    "rank_sum": 192,
+    "rank": 36
    }
   },
   {
@@ -625,10 +629,10 @@
    "metrics": {
     "prerequisite_depth": 3,
     "transitive_dependents": 2,
-    "betweenness": 0.0336,
+    "betweenness": 0.0301,
     "cross_domain_reach": 2,
-    "rank_sum": 203,
-    "rank": 44
+    "rank_sum": 235,
+    "rank": 54
    }
   },
   {
@@ -664,10 +668,10 @@
    "metrics": {
     "prerequisite_depth": 2,
     "transitive_dependents": 8,
-    "betweenness": 0.0364,
+    "betweenness": 0.0224,
     "cross_domain_reach": 2,
-    "rank_sum": 188,
-    "rank": 40
+    "rank_sum": 223,
+    "rank": 46
    }
   },
   {
@@ -701,10 +705,10 @@
    "metrics": {
     "prerequisite_depth": 2,
     "transitive_dependents": 10,
-    "betweenness": 0.0026,
+    "betweenness": 0.0017,
     "cross_domain_reach": 1,
-    "rank_sum": 309,
-    "rank": 91
+    "rank_sum": 362,
+    "rank": 111
    }
   },
   {
@@ -741,10 +745,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 9,
-    "betweenness": 0.0146,
+    "betweenness": 0.0101,
     "cross_domain_reach": 1,
-    "rank_sum": 253,
-    "rank": 70
+    "rank_sum": 297,
+    "rank": 82
    }
   },
   {
@@ -781,10 +785,10 @@
    "metrics": {
     "prerequisite_depth": 5,
     "transitive_dependents": 8,
-    "betweenness": 0.0077,
+    "betweenness": 0.0063,
     "cross_domain_reach": 1,
-    "rank_sum": 271,
-    "rank": 76
+    "rank_sum": 318,
+    "rank": 89
    }
   },
   {
@@ -822,10 +826,10 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 2,
-    "betweenness": 0.0254,
+    "betweenness": 0.0219,
     "cross_domain_reach": 2,
-    "rank_sum": 186,
-    "rank": 39
+    "rank_sum": 214,
+    "rank": 43
    }
   },
   {
@@ -863,10 +867,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 3,
-    "betweenness": 0.0102,
+    "betweenness": 0.0085,
     "cross_domain_reach": 2,
-    "rank_sum": 220,
-    "rank": 51
+    "rank_sum": 258,
+    "rank": 63
    }
   },
   {
@@ -904,11 +908,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 25,
-    "betweenness": 0.0482,
+    "transitive_dependents": 28,
+    "betweenness": 0.0351,
     "cross_domain_reach": 2,
-    "rank_sum": 165,
-    "rank": 26
+    "rank_sum": 188,
+    "rank": 35
    }
   },
   {
@@ -943,10 +947,10 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 0,
-    "betweenness": 0.0099,
+    "betweenness": 0.0098,
     "cross_domain_reach": 2,
-    "rank_sum": 240,
-    "rank": 67
+    "rank_sum": 266,
+    "rank": 66
    }
   },
   {
@@ -990,11 +994,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 6,
-    "transitive_dependents": 80,
-    "betweenness": 0.1641,
+    "transitive_dependents": 92,
+    "betweenness": 0.1345,
     "cross_domain_reach": 3,
-    "rank_sum": 99,
-    "rank": 6
+    "rank_sum": 113,
+    "rank": 5
    }
   },
   {
@@ -1027,11 +1031,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 5,
-    "transitive_dependents": 81,
+    "transitive_dependents": 93,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 280,
-    "rank": 80
+    "rank_sum": 322,
+    "rank": 92
    }
   },
   {
@@ -1065,11 +1069,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 4,
-    "transitive_dependents": 82,
-    "betweenness": 0.0155,
+    "transitive_dependents": 94,
+    "betweenness": 0.0129,
     "cross_domain_reach": 2,
-    "rank_sum": 163,
-    "rank": 24
+    "rank_sum": 183,
+    "rank": 30
    }
   },
   {
@@ -1113,11 +1117,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 7,
-    "transitive_dependents": 72,
-    "betweenness": 0.1435,
+    "transitive_dependents": 84,
+    "betweenness": 0.0942,
     "cross_domain_reach": 3,
-    "rank_sum": 97,
-    "rank": 5
+    "rank_sum": 113,
+    "rank": 6
    }
   },
   {
@@ -1155,11 +1159,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 8,
-    "transitive_dependents": 5,
-    "betweenness": 0.0376,
+    "transitive_dependents": 6,
+    "betweenness": 0.0267,
     "cross_domain_reach": 3,
-    "rank_sum": 147,
-    "rank": 20
+    "rank_sum": 177,
+    "rank": 28
    }
   },
   {
@@ -1191,10 +1195,10 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 0,
-    "betweenness": 0.01,
+    "betweenness": 0.0074,
     "cross_domain_reach": 1,
-    "rank_sum": 306,
-    "rank": 89
+    "rank_sum": 356,
+    "rank": 106
    }
   },
   {
@@ -1212,9 +1216,12 @@
     "admissibility",
     "purpose-upstream",
     "reachable",
+    "suitability",
     "t0-open"
    ],
-   "cross_domain_relations": [],
+   "cross_domain_relations": [
+    "b0"
+   ],
    "evidence": [],
    "scripture_bounds": [],
    "intended_first_introduction": "Ch 4",
@@ -1232,11 +1239,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 8,
-    "transitive_dependents": 69,
-    "betweenness": 0.0597,
-    "cross_domain_reach": 1,
-    "rank_sum": 180,
-    "rank": 38
+    "transitive_dependents": 81,
+    "betweenness": 0.0659,
+    "cross_domain_reach": 2,
+    "rank_sum": 128,
+    "rank": 10
    }
   },
   {
@@ -1270,10 +1277,10 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 0,
-    "betweenness": 0.0028,
+    "betweenness": 0.0022,
     "cross_domain_reach": 2,
-    "rank_sum": 253,
-    "rank": 71
+    "rank_sum": 293,
+    "rank": 81
    }
   },
   {
@@ -1308,10 +1315,10 @@
    "metrics": {
     "prerequisite_depth": 17,
     "transitive_dependents": 0,
-    "betweenness": 0.0202,
+    "betweenness": 0.0176,
     "cross_domain_reach": 1,
-    "rank_sum": 238,
-    "rank": 63
+    "rank_sum": 273,
+    "rank": 71
    }
   },
   {
@@ -1326,6 +1333,7 @@
    ],
    "dependents": [
     "causation",
+    "closure",
     "compatibility",
     "constrained-stochasticity",
     "constraint-generative",
@@ -1360,10 +1368,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 9,
-    "transitive_dependents": 61,
-    "betweenness": 0.1107,
+    "transitive_dependents": 72,
+    "betweenness": 0.1097,
     "cross_domain_reach": 2,
-    "rank_sum": 104,
+    "rank_sum": 117,
     "rank": 9
    }
   },
@@ -1400,11 +1408,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 10,
-    "transitive_dependents": 54,
-    "betweenness": 0.0053,
+    "transitive_dependents": 65,
+    "betweenness": 0.0046,
     "cross_domain_reach": 1,
-    "rank_sum": 234,
-    "rank": 59
+    "rank_sum": 266,
+    "rank": 67
    }
   },
   {
@@ -1444,10 +1452,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 9,
-    "transitive_dependents": 56,
-    "betweenness": 0.0611,
+    "transitive_dependents": 67,
+    "betweenness": 0.0528,
     "cross_domain_reach": 2,
-    "rank_sum": 114,
+    "rank_sum": 131,
     "rank": 11
    }
   },
@@ -1483,11 +1491,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 11,
-    "transitive_dependents": 53,
-    "betweenness": 0.0076,
+    "transitive_dependents": 64,
+    "betweenness": 0.0063,
     "cross_domain_reach": 1,
-    "rank_sum": 223,
-    "rank": 53
+    "rank_sum": 258,
+    "rank": 64
    }
   },
   {
@@ -1505,7 +1513,8 @@
    "dependents": [
     "coordination",
     "identity-invariant",
-    "regularity"
+    "regularity",
+    "theatre"
    ],
    "cross_domain_relations": [
     "knowing-coherence"
@@ -1530,11 +1539,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 12,
-    "transitive_dependents": 50,
-    "betweenness": 0.1308,
+    "transitive_dependents": 61,
+    "betweenness": 0.1159,
     "cross_domain_reach": 3,
-    "rank_sum": 76,
-    "rank": 2
+    "rank_sum": 87,
+    "rank": 1
    }
   },
   {
@@ -1579,10 +1588,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 13,
-    "transitive_dependents": 46,
-    "betweenness": 0.0904,
+    "transitive_dependents": 56,
+    "betweenness": 0.0724,
     "cross_domain_reach": 2,
-    "rank_sum": 94,
+    "rank_sum": 109,
     "rank": 4
    }
   },
@@ -1632,10 +1641,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 15,
-    "transitive_dependents": 40,
-    "betweenness": 0.058,
+    "transitive_dependents": 50,
+    "betweenness": 0.05,
     "cross_domain_reach": 2,
-    "rank_sum": 99,
+    "rank_sum": 114,
     "rank": 7
    }
   },
@@ -1673,10 +1682,10 @@
    "metrics": {
     "prerequisite_depth": 18,
     "transitive_dependents": 0,
-    "betweenness": 0.0011,
+    "betweenness": 0.001,
     "cross_domain_reach": 2,
-    "rank_sum": 234,
-    "rank": 60
+    "rank_sum": 270,
+    "rank": 69
    }
   },
   {
@@ -1718,8 +1727,8 @@
     "transitive_dependents": 2,
     "betweenness": 0.0004,
     "cross_domain_reach": 2,
-    "rank_sum": 221,
-    "rank": 52
+    "rank_sum": 262,
+    "rank": 65
    }
   },
   {
@@ -1761,10 +1770,10 @@
    "metrics": {
     "prerequisite_depth": 16,
     "transitive_dependents": 6,
-    "betweenness": 0.0366,
+    "betweenness": 0.0314,
     "cross_domain_reach": 2,
-    "rank_sum": 134,
-    "rank": 17
+    "rank_sum": 162,
+    "rank": 22
    }
   },
   {
@@ -1797,11 +1806,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 10,
-    "transitive_dependents": 41,
-    "betweenness": 0.0062,
+    "transitive_dependents": 51,
+    "betweenness": 0.0054,
     "cross_domain_reach": 1,
-    "rank_sum": 237,
-    "rank": 62
+    "rank_sum": 270,
+    "rank": 70
    }
   },
   {
@@ -1838,11 +1847,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 14,
-    "transitive_dependents": 41,
-    "betweenness": 0.0028,
+    "transitive_dependents": 51,
+    "betweenness": 0.0022,
     "cross_domain_reach": 1,
-    "rank_sum": 233,
-    "rank": 58
+    "rank_sum": 269,
+    "rank": 68
    }
   },
   {
@@ -1882,10 +1891,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 16,
-    "transitive_dependents": 33,
-    "betweenness": 0.065,
+    "transitive_dependents": 43,
+    "betweenness": 0.0579,
     "cross_domain_reach": 2,
-    "rank_sum": 99,
+    "rank_sum": 114,
     "rank": 8
    }
   },
@@ -1920,10 +1929,10 @@
    "metrics": {
     "prerequisite_depth": 14,
     "transitive_dependents": 0,
-    "betweenness": 0.0016,
+    "betweenness": 0.0013,
     "cross_domain_reach": 1,
-    "rank_sum": 314,
-    "rank": 96
+    "rank_sum": 360,
+    "rank": 110
    }
   },
   {
@@ -1961,10 +1970,10 @@
    "metrics": {
     "prerequisite_depth": 17,
     "transitive_dependents": 0,
-    "betweenness": 0.0071,
+    "betweenness": 0.0063,
     "cross_domain_reach": 1,
-    "rank_sum": 283,
-    "rank": 82
+    "rank_sum": 326,
+    "rank": 94
    }
   },
   {
@@ -1997,11 +2006,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 7,
-    "transitive_dependents": 23,
-    "betweenness": 0.0254,
+    "transitive_dependents": 31,
+    "betweenness": 0.0188,
     "cross_domain_reach": 1,
-    "rank_sum": 226,
-    "rank": 56
+    "rank_sum": 256,
+    "rank": 62
    }
   },
   {
@@ -2036,11 +2045,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 8,
-    "transitive_dependents": 22,
-    "betweenness": 0.0092,
+    "transitive_dependents": 30,
+    "betweenness": 0.0075,
     "cross_domain_reach": 2,
-    "rank_sum": 190,
-    "rank": 41
+    "rank_sum": 214,
+    "rank": 44
    }
   },
   {
@@ -2078,11 +2087,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 17,
-    "transitive_dependents": 20,
-    "betweenness": 0.0571,
+    "transitive_dependents": 28,
+    "betweenness": 0.0488,
     "cross_domain_reach": 1,
-    "rank_sum": 169,
-    "rank": 31
+    "rank_sum": 193,
+    "rank": 38
    }
   },
   {
@@ -2116,8 +2125,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 313,
-    "rank": 95
+    "rank_sum": 362,
+    "rank": 112
    }
   },
   {
@@ -2152,11 +2161,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 18,
-    "transitive_dependents": 17,
-    "betweenness": 0.0304,
+    "transitive_dependents": 25,
+    "betweenness": 0.0217,
     "cross_domain_reach": 2,
-    "rank_sum": 112,
-    "rank": 10
+    "rank_sum": 132,
+    "rank": 12
    }
   },
   {
@@ -2188,8 +2197,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 318,
-    "rank": 99
+    "rank_sum": 367,
+    "rank": 115
    }
   },
   {
@@ -2204,7 +2213,8 @@
    ],
    "dependents": [
     "identity-coherer",
-    "receive"
+    "receive",
+    "tcr-domains"
    ],
    "cross_domain_relations": [],
    "evidence": [],
@@ -2224,11 +2234,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 10,
-    "transitive_dependents": 18,
-    "betweenness": 0.0117,
+    "transitive_dependents": 26,
+    "betweenness": 0.0174,
     "cross_domain_reach": 2,
     "rank_sum": 170,
-    "rank": 32
+    "rank": 27
    }
   },
   {
@@ -2250,6 +2260,7 @@
     "life",
     "nested-tcr",
     "relational-identity-compat",
+    "tcr-domains",
     "tcr-recursive"
    ],
    "cross_domain_relations": [
@@ -2283,10 +2294,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 19,
-    "transitive_dependents": 14,
-    "betweenness": 0.1858,
+    "transitive_dependents": 22,
+    "betweenness": 0.1713,
     "cross_domain_reach": 2,
-    "rank_sum": 82,
+    "rank_sum": 96,
     "rank": 3
    }
   },
@@ -2319,10 +2330,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0055,
+    "betweenness": 0.0043,
     "cross_domain_reach": 1,
-    "rank_sum": 273,
-    "rank": 77
+    "rank_sum": 316,
+    "rank": 88
    }
   },
   {
@@ -2358,10 +2369,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0168,
+    "betweenness": 0.0135,
     "cross_domain_reach": 1,
-    "rank_sum": 239,
-    "rank": 64
+    "rank_sum": 276,
+    "rank": 75
    }
   },
   {
@@ -2396,8 +2407,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 308,
-    "rank": 90
+    "rank_sum": 356,
+    "rank": 107
    }
   },
   {
@@ -2432,11 +2443,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 12,
-    "transitive_dependents": 8,
-    "betweenness": 0.0017,
+    "transitive_dependents": 14,
+    "betweenness": 0.0013,
     "cross_domain_reach": 1,
-    "rank_sum": 281,
-    "rank": 81
+    "rank_sum": 313,
+    "rank": 87
    }
   },
   {
@@ -2473,10 +2484,10 @@
    "metrics": {
     "prerequisite_depth": 12,
     "transitive_dependents": 3,
-    "betweenness": 0.0032,
+    "betweenness": 0.0025,
     "cross_domain_reach": 1,
-    "rank_sum": 286,
-    "rank": 85
+    "rank_sum": 339,
+    "rank": 97
    }
   },
   {
@@ -2511,8 +2522,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 346,
-    "rank": 110
+    "rank_sum": 395,
+    "rank": 125
    }
   },
   {
@@ -2555,11 +2566,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 13,
-    "transitive_dependents": 7,
-    "betweenness": 0.0841,
+    "transitive_dependents": 13,
+    "betweenness": 0.0685,
     "cross_domain_reach": 2,
-    "rank_sum": 132,
-    "rank": 16
+    "rank_sum": 139,
+    "rank": 13
    }
   },
   {
@@ -2593,8 +2604,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 350,
-    "rank": 112
+    "rank_sum": 399,
+    "rank": 126
    }
   },
   {
@@ -2639,10 +2650,10 @@
    "metrics": {
     "prerequisite_depth": 14,
     "transitive_dependents": 1,
-    "betweenness": 0.0506,
+    "betweenness": 0.0381,
     "cross_domain_reach": 1,
-    "rank_sum": 239,
-    "rank": 65
+    "rank_sum": 273,
+    "rank": 72
    }
   },
   {
@@ -2677,10 +2688,10 @@
    "metrics": {
     "prerequisite_depth": 15,
     "transitive_dependents": 0,
-    "betweenness": 0.0274,
+    "betweenness": 0.0199,
     "cross_domain_reach": 2,
-    "rank_sum": 200,
-    "rank": 42
+    "rank_sum": 231,
+    "rank": 51
    }
   },
   {
@@ -2712,10 +2723,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 3,
-    "betweenness": 0.0122,
+    "betweenness": 0.0107,
     "cross_domain_reach": 2,
-    "rank_sum": 204,
-    "rank": 45
+    "rank_sum": 238,
+    "rank": 56
    }
   },
   {
@@ -2753,11 +2764,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 17,
-    "transitive_dependents": 16,
-    "betweenness": 0.0178,
+    "transitive_dependents": 24,
+    "betweenness": 0.0137,
     "cross_domain_reach": 2,
-    "rank_sum": 139,
-    "rank": 18
+    "rank_sum": 158,
+    "rank": 19
    }
   },
   {
@@ -2791,10 +2802,10 @@
    "metrics": {
     "prerequisite_depth": 18,
     "transitive_dependents": 1,
-    "betweenness": 0.0038,
+    "betweenness": 0.0027,
     "cross_domain_reach": 2,
-    "rank_sum": 217,
-    "rank": 49
+    "rank_sum": 255,
+    "rank": 61
    }
   },
   {
@@ -2809,7 +2820,8 @@
     "possibility"
    ],
    "dependents": [
-    "non-agentic"
+    "non-agentic",
+    "theatre"
    ],
    "cross_domain_relations": [
     "non-agentic"
@@ -2833,11 +2845,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 9,
-    "transitive_dependents": 4,
-    "betweenness": 0.0069,
+    "transitive_dependents": 6,
+    "betweenness": 0.0122,
     "cross_domain_reach": 2,
-    "rank_sum": 228,
-    "rank": 57
+    "rank_sum": 231,
+    "rank": 52
    }
   },
   {
@@ -2876,11 +2888,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 10,
-    "transitive_dependents": 3,
-    "betweenness": 0.0077,
+    "transitive_dependents": 4,
+    "betweenness": 0.0065,
     "cross_domain_reach": 2,
-    "rank_sum": 223,
-    "rank": 54
+    "rank_sum": 254,
+    "rank": 59
    }
   },
   {
@@ -2913,10 +2925,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 0,
-    "betweenness": 0.0028,
+    "betweenness": 0.0022,
     "cross_domain_reach": 1,
-    "rank_sum": 348,
-    "rank": 111
+    "rank_sum": 393,
+    "rank": 124
    }
   },
   {
@@ -2954,10 +2966,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0729,
+    "betweenness": 0.1089,
     "cross_domain_reach": 3,
-    "rank_sum": 128,
-    "rank": 13
+    "rank_sum": 143,
+    "rank": 15
    }
   },
   {
@@ -2972,9 +2984,11 @@
     "tcr"
    ],
    "dependents": [
-    "higher-order"
+    "higher-order",
+    "macro-agency"
    ],
    "cross_domain_relations": [
+    "macro-agency",
     "tcr"
    ],
    "evidence": [],
@@ -2995,11 +3009,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 20,
-    "transitive_dependents": 3,
-    "betweenness": 0.0094,
+    "transitive_dependents": 9,
+    "betweenness": 0.0147,
     "cross_domain_reach": 2,
-    "rank_sum": 173,
-    "rank": 34
+    "rank_sum": 150,
+    "rank": 18
    }
   },
   {
@@ -3036,11 +3050,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 21,
-    "transitive_dependents": 2,
-    "betweenness": 0.0167,
+    "transitive_dependents": 8,
+    "betweenness": 0.0115,
     "cross_domain_reach": 2,
-    "rank_sum": 153,
-    "rank": 21
+    "rank_sum": 164,
+    "rank": 23
    }
   },
   {
@@ -3074,10 +3088,10 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 0,
-    "betweenness": 0.019,
+    "betweenness": 0.0128,
     "cross_domain_reach": 3,
-    "rank_sum": 166,
-    "rank": 27
+    "rank_sum": 200,
+    "rank": 39
    }
   },
   {
@@ -3120,11 +3134,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 19,
-    "transitive_dependents": 10,
-    "betweenness": 0.0768,
+    "transitive_dependents": 13,
+    "betweenness": 0.0616,
     "cross_domain_reach": 3,
-    "rank_sum": 73,
-    "rank": 1
+    "rank_sum": 90,
+    "rank": 2
    }
   },
   {
@@ -3163,10 +3177,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0554,
+    "betweenness": 0.0357,
     "cross_domain_reach": 2,
-    "rank_sum": 175,
-    "rank": 35
+    "rank_sum": 203,
+    "rank": 42
    }
   },
   {
@@ -3204,11 +3218,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 18,
-    "transitive_dependents": 12,
-    "betweenness": 0.007,
+    "transitive_dependents": 15,
+    "betweenness": 0.0059,
     "cross_domain_reach": 2,
-    "rank_sum": 176,
-    "rank": 36
+    "rank_sum": 200,
+    "rank": 40
    }
   },
   {
@@ -3221,7 +3235,9 @@
    "prerequisites": [
     "personhood"
    ],
-   "dependents": [],
+   "dependents": [
+    "human-ac"
+   ],
    "cross_domain_relations": [],
    "evidence": [],
    "scripture_bounds": [],
@@ -3239,11 +3255,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 20,
-    "transitive_dependents": 0,
-    "betweenness": 0.0,
+    "transitive_dependents": 2,
+    "betweenness": 0.0064,
     "cross_domain_reach": 1,
-    "rank_sum": 330,
-    "rank": 105
+    "rank_sum": 292,
+    "rank": 79
    }
   },
   {
@@ -3277,11 +3293,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 20,
-    "transitive_dependents": 6,
-    "betweenness": 0.0099,
+    "transitive_dependents": 7,
+    "betweenness": 0.0084,
     "cross_domain_reach": 2,
-    "rank_sum": 167,
-    "rank": 29
+    "rank_sum": 192,
+    "rank": 37
    }
   },
   {
@@ -3317,11 +3333,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 21,
-    "transitive_dependents": 5,
-    "betweenness": 0.0074,
+    "transitive_dependents": 6,
+    "betweenness": 0.0063,
     "cross_domain_reach": 2,
-    "rank_sum": 170,
-    "rank": 33
+    "rank_sum": 201,
+    "rank": 41
    }
   },
   {
@@ -3364,11 +3380,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 22,
-    "transitive_dependents": 4,
-    "betweenness": 0.055,
+    "transitive_dependents": 5,
+    "betweenness": 0.0481,
     "cross_domain_reach": 2,
-    "rank_sum": 121,
-    "rank": 12
+    "rank_sum": 144,
+    "rank": 16
    }
   },
   {
@@ -3402,8 +3418,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 319,
-    "rank": 100
+    "rank_sum": 362,
+    "rank": 113
    }
   },
   {
@@ -3418,6 +3434,7 @@
     "divine-action"
    ],
    "dependents": [
+    "intention-fulfilled",
     "resurrection"
    ],
    "cross_domain_relations": [
@@ -3442,11 +3459,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 23,
-    "transitive_dependents": 1,
-    "betweenness": 0.0209,
+    "transitive_dependents": 2,
+    "betweenness": 0.028,
     "cross_domain_reach": 2,
-    "rank_sum": 157,
-    "rank": 22
+    "rank_sum": 164,
+    "rank": 24
    }
   },
   {
@@ -3482,10 +3499,10 @@
    "metrics": {
     "prerequisite_depth": 24,
     "transitive_dependents": 0,
-    "betweenness": 0.0102,
+    "betweenness": 0.01,
     "cross_domain_reach": 2,
-    "rank_sum": 209,
-    "rank": 46
+    "rank_sum": 229,
+    "rank": 50
    }
   },
   {
@@ -3522,11 +3539,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 11,
-    "transitive_dependents": 2,
-    "betweenness": 0.0148,
+    "transitive_dependents": 3,
+    "betweenness": 0.0122,
     "cross_domain_reach": 2,
-    "rank_sum": 215,
-    "rank": 48
+    "rank_sum": 241,
+    "rank": 57
    }
   },
   {
@@ -3561,11 +3578,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 7,
-    "transitive_dependents": 4,
-    "betweenness": 0.0128,
+    "transitive_dependents": 9,
+    "betweenness": 0.0096,
     "cross_domain_reach": 2,
-    "rank_sum": 235,
-    "rank": 61
+    "rank_sum": 254,
+    "rank": 60
    }
   },
   {
@@ -3599,11 +3616,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 14,
-    "transitive_dependents": 1,
-    "betweenness": 0.0163,
+    "transitive_dependents": 6,
+    "betweenness": 0.0119,
     "cross_domain_reach": 2,
-    "rank_sum": 214,
-    "rank": 47
+    "rank_sum": 225,
+    "rank": 48
    }
   },
   {
@@ -3634,11 +3651,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 8,
-    "transitive_dependents": 2,
-    "betweenness": 0.0059,
+    "transitive_dependents": 7,
+    "betweenness": 0.0034,
     "cross_domain_reach": 1,
-    "rank_sum": 322,
-    "rank": 102
+    "rank_sum": 352,
+    "rank": 104
    }
   },
   {
@@ -3652,7 +3669,9 @@
     "material-organisation",
     "matter"
    ],
-   "dependents": [],
+   "dependents": [
+    "non-emergence"
+   ],
    "cross_domain_relations": [
     "emergence-grammar"
    ],
@@ -3673,11 +3692,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 18,
-    "transitive_dependents": 0,
-    "betweenness": 0.0063,
+    "transitive_dependents": 5,
+    "betweenness": 0.0118,
     "cross_domain_reach": 2,
-    "rank_sum": 261,
-    "rank": 72
+    "rank_sum": 214,
+    "rank": 45
    }
   },
   {
@@ -3711,10 +3730,10 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 0,
-    "betweenness": 0.013,
+    "betweenness": 0.0092,
     "cross_domain_reach": 2,
-    "rank_sum": 284,
-    "rank": 83
+    "rank_sum": 323,
+    "rank": 93
    }
   },
   {
@@ -3750,10 +3769,10 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 1,
-    "betweenness": 0.0011,
+    "betweenness": 0.0012,
     "cross_domain_reach": 2,
-    "rank_sum": 309,
-    "rank": 92
+    "rank_sum": 344,
+    "rank": 99
    }
   },
   {
@@ -3788,10 +3807,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 1,
-    "betweenness": 0.0017,
+    "betweenness": 0.0013,
     "cross_domain_reach": 2,
-    "rank_sum": 316,
-    "rank": 97
+    "rank_sum": 354,
+    "rank": 105
    }
   },
   {
@@ -3827,8 +3846,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 2,
-    "rank_sum": 369,
-    "rank": 115
+    "rank_sum": 409,
+    "rank": 130
    }
   },
   {
@@ -3861,11 +3880,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 9,
-    "transitive_dependents": 3,
-    "betweenness": 0.0004,
+    "transitive_dependents": 9,
+    "betweenness": 0.0003,
     "cross_domain_reach": 2,
-    "rank_sum": 285,
-    "rank": 84
+    "rank_sum": 301,
+    "rank": 83
    }
   },
   {
@@ -3900,11 +3919,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 19,
-    "transitive_dependents": 4,
-    "betweenness": 0.0221,
+    "transitive_dependents": 10,
+    "betweenness": 0.0132,
     "cross_domain_reach": 2,
-    "rank_sum": 167,
-    "rank": 30
+    "rank_sum": 180,
+    "rank": 29
    }
   },
   {
@@ -3936,10 +3955,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0103,
+    "betweenness": 0.0051,
     "cross_domain_reach": 2,
-    "rank_sum": 239,
-    "rank": 66
+    "rank_sum": 289,
+    "rank": 78
    }
   },
   {
@@ -3977,11 +3996,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 20,
-    "transitive_dependents": 2,
-    "betweenness": 0.0578,
+    "transitive_dependents": 8,
+    "betweenness": 0.0426,
     "cross_domain_reach": 2,
     "rank_sum": 161,
-    "rank": 23
+    "rank": 21
    }
   },
   {
@@ -3996,6 +4015,7 @@
     "relational-identity-compat"
    ],
    "dependents": [
+    "capability-domain",
     "order-parameter"
    ],
    "cross_domain_relations": [
@@ -4017,11 +4037,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 22,
-    "transitive_dependents": 1,
-    "betweenness": 0.0257,
-    "cross_domain_reach": 1,
-    "rank_sum": 219,
-    "rank": 50
+    "transitive_dependents": 7,
+    "betweenness": 0.0302,
+    "cross_domain_reach": 2,
+    "rank_sum": 159,
+    "rank": 20
    }
   },
   {
@@ -4055,8 +4075,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 332,
-    "rank": 107
+    "rank_sum": 373,
+    "rank": 119
    }
   },
   {
@@ -4092,11 +4112,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 5,
-    "betweenness": 0.0217,
+    "transitive_dependents": 6,
+    "betweenness": 0.0182,
     "cross_domain_reach": 2,
-    "rank_sum": 249,
-    "rank": 69
+    "rank_sum": 285,
+    "rank": 77
    }
   },
   {
@@ -4111,7 +4131,8 @@
     "true-logic"
    ],
    "dependents": [
-    "not-proof"
+    "not-proof",
+    "three-coherences"
    ],
    "cross_domain_relations": [
     "true-logic"
@@ -4132,11 +4153,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 4,
-    "transitive_dependents": 3,
+    "transitive_dependents": 4,
     "betweenness": 0.016,
     "cross_domain_reach": 2,
-    "rank_sum": 261,
-    "rank": 73
+    "rank_sum": 282,
+    "rank": 76
    }
   },
   {
@@ -4170,10 +4191,10 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 1,
-    "betweenness": 0.0016,
+    "betweenness": 0.001,
     "cross_domain_reach": 2,
-    "rank_sum": 311,
-    "rank": 94
+    "rank_sum": 351,
+    "rank": 103
    }
   },
   {
@@ -4206,10 +4227,10 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 0,
-    "betweenness": 0.0024,
+    "betweenness": 0.0018,
     "cross_domain_reach": 2,
-    "rank_sum": 331,
-    "rank": 106
+    "rank_sum": 370,
+    "rank": 117
    }
   },
   {
@@ -4241,10 +4262,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 0,
-    "betweenness": 0.0126,
+    "betweenness": 0.0095,
     "cross_domain_reach": 2,
-    "rank_sum": 325,
-    "rank": 104
+    "rank_sum": 362,
+    "rank": 114
    }
   },
   {
@@ -4283,10 +4304,10 @@
    "metrics": {
     "prerequisite_depth": 5,
     "transitive_dependents": 1,
-    "betweenness": 0.0154,
+    "betweenness": 0.013,
     "cross_domain_reach": 3,
-    "rank_sum": 223,
-    "rank": 55
+    "rank_sum": 245,
+    "rank": 58
    }
   },
   {
@@ -4318,8 +4339,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 2,
-    "rank_sum": 362,
-    "rank": 114
+    "rank_sum": 401,
+    "rank": 128
    }
   },
   {
@@ -4354,10 +4375,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 1,
-    "betweenness": 0.0091,
+    "betweenness": 0.0075,
     "cross_domain_reach": 2,
-    "rank_sum": 274,
-    "rank": 79
+    "rank_sum": 302,
+    "rank": 85
    }
   },
   {
@@ -4393,10 +4414,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 2,
-    "betweenness": 0.0137,
+    "betweenness": 0.0127,
     "cross_domain_reach": 2,
-    "rank_sum": 248,
-    "rank": 68
+    "rank_sum": 275,
+    "rank": 74
    }
   },
   {
@@ -4430,10 +4451,10 @@
    "metrics": {
     "prerequisite_depth": 11,
     "transitive_dependents": 2,
-    "betweenness": 0.0006,
+    "betweenness": 0.0005,
     "cross_domain_reach": 2,
-    "rank_sum": 292,
-    "rank": 86
+    "rank_sum": 333,
+    "rank": 96
    }
   },
   {
@@ -4470,10 +4491,10 @@
    "metrics": {
     "prerequisite_depth": 12,
     "transitive_dependents": 1,
-    "betweenness": 0.0077,
+    "betweenness": 0.0065,
     "cross_domain_reach": 1,
-    "rank_sum": 310,
-    "rank": 93
+    "rank_sum": 347,
+    "rank": 100
    }
   },
   {
@@ -4506,10 +4527,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0103,
+    "betweenness": 0.0081,
     "cross_domain_reach": 1,
-    "rank_sum": 298,
-    "rank": 87
+    "rank_sum": 339,
+    "rank": 98
    }
   },
   {
@@ -4542,10 +4563,10 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 0,
-    "betweenness": 0.0012,
+    "betweenness": 0.001,
     "cross_domain_reach": 1,
-    "rank_sum": 344,
-    "rank": 109
+    "rank_sum": 390,
+    "rank": 123
    }
   },
   {
@@ -4582,8 +4603,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 2,
-    "rank_sum": 336,
-    "rank": 108
+    "rank_sum": 374,
+    "rank": 120
    }
   },
   {
@@ -4619,10 +4640,10 @@
    "metrics": {
     "prerequisite_depth": 23,
     "transitive_dependents": 0,
-    "betweenness": 0.0024,
+    "betweenness": 0.002,
     "cross_domain_reach": 1,
-    "rank_sum": 320,
-    "rank": 101
+    "rank_sum": 359,
+    "rank": 109
    }
   },
   {
@@ -4656,8 +4677,692 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 443,
-    "rank": 116
+    "rank_sum": 491,
+    "rank": 132
+   }
+  },
+  {
+   "id": "anticipatory-coherence",
+   "term": "Anticipatory coherence",
+   "definition": "The author's definition: the intentional constitution of present capabilities, constraints and relationships in view of an intended future whole. Applied to creation (the author's premise): earlier domains constituted from inception in view of later ones; coherence belongs to creative intention, not only to created reality.",
+   "epistemic_category": "theological premise (author) + working definition",
+   "research_maturity": "working",
+   "domain": "theology",
+   "prerequisites": [
+    "bara-acts",
+    "creator-creature"
+   ],
+   "dependents": [
+    "discontinuity-unity",
+    "human-ac",
+    "suitability",
+    "two-orders"
+   ],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [
+    "S-isa4518"
+   ],
+   "intended_first_introduction": "Ch 1",
+   "reactivation_points": [
+    "Ch 2",
+    "Ch 4",
+    "Ch 10",
+    "Ch 12",
+    "Ch 16"
+   ],
+   "example_needed": "light fitted to eyes before there was any eye",
+   "common_misunderstanding": "retrocausality; that later domains are adaptations of, or emergences from, earlier ones",
+   "conceptual_difficulty": 4,
+   "abstraction_level": 5,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": true,
+   "context_load_hint": 12,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 4,
+    "transitive_dependents": 7,
+    "betweenness": 0.0817,
+    "cross_domain_reach": 3,
+    "rank_sum": 186,
+    "rank": 33
+   }
+  },
+  {
+   "id": "two-orders",
+   "term": "Orders of intention and realisation",
+   "definition": "In intention the culmination informs earlier requirements (B3 → B2 → B1); in realisation creation comes to be from its foundation (B0 → B1 → B2 → B3). Not opposed causal flows; not retrocausal.",
+   "epistemic_category": "ontological inference",
+   "research_maturity": "working",
+   "domain": "theology",
+   "prerequisites": [
+    "anticipatory-coherence"
+   ],
+   "dependents": [
+    "intention-fulfilled"
+   ],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [
+    "S-acts1724"
+   ],
+   "intended_first_introduction": "Ch 1",
+   "reactivation_points": [
+    "Ch 4",
+    "Ch 15"
+   ],
+   "example_needed": "an architect's drawing decides the depth of the foundations",
+   "common_misunderstanding": "that the future acts on the past",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 2,
+   "decomposable": false,
+   "context_load_hint": 9,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 5,
+    "transitive_dependents": 1,
+    "betweenness": 0.0077,
+    "cross_domain_reach": 1,
+    "rank_sum": 385,
+    "rank": 122
+   }
+  },
+  {
+   "id": "bara-acts",
+   "term": "Three creative acts (B1, B2, B3)",
+   "definition": "The author's reading of the three places Genesis 1 uses bara (1:1; 1:21; 1:27; five occurrences): physical existence; macroscale integrated agency; human persons. Cumulative domains. Consistent with the Hebrew, not entailed by it.",
+   "epistemic_category": "theological interpretation (author)",
+   "research_maturity": "working",
+   "domain": "theology",
+   "prerequisites": [
+    "creation-real",
+    "scripture"
+   ],
+   "dependents": [
+    "anticipatory-coherence",
+    "b0",
+    "capability-domain",
+    "creation-formation",
+    "tcr-domains"
+   ],
+   "cross_domain_relations": [
+    "tcr-domains"
+   ],
+   "evidence": [
+    "E-lex"
+   ],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 1",
+   "reactivation_points": [
+    "Ch 3",
+    "Ch 10",
+    "Ch 11",
+    "Ch 12",
+    "Ch 16"
+   ],
+   "example_needed": "Genesis 1:1, 1:21, 1:27",
+   "common_misunderstanding": "that bara, asah and yatsar are three dictionary boxes; that the lexicon proves the reading",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": true,
+   "context_load_hint": 10,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 3,
+    "transitive_dependents": 15,
+    "betweenness": 0.0489,
+    "cross_domain_reach": 3,
+    "rank_sum": 186,
+    "rank": 34
+   }
+  },
+  {
+   "id": "b0",
+   "term": "B0",
+   "definition": "The absence of the created material and perceptual order; not the absence of God, spiritual reality or divine intention; not a state, realm or time; not T0.",
+   "epistemic_category": "working definition",
+   "research_maturity": "working",
+   "domain": "theology",
+   "prerequisites": [
+    "bara-acts"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [
+    "possibility"
+   ],
+   "evidence": [],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 1",
+   "reactivation_points": [
+    "Ch 4"
+   ],
+   "example_needed": "before Genesis 1:1",
+   "common_misunderstanding": "that B0 is T0; that B0 is a 'nothing' with properties",
+   "conceptual_difficulty": 2,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 2,
+   "decomposable": false,
+   "context_load_hint": 8,
+   "load_bearing_declared": false,
+   "metrics": {
+    "prerequisite_depth": 4,
+    "transitive_dependents": 0,
+    "betweenness": 0.0046,
+    "cross_domain_reach": 2,
+    "rank_sum": 400,
+    "rank": 127
+   }
+  },
+  {
+   "id": "creation-formation",
+   "term": "Creation, formation and ontology",
+   "definition": "Three questions: what God brings into being as new capability; how what exists is shaped and brought forth within a domain; what kind of reality results.",
+   "epistemic_category": "ontological inference",
+   "research_maturity": "working",
+   "domain": "theology",
+   "prerequisites": [
+    "bara-acts"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [
+    "S-gen120"
+   ],
+   "intended_first_introduction": "Ch 1",
+   "reactivation_points": [
+    "Ch 10",
+    "Ch 11"
+   ],
+   "example_needed": "land animals brought forth and made within the life created at 1:21",
+   "common_misunderstanding": "that every 'let the earth bring forth' is a new creation",
+   "conceptual_difficulty": 2,
+   "abstraction_level": 3,
+   "simultaneously_interacting_concepts": 2,
+   "decomposable": false,
+   "context_load_hint": 7,
+   "load_bearing_declared": false,
+   "metrics": {
+    "prerequisite_depth": 4,
+    "transitive_dependents": 0,
+    "betweenness": 0.0,
+    "cross_domain_reach": 1,
+    "rank_sum": 499,
+    "rank": 133
+   }
+  },
+  {
+   "id": "capability-domain",
+   "term": "Capability and capability domain",
+   "definition": "A capability is a kind of consequential operation (what configurations can be, receive, integrate and make consequential); a capability domain is what a creative act introduces, cumulatively. Distinct from an order of organisation within the grammar of emergence.",
+   "epistemic_category": "working definition",
+   "research_maturity": "working",
+   "domain": "physical",
+   "prerequisites": [
+    "bara-acts",
+    "emergence-grammar"
+   ],
+   "dependents": [
+    "non-emergence"
+   ],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 8",
+   "reactivation_points": [
+    "Ch 10"
+   ],
+   "example_needed": "a melody is a new identity in air, not a new power of air",
+   "common_misunderstanding": "that a capability is a substance; that climbing orders reaches a new domain",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": false,
+   "context_load_hint": 10,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 23,
+    "transitive_dependents": 5,
+    "betweenness": 0.0075,
+    "cross_domain_reach": 2,
+    "rank_sum": 223,
+    "rank": 47
+   }
+  },
+  {
+   "id": "non-emergence",
+   "term": "Non-emergence principle",
+   "definition": "Emergence is permitted within each domain; the defining capabilities of a later creative domain do not emerge from the earlier ones. Denies sufficiency, not mechanism.",
+   "epistemic_category": "author's metaphysical thesis",
+   "research_maturity": "working",
+   "domain": "theology",
+   "prerequisites": [
+    "capability-domain",
+    "two-emergences"
+   ],
+   "dependents": [
+    "closure",
+    "discontinuity-unity",
+    "macro-agency"
+   ],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 10",
+   "reactivation_points": [
+    "Ch 11",
+    "Ch 12",
+    "Ch 15",
+    "Ch 16"
+   ],
+   "example_needed": "how a woodlouse moves versus where integrated agency comes from",
+   "common_misunderstanding": "that it denies biology's mechanisms; that it needs a vital fluid; that it settles the history of kinds",
+   "conceptual_difficulty": 4,
+   "abstraction_level": 5,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": true,
+   "context_load_hint": 12,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 24,
+    "transitive_dependents": 4,
+    "betweenness": 0.0482,
+    "cross_domain_reach": 2,
+    "rank_sum": 169,
+    "rank": 26
+   }
+  },
+  {
+   "id": "closure",
+   "term": "Admissible closure and irreducibility",
+   "definition": "Cl(C): everything a domain's capabilities can produce by its own admissible operations over any history; K irreducible if K ∉ Cl(C); capability sets fixed independently to avoid circularity. Defines the thesis; is not evidence for it.",
+   "epistemic_category": "working definition (formal)",
+   "research_maturity": "working",
+   "domain": "physical",
+   "prerequisites": [
+    "admissibility",
+    "non-emergence"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 10",
+   "reactivation_points": [
+    "App E"
+   ],
+   "example_needed": "Appendix E.11",
+   "common_misunderstanding": "that a tidy definition proves a discontinuity; that failing to find a derivation proves irreducibility",
+   "conceptual_difficulty": 4,
+   "abstraction_level": 5,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": false,
+   "context_load_hint": 12,
+   "load_bearing_declared": false,
+   "metrics": {
+    "prerequisite_depth": 25,
+    "transitive_dependents": 0,
+    "betweenness": 0.0087,
+    "cross_domain_reach": 2,
+    "rank_sum": 273,
+    "rank": 73
+   }
+  },
+  {
+   "id": "discontinuity-unity",
+   "term": "Ontological discontinuity within teleological unity",
+   "definition": "Domains differ in what they are fundamentally able to do and belong to one intention; distinct in origin, irreducible in capability, inseparable in intended function.",
+   "epistemic_category": "ontological inference (from author's premises)",
+   "research_maturity": "working",
+   "domain": "theology",
+   "prerequisites": [
+    "anticipatory-coherence",
+    "non-emergence"
+   ],
+   "dependents": [
+    "dependency-types"
+   ],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 10",
+   "reactivation_points": [
+    "Ch 11",
+    "Ch 16"
+   ],
+   "example_needed": "a person acts through an animal body in a physical world",
+   "common_misunderstanding": "that discontinuity means disconnection; that unity means one kind",
+   "conceptual_difficulty": 4,
+   "abstraction_level": 5,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": false,
+   "context_load_hint": 12,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 25,
+    "transitive_dependents": 1,
+    "betweenness": 0.0056,
+    "cross_domain_reach": 1,
+    "rank_sum": 301,
+    "rank": 84
+   }
+  },
+  {
+   "id": "suitability",
+   "term": "Suitability without sufficiency",
+   "definition": "B1 is anticipatorily suitable for B2 and B3 (they can operate within its possibilities) without being sufficient for them (it does not contain their defining capabilities).",
+   "epistemic_category": "ontological inference",
+   "research_maturity": "working",
+   "domain": "physical",
+   "prerequisites": [
+    "anticipatory-coherence",
+    "possibility"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [
+    "E-fitness"
+   ],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 4",
+   "reactivation_points": [
+    "Ch 10"
+   ],
+   "example_needed": "a concert hall built before its orchestra",
+   "common_misunderstanding": "that 'made for' means 'able to produce'",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": false,
+   "context_load_hint": 10,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 9,
+    "transitive_dependents": 0,
+    "betweenness": 0.0109,
+    "cross_domain_reach": 2,
+    "rank_sum": 349,
+    "rank": 102
+   }
+  },
+  {
+   "id": "macro-agency",
+   "term": "Macroscale integrated agency (B2)",
+   "definition": "Organism-level integrated sensing and response, navigation, locomotion and handling, adaptive behaviour, kind-specific design, sustained organismic identity, consequential ecological participation. Provisional; scale as an entry point, not a ruler.",
+   "epistemic_category": "RS working hypothesis (author's provisional category)",
+   "research_maturity": "frontier",
+   "domain": "theology",
+   "prerequisites": [
+    "life",
+    "non-emergence"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [
+    "life"
+   ],
+   "evidence": [],
+   "scripture_bounds": [
+    "S-gen120"
+   ],
+   "intended_first_introduction": "Ch 1",
+   "reactivation_points": [
+    "Ch 7",
+    "Ch 10",
+    "Ch 11"
+   ],
+   "example_needed": "a woodlouse running from the light while the root stays",
+   "common_misunderstanding": "that B2 is motion, sensing, complexity or size; that sponges refute it",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": true,
+   "context_load_hint": 10,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 25,
+    "transitive_dependents": 0,
+    "betweenness": 0.0009,
+    "cross_domain_reach": 1,
+    "rank_sum": 375,
+    "rank": 121
+   }
+  },
+  {
+   "id": "tcr-domains",
+   "term": "T-C-R across the three domains",
+   "definition": "One grammar through registration (B1), perception (B2) and interpretation (B3); novelty shows as what a receiver can receive, integrate and make consequential. The acts are not T, C and R. Explains interoperability between domains, not their novel capabilities.",
+   "epistemic_category": "RS working hypothesis (interpretive)",
+   "research_maturity": "frontier",
+   "domain": "physical",
+   "prerequisites": [
+    "bara-acts",
+    "compatibility",
+    "tcr"
+   ],
+   "dependents": [
+    "dependency-types"
+   ],
+   "cross_domain_relations": [
+    "bara-acts"
+   ],
+   "evidence": [],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 7",
+   "reactivation_points": [
+    "Ch 16"
+   ],
+   "example_needed": "light on the stone, a blackbird's perception, a person's recognition",
+   "common_misunderstanding": "B1 = transmit, B2 = carry, B3 = receive; shared grammar = shared nature",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 4,
+   "decomposable": false,
+   "context_load_hint": 11,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 20,
+    "transitive_dependents": 1,
+    "betweenness": 0.0344,
+    "cross_domain_reach": 2,
+    "rank_sum": 225,
+    "rank": 49
+   }
+  },
+  {
+   "id": "theatre",
+   "term": "Theatre of stochasticity",
+   "definition": "The author's phrase: creation is 'a deterministically created theatre of stochasticity'. Creative acts determine capabilities and constraints; outcomes are not all fixed; persons act. Stochasticity is not freedom.",
+   "epistemic_category": "theological interpretation (author)",
+   "research_maturity": "working",
+   "domain": "physical",
+   "prerequisites": [
+    "constrained-stochasticity",
+    "purpose-upstream"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [
+    "S-john316"
+   ],
+   "intended_first_introduction": "Ch 5",
+   "reactivation_points": [
+    "Ch 13"
+   ],
+   "example_needed": "the stage is built as intended; the performances are not recordings",
+   "common_misunderstanding": "that 'determined' means Ch5 determinism; that chance explains choice",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": false,
+   "context_load_hint": 10,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 13,
+    "transitive_dependents": 0,
+    "betweenness": 0.0037,
+    "cross_domain_reach": 1,
+    "rank_sum": 410,
+    "rank": 131
+   }
+  },
+  {
+   "id": "human-ac",
+   "term": "Human anticipatory coherence (image)",
+   "definition": "Reflective, accountable, communicable, coherence-seeking anticipation (conceive, understand, reason back, establish, realise, evaluate): the author's proposed finite expression of the image of God. Not creation from nothing; animal planning acknowledged.",
+   "epistemic_category": "theological interpretation (author)",
+   "research_maturity": "working",
+   "domain": "theology",
+   "prerequisites": [
+    "anticipatory-coherence",
+    "image"
+   ],
+   "dependents": [
+    "three-coherences"
+   ],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [
+    "S-luke1428"
+   ],
+   "intended_first_introduction": "Ch 12",
+   "reactivation_points": [
+    "Ch 14",
+    "Ch 16"
+   ],
+   "example_needed": "the tower builder who counts the cost (Luke 14:28-30)",
+   "common_misunderstanding": "that animals do not plan; that human making is ex nihilo",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": true,
+   "context_load_hint": 10,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 21,
+    "transitive_dependents": 1,
+    "betweenness": 0.0141,
+    "cross_domain_reach": 2,
+    "rank_sum": 233,
+    "rank": 53
+   }
+  },
+  {
+   "id": "three-coherences",
+   "term": "Ontological, epistemological and moral coherence",
+   "definition": "The coherence of reality, of understanding, and of responsible agency: connected, not identical; consistency is not goodness.",
+   "epistemic_category": "ontological inference",
+   "research_maturity": "working",
+   "domain": "method",
+   "prerequisites": [
+    "human-ac",
+    "inferential-logic"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [
+    "S-gen65"
+   ],
+   "intended_first_introduction": "Ch 2",
+   "reactivation_points": [
+    "Ch 12",
+    "Ch 15"
+   ],
+   "example_needed": "Babel: coherent and wrong",
+   "common_misunderstanding": "that a consistent plan is thereby good",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": false,
+   "context_load_hint": 10,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 22,
+    "transitive_dependents": 0,
+    "betweenness": 0.0036,
+    "cross_domain_reach": 2,
+    "rank_sum": 319,
+    "rank": 90
+   }
+  },
+  {
+   "id": "intention-fulfilled",
+   "term": "Redemption fulfils the intention",
+   "definition": "The original comprehensive intention included redemption; the culmination is reached through it without erasing history; resurrection as firstfruits; the image renewed in knowledge and righteousness.",
+   "epistemic_category": "theological inference",
+   "research_maturity": "working",
+   "domain": "theology",
+   "prerequisites": [
+    "restoration",
+    "two-orders"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [
+    "S-eph110",
+    "S-ps5110"
+   ],
+   "intended_first_introduction": "Ch 15",
+   "reactivation_points": [
+    "Ch 16"
+   ],
+   "example_needed": "1 Corinthians 15:20-23",
+   "common_misunderstanding": "that redemption is a second plan; that the Fall was necessary",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": false,
+   "context_load_hint": 10,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 24,
+    "transitive_dependents": 0,
+    "betweenness": 0.0045,
+    "cross_domain_reach": 1,
+    "rank_sum": 357,
+    "rank": 108
+   }
+  },
+  {
+   "id": "dependency-types",
+   "term": "Six relations among domains",
+   "definition": "Ontological origin, capability dependency, operational enablement, relational interoperability, teleological orientation, consequential interaction: a relational system, neither stack nor tree; no new primitive.",
+   "epistemic_category": "ontological inference",
+   "research_maturity": "working",
+   "domain": "theology",
+   "prerequisites": [
+    "discontinuity-unity",
+    "tcr-domains"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [
+    "S-eph110"
+   ],
+   "intended_first_introduction": "Ch 16",
+   "reactivation_points": [
+    "App E"
+   ],
+   "example_needed": "Appendix E.11 diagram",
+   "common_misunderstanding": "that the domains form a simple stack",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": false,
+   "context_load_hint": 10,
+   "load_bearing_declared": false,
+   "metrics": {
+    "prerequisite_depth": 26,
+    "transitive_dependents": 0,
+    "betweenness": 0.0009,
+    "cross_domain_reach": 2,
+    "rank_sum": 330,
+    "rank": 95
    }
   }
  ],
@@ -4753,6 +5458,22 @@
   {
    "id": "E-conv",
    "label": "Author-supplied conversational research (502-series, ring, hidden fibres, coherence dimensions); not repository experiments"
+  },
+  {
+   "id": "E-lex",
+   "label": "Hebrew lexica on bara, asah and yatsar (BDB 1906; HALOT): consistent with the B-reading, not entailing it"
+  },
+  {
+   "id": "E-fitness",
+   "label": "Fitness of the environment (Henderson 1913): consistent with anticipatory coherence, not proof of it"
+  },
+  {
+   "id": "E-animal",
+   "label": "Animal planning (Raby et al. 2007; Mulcahy and Call 2006)"
+  },
+  {
+   "id": "E-bio",
+   "label": "Responsiveness without animal agency (Berg and Brown 1972; Nakagaki et al. 2000; Leys 2015)"
   }
  ],
  "scripture_nodes": [
@@ -4863,6 +5584,38 @@
   {
    "id": "S-gen114",
    "reference": "Genesis 1:14"
+  },
+  {
+   "id": "S-isa4518",
+   "reference": "Isaiah 45:18; 46:9-10"
+  },
+  {
+   "id": "S-acts1724",
+   "reference": "Acts 17:24-28"
+  },
+  {
+   "id": "S-gen120",
+   "reference": "Genesis 1:11-12, 20-25, 30; 2:19-20"
+  },
+  {
+   "id": "S-luke1428",
+   "reference": "Luke 14:28-30; Exodus 31:1-5; Proverbs 6:6-8; Jeremiah 8:7"
+  },
+  {
+   "id": "S-john316",
+   "reference": "John 3:16-21; Romans 1:19-20; Proverbs 16:9; Ephesians 2:10"
+  },
+  {
+   "id": "S-eph110",
+   "reference": "Ephesians 1:9-10; 1 Corinthians 15:20-23; Colossians 1:15-20; 3:10"
+  },
+  {
+   "id": "S-gen65",
+   "reference": "Genesis 6:5; 9:6; 11:4-6"
+  },
+  {
+   "id": "S-ps5110",
+   "reference": "Psalm 51:10"
   }
  ],
  "edges": [
@@ -6500,6 +7253,301 @@
    "source": "bridge-relations",
    "type": "SCRIPTURALLY_BOUNDED_BY",
    "target": "S-rom120"
+  },
+  {
+   "source": "bara-acts",
+   "type": "REQUIRES",
+   "target": "scripture"
+  },
+  {
+   "source": "bara-acts",
+   "type": "REQUIRES",
+   "target": "creation-real"
+  },
+  {
+   "source": "b0",
+   "type": "REQUIRES",
+   "target": "bara-acts"
+  },
+  {
+   "source": "creation-formation",
+   "type": "REQUIRES",
+   "target": "bara-acts"
+  },
+  {
+   "source": "anticipatory-coherence",
+   "type": "REQUIRES",
+   "target": "bara-acts"
+  },
+  {
+   "source": "anticipatory-coherence",
+   "type": "REQUIRES",
+   "target": "creator-creature"
+  },
+  {
+   "source": "two-orders",
+   "type": "REQUIRES",
+   "target": "anticipatory-coherence"
+  },
+  {
+   "source": "suitability",
+   "type": "REQUIRES",
+   "target": "anticipatory-coherence"
+  },
+  {
+   "source": "suitability",
+   "type": "REQUIRES",
+   "target": "possibility"
+  },
+  {
+   "source": "theatre",
+   "type": "REQUIRES",
+   "target": "constrained-stochasticity"
+  },
+  {
+   "source": "theatre",
+   "type": "REQUIRES",
+   "target": "purpose-upstream"
+  },
+  {
+   "source": "tcr-domains",
+   "type": "REQUIRES",
+   "target": "tcr"
+  },
+  {
+   "source": "tcr-domains",
+   "type": "REQUIRES",
+   "target": "compatibility"
+  },
+  {
+   "source": "tcr-domains",
+   "type": "REQUIRES",
+   "target": "bara-acts"
+  },
+  {
+   "source": "capability-domain",
+   "type": "REQUIRES",
+   "target": "bara-acts"
+  },
+  {
+   "source": "capability-domain",
+   "type": "REQUIRES",
+   "target": "emergence-grammar"
+  },
+  {
+   "source": "non-emergence",
+   "type": "REQUIRES",
+   "target": "capability-domain"
+  },
+  {
+   "source": "non-emergence",
+   "type": "REQUIRES",
+   "target": "two-emergences"
+  },
+  {
+   "source": "closure",
+   "type": "REQUIRES",
+   "target": "non-emergence"
+  },
+  {
+   "source": "closure",
+   "type": "REQUIRES",
+   "target": "admissibility"
+  },
+  {
+   "source": "discontinuity-unity",
+   "type": "REQUIRES",
+   "target": "non-emergence"
+  },
+  {
+   "source": "discontinuity-unity",
+   "type": "REQUIRES",
+   "target": "anticipatory-coherence"
+  },
+  {
+   "source": "macro-agency",
+   "type": "REQUIRES",
+   "target": "non-emergence"
+  },
+  {
+   "source": "macro-agency",
+   "type": "REQUIRES",
+   "target": "life"
+  },
+  {
+   "source": "human-ac",
+   "type": "REQUIRES",
+   "target": "image"
+  },
+  {
+   "source": "human-ac",
+   "type": "REQUIRES",
+   "target": "anticipatory-coherence"
+  },
+  {
+   "source": "three-coherences",
+   "type": "REQUIRES",
+   "target": "human-ac"
+  },
+  {
+   "source": "three-coherences",
+   "type": "REQUIRES",
+   "target": "inferential-logic"
+  },
+  {
+   "source": "intention-fulfilled",
+   "type": "REQUIRES",
+   "target": "restoration"
+  },
+  {
+   "source": "intention-fulfilled",
+   "type": "REQUIRES",
+   "target": "two-orders"
+  },
+  {
+   "source": "dependency-types",
+   "type": "REQUIRES",
+   "target": "discontinuity-unity"
+  },
+  {
+   "source": "dependency-types",
+   "type": "REQUIRES",
+   "target": "tcr-domains"
+  },
+  {
+   "source": "b0",
+   "type": "NOT_IDENTICAL_TO",
+   "target": "possibility"
+  },
+  {
+   "source": "macro-agency",
+   "type": "NOT_IDENTICAL_TO",
+   "target": "life"
+  },
+  {
+   "source": "tcr-domains",
+   "type": "NOT_IDENTICAL_TO",
+   "target": "bara-acts"
+  },
+  {
+   "source": "suitability",
+   "type": "DISTINGUISHES",
+   "target": "non-emergence"
+  },
+  {
+   "source": "non-emergence",
+   "type": "DISTINGUISHES",
+   "target": "two-emergences"
+  },
+  {
+   "source": "three-coherences",
+   "type": "DISTINGUISHES",
+   "target": "coherence"
+  },
+  {
+   "source": "anticipatory-coherence",
+   "type": "SUPPORTS",
+   "target": "global-coherence"
+  },
+  {
+   "source": "anticipatory-coherence",
+   "type": "EXPLAINS",
+   "target": "bridge"
+  },
+  {
+   "source": "tcr-domains",
+   "type": "EXPLAINS",
+   "target": "bridge"
+  },
+  {
+   "source": "non-emergence",
+   "type": "CONSTRAINS",
+   "target": "emergence-grammar"
+  },
+  {
+   "source": "non-emergence",
+   "type": "CONSTRAINS",
+   "target": "bridge"
+  },
+  {
+   "source": "bara-acts",
+   "type": "EVIDENCED_BY",
+   "target": "E-lex"
+  },
+  {
+   "source": "bara-acts",
+   "type": "NOT_ESTABLISHED_BY",
+   "target": "E-lex"
+  },
+  {
+   "source": "suitability",
+   "type": "EVIDENCED_BY",
+   "target": "E-fitness"
+  },
+  {
+   "source": "anticipatory-coherence",
+   "type": "NOT_ESTABLISHED_BY",
+   "target": "E-fitness"
+  },
+  {
+   "source": "human-ac",
+   "type": "CONSTRAINED_BY",
+   "target": "E-animal"
+  },
+  {
+   "source": "macro-agency",
+   "type": "CONSTRAINED_BY",
+   "target": "E-bio"
+  },
+  {
+   "source": "anticipatory-coherence",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-isa4518"
+  },
+  {
+   "source": "two-orders",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-acts1724"
+  },
+  {
+   "source": "macro-agency",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-gen120"
+  },
+  {
+   "source": "creation-formation",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-gen120"
+  },
+  {
+   "source": "human-ac",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-luke1428"
+  },
+  {
+   "source": "theatre",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-john316"
+  },
+  {
+   "source": "intention-fulfilled",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-eph110"
+  },
+  {
+   "source": "three-coherences",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-gen65"
+  },
+  {
+   "source": "intention-fulfilled",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-ps5110"
+  },
+  {
+   "source": "dependency-types",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-eph110"
   }
  ]
 }

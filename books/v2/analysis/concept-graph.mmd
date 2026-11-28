@@ -116,6 +116,23 @@ flowchart TB
   history_record["History as its own record"]
   subjection["The subjection of creation"]
   wonder["Wonder and beauty"]
+  anticipatory_coherence["Anticipatory coherence"]
+  two_orders["Orders of intention and realisation"]
+  bara_acts["Three creative acts (B1, B2, B3)"]
+  b0["B0"]
+  creation_formation["Creation, formation and ontology"]
+  capability_domain["Capability and capability domain"]
+  non_emergence["Non-emergence principle"]
+  closure["Admissible closure and irreducibility"]
+  discontinuity_unity["Ontological discontinuity within teleological unity"]
+  suitability["Suitability without sufficiency"]
+  macro_agency["Macroscale integrated agency (B2)"]
+  tcr_domains["T-C-R across the three domains"]
+  theatre["Theatre of stochasticity"]
+  human_ac["Human anticipatory coherence (image)"]
+  three_coherences["Ontological, epistemological and moral coherence"]
+  intention_fulfilled["Redemption fulfils the intention"]
+  dependency_types["Six relations among domains"]
   scripture --> creator_creature
   scripture --> creation_real
   creation_real --> darkness
@@ -318,12 +335,47 @@ flowchart TB
   true_logic --> wonder
   relational_error -. not identical .- corruption
   true_logic -. not identical .- inferential_logic
+  scripture --> bara_acts
+  creation_real --> bara_acts
+  bara_acts --> b0
+  bara_acts --> creation_formation
+  bara_acts --> anticipatory_coherence
+  creator_creature --> anticipatory_coherence
+  anticipatory_coherence --> two_orders
+  anticipatory_coherence --> suitability
+  possibility --> suitability
+  constrained_stochasticity --> theatre
+  purpose_upstream --> theatre
+  tcr --> tcr_domains
+  compatibility --> tcr_domains
+  bara_acts --> tcr_domains
+  bara_acts --> capability_domain
+  emergence_grammar --> capability_domain
+  capability_domain --> non_emergence
+  two_emergences --> non_emergence
+  non_emergence --> closure
+  admissibility --> closure
+  non_emergence --> discontinuity_unity
+  anticipatory_coherence --> discontinuity_unity
+  non_emergence --> macro_agency
+  life --> macro_agency
+  image --> human_ac
+  anticipatory_coherence --> human_ac
+  human_ac --> three_coherences
+  inferential_logic --> three_coherences
+  restoration --> intention_fulfilled
+  two_orders --> intention_fulfilled
+  discontinuity_unity --> dependency_types
+  tcr_domains --> dependency_types
+  b0 -. not identical .- possibility
+  macro_agency -. not identical .- life
+  tcr_domains -. not identical .- bara_acts
   subgraph Method["Method"]
-    analogy_vs_identity & assumptions & bidirectional & boundary_validity & category & coherence & coherence_not_fidelity & connectivity & creation_real & creator_creature & darkness & desc_not_ont & description & empirical_constraint & epistemic_levels & global_coherence & knowing_coherence & local_coherence & not_proof & ontology & propagation_cycle & regional_coherence & scripture
+    analogy_vs_identity & assumptions & bidirectional & boundary_validity & category & coherence & coherence_not_fidelity & connectivity & creation_real & creator_creature & darkness & desc_not_ont & description & empirical_constraint & epistemic_levels & global_coherence & knowing_coherence & local_coherence & not_proof & ontology & propagation_cycle & regional_coherence & scripture & three_coherences
   end
   subgraph Physical_ontology["Physical ontology"]
-    actualisation & admissibility & aggregation & carry & causation & compatibility & constrained_stochasticity & constraint_generative & coordination & difference & discriminability & endogenous_carrier & equivalence & identity_invariant & individual_continuity & information_loss & interoperability & joint_process & layered_stability & local_global & manifestation & mathematics & matter & mediation & memory_configuration & nested_tcr & non_agentic & object_first & persistence & possibility & projection & provenance & purpose_upstream & reachable & receive & recovery_kinds & regularity & relation & runtime & stochasticity & substitutability & substrate & t0_open & tcr & tcr_recursive & tendency & time & transmit
+    actualisation & admissibility & aggregation & capability_domain & carry & causation & closure & compatibility & constrained_stochasticity & constraint_generative & coordination & difference & discriminability & endogenous_carrier & equivalence & identity_invariant & individual_continuity & information_loss & interoperability & joint_process & layered_stability & local_global & manifestation & mathematics & matter & mediation & memory_configuration & nested_tcr & non_agentic & object_first & persistence & possibility & projection & provenance & purpose_upstream & reachable & receive & recovery_kinds & regularity & relation & runtime & stochasticity & substitutability & substrate & suitability & t0_open & tcr & tcr_domains & tcr_recursive & tendency & theatre & time & transmit
   end
   subgraph Life["Life, persons, theology"]
-    alignment & bridge & bridge_relations & cadence & coherence_factor & consciousness & constraint_levels & convergence & corruption & divine_action & elasticity & embodied_act & embodiment & emergence_grammar & epistemic_boundary & grounding & handling_perturbation & higher_order & history_record & identity_coherer & identity_organiser & image & inferential_logic & life & limitation & material & material_organisation & moral_opportunity & opportunity & order_parameter & personhood & propositions_abc & qualitative_plausibility & receiver_constitution & relational_error & relational_identity_compat & restoration & resurrection & soul_spirit & subjection & succession & three_admissibility & true_logic & two_emergences & wonder
+    alignment & anticipatory_coherence & b0 & bara_acts & bridge & bridge_relations & cadence & coherence_factor & consciousness & constraint_levels & convergence & corruption & creation_formation & dependency_types & discontinuity_unity & divine_action & elasticity & embodied_act & embodiment & emergence_grammar & epistemic_boundary & grounding & handling_perturbation & higher_order & history_record & human_ac & identity_coherer & identity_organiser & image & inferential_logic & intention_fulfilled & life & limitation & macro_agency & material & material_organisation & moral_opportunity & non_emergence & opportunity & order_parameter & personhood & propositions_abc & qualitative_plausibility & receiver_constitution & relational_error & relational_identity_compat & restoration & resurrection & soul_spirit & subjection & succession & three_admissibility & true_logic & two_emergences & two_orders & wonder
   end

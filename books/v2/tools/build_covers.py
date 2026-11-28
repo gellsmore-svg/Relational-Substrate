@@ -140,6 +140,9 @@ BACK = [
     "the present. A distinction becomes consequential through",
     "one recurring grammar: transmit, carry, receive.",
     "",
+    "Genesis marks three creative acts, and the author holds",
+    "that the whole was made from the start in view of its end.",
+    "",
     "Because the material world is relational at its base,",
     "promise, responsibility and love are not bolted onto an",
     "alien world. Yet material, living, personal and spiritual",
@@ -155,7 +158,7 @@ BACK = [
 def back() -> str:
     beam = (1480, 160, 760, 1300)
     lines = [text(W / 2, 330, "COHERENT BIBLICAL ONTOLOGY", 56, weight="bold", spacing=6),
-             text(W / 2, 398, "Second Edition, revision 2.7", 40, colour="#d6b875", style="italic")]
+             text(W / 2, 398, "Second Edition, revision 2.8", 40, colour="#d6b875", style="italic")]
     y = 560
     for ln in BACK:
         if ln:
@@ -165,7 +168,7 @@ def back() -> str:
               text(W / 2, y + 120, "A free electronic edition and the full research record:", 32, colour="#c9bfa8"),
               text(W / 2, y + 172, "relational-substrate.blogspot.com", 34, colour="#e8d6a6"),
               text(W / 2, y + 220, "github.com/gellsmore-svg/Relational-Substrate", 34, colour="#e8d6a6")]
-    shade = '<rect x="140" y="220" width="1320" height="1950" rx="24" fill="#0c0e14" fill-opacity="0.84"/>'
+    shade = '<rect x="140" y="220" width="1320" height="2050" rx="24" fill="#0c0e14" fill-opacity="0.84"/>'
     return base(2026_11, beam, shade + "".join(lines))
 
 
