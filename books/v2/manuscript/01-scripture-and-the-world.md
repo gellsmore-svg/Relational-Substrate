@@ -84,7 +84,7 @@ Everything else in the chapter is told in other words: God divides, gathers, cal
 The author reads this pattern as marking three distinct creative acts. Each introduces into creation a kind of capability that what came before did not contain and could not produce by itself.
 
 - **B1 (Genesis 1:1)** introduces physical existence and its foundational relational capabilities: the possibility of material things, of interaction, of persistence and of coherent organisation. Chapters 3 to 9 explore this domain.
-- **B2 (Genesis 1:21)** introduces what the author calls **macroscale integrated agency**: creatures that sense, move through and act on their world as unified agents. Chapter 11 explains the phrase and tests it.
+- **B2 (Genesis 1:21)** introduces what the author calls **macroscale integrated agency**: a coherent repertoire of animate capability, in creatures that sense, move through and act on their world as unified agents. Chapter 11 describes it.
 - **B3 (Genesis 1:27)** introduces human persons, made in the image of God and able to know, to answer for what they do, and to respond to their Maker. Chapter 12 takes this up.
 
 The B stands for *bara*. One more label marks the starting point. **B0** names the absence of the created material and perceptual order: what there is not, before Genesis 1:1. It does not mean the absence of God, of spiritual reality or of God's intention, all of which Scripture places before and beyond the material creation. Nor is B0 a state of creation, or a "nothing" with properties of its own. Chapter 4 will introduce a different label, T0, for whatever conditions what happens within created order. T0 belongs to what B1 brings into being. B0 is the absence of all of it. The two are never interchangeable.
