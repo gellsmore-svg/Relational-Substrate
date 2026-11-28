@@ -170,7 +170,7 @@ N = {
  "discontinuity-unity": ("Ontological discontinuity within teleological unity", "Domains differ in what they are fundamentally able to do and belong to one intention; distinct in origin, irreducible in capability, inseparable in intended function.", "ontological inference (from author's premises)", "working", 4, 5, False, True, "that discontinuity means disconnection; that unity means one kind", "a person acts through an animal body in a physical world"),
  "suitability": ("Suitability without sufficiency", "B1 is anticipatorily suitable for B2 and B3 (they can operate within its possibilities) without being sufficient for them (it does not contain their defining capabilities).", "ontological inference", "working", 3, 4, False, True, "that 'made for' means 'able to produce'", "a concert hall built before its orchestra"),
  "macro-agency": ("Macroscale integrated agency (B2)", "Organism-level integrated sensing and response, navigation, locomotion and handling, adaptive behaviour, kind-specific design, sustained organismic identity, consequential ecological participation. Provisional; scale as an entry point, not a ruler.", "RS working hypothesis (author's provisional category)", "frontier", 3, 4, True, True, "that B2 is motion, sensing, complexity or size; that sponges refute it", "a woodlouse running from the light while the root stays"),
- "tcr-domains": ("T-C-R across the three domains", "One grammar through registration (B1), perception (B2) and interpretation (B3); novelty shows as what a receiver can receive, integrate and make consequential. The acts are not T, C and R. Explains interoperability between domains, not their novel capabilities.", "RS working hypothesis (interpretive)", "frontier", 3, 4, False, True, "B1 = transmit, B2 = carry, B3 = receive; shared grammar = shared nature", "light on the stone, a blackbird's perception, a person's recognition"),
+ "tcr-domains": ("T-C-R across the three domains", "One grammar through registration (B1), perception (B2) and interpretation (B3); novelty shows as what a receiver can receive, integrate and make consequential. The acts are not T, C and R. Gives interoperability between domains its common form; receiver compatibility is explained by anticipatory coherence; explains no novel capability.", "RS working hypothesis (interpretive)", "frontier", 3, 4, False, True, "B1 = transmit, B2 = carry, B3 = receive; shared grammar = shared nature", "light on the stone, a blackbird's perception, a person's recognition"),
  "theatre": ("Theatre of stochasticity", "The author's phrase: creation is 'a deterministically created theatre of stochasticity'. Creative acts determine capabilities and constraints; outcomes are not all fixed; persons act. Stochasticity is not freedom.", "theological interpretation (author)", "working", 3, 4, False, True, "that 'determined' means Ch5 determinism; that chance explains choice", "the stage is built as intended; the performances are not recordings"),
  "human-ac": ("Human anticipatory coherence (image)", "Reflective, accountable, communicable, coherence-seeking anticipation (conceive, understand, reason back, establish, realise, evaluate): the author's proposed finite expression of the image of God. Not creation from nothing; animal planning acknowledged.", "theological interpretation (author)", "working", 3, 4, True, True, "that animals do not plan; that human making is ex nihilo", "the tower builder who counts the cost (Luke 14:28-30)"),
  "three-coherences": ("Ontological, epistemological and moral coherence", "The coherence of reality, of understanding, and of responsible agency: connected, not identical; consistency is not goodness.", "ontological inference", "working", 3, 4, False, True, "that a consistent plan is thereby good", "Babel: coherent and wrong"),
@@ -387,8 +387,8 @@ EDGES = [
  ("theatre", R, "purpose-upstream"), ("tcr-domains", R, "tcr"), ("tcr-domains", R, "compatibility"), ("tcr-domains", R, "bara-acts"),
  ("capability-domain", R, "bara-acts"), ("capability-domain", R, "emergence-grammar"), ("non-emergence", R, "capability-domain"),
  ("non-emergence", R, "two-emergences"), ("closure", R, "non-emergence"), ("closure", R, "admissibility"),
- ("discontinuity-unity", R, "non-emergence"), ("discontinuity-unity", R, "anticipatory-coherence"), ("macro-agency", R, "non-emergence"),
- ("macro-agency", R, "life"), ("human-ac", R, "image"), ("human-ac", R, "anticipatory-coherence"), ("three-coherences", R, "human-ac"),
+ ("discontinuity-unity", R, "non-emergence"), ("discontinuity-unity", R, "anticipatory-coherence"), ("non-emergence", "CONSTRAINS", "macro-agency"),
+ ("macro-agency", R, "life"), ("macro-agency", R, "bara-acts"), ("human-ac", R, "image"), ("human-ac", R, "anticipatory-coherence"), ("three-coherences", R, "human-ac"),
  ("three-coherences", R, "inferential-logic"), ("intention-fulfilled", R, "restoration"), ("intention-fulfilled", R, "two-orders"),
  ("dependency-types", R, "discontinuity-unity"), ("dependency-types", R, "tcr-domains"),
  ("b0", "NOT_IDENTICAL_TO", "possibility"), ("macro-agency", "NOT_IDENTICAL_TO", "life"), ("tcr-domains", "NOT_IDENTICAL_TO", "bara-acts"),
@@ -593,7 +593,9 @@ def main():
     alias = {"tcr": ["T-C-R", "TCR", "Transmit, Carry, Receive"], "possibility": ["T0"], "actualisation": ["T1", "actualised"],
              "manifestation": ["T2"], "stochasticity": ["stochastic"], "admissibility": ["admissible"],
              "identity-invariant": ["invariant"], "substrate": ["Relational Substrate"],
-             "global-coherence": ["globally coherent"], "regularity": ["effective determinism"]}
+             "global-coherence": ["globally coherent"], "regularity": ["effective determinism"],
+             "bara-acts": ["creative acts", "B1", "B2", "B3"], "non-emergence": ["non-emergence principle"],
+             "suitability": ["suitability", "anticipatorily suitable"], "capability-domain": ["capability domains"]}
     terms = []
     for k, v in N.items():
         short = {"equivalence": "equivalence class", "provenance": "provenance", "projection": "projection",

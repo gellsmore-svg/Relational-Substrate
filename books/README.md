@@ -39,7 +39,7 @@ Validated EPUB 2 editions are published in [`epub/`](epub/):
 - `coherent-biblical-ontology.epub` (first edition)
 - `relational-substrate.epub`
 
-Rebuild and validate all of them with `npm run books:epub`, only the second edition with `npm run books:epub:v2`, or only the tiered editions with `npm run books:epub:tiers`. `pandoc` and `epubcheck` are required. The second-edition and tiered builds refuse to run if their assembled manuscripts are out of date.
+The revision 2.8 second-edition EPUB was built with the same pandoc command and checked for package structure and well-formed XHTML, but `epubcheck` was not available in the environment that built it; run `npm run books:epub:v2` to rebuild and validate it before release. Rebuild and validate all of them with `npm run books:epub`, only the second edition with `npm run books:epub:v2`, or only the tiered editions with `npm run books:epub:tiers`. `pandoc` and `epubcheck` are required. The second-edition and tiered builds refuse to run if their assembled manuscripts are out of date.
 
 Companion volumes exist in draft form elsewhere in the workspace (the general volume *A Coherent World*, and the devotional *How to Hug the Right Tree*) and may be added here in the future.
 

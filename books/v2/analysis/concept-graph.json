@@ -57,9 +57,9 @@
    "metrics": {
     "prerequisite_depth": 1,
     "transitive_dependents": 108,
-    "betweenness": 0.0116,
+    "betweenness": 0.012,
     "cross_domain_reach": 3,
-    "rank_sum": 186,
+    "rank_sum": 184,
     "rank": 32
    }
   },
@@ -108,10 +108,10 @@
    "metrics": {
     "prerequisite_depth": 2,
     "transitive_dependents": 102,
-    "betweenness": 0.0518,
+    "betweenness": 0.052,
     "cross_domain_reach": 3,
-    "rank_sum": 143,
-    "rank": 14
+    "rank_sum": 144,
+    "rank": 16
    }
   },
   {
@@ -151,10 +151,10 @@
    "metrics": {
     "prerequisite_depth": 2,
     "transitive_dependents": 23,
-    "betweenness": 0.0262,
+    "betweenness": 0.0269,
     "cross_domain_reach": 3,
-    "rank_sum": 185,
-    "rank": 31
+    "rank_sum": 183,
+    "rank": 29
    }
   },
   {
@@ -227,7 +227,7 @@
     "transitive_dependents": 108,
     "betweenness": 0.0035,
     "cross_domain_reach": 1,
-    "rank_sum": 311,
+    "rank_sum": 312,
     "rank": 86
    }
   },
@@ -265,7 +265,7 @@
     "transitive_dependents": 106,
     "betweenness": 0.0017,
     "cross_domain_reach": 1,
-    "rank_sum": 320,
+    "rank_sum": 321,
     "rank": 91
    }
   },
@@ -310,9 +310,9 @@
    "metrics": {
     "prerequisite_depth": 3,
     "transitive_dependents": 12,
-    "betweenness": 0.0542,
+    "betweenness": 0.0543,
     "cross_domain_reach": 3,
-    "rank_sum": 168,
+    "rank_sum": 167,
     "rank": 25
    }
   },
@@ -351,8 +351,8 @@
     "transitive_dependents": 97,
     "betweenness": 0.002,
     "cross_domain_reach": 2,
-    "rank_sum": 238,
-    "rank": 55
+    "rank_sum": 239,
+    "rank": 56
    }
   },
   {
@@ -390,8 +390,8 @@
     "transitive_dependents": 1,
     "betweenness": 0.0021,
     "cross_domain_reach": 1,
-    "rank_sum": 369,
-    "rank": 116
+    "rank_sum": 370,
+    "rank": 117
    }
   },
   {
@@ -429,8 +429,8 @@
     "transitive_dependents": 18,
     "betweenness": 0.0155,
     "cross_domain_reach": 1,
-    "rank_sum": 293,
-    "rank": 80
+    "rank_sum": 294,
+    "rank": 81
    }
   },
   {
@@ -503,7 +503,7 @@
     "transitive_dependents": 8,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 372,
+    "rank_sum": 370,
     "rank": 118
    }
   },
@@ -545,9 +545,9 @@
    "metrics": {
     "prerequisite_depth": 6,
     "transitive_dependents": 7,
-    "betweenness": 0.1726,
+    "betweenness": 0.1724,
     "cross_domain_reach": 3,
-    "rank_sum": 149,
+    "rank_sum": 147,
     "rank": 17
    }
   },
@@ -589,7 +589,7 @@
     "transitive_dependents": 7,
     "betweenness": 0.0625,
     "cross_domain_reach": 3,
-    "rank_sum": 192,
+    "rank_sum": 190,
     "rank": 36
    }
   },
@@ -631,8 +631,8 @@
     "transitive_dependents": 2,
     "betweenness": 0.0301,
     "cross_domain_reach": 2,
-    "rank_sum": 235,
-    "rank": 54
+    "rank_sum": 234,
+    "rank": 53
    }
   },
   {
@@ -670,7 +670,7 @@
     "transitive_dependents": 8,
     "betweenness": 0.0224,
     "cross_domain_reach": 2,
-    "rank_sum": 223,
+    "rank_sum": 221,
     "rank": 46
    }
   },
@@ -707,8 +707,8 @@
     "transitive_dependents": 10,
     "betweenness": 0.0017,
     "cross_domain_reach": 1,
-    "rank_sum": 362,
-    "rank": 111
+    "rank_sum": 363,
+    "rank": 115
    }
   },
   {
@@ -747,7 +747,7 @@
     "transitive_dependents": 9,
     "betweenness": 0.0101,
     "cross_domain_reach": 1,
-    "rank_sum": 297,
+    "rank_sum": 295,
     "rank": 82
    }
   },
@@ -787,8 +787,8 @@
     "transitive_dependents": 8,
     "betweenness": 0.0063,
     "cross_domain_reach": 1,
-    "rank_sum": 318,
-    "rank": 89
+    "rank_sum": 314,
+    "rank": 87
    }
   },
   {
@@ -829,7 +829,7 @@
     "betweenness": 0.0219,
     "cross_domain_reach": 2,
     "rank_sum": 214,
-    "rank": 43
+    "rank": 44
    }
   },
   {
@@ -869,8 +869,8 @@
     "transitive_dependents": 3,
     "betweenness": 0.0085,
     "cross_domain_reach": 2,
-    "rank_sum": 258,
-    "rank": 63
+    "rank_sum": 257,
+    "rank": 62
    }
   },
   {
@@ -909,7 +909,7 @@
    "metrics": {
     "prerequisite_depth": 3,
     "transitive_dependents": 28,
-    "betweenness": 0.0351,
+    "betweenness": 0.0349,
     "cross_domain_reach": 2,
     "rank_sum": 188,
     "rank": 35
@@ -995,7 +995,7 @@
    "metrics": {
     "prerequisite_depth": 6,
     "transitive_dependents": 92,
-    "betweenness": 0.1345,
+    "betweenness": 0.1342,
     "cross_domain_reach": 3,
     "rank_sum": 113,
     "rank": 5
@@ -1118,7 +1118,7 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 84,
-    "betweenness": 0.0942,
+    "betweenness": 0.0936,
     "cross_domain_reach": 3,
     "rank_sum": 113,
     "rank": 6
@@ -1162,7 +1162,7 @@
     "transitive_dependents": 6,
     "betweenness": 0.0267,
     "cross_domain_reach": 3,
-    "rank_sum": 177,
+    "rank_sum": 176,
     "rank": 28
    }
   },
@@ -1197,8 +1197,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0074,
     "cross_domain_reach": 1,
-    "rank_sum": 356,
-    "rank": 106
+    "rank_sum": 355,
+    "rank": 104
    }
   },
   {
@@ -1240,7 +1240,7 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 81,
-    "betweenness": 0.0659,
+    "betweenness": 0.0654,
     "cross_domain_reach": 2,
     "rank_sum": 128,
     "rank": 10
@@ -1280,7 +1280,7 @@
     "betweenness": 0.0022,
     "cross_domain_reach": 2,
     "rank_sum": 293,
-    "rank": 81
+    "rank": 80
    }
   },
   {
@@ -1315,7 +1315,7 @@
    "metrics": {
     "prerequisite_depth": 17,
     "transitive_dependents": 0,
-    "betweenness": 0.0176,
+    "betweenness": 0.0175,
     "cross_domain_reach": 1,
     "rank_sum": 273,
     "rank": 71
@@ -1369,7 +1369,7 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 72,
-    "betweenness": 0.1097,
+    "betweenness": 0.1093,
     "cross_domain_reach": 2,
     "rank_sum": 117,
     "rank": 9
@@ -1411,7 +1411,7 @@
     "transitive_dependents": 65,
     "betweenness": 0.0046,
     "cross_domain_reach": 1,
-    "rank_sum": 266,
+    "rank_sum": 267,
     "rank": 67
    }
   },
@@ -1455,7 +1455,7 @@
     "transitive_dependents": 67,
     "betweenness": 0.0528,
     "cross_domain_reach": 2,
-    "rank_sum": 131,
+    "rank_sum": 132,
     "rank": 11
    }
   },
@@ -1494,8 +1494,8 @@
     "transitive_dependents": 64,
     "betweenness": 0.0063,
     "cross_domain_reach": 1,
-    "rank_sum": 258,
-    "rank": 64
+    "rank_sum": 257,
+    "rank": 63
    }
   },
   {
@@ -1540,7 +1540,7 @@
    "metrics": {
     "prerequisite_depth": 12,
     "transitive_dependents": 61,
-    "betweenness": 0.1159,
+    "betweenness": 0.1158,
     "cross_domain_reach": 3,
     "rank_sum": 87,
     "rank": 1
@@ -1589,7 +1589,7 @@
    "metrics": {
     "prerequisite_depth": 13,
     "transitive_dependents": 56,
-    "betweenness": 0.0724,
+    "betweenness": 0.0725,
     "cross_domain_reach": 2,
     "rank_sum": 109,
     "rank": 4
@@ -1642,10 +1642,10 @@
    "metrics": {
     "prerequisite_depth": 15,
     "transitive_dependents": 50,
-    "betweenness": 0.05,
+    "betweenness": 0.0498,
     "cross_domain_reach": 2,
-    "rank_sum": 114,
-    "rank": 7
+    "rank_sum": 115,
+    "rank": 8
    }
   },
   {
@@ -1684,8 +1684,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.001,
     "cross_domain_reach": 2,
-    "rank_sum": 270,
-    "rank": 69
+    "rank_sum": 271,
+    "rank": 70
    }
   },
   {
@@ -1770,10 +1770,10 @@
    "metrics": {
     "prerequisite_depth": 16,
     "transitive_dependents": 6,
-    "betweenness": 0.0314,
+    "betweenness": 0.0313,
     "cross_domain_reach": 2,
-    "rank_sum": 162,
-    "rank": 22
+    "rank_sum": 160,
+    "rank": 20
    }
   },
   {
@@ -1809,8 +1809,8 @@
     "transitive_dependents": 51,
     "betweenness": 0.0054,
     "cross_domain_reach": 1,
-    "rank_sum": 270,
-    "rank": 70
+    "rank_sum": 269,
+    "rank": 68
    }
   },
   {
@@ -1851,7 +1851,7 @@
     "betweenness": 0.0022,
     "cross_domain_reach": 1,
     "rank_sum": 269,
-    "rank": 68
+    "rank": 69
    }
   },
   {
@@ -1892,10 +1892,10 @@
    "metrics": {
     "prerequisite_depth": 16,
     "transitive_dependents": 43,
-    "betweenness": 0.0579,
+    "betweenness": 0.0586,
     "cross_domain_reach": 2,
     "rank_sum": 114,
-    "rank": 8
+    "rank": 7
    }
   },
   {
@@ -1931,8 +1931,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0013,
     "cross_domain_reach": 1,
-    "rank_sum": 360,
-    "rank": 110
+    "rank_sum": 361,
+    "rank": 111
    }
   },
   {
@@ -1970,9 +1970,9 @@
    "metrics": {
     "prerequisite_depth": 17,
     "transitive_dependents": 0,
-    "betweenness": 0.0063,
+    "betweenness": 0.0062,
     "cross_domain_reach": 1,
-    "rank_sum": 326,
+    "rank_sum": 325,
     "rank": 94
    }
   },
@@ -2010,7 +2010,7 @@
     "betweenness": 0.0188,
     "cross_domain_reach": 1,
     "rank_sum": 256,
-    "rank": 62
+    "rank": 60
    }
   },
   {
@@ -2048,8 +2048,8 @@
     "transitive_dependents": 30,
     "betweenness": 0.0075,
     "cross_domain_reach": 2,
-    "rank_sum": 214,
-    "rank": 44
+    "rank_sum": 213,
+    "rank": 43
    }
   },
   {
@@ -2088,7 +2088,7 @@
    "metrics": {
     "prerequisite_depth": 17,
     "transitive_dependents": 28,
-    "betweenness": 0.0488,
+    "betweenness": 0.0485,
     "cross_domain_reach": 1,
     "rank_sum": 193,
     "rank": 38
@@ -2126,7 +2126,7 @@
     "betweenness": 0.0,
     "cross_domain_reach": 1,
     "rank_sum": 362,
-    "rank": 112
+    "rank": 113
    }
   },
   {
@@ -2162,7 +2162,7 @@
    "metrics": {
     "prerequisite_depth": 18,
     "transitive_dependents": 25,
-    "betweenness": 0.0217,
+    "betweenness": 0.0215,
     "cross_domain_reach": 2,
     "rank_sum": 132,
     "rank": 12
@@ -2198,7 +2198,7 @@
     "betweenness": 0.0,
     "cross_domain_reach": 1,
     "rank_sum": 367,
-    "rank": 115
+    "rank": 116
    }
   },
   {
@@ -2235,10 +2235,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 26,
-    "betweenness": 0.0174,
+    "betweenness": 0.0173,
     "cross_domain_reach": 2,
     "rank_sum": 170,
-    "rank": 27
+    "rank": 26
    }
   },
   {
@@ -2295,7 +2295,7 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 22,
-    "betweenness": 0.1713,
+    "betweenness": 0.1691,
     "cross_domain_reach": 2,
     "rank_sum": 96,
     "rank": 3
@@ -2332,8 +2332,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0043,
     "cross_domain_reach": 1,
-    "rank_sum": 316,
-    "rank": 88
+    "rank_sum": 317,
+    "rank": 89
    }
   },
   {
@@ -2408,7 +2408,7 @@
     "betweenness": 0.0,
     "cross_domain_reach": 1,
     "rank_sum": 356,
-    "rank": 107
+    "rank": 106
    }
   },
   {
@@ -2443,11 +2443,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 12,
-    "transitive_dependents": 14,
+    "transitive_dependents": 13,
     "betweenness": 0.0013,
     "cross_domain_reach": 1,
-    "rank_sum": 313,
-    "rank": 87
+    "rank_sum": 314,
+    "rank": 88
    }
   },
   {
@@ -2523,7 +2523,7 @@
     "betweenness": 0.0,
     "cross_domain_reach": 1,
     "rank_sum": 395,
-    "rank": 125
+    "rank": 124
    }
   },
   {
@@ -2566,10 +2566,10 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 13,
-    "transitive_dependents": 13,
-    "betweenness": 0.0685,
+    "transitive_dependents": 12,
+    "betweenness": 0.0684,
     "cross_domain_reach": 2,
-    "rank_sum": 139,
+    "rank_sum": 141,
     "rank": 13
    }
   },
@@ -2723,10 +2723,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 3,
-    "betweenness": 0.0107,
+    "betweenness": 0.0108,
     "cross_domain_reach": 2,
-    "rank_sum": 238,
-    "rank": 56
+    "rank_sum": 236,
+    "rank": 54
    }
   },
   {
@@ -2764,10 +2764,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 17,
-    "transitive_dependents": 24,
+    "transitive_dependents": 23,
     "betweenness": 0.0137,
     "cross_domain_reach": 2,
-    "rank_sum": 158,
+    "rank_sum": 159,
     "rank": 19
    }
   },
@@ -2802,9 +2802,9 @@
    "metrics": {
     "prerequisite_depth": 18,
     "transitive_dependents": 1,
-    "betweenness": 0.0027,
+    "betweenness": 0.0026,
     "cross_domain_reach": 2,
-    "rank_sum": 255,
+    "rank_sum": 256,
     "rank": 61
    }
   },
@@ -2848,8 +2848,8 @@
     "transitive_dependents": 6,
     "betweenness": 0.0122,
     "cross_domain_reach": 2,
-    "rank_sum": 231,
-    "rank": 52
+    "rank_sum": 228,
+    "rank": 48
    }
   },
   {
@@ -2889,9 +2889,9 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 4,
-    "betweenness": 0.0065,
+    "betweenness": 0.0064,
     "cross_domain_reach": 2,
-    "rank_sum": 254,
+    "rank_sum": 252,
     "rank": 59
    }
   },
@@ -2927,8 +2927,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0022,
     "cross_domain_reach": 1,
-    "rank_sum": 393,
-    "rank": 124
+    "rank_sum": 396,
+    "rank": 125
    }
   },
   {
@@ -2966,7 +2966,7 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.1089,
+    "betweenness": 0.1069,
     "cross_domain_reach": 3,
     "rank_sum": 143,
     "rank": 15
@@ -3010,9 +3010,9 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 9,
-    "betweenness": 0.0147,
+    "betweenness": 0.0162,
     "cross_domain_reach": 2,
-    "rank_sum": 150,
+    "rank_sum": 147,
     "rank": 18
    }
   },
@@ -3050,11 +3050,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 21,
-    "transitive_dependents": 8,
-    "betweenness": 0.0115,
+    "transitive_dependents": 7,
+    "betweenness": 0.0116,
     "cross_domain_reach": 2,
-    "rank_sum": 164,
-    "rank": 23
+    "rank_sum": 165,
+    "rank": 24
    }
   },
   {
@@ -3088,10 +3088,10 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 0,
-    "betweenness": 0.0128,
+    "betweenness": 0.0127,
     "cross_domain_reach": 3,
     "rank_sum": 200,
-    "rank": 39
+    "rank": 41
    }
   },
   {
@@ -3135,9 +3135,9 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 13,
-    "betweenness": 0.0616,
+    "betweenness": 0.0613,
     "cross_domain_reach": 3,
-    "rank_sum": 90,
+    "rank_sum": 89,
     "rank": 2
    }
   },
@@ -3177,7 +3177,7 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0357,
+    "betweenness": 0.0353,
     "cross_domain_reach": 2,
     "rank_sum": 203,
     "rank": 42
@@ -3221,7 +3221,7 @@
     "transitive_dependents": 15,
     "betweenness": 0.0059,
     "cross_domain_reach": 2,
-    "rank_sum": 200,
+    "rank_sum": 199,
     "rank": 40
    }
   },
@@ -3256,9 +3256,9 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 2,
-    "betweenness": 0.0064,
+    "betweenness": 0.0063,
     "cross_domain_reach": 1,
-    "rank_sum": 292,
+    "rank_sum": 291,
     "rank": 79
    }
   },
@@ -3296,7 +3296,7 @@
     "transitive_dependents": 7,
     "betweenness": 0.0084,
     "cross_domain_reach": 2,
-    "rank_sum": 192,
+    "rank_sum": 191,
     "rank": 37
    }
   },
@@ -3336,8 +3336,8 @@
     "transitive_dependents": 6,
     "betweenness": 0.0063,
     "cross_domain_reach": 2,
-    "rank_sum": 201,
-    "rank": 41
+    "rank_sum": 198,
+    "rank": 39
    }
   },
   {
@@ -3381,10 +3381,10 @@
    "metrics": {
     "prerequisite_depth": 22,
     "transitive_dependents": 5,
-    "betweenness": 0.0481,
+    "betweenness": 0.048,
     "cross_domain_reach": 2,
-    "rank_sum": 144,
-    "rank": 16
+    "rank_sum": 141,
+    "rank": 14
    }
   },
   {
@@ -3418,8 +3418,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 362,
-    "rank": 113
+    "rank_sum": 361,
+    "rank": 112
    }
   },
   {
@@ -3460,10 +3460,10 @@
    "metrics": {
     "prerequisite_depth": 23,
     "transitive_dependents": 2,
-    "betweenness": 0.028,
+    "betweenness": 0.0278,
     "cross_domain_reach": 2,
-    "rank_sum": 164,
-    "rank": 24
+    "rank_sum": 163,
+    "rank": 21
    }
   },
   {
@@ -3501,8 +3501,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.01,
     "cross_domain_reach": 2,
-    "rank_sum": 229,
-    "rank": 50
+    "rank_sum": 228,
+    "rank": 49
    }
   },
   {
@@ -3540,7 +3540,7 @@
    "metrics": {
     "prerequisite_depth": 11,
     "transitive_dependents": 3,
-    "betweenness": 0.0122,
+    "betweenness": 0.0121,
     "cross_domain_reach": 2,
     "rank_sum": 241,
     "rank": 57
@@ -3578,11 +3578,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 7,
-    "transitive_dependents": 9,
-    "betweenness": 0.0096,
+    "transitive_dependents": 8,
+    "betweenness": 0.0095,
     "cross_domain_reach": 2,
-    "rank_sum": 254,
-    "rank": 60
+    "rank_sum": 257,
+    "rank": 64
    }
   },
   {
@@ -3616,11 +3616,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 14,
-    "transitive_dependents": 6,
-    "betweenness": 0.0119,
+    "transitive_dependents": 5,
+    "betweenness": 0.0118,
     "cross_domain_reach": 2,
-    "rank_sum": 225,
-    "rank": 48
+    "rank_sum": 228,
+    "rank": 50
    }
   },
   {
@@ -3651,11 +3651,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 8,
-    "transitive_dependents": 7,
+    "transitive_dependents": 6,
     "betweenness": 0.0034,
     "cross_domain_reach": 1,
-    "rank_sum": 352,
-    "rank": 104
+    "rank_sum": 358,
+    "rank": 109
    }
   },
   {
@@ -3692,10 +3692,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 18,
-    "transitive_dependents": 5,
+    "transitive_dependents": 4,
     "betweenness": 0.0118,
     "cross_domain_reach": 2,
-    "rank_sum": 214,
+    "rank_sum": 216,
     "rank": 45
    }
   },
@@ -3771,7 +3771,7 @@
     "transitive_dependents": 1,
     "betweenness": 0.0012,
     "cross_domain_reach": 2,
-    "rank_sum": 344,
+    "rank_sum": 345,
     "rank": 99
    }
   },
@@ -3809,7 +3809,7 @@
     "transitive_dependents": 1,
     "betweenness": 0.0013,
     "cross_domain_reach": 2,
-    "rank_sum": 354,
+    "rank_sum": 355,
     "rank": 105
    }
   },
@@ -3880,11 +3880,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 9,
-    "transitive_dependents": 9,
+    "transitive_dependents": 8,
     "betweenness": 0.0003,
     "cross_domain_reach": 2,
-    "rank_sum": 301,
-    "rank": 83
+    "rank_sum": 304,
+    "rank": 85
    }
   },
   {
@@ -3919,11 +3919,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 19,
-    "transitive_dependents": 10,
-    "betweenness": 0.0132,
+    "transitive_dependents": 9,
+    "betweenness": 0.0129,
     "cross_domain_reach": 2,
-    "rank_sum": 180,
-    "rank": 29
+    "rank_sum": 184,
+    "rank": 33
    }
   },
   {
@@ -3955,9 +3955,9 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0051,
+    "betweenness": 0.005,
     "cross_domain_reach": 2,
-    "rank_sum": 289,
+    "rank_sum": 290,
     "rank": 78
    }
   },
@@ -3996,11 +3996,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 20,
-    "transitive_dependents": 8,
-    "betweenness": 0.0426,
+    "transitive_dependents": 7,
+    "betweenness": 0.0421,
     "cross_domain_reach": 2,
-    "rank_sum": 161,
-    "rank": 21
+    "rank_sum": 164,
+    "rank": 22
    }
   },
   {
@@ -4037,11 +4037,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 22,
-    "transitive_dependents": 7,
-    "betweenness": 0.0302,
+    "transitive_dependents": 6,
+    "betweenness": 0.0293,
     "cross_domain_reach": 2,
-    "rank_sum": 159,
-    "rank": 20
+    "rank_sum": 164,
+    "rank": 23
    }
   },
   {
@@ -4075,8 +4075,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 373,
-    "rank": 119
+    "rank_sum": 372,
+    "rank": 120
    }
   },
   {
@@ -4113,9 +4113,9 @@
    "metrics": {
     "prerequisite_depth": 3,
     "transitive_dependents": 6,
-    "betweenness": 0.0182,
+    "betweenness": 0.0183,
     "cross_domain_reach": 2,
-    "rank_sum": 285,
+    "rank_sum": 284,
     "rank": 77
    }
   },
@@ -4193,7 +4193,7 @@
     "transitive_dependents": 1,
     "betweenness": 0.001,
     "cross_domain_reach": 2,
-    "rank_sum": 351,
+    "rank_sum": 352,
     "rank": 103
    }
   },
@@ -4229,8 +4229,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0018,
     "cross_domain_reach": 2,
-    "rank_sum": 370,
-    "rank": 117
+    "rank_sum": 371,
+    "rank": 119
    }
   },
   {
@@ -4304,9 +4304,9 @@
    "metrics": {
     "prerequisite_depth": 5,
     "transitive_dependents": 1,
-    "betweenness": 0.013,
+    "betweenness": 0.0129,
     "cross_domain_reach": 3,
-    "rank_sum": 245,
+    "rank_sum": 244,
     "rank": 58
    }
   },
@@ -4340,7 +4340,7 @@
     "betweenness": 0.0,
     "cross_domain_reach": 2,
     "rank_sum": 401,
-    "rank": 128
+    "rank": 127
    }
   },
   {
@@ -4378,7 +4378,7 @@
     "betweenness": 0.0075,
     "cross_domain_reach": 2,
     "rank_sum": 302,
-    "rank": 85
+    "rank": 83
    }
   },
   {
@@ -4493,7 +4493,7 @@
     "transitive_dependents": 1,
     "betweenness": 0.0065,
     "cross_domain_reach": 1,
-    "rank_sum": 347,
+    "rank_sum": 345,
     "rank": 100
    }
   },
@@ -4563,9 +4563,9 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 0,
-    "betweenness": 0.001,
+    "betweenness": 0.0009,
     "cross_domain_reach": 1,
-    "rank_sum": 390,
+    "rank_sum": 391,
     "rank": 123
    }
   },
@@ -4604,7 +4604,7 @@
     "betweenness": 0.0,
     "cross_domain_reach": 2,
     "rank_sum": 374,
-    "rank": 120
+    "rank": 121
    }
   },
   {
@@ -4643,7 +4643,7 @@
     "betweenness": 0.002,
     "cross_domain_reach": 1,
     "rank_sum": 359,
-    "rank": 109
+    "rank": 110
    }
   },
   {
@@ -4722,10 +4722,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 7,
-    "betweenness": 0.0817,
+    "betweenness": 0.0829,
     "cross_domain_reach": 3,
-    "rank_sum": 186,
-    "rank": 33
+    "rank_sum": 184,
+    "rank": 34
    }
   },
   {
@@ -4784,6 +4784,7 @@
     "b0",
     "capability-domain",
     "creation-formation",
+    "macro-agency",
     "tcr-domains"
    ],
    "cross_domain_relations": [
@@ -4812,10 +4813,10 @@
    "metrics": {
     "prerequisite_depth": 3,
     "transitive_dependents": 15,
-    "betweenness": 0.0489,
+    "betweenness": 0.0539,
     "cross_domain_reach": 3,
-    "rank_sum": 186,
-    "rank": 34
+    "rank_sum": 183,
+    "rank": 31
    }
   },
   {
@@ -4849,10 +4850,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 0,
-    "betweenness": 0.0046,
+    "betweenness": 0.0048,
     "cross_domain_reach": 2,
-    "rank_sum": 400,
-    "rank": 127
+    "rank_sum": 401,
+    "rank": 128
    }
   },
   {
@@ -4924,11 +4925,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 23,
-    "transitive_dependents": 5,
-    "betweenness": 0.0075,
+    "transitive_dependents": 4,
+    "betweenness": 0.0052,
     "cross_domain_reach": 2,
-    "rank_sum": 223,
-    "rank": 47
+    "rank_sum": 237,
+    "rank": 55
    }
   },
   {
@@ -4944,8 +4945,7 @@
    ],
    "dependents": [
     "closure",
-    "discontinuity-unity",
-    "macro-agency"
+    "discontinuity-unity"
    ],
    "cross_domain_relations": [],
    "evidence": [],
@@ -4967,11 +4967,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 24,
-    "transitive_dependents": 4,
-    "betweenness": 0.0482,
+    "transitive_dependents": 3,
+    "betweenness": 0.0446,
     "cross_domain_reach": 2,
-    "rank_sum": 169,
-    "rank": 26
+    "rank_sum": 173,
+    "rank": 27
    }
   },
   {
@@ -5004,7 +5004,7 @@
    "metrics": {
     "prerequisite_depth": 25,
     "transitive_dependents": 0,
-    "betweenness": 0.0087,
+    "betweenness": 0.0086,
     "cross_domain_reach": 2,
     "rank_sum": 273,
     "rank": 73
@@ -5043,9 +5043,9 @@
    "metrics": {
     "prerequisite_depth": 25,
     "transitive_dependents": 1,
-    "betweenness": 0.0056,
+    "betweenness": 0.0053,
     "cross_domain_reach": 1,
-    "rank_sum": 301,
+    "rank_sum": 302,
     "rank": 84
    }
   },
@@ -5081,9 +5081,9 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 0,
-    "betweenness": 0.0109,
+    "betweenness": 0.01,
     "cross_domain_reach": 2,
-    "rank_sum": 349,
+    "rank_sum": 351,
     "rank": 102
    }
   },
@@ -5095,8 +5095,8 @@
    "research_maturity": "frontier",
    "domain": "theology",
    "prerequisites": [
-    "life",
-    "non-emergence"
+    "bara-acts",
+    "life"
    ],
    "dependents": [],
    "cross_domain_relations": [
@@ -5121,18 +5121,18 @@
    "context_load_hint": 10,
    "load_bearing_declared": true,
    "metrics": {
-    "prerequisite_depth": 25,
+    "prerequisite_depth": 21,
     "transitive_dependents": 0,
-    "betweenness": 0.0009,
+    "betweenness": 0.0057,
     "cross_domain_reach": 1,
-    "rank_sum": 375,
-    "rank": 121
+    "rank_sum": 356,
+    "rank": 107
    }
   },
   {
    "id": "tcr-domains",
    "term": "T-C-R across the three domains",
-   "definition": "One grammar through registration (B1), perception (B2) and interpretation (B3); novelty shows as what a receiver can receive, integrate and make consequential. The acts are not T, C and R. Explains interoperability between domains, not their novel capabilities.",
+   "definition": "One grammar through registration (B1), perception (B2) and interpretation (B3); novelty shows as what a receiver can receive, integrate and make consequential. The acts are not T, C and R. Gives interoperability between domains its common form; receiver compatibility is explained by anticipatory coherence; explains no novel capability.",
    "epistemic_category": "RS working hypothesis (interpretive)",
    "research_maturity": "frontier",
    "domain": "physical",
@@ -5164,10 +5164,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 1,
-    "betweenness": 0.0344,
+    "betweenness": 0.0331,
     "cross_domain_reach": 2,
     "rank_sum": 225,
-    "rank": 49
+    "rank": 47
    }
   },
   {
@@ -5204,7 +5204,7 @@
     "transitive_dependents": 0,
     "betweenness": 0.0037,
     "cross_domain_reach": 1,
-    "rank_sum": 410,
+    "rank_sum": 411,
     "rank": 131
    }
   },
@@ -5243,10 +5243,10 @@
    "metrics": {
     "prerequisite_depth": 21,
     "transitive_dependents": 1,
-    "betweenness": 0.0141,
+    "betweenness": 0.0142,
     "cross_domain_reach": 2,
     "rank_sum": 233,
-    "rank": 53
+    "rank": 52
    }
   },
   {
@@ -5361,7 +5361,7 @@
     "transitive_dependents": 0,
     "betweenness": 0.0009,
     "cross_domain_reach": 2,
-    "rank_sum": 330,
+    "rank_sum": 331,
     "rank": 95
    }
   }
@@ -7365,14 +7365,19 @@
    "target": "anticipatory-coherence"
   },
   {
-   "source": "macro-agency",
-   "type": "REQUIRES",
-   "target": "non-emergence"
+   "source": "non-emergence",
+   "type": "CONSTRAINS",
+   "target": "macro-agency"
   },
   {
    "source": "macro-agency",
    "type": "REQUIRES",
    "target": "life"
+  },
+  {
+   "source": "macro-agency",
+   "type": "REQUIRES",
+   "target": "bara-acts"
   },
   {
    "source": "human-ac",

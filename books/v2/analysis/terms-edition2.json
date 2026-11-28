@@ -352,13 +352,20 @@
   {
    "id": "bara-acts",
    "term": "creative act",
-   "aliases": [],
+   "aliases": [
+    "creative acts",
+    "B1",
+    "B2",
+    "B3"
+   ],
    "requires": []
   },
   {
    "id": "capability-domain",
    "term": "capability domain",
-   "aliases": [],
+   "aliases": [
+    "capability domains"
+   ],
    "requires": [
     "bara-acts"
    ]
@@ -366,7 +373,9 @@
   {
    "id": "non-emergence",
    "term": "non-emergence",
-   "aliases": [],
+   "aliases": [
+    "non-emergence principle"
+   ],
    "requires": [
     "capability-domain"
    ]
@@ -374,7 +383,10 @@
   {
    "id": "suitability",
    "term": "suitable",
-   "aliases": [],
+   "aliases": [
+    "suitability",
+    "anticipatorily suitable"
+   ],
    "requires": [
     "anticipatory-coherence",
     "possibility"
@@ -385,7 +397,7 @@
    "term": "macroscale integrated agency",
    "aliases": [],
    "requires": [
-    "non-emergence"
+    "bara-acts"
    ]
   }
  ]
