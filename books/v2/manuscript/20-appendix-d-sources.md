@@ -105,6 +105,7 @@ Scripture is quoted from the King James Version throughout.
 - On sponges, which have no neurons yet show coordinated behaviour: S. P. Leys, "Elements of a 'nervous system' in sponges", *Journal of Experimental Biology* 218, 581–591 (2015).
 - On maze-solving chemical droplets: I. Lagzi, S. Soh, P. J. Wesson, K. P. Browne and B. A. Grzybowski, "Maze solving by chemotactic droplets", *Journal of the American Chemical Society* 132, 1198–1199 (2010).
 - On the experimental evolution of multicellularity: W. C. Ratcliff, R. F. Denison, M. Borrello and M. Travisano, *PNAS* 109, 1595–1600 (2012); M. D. Herron et al., "De novo origins of multicellularity in response to predation", *Scientific Reports* 9, 2328 (2019); G. O. Bozdag et al., "De novo evolution of macroscopic multicellularity", *Nature* 617, 747–754 (2023).
+- On the Venus flytrap's counting of touch signals: J. Böhm et al., "The Venus flytrap *Dionaea muscipula* counts prey-induced action potentials to induce sodium uptake", *Current Biology* 26, 286–295 (2016). On the coordinated "sneeze" of freshwater sponges: D. A. Ludeman, N. Farrar, A. Riesgo, J. Paps and S. P. Leys, "Evolutionary origins of sensation in metazoans: functional evidence for a new sensory organ in sponges", *BMC Evolutionary Biology* 14, 3 (2014).
 - On the peregrine's attack and the guidance law of missiles: C. H. Brighton, A. L. R. Thomas and G. K. Taylor, *PNAS* 114, 13495–13500 (2017).
 
 **Chapter 12.**
