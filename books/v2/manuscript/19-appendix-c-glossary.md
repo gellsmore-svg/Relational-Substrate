@@ -2,7 +2,7 @@
 
 Each term is used in this book in the single sense given here. The chapter in brackets is where the term is first explained. For the status of each claim, and the structure of the ontology as a whole, see Appendix E.
 
-**Absence, four kinds of.** An observation may be absent because it has not yet been made; because it was sought and not obtained; because a hypothesis led us reasonably to expect it and it did not appear; or because present methods cannot reach it. Only the third can count in comparing accounts, and only when the expectation, the opportunity and the sensitivity of the search are all warranted. Absence is never by itself proof of impossibility. (Ch 2, Ch 16)
+**Absence, four kinds of.** An observation may be absent because it has not yet been made; because it was sought and not obtained; because a hypothesis led us reasonably to expect it and it did not appear; or because present methods cannot reach it. Only the third can count in comparing accounts, and only when the expectation, the access and the sensitivity of the search are all warranted. Absence is never by itself proof of impossibility. (Ch 2, Ch 16)
 
 **Actuality, actualisation (T1).** Actualisation is the coming-to-be of one admissible configuration or transition among those that are possible. Actuality is what has come to be, and it is not a memoryless snapshot: it carries the relational traces of its own past. (Ch 4, Ch 6)
 

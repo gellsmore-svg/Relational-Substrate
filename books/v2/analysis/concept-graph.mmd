@@ -137,6 +137,14 @@ flowchart TB
   three_coherences["Ontological, epistemological and moral coherence"]
   intention_fulfilled["Redemption fulfils the intention"]
   dependency_types["Six relations among domains"]
+  warrant_proof["Empirical warrant and deductive proof"]
+  evidential_symmetry["Evidential symmetry"]
+  cap_expr_orig["Capability, conditions of expression, origination"]
+  descriptive_tiers["Three descriptive tiers"]
+  evidential_audit["Comparative evidential audit"]
+  absence_kinds["Four kinds of absence"]
+  fully_costed["Fully costed ontology"]
+  tcr_modes["Propagation, retention, transduction"]
   scripture --> creator_creature
   scripture --> creation_real
   creation_real --> darkness
@@ -374,6 +382,20 @@ flowchart TB
   b0 -. not identical .- possibility
   macro_agency -. not identical .- life
   tcr_domains -. not identical .- bara_acts
+  proof_senses --> warrant_proof
+  equal_standards --> evidential_symmetry
+  warrant_proof --> evidential_symmetry
+  suitability --> cap_expr_orig
+  cap_expr_orig --> descriptive_tiers
+  descriptive_tiers --> evidential_audit
+  evidential_symmetry --> evidential_audit
+  fully_costed --> evidential_audit
+  evidential_symmetry --> absence_kinds
+  equal_standards --> fully_costed
+  carry --> tcr_modes
+  tcr_modes -. not identical .- tcr_domains
+  tcr_modes --> tcr_domains
+  descriptive_tiers --> macro_agency
   desc_not_ont --> creaturely_access
   not_proof --> proof_senses
   desc_not_ont --> proof_senses
@@ -382,10 +404,10 @@ flowchart TB
   global_coherence --> central_question
   anticipatory_coherence --> central_question
   subgraph Method["Method"]
-    analogy_vs_identity & assumptions & bidirectional & boundary_validity & category & central_question & coherence & coherence_not_fidelity & connectivity & creation_real & creator_creature & creaturely_access & darkness & desc_not_ont & description & empirical_constraint & epistemic_levels & equal_standards & global_coherence & knowing_coherence & local_coherence & not_proof & ontology & proof_senses & propagation_cycle & regional_coherence & scripture & three_coherences
+    absence_kinds & analogy_vs_identity & assumptions & bidirectional & boundary_validity & cap_expr_orig & category & central_question & coherence & coherence_not_fidelity & connectivity & creation_real & creator_creature & creaturely_access & darkness & desc_not_ont & description & descriptive_tiers & empirical_constraint & epistemic_levels & equal_standards & evidential_audit & evidential_symmetry & fully_costed & global_coherence & knowing_coherence & local_coherence & not_proof & ontology & proof_senses & propagation_cycle & regional_coherence & scripture & three_coherences & warrant_proof
   end
   subgraph Physical_ontology["Physical ontology"]
-    actualisation & admissibility & aggregation & capability_domain & carry & causation & closure & compatibility & constrained_stochasticity & constraint_generative & coordination & difference & discriminability & endogenous_carrier & equivalence & identity_invariant & individual_continuity & information_loss & interoperability & joint_process & layered_stability & local_global & manifestation & mathematics & matter & mediation & memory_configuration & nested_tcr & non_agentic & object_first & persistence & possibility & projection & provenance & purpose_upstream & reachable & receive & recovery_kinds & regularity & relation & runtime & stochasticity & substitutability & substrate & suitability & t0_open & tcr & tcr_domains & tcr_recursive & tendency & theatre & time & transmit
+    actualisation & admissibility & aggregation & capability_domain & carry & causation & closure & compatibility & constrained_stochasticity & constraint_generative & coordination & difference & discriminability & endogenous_carrier & equivalence & identity_invariant & individual_continuity & information_loss & interoperability & joint_process & layered_stability & local_global & manifestation & mathematics & matter & mediation & memory_configuration & nested_tcr & non_agentic & object_first & persistence & possibility & projection & provenance & purpose_upstream & reachable & receive & recovery_kinds & regularity & relation & runtime & stochasticity & substitutability & substrate & suitability & t0_open & tcr & tcr_domains & tcr_modes & tcr_recursive & tendency & theatre & time & transmit
   end
   subgraph Life["Life, persons, theology"]
     alignment & anticipatory_coherence & b0 & bara_acts & bridge & bridge_relations & cadence & coherence_factor & consciousness & constraint_levels & convergence & corruption & creation_formation & dependency_types & discontinuity_unity & divine_action & elasticity & embodied_act & embodiment & emergence_grammar & epistemic_boundary & grounding & handling_perturbation & higher_order & history_record & human_ac & identity_coherer & identity_organiser & image & inferential_logic & intention_fulfilled & life & limitation & macro_agency & material & material_organisation & moral_opportunity & non_emergence & opportunity & order_parameter & personhood & propositions_abc & qualitative_plausibility & receiver_constitution & relational_error & relational_identity_compat & restoration & resurrection & soul_spirit & subjection & succession & three_admissibility & true_logic & two_emergences & two_orders & wonder
