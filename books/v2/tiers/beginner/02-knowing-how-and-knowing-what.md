@@ -34,6 +34,14 @@ This book calls that **coherence**: everything fitting together. A good picture 
 
 And this test works both ways. The book must agree with what has been carefully observed and measured. If it does not, it is wrong. But the usual picture of the world that people pick up alongside science, a world of separate little objects floating in empty space, is also just a picture. It does not get a free pass because it is familiar. It has to pass the same test.
 
+## Fair questions for both sides
+
+Imagine a game where one team has to score three goals to win and the other team only has to score one. That would not be fair. Arguments can be unfair in the same way. Some people say animals and humans came about by nature alone. The author says each was a new act of God. A fair argument asks both sides the same questions.
+
+Here is one question to ask carefully. A bird's wings work by muscles, and muscles work by chemistry. That is how the wings *work*. It does not tell us how birds *came to be* in the first place. Those are two different questions.
+
+And when something has not been found, ask whether anyone really looked. If your keys are not in the drawer you searched carefully, that tells you something. If you only glanced across a big, messy garden, it tells you very little.
+
 ## Not the same as being true
 
 One warning before we go on. A story can hang together perfectly and still be false. A detailed, consistent story about a flat Earth is still wrong. So coherence is not the same as truth. It is a good guide, and a way of comparing pictures honestly, but it is not proof that a picture is right.
@@ -45,3 +53,4 @@ That is why this book tries to say plainly what it thinks, why it thinks it, wha
 - Knowing how something behaves is not knowing what it is.
 - Every picture has starting points, and no explanation may grow new powers to escape a problem.
 - The best picture makes everything fit together, but fitting together is not the same as being true.
+- A fair argument asks both sides the same questions. How something works is different from how it came to be, and not finding something only counts if someone really looked.

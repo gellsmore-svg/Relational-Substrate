@@ -10,6 +10,12 @@ So life is **a pattern that keeps itself going**. A living thing does not just l
 
 Living things carry their own instructions for repair and for making new life, most famously in DNA. But DNA does nothing on its own in a test tube. It only works inside a living whole.
 
+## Creatures that act
+
+The woodlouse is different from the root beside it. When you lift the stone, it turns from the light, runs across the soil and hides. It acts as one whole creature, moving among things in its world. The author thinks this ability, to sense, move and act as a whole creature, is what God added when he made the animals. It is not about size: a tiny fly has it, and a huge storm does not. Some animals show very little of it, like sponges, which stay in one place their whole adult lives.
+
+Scientists have grown yeast in the laboratory that learned to stick together in big clumps, big enough to see. That surprised many people, and the book says honestly that it is a challenge for the author's view. But the clumps cannot move, look around or act. So the question is still open.
+
 ## Life is given
 
 The Bible is clear that living things are real and active. "Let the earth bring forth the living creature," God says (Genesis 1:24). But life is never something living things own by their own right. It is given and kept by God:
@@ -56,8 +62,14 @@ Above everything else, humans are made in God's image (Genesis 1:27). That is no
 > `Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine.`
 > *Isaiah 43:1*
 
+## Every person counts
+
+A baby cannot yet think about right and wrong. Some people lose the ability to remember, and some never have the ability to speak. Each of them is fully a person. Being a person does not depend on what you can do. It depends on God, who knows each person and calls them by name.
+
 ## What this chapter has shown
 
 - Life is a pattern that keeps itself going, and it is God's gift.
 - A person is more than a body, and the soul is not a pattern in the physical world.
 - The book does not explain how seeing becomes experience; what makes you *you* is God's knowing and calling.
+- On the author's view, God gave animals the ability to sense, move and act as whole creatures. Lab results are a challenge to this view, and the book says so.
+- Every person counts, whatever they can or cannot do.

@@ -4,7 +4,7 @@
 
 *The world God made, and what it really is*
 
-Beginner's edition, October 2026, drawn from the second edition (revision 2.7). Fuller versions of this book exist at Intermediate and A-level, and the full second edition goes deeper still.
+Beginner's edition, December 2026, drawn from the second edition (revision 2.8.2). Fuller versions of this book exist at Intermediate and A-level, and the full second edition goes deeper still.
 
 ---
 
@@ -101,6 +101,10 @@ Genesis also shows that creation contains different kinds of things. God creates
 
 So there are different kinds of reality: things like stones, living things, persons and spiritual realities. God is not one more kind among them. He is the Maker of them all.
 
+Genesis has a special word for "create", *bara*. Only God ever does it. In the first chapter it comes in just three places: when God makes the world, when he makes the first animals that move about, and when he makes people. The author of this book thinks these are three great acts of creation. Each one added something new that was not there before. First came the physical world. Then came animals that can move, look around and act. Then came people, who can know God and answer to him. This is the author's way of reading Genesis. The Bible fits it, but does not spell it out.
+
+The author also thinks God had the whole plan in mind from the start. Before a house is built, an architect draws the finished house, and the drawing decides how deep the foundations must go. In the same way, the world was made ready for the animals and people who would come later.
+
 ## The same word, not the same thing
 
 Here is a trap to avoid. The Bible uses the word *light* for the light God made in Genesis 1, for Jesus ("I am the light of the world", John 8:12) and for God himself ("God is light", 1 John 1:5). Does that mean God is made of sunlight? Of course not.
@@ -112,6 +116,7 @@ The word is not used by accident, though. Light makes things visible, and Jesus 
 - The Bible sets the boundaries, and the book's own ideas never borrow its authority.
 - The world is real from the start; God holds it together, and it is not God.
 - Creation has different kinds of reality, and a shared pattern is not a shared nature.
+- On the author's reading, Genesis shows three great acts of creation: the world, animals that move and act, and people. God had the whole plan in mind from the start.
 
 ---
 
@@ -151,6 +156,14 @@ This book calls that **coherence**: everything fitting together. A good picture 
 
 And this test works both ways. The book must agree with what has been carefully observed and measured. If it does not, it is wrong. But the usual picture of the world that people pick up alongside science, a world of separate little objects floating in empty space, is also just a picture. It does not get a free pass because it is familiar. It has to pass the same test.
 
+## Fair questions for both sides
+
+Imagine a game where one team has to score three goals to win and the other team only has to score one. That would not be fair. Arguments can be unfair in the same way. Some people say animals and humans came about by nature alone. The author says each was a new act of God. A fair argument asks both sides the same questions.
+
+Here is one question to ask carefully. A bird's wings work by muscles, and muscles work by chemistry. That is how the wings *work*. It does not tell us how birds *came to be* in the first place. Those are two different questions.
+
+And when something has not been found, ask whether anyone really looked. If your keys are not in the drawer you searched carefully, that tells you something. If you only glanced across a big, messy garden, it tells you very little.
+
 ## Not the same as being true
 
 One warning before we go on. A story can hang together perfectly and still be false. A detailed, consistent story about a flat Earth is still wrong. So coherence is not the same as truth. It is a good guide, and a way of comparing pictures honestly, but it is not proof that a picture is right.
@@ -162,6 +175,7 @@ That is why this book tries to say plainly what it thinks, why it thinks it, wha
 - Knowing how something behaves is not knowing what it is.
 - Every picture has starting points, and no explanation may grow new powers to escape a problem.
 - The best picture makes everything fit together, but fitting together is not the same as being true.
+- A fair argument asks both sides the same questions. How something works is different from how it came to be, and not finding something only counts if someone really looked.
 
 ---
 
@@ -280,11 +294,16 @@ The book's answer is that **the purpose belongs to God, not to the world.** God'
 
 That also means God is not trapped inside the world's rules. He made them. The book describes how the world ordinarily works. It does not claim to describe how God acts in miracles.
 
+## Made ready, but not able to make
+
+A concert hall can be built before there is an orchestra to play in it. It is shaped so the music will sound good. But if you leave the hall empty for a thousand years, it will never make an orchestra. The author thinks the physical world is like that hall. It was made ready for animals and people. But on its own, it could not make them.
+
 ## What this chapter has shown
 
 - What could happen is shaped before anything happens, by rules that forbid and rules that favour.
 - What has happened shapes what can happen next.
 - Nothing inside the world chooses; the purpose belongs to God, who is not trapped by his own rules.
+- The world was made ready for animals and people, like a hall made ready for an orchestra, but on the author's view it could not make them by itself.
 
 ---
 
@@ -450,6 +469,12 @@ What stays the same is the *pattern*: how the notes step up and down, and their 
 
 History works like this too. The dodo died out more than three hundred years ago, yet sailors' accounts, paintings, bones and a head kept in Oxford each carry a little of what it was. None of them *is* a dodo. Knowing about something is not having it back.
 
+## Kept, moved and changed
+
+A difference can be passed on in three ways. It can be **moved** across a distance, like ripples on a pond. It can be **kept** for later, like a footprint in mud. Or it can be **changed into a different form**, like your voice on the phone, which becomes electricity and then sound again.
+
+Scientists have done all three with light. They shone light into a very cold cloud of atoms and stopped it. The light vanished, but its pattern was kept in the atoms. When they let it go, new light came out with the same pattern. The light itself did not survive, but the pattern did. This does not prove the book's idea, but it shows that a pattern can stay the same while what carries it changes completely.
+
 ## The pattern everywhere
 
 The book suggests that these three steps are not just a handy description. Whenever one thing truly makes a difference to another, something like *transmit, carry, receive* has to be happening. That is the book's idea, and it explains why the same pattern turns up in light, in living cells, in speech and in history.
@@ -466,6 +491,7 @@ God's word goes out and does what he sends it to do. Remember Chapter 1: this is
 - One thing makes a difference to another by transmit, carry, receive.
 - Nothing has to travel the whole way, and arriving is not receiving.
 - A tune keeps its identity on any instrument; God's word shares the shape, not the substance.
+- A difference can be moved, kept or changed into a new form. Scientists have stopped light and kept its pattern in atoms.
 
 ---
 
@@ -480,6 +506,12 @@ The stone stays a stone mostly by being left alone. A living thing is the opposi
 So life is **a pattern that keeps itself going**. A living thing does not just last. It works to stay what it is.
 
 Living things carry their own instructions for repair and for making new life, most famously in DNA. But DNA does nothing on its own in a test tube. It only works inside a living whole.
+
+## Creatures that act
+
+The woodlouse is different from the root beside it. When you lift the stone, it turns from the light, runs across the soil and hides. It acts as one whole creature, moving among things in its world. The author thinks this ability, to sense, move and act as a whole creature, is what God added when he made the animals. It is not about size: a tiny fly has it, and a huge storm does not. Some animals show very little of it, like sponges, which stay in one place their whole adult lives.
+
+Scientists have grown yeast in the laboratory that learned to stick together in big clumps, big enough to see. That surprised many people, and the book says honestly that it is a challenge for the author's view. But the clumps cannot move, look around or act. So the question is still open.
 
 ## Life is given
 
@@ -527,11 +559,17 @@ Above everything else, humans are made in God's image (Genesis 1:27). That is no
 > `Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine.`
 > *Isaiah 43:1*
 
+## Every person counts
+
+A baby cannot yet think about right and wrong. Some people lose the ability to remember, and some never have the ability to speak. Each of them is fully a person. Being a person does not depend on what you can do. It depends on God, who knows each person and calls them by name.
+
 ## What this chapter has shown
 
 - Life is a pattern that keeps itself going, and it is God's gift.
 - A person is more than a body, and the soul is not a pattern in the physical world.
 - The book does not explain how seeing becomes experience; what makes you *you* is God's knowing and calling.
+- On the author's view, God gave animals the ability to sense, move and act as whole creatures. Lab results are a challenge to this view, and the book says so.
+- Every person counts, whatever they can or cannot do.
 
 ---
 
@@ -727,6 +765,7 @@ Remember the four kinds of claim from the start. Here they are again, with what 
 - **The Bible says so**: God made the world; the world is not God; people are more than bodies; sin is real; God will raise the dead and make all things new.
 - **We can see and measure it**: stones fall, light bends, and science describes the world with amazing accuracy. The book does not argue with any of that.
 - **The book's best idea**: that the physical world is made of relationships; that chance works within rules; that *transmit, carry, receive* is how one thing makes a difference to another; and that matter is a steady pattern. These are ideas. The book's computer models show they are possible and workable. They do not show that the world really works this way.
+- **The author's reading of the Bible**: that Genesis shows three great acts of creation, that God made the world ready for what came later, and that animals and people were new acts of God, not products of nature alone. When both sides are asked the same questions, nobody can watch how animals or people first came to be, so this question is still argued, not proved.
 - **Nobody knows yet**: how matter could arise from something that is not matter; what gravity really is; how seeing becomes experience; how the fossil record fits the author's view of animal death.
 
 ## What could prove it wrong?

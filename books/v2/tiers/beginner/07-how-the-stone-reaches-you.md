@@ -36,6 +36,12 @@ What stays the same is the *pattern*: how the notes step up and down, and their 
 
 History works like this too. The dodo died out more than three hundred years ago, yet sailors' accounts, paintings, bones and a head kept in Oxford each carry a little of what it was. None of them *is* a dodo. Knowing about something is not having it back.
 
+## Kept, moved and changed
+
+A difference can be passed on in three ways. It can be **moved** across a distance, like ripples on a pond. It can be **kept** for later, like a footprint in mud. Or it can be **changed into a different form**, like your voice on the phone, which becomes electricity and then sound again.
+
+Scientists have done all three with light. They shone light into a very cold cloud of atoms and stopped it. The light vanished, but its pattern was kept in the atoms. When they let it go, new light came out with the same pattern. The light itself did not survive, but the pattern did. This does not prove the book's idea, but it shows that a pattern can stay the same while what carries it changes completely.
+
 ## The pattern everywhere
 
 The book suggests that these three steps are not just a handy description. Whenever one thing truly makes a difference to another, something like *transmit, carry, receive* has to be happening. That is the book's idea, and it explains why the same pattern turns up in light, in living cells, in speech and in history.
@@ -52,3 +58,4 @@ God's word goes out and does what he sends it to do. Remember Chapter 1: this is
 - One thing makes a difference to another by transmit, carry, receive.
 - Nothing has to travel the whole way, and arriving is not receiving.
 - A tune keeps its identity on any instrument; God's word shares the shape, not the substance.
+- A difference can be moved, kept or changed into a new form. Scientists have stopped light and kept its pattern in atoms.

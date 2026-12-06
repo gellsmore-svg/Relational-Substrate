@@ -50,8 +50,13 @@ The book's answer is that **the purpose belongs to God, not to the world.** God'
 
 That also means God is not trapped inside the world's rules. He made them. The book describes how the world ordinarily works. It does not claim to describe how God acts in miracles.
 
+## Made ready, but not able to make
+
+A concert hall can be built before there is an orchestra to play in it. It is shaped so the music will sound good. But if you leave the hall empty for a thousand years, it will never make an orchestra. The author thinks the physical world is like that hall. It was made ready for animals and people. But on its own, it could not make them.
+
 ## What this chapter has shown
 
 - What could happen is shaped before anything happens, by rules that forbid and rules that favour.
 - What has happened shapes what can happen next.
 - Nothing inside the world chooses; the purpose belongs to God, who is not trapped by his own rules.
+- The world was made ready for animals and people, like a hall made ready for an orchestra, but on the author's view it could not make them by itself.
