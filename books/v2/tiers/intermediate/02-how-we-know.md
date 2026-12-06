@@ -81,6 +81,20 @@ So three judgments are different:
 
 The third is often unavailable. The second can still be justified.
 
+## Proof and strong evidence
+
+Two kinds of certainty are easy to confuse. A **proof** in mathematics is certain *given its starting rules*: change the rules, and the proof may fail. **Strong evidence** in science is built up by measurement and testing. It can be strong enough to trust your life to, as when you cross a bridge, but it never becomes a mathematical proof, and it tells us how things behave rather than everything about what they are. We know the world from inside it, through what reaches us and our instruments. No account of reality, the book's included, can be proved from outside.
+
+## The same questions for both sides
+
+When people ask whether animals and humans could have come about by natural processes alone, one side is often asked for proof while the other is simply assumed. That is like a trial in which one side must prove its case and the other only has to seem possible. The book's rule is **evidential symmetry**: both sides answer the same questions, and neither gets a head start for being familiar.
+
+It helps to separate different claims. That an animal's abilities **work through** chemistry is one claim. That chemistry **produced** those abilities in the first place is another. The first can be observed; the second cannot be observed by anyone and is worked out by reasoning. Showing the first does not show the second. But failing to find how something was produced does not prove it couldn't have been. The author's belief that each creative act added something new comes from Scripture, not from gaps in science. The book's motto for this: a claim that survives being placed beside uncomfortable evidence is worth more than one that survives only by being kept away from it.
+
+## When something isn't found
+
+If your keys are not in the drawer where you always keep them, and you searched it properly, that tells you something. If you glanced across a long, overgrown garden and didn't see them, it tells you very little. Not finding something only counts as evidence when you had good reason to expect it, a real chance to look, and a search good enough to find it. Otherwise, absence is just absence.
+
 ## Coherence is not truth
 
 A detailed, consistent story about a flat Earth is still false. Coherence is not truth. Observation rules out accounts that contradict it and tests specific proposals, but it rarely picks out a single winner. So the warrant this book offers is a **global coherence argument**: what it proposes, why, what supports it, what would count against it, and what remains unknown.
@@ -92,3 +106,5 @@ The right posture is **disciplined confidence**. Confidence must not outrun its 
 - Describing behaviour does not by itself settle what a thing is, and no explanation may stretch to fit whatever turns up.
 - Global coherence tests the whole account, the usual picture of physics included.
 - Plausibility can be compared without numbers; coherence is a guide, not a guarantee of truth.
+- Mathematical proof and strong scientific evidence are different; we know reality from inside it.
+- Evidential symmetry: both sides answer the same questions; "works through" is not "produced by"; not finding something counts only under the right conditions.

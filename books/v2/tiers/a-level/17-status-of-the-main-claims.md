@@ -61,3 +61,18 @@ This table condenses the second edition's Appendix E, which remains the authorit
 | Moral freedom did not require actualised evil | Scriptural/theological constraint (inference from the text) | 15 |
 | Human death is not humanity's intended end; resurrection is God's act | Scriptural/theological constraint | 15 |
 | Beauty; wonder | Working definitions | 13, 16 |
+| *Bara* marks three creative acts (B1, B2, B3), each introducing capability | Scriptural/theological constraint (author's interpretation; lexicon consistent, not entailing) | 1 |
+| Anticipatory coherence: earlier creation constituted in view of later | Scriptural/theological constraint (author's premise) | 1, 4 |
+| Creaturely empirical access is mediated by consequential relations | RS working hypothesis | 2, 7 |
+| Deductive proof and empirical warrant differ; no account has exhaustive ontological proof | Methodological principle; ontological inference | 2 |
+| Evidential symmetry; seven propositions; four kinds of absence | Methodological principles | 2 |
+| Suitability (support) and sufficiency (origination); capability, conditions of expression, origination | Working definitions | 4 |
+| Propagation, retention, transduction | Working definitions (within RS hypothesis) | 7 |
+| Light's amplitude and phase relations survive storage in atoms and transfer as a matter wave | Empirical observation | 7 |
+| Non-emergence: emergence within domains; later domains' defining capabilities not from earlier | Scriptural/theological constraint (author's premise) | 10 |
+| Three descriptive tiers; observed/inferred/assumed audit; fully costed accounts | Methodological principles | 10 |
+| B2: macroscale integrated agency, described by six marks | Author's interpretation; working description | 11 |
+| Organisational novelty, including macroscopic multicellularity, can evolve in the laboratory | Empirical observation | 11 |
+| Human anticipatory coherence, distinctive chiefly by accountability | Author's theological proposition | 12 |
+| The correspondence of creative acts and persisting discontinuities | Candidate coherence factor (limited weight) | 16 |
+| Whether integrated agency differs in kind from organisation | Open question | 10, 11 |

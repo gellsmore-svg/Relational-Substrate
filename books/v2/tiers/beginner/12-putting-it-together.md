@@ -17,6 +17,7 @@ Remember the four kinds of claim from the start. Here they are again, with what 
 - **The Bible says so**: God made the world; the world is not God; people are more than bodies; sin is real; God will raise the dead and make all things new.
 - **We can see and measure it**: stones fall, light bends, and science describes the world with amazing accuracy. The book does not argue with any of that.
 - **The book's best idea**: that the physical world is made of relationships; that chance works within rules; that *transmit, carry, receive* is how one thing makes a difference to another; and that matter is a steady pattern. These are ideas. The book's computer models show they are possible and workable. They do not show that the world really works this way.
+- **The author's reading of the Bible**: that Genesis shows three great acts of creation, that God made the world ready for what came later, and that animals and people were new acts of God, not products of nature alone. When both sides are asked the same questions, nobody can watch how animals or people first came to be, so this question is still argued, not proved.
 - **Nobody knows yet**: how matter could arise from something that is not matter; what gravity really is; how seeing becomes experience; how the fossil record fits the author's view of animal death.
 
 ## What could prove it wrong?

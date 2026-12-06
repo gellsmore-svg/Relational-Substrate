@@ -66,6 +66,22 @@ Human understanding normally assembles the most coherent account available from 
 
 **Proof**, in the book's bounded sense, is the achievement of sufficient warrant, under stated premises, scope and constraints, for an inferred relation to be relied on in further reasoning: to become a **coherence factor**. Formal proof is conclusive relative to its axioms and rules; experimental, philosophical and theological warrant differ in kind. A coherence factor keeps its scope, source, uncertainties and dependencies visible so it can be revised. The aim of inquiry is **inferential precision**, not possession of the whole truth.
 
+## Knowing from inside creation
+
+We investigate created reality from within it. Something becomes observable when a difference in it makes a difference that reaches us, and instruments extend that reception without stepping outside it. On the book's proposal, **creaturely empirical access is mediated by consequential relations compatible with creaturely reception** (Chapter 7). Three routes to knowledge are kept apart: **empirical access**, **inference** (disciplined reasoning from evidence and premises) and **revelation**. **Status:** RS working hypothesis (the first); ontological inference (the three routes).
+
+**Deductive proof** establishes a conclusion within stated axioms and rules; its certainty is relative to them. **Empirical warrant** is observationally constrained knowledge. It can be strong enough to stake lives on, as an engineer does with a bridge, without becoming deductive proof or exhaustive knowledge of what things are. A successful mathematical description of behaviour is not a proof about intrinsic ontology, and not every kind of confidence is a probability. The book claims formal proof where mathematics gives it, empirical demonstration where experiment gives it, and ontological inference for its ontology. It does not claim **exhaustive ontological proof**, and it rejects the **ontological proof fallacy**: moving from an increasingly accurate description of behaviour to an established ultimate ontology.
+
+## The same scrutiny on both sides
+
+In research discussions behind the book, the author's claim that later creative domains do not emerge from earlier ones was at first asked for a demonstration, while the rival claim that they do emerge was treated as the default. The asymmetry was recognised and corrected. The book's remedy is **evidential symmetry**: neither emergence nor non-emergence gets a head start because its framework is familiar, scientific or theological. Seven propositions are kept apart: (1) organisation emerges; (2) development and adaptation happen; (3) history is continuous; (4) a capability is expressed; (5) the **mechanism** through which it operates; (6) its **origination**; (7) the **sufficiency** of an earlier domain to originate it. The first five are open to observation. The last two are inferred by every account.
+
+That a capability operates through chemistry does not show that chemistry originated it; failure to find an origination mechanism does not show that none exists. The author's premise of non-emergence comes from Scripture, not from gaps in science, and it would face a direct challenge if sufficiency were demonstrated. Symmetry of scrutiny is not equality of weight. **Status:** methodological principle. The author's maxim: "A claim that survives being placed alongside uncomfortable evidence is worth more than one that only survives being kept away from it."
+
+## When something keeps not turning up
+
+An absence can mean four things: an observation **not yet made**; one **sought but not obtained**; one a hypothesis would lead us **reasonably to expect**; one **inaccessible** to present methods. A careful search of the drawer where you always keep your keys tells you something; a glance across a long-grassed garden tells you little. **Absence counts in comparing accounts only when the expectation, the access and the sensitivity of the search are all warranted.** It is never by itself proof of impossibility. **Status:** methodological principle.
+
 ## What observation decides
 
 **Coherence is not truth**: a consistent flat-Earth story is still false. Observation rules out accounts that contradict it, reveals regularities any account must respect, and tests specific proposals; several of the project's have failed, and the failures are recorded. It narrows the field without displaying the deepest structure of reality. The book's warrant is therefore a global coherence argument, held with **disciplined confidence**: confidence must not outrun warrant, and justified understanding should not be discounted for falling short of exhaustive knowledge.
@@ -76,3 +92,5 @@ Human understanding normally assembles the most coherent account available from 
 - Metaphysical elasticity is excluded for every account, including RS.
 - Global coherence, tested both ways, is the standard; plausibility can be compared rigorously without numbers.
 - Proof is bounded warrant yielding a coherence factor; coherence is not truth, and disciplined confidence is the posture.
+- Creaturely access runs through consequential relations; deductive proof and empirical warrant differ; no account has exhaustive ontological proof.
+- Evidential symmetry: seven propositions kept apart; operation is not origination; absence counts only under three conditions.

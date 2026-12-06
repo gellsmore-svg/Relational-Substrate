@@ -4,7 +4,7 @@
 
 *A Scripture-first account of a relational creation: physical order, life, persons, corruption and restoration*
 
-A-level edition, October 2026, drawn from the second edition (revision 2.7). Beginner's and Intermediate editions are also available. The full second edition develops every argument here at greater length, with appendices on the research record, sources and the book's current ontology.
+A-level edition, December 2026, drawn from the second edition (revision 2.8.2). Beginner's and Intermediate editions are also available. The full second edition develops every argument here at greater length, with appendices on the research record, sources and the book's current ontology.
 
 ---
 

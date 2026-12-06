@@ -62,6 +62,14 @@ Scripture is quoted from the King James Version throughout.
 - On history carried as present state (Generations 8H–8P): the laboratory's reports on branch `research/constraint-lab-v0.8p-stopping-sufficiency`, under `constraint-lab/reports/`, and its scoping of what may enter the books, `constraint-lab/formal/book-integration-map.md`.
 - On direction of change, succession and persistence comparisons in the Gravity/Time programme: `gravity-time/docs/ontology-proposals.md` (OP-5, OP-7, OP-8, OP-10, OP-18 to OP-20) and `gravity-time/reports/` on branch `research/gravity-time-admissibility`.
 
+**Chapter 7.**
+
+- On slow light: L. V. Hau, S. E. Harris, Z. Dutton and C. H. Behroozi, "Light speed reduction to 17 metres per second in an ultracold atomic gas", *Nature* 397, 594–598 (1999).
+- On stopped light and the storage of optical information in atomic coherence: C. Liu, Z. Dutton, C. H. Behroozi and L. V. Hau, "Observation of coherent optical information storage in an atomic medium using halted light pulses", *Nature* 409, 490–493 (2001). The phrases quoted in Chapter 7 are from this paper.
+- On independent storage in warm vapour: D. F. Phillips, A. Fleischhauer, A. Mair, R. L. Walsworth and M. D. Lukin, "Storage of light in atomic vapor", *Physical Review Letters* 86, 783–786 (2001).
+- On transfer between two condensates by a travelling matter wave: N. S. Ginsberg, S. R. Garner and L. V. Hau, "Coherent control of optical information with matter wave dynamics", *Nature* 445, 623–626 (2007). The phrase quoted in Chapter 8 is from this paper.
+- On the standard theory (dark-state polaritons): M. Fleischhauer and M. D. Lukin, "Dark-state polaritons in electromagnetically induced transparency", *Physical Review Letters* 84, 5094–5097 (2000).
+
 **Chapter 8.**
 
 - On instrument acoustics, overtones and the wolf tone: N. H. Fletcher and T. D. Rossing, *The Physics of Musical Instruments* (2nd ed., Springer, 1998). On pitch perception and the missing fundamental: B. C. J. Moore, *An Introduction to the Psychology of Hearing* (6th ed., Brill, 2012).
@@ -87,6 +95,7 @@ Scripture is quoted from the King James Version throughout.
 **Chapter 10.**
 
 - On powers (dispositional) ontologies: the *Stanford Encyclopedia of Philosophy* entry "Dispositions". On the Humean mosaic view: D. Lewis, *Philosophical Papers* vol. II (Oxford University Press, 1986), introduction. On emergence: the *Stanford Encyclopedia of Philosophy* entry "Emergent Properties".
+- On the descriptive tiers, the comparative audit and fully costed accounts: the book's working record, `analysis/v2.8.2-comparative-evidential-audit.md`, with its sources in `analysis/v2.8.2-research-record.md`.
 
 **Chapter 11.**
 
@@ -94,11 +103,17 @@ Scripture is quoted from the King James Version throughout.
 - On a slime mould finding the shortest path through a maze: T. Nakagaki, H. Yamada and Á. Tóth, "Maze-solving by an amoeboid organism", *Nature* 407, 470 (2000).
 - On elastic energy storage in the tendons of hopping kangaroos: R. McN. Alexander and A. Vernon, "The mechanics of hopping by kangaroos (Macropodidae)", *Journal of Zoology* 177, 265–303 (1975).
 - On sponges, which have no neurons yet show coordinated behaviour: S. P. Leys, "Elements of a 'nervous system' in sponges", *Journal of Experimental Biology* 218, 581–591 (2015).
+- On maze-solving chemical droplets: I. Lagzi, S. Soh, P. J. Wesson, K. P. Browne and B. A. Grzybowski, "Maze solving by chemotactic droplets", *Journal of the American Chemical Society* 132, 1198–1199 (2010).
+- On the experimental evolution of multicellularity: W. C. Ratcliff, R. F. Denison, M. Borrello and M. Travisano, *PNAS* 109, 1595–1600 (2012); M. D. Herron et al., "De novo origins of multicellularity in response to predation", *Scientific Reports* 9, 2328 (2019); G. O. Bozdag et al., "De novo evolution of macroscopic multicellularity", *Nature* 617, 747–754 (2023).
+- On the Venus flytrap's counting of touch signals: J. Böhm et al., "The Venus flytrap *Dionaea muscipula* counts prey-induced action potentials to induce sodium uptake", *Current Biology* 26, 286–295 (2016). On the coordinated "sneeze" of freshwater sponges: D. A. Ludeman, N. Farrar, A. Riesgo, J. Paps and S. P. Leys, "Evolutionary origins of sensation in metazoans: functional evidence for a new sensory organ in sponges", *BMC Evolutionary Biology* 14, 3 (2014).
+- On the peregrine's attack and the guidance law of missiles: C. H. Brighton, A. L. R. Thomas and G. K. Taylor, *PNAS* 114, 13495–13500 (2017).
 
 **Chapter 12.**
 
 - On the "hard problem" of consciousness: D. Chalmers, "Facing up to the problem of consciousness", *Journal of Consciousness Studies* 2 (1995).
 - On animal planning: C. R. Raby, D. M. Alexis, A. Dickinson and N. S. Clayton, "Planning for the future by western scrub-jays", *Nature* 445, 919–921 (2007); N. J. Mulcahy and J. Call, "Apes save tools for future use", *Science* 312, 1038–1040 (2006).
+- On metacognition in monkeys: R. R. Hampton, "Rhesus monkeys know when they remember", *PNAS* 98, 5359–5362 (2001).
+- On the adversarial test of two theories of consciousness: Cogitate Consortium, "Adversarial testing of global neuronal workspace and integrated information theories of consciousness", *Nature* 642, 133–142 (2025).
 
 ## Intellectual debts
 

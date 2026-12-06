@@ -24,6 +24,12 @@ Carriage need not be travel. A pebble's ripples reach the bank though no water c
 
 Chapter 6 does work here. A carrier must preserve the source distinction's **relevant equivalence class**: whatever the receiver's possible responses can tell apart. A telephone line can drop vocal texture but not the difference between "yes" and "no". **Provenance** must be carried where the receiver's response depends on it, as with signatures or chains of custody. Carriage is constrained, degrading under noise, and is persistence of something, against some disturbance, over some time.
 
+## Three ways a distinction is kept
+
+Carriage can preserve a distinction in three functional modes. **Propagation** preserves it across space (ripples crossing a pond). **Retention** preserves it across time without travel, keeping it available for later reception (a footprint in mud, a memory). **Transduction** preserves or systematically transforms it across a change of physical embodiment (a voice becoming current, radio and light), and depends on compatibility between the forms. The modes overlap, compose and recur; they are not compulsory stages, and they add no new operation to the substrate. **Status:** working definitions within the RS working hypothesis.
+
+One series of experiments shows all three. In 1999 Lene Vestergaard Hau's group slowed light to 17 metres a second in an ultracold sodium gas. In 2001 they switched off the controlling laser with the pulse inside the cloud: the light was depleted, its amplitude and phase relations were stored in a coherence of the atoms' internal states, and switching the laser back on regenerated a pulse with the original's shape. An independent group did the same in warm rubidium vapour. In 2007 the stored pattern travelled as a matter wave to a second cloud 160 micrometres away, and light emerged there. The distinction was propagated, transduced, retained, propagated again and transduced back. No photon made the journey; what survived was a pattern of relations. Standard quantum optics explains this completely (the excitation is a *dark-state polariton*, a hybrid of light and atomic excitation), and the experiments do not show information without embodiment, the survival of an original individual, or that RS is uniquely required. They are a clean case of **continuity of relational information coming apart from continuity of physical vehicle**. **Status:** empirical observation; reading the survivor as a relational invariant is an RS working hypothesis.
+
 ## Reception and compatibility
 
 Light passing through a car window leaves the window unchanged in any way dependent on the stone; the light arrived but the distinction was not received. At the retina, a molecule changes shape on absorption, starting a cascade: reception. A letter unopened on the mat has arrived; read and acted on, it has been received.
@@ -56,6 +62,10 @@ For the substrate to be manifest as material and experienced reality, there must
 
 **Status overall.** Emission, propagation and absorption are established physics, which T-C-R organises without replacing; it has not been shown to predict anything the physics does not. Open: whether created order generates its own carriers from minimal relations (in every model so far the carriers were designed), and the architecture of manifestation.
 
+## One grammar, three domains
+
+Follow the light from the stone through the three creative acts. In the physical domain a molecule in an eye changes because of it: **registration**. In a blackbird the change is taken up into a whole creature's response, the stone seen as perch or cover: **perception**, meaning integrated organismic perception, environmental interpretation and adaptive action. In a person it becomes meaning, judged, communicated and answered for: **reflective interpretation**. The grammar is the same each time; what differs is what the receiver can **receive, integrate and make consequential**. The three modes recur too: rock magnetism retains, the blackbird's eye transduces, a promise retains a commitment across years. Three cautions: the three acts do not correspond to Transmit, Carry and Receive; a common grammar is a structural analogy, not a common nature; and the grammar gives interoperability between domains its common form without explaining the new capability on the far side of each boundary. Why receivers are compatible with what reaches them is, on the author's account, anticipatory coherence. **Status:** RS working hypothesis (interpretive development).
+
 ## T-C-R across categories
 
 > `So shall my word be that goeth forth out of my mouth: it shall not return unto me void, but it shall accomplish that which I please, and it shall prosper in the thing whereto I sent it.`
@@ -69,3 +79,5 @@ Isaiah's image is physical rain; its subject is God's word. Paul traces sending,
 - Carriage preserves the relevant equivalence class; reception depends on receiver compatibility.
 - Identity organiser and coherer are functional roles (RS hypothesis); T-C-R as the form of consequential relation and an account of cause are working hypotheses.
 - Cross-category use is structural analogy, possibly representation, never identity.
+- Propagation, retention and transduction are functional modes of carriage; stopped-light experiments show relational information surviving complete changes of embodiment, without establishing RS.
+- One grammar runs through registration, perception and reflective interpretation; it explains interoperability, not novel capability.

@@ -4,7 +4,7 @@
 
 *The world God made, and what it really is*
 
-Beginner's edition, October 2026, drawn from the second edition (revision 2.7). Fuller versions of this book exist at Intermediate and A-level, and the full second edition goes deeper still.
+Beginner's edition, December 2026, drawn from the second edition (revision 2.8.2). Fuller versions of this book exist at Intermediate and A-level, and the full second edition goes deeper still.
 
 ---
 

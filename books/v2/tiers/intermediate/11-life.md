@@ -49,6 +49,14 @@ The book takes this directedness to be real, and built into the form a living th
 
 God's forming of a living thing does not compete with its development. It works through it.
 
+## The second creative act: creatures that act
+
+Lift the stone and the woodlouse scurries off; the root beside it stays put. On the author's reading, the woodlouse shows what the second creative act added: **macroscale integrated agency**, the ability of a whole creature to sense, move and act in its world. It includes bodies, limbs and muscles, ways of moving (walking, swimming, flying), finding its way, adapting what it does, and playing a part in the life around it. It is not a checklist: an eagle, a kangaroo, a dolphin and a woodlouse each show different parts of it.
+
+"Macroscale" does not mean big. A hurricane is huge and is not an animal; a fruit fly is tiny and is one. It means acting as a whole creature among *things*: stones, cracks, food, other creatures. Some cases are hard, and the book says so. A sponge is an animal but stays fixed and has no nerves, so it shows only a little of this ability. Plants respond (a Venus flytrap snaps shut) but do not travel around their world. Drones can chase a target using the same mathematics that describes a falcon's dive, but they were designed by people.
+
+What has been observed? Bacteria swim towards food, and so do oil droplets with nothing alive in them. In the laboratory, single-celled yeast have evolved into clusters big enough to see, about ten thousand times tougher than their ancestors. That is uncomfortable for the author's view, and the book says so. But those clusters cannot move, sense or act. Whether creatures that act are simply more of the same kind of organisation, or something new, is exactly what the two sides disagree about, and the evidence does not settle it.
+
 ## What life is not
 
 - Life is **not a special substance or force** added to matter, a "vital spark". Living things are built from the same created order as stones.
@@ -61,3 +69,5 @@ That leaves living things where Genesis puts them: real, fruitful, ordered after
 - Life is God's gift; the book describes how it operates, not where it comes from.
 - Life is sustained organisation, and constrained chance yields reliable form within bounded variation.
 - Life is neither a vital spark nor "nothing but chemistry".
+- On the author's reading, B2 added macroscale integrated agency: whole creatures that sense, move and act; size, movement and sensing alone are not the test.
+- Laboratory evolution of large yeast clusters is uncomfortable for the author's view but shows no creatures that act.

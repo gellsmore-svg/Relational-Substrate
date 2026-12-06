@@ -180,6 +180,15 @@ N = {
  "three-coherences": ("Ontological, epistemological and moral coherence", "The coherence of reality, of understanding, and of responsible agency: connected, not identical; consistency is not goodness.", "ontological inference", "working", 3, 4, False, True, "that a consistent plan is thereby good", "Babel: coherent and wrong"),
  "intention-fulfilled": ("Redemption fulfils the intention", "The original comprehensive intention included redemption; the culmination is reached through it without erasing history; resurrection as firstfruits; the image renewed in knowledge and righteousness.", "theological inference", "working", 3, 4, False, True, "that redemption is a second plan; that the Fall was necessary", "1 Corinthians 15:20-23"),
  "dependency-types": ("Six relations among domains", "Ontological origin, capability dependency, operational enablement, relational interoperability, teleological orientation, consequential interaction: a relational system, neither stack nor tree; no new primitive.", "ontological inference", "working", 3, 4, False, False, "that the domains form a simple stack", "Appendix E.11 diagram"),
+ # ---- revision 2.8.2: evidential symmetry, comparative audit, functional modes
+ "warrant-proof": ("Empirical warrant and deductive proof", "Deductive proof establishes a conclusion within axioms and rules; empirical warrant is observationally constrained knowledge that can be very strong without being proof or exhaustive ontology.", "methodological principle", "working", 3, 3, False, True, "that strong warrant is proof; that a successful equation proves ontology", "a bridge engineer's confidence versus a theorem"),
+ "evidential-symmetry": ("Evidential symmetry", "Neither emergence nor non-emergence is privileged by the familiarity of its framework; both answer the same questions; seven propositions (organisation, development, history, expression, mechanism, origination, sufficiency) are kept apart. Equal scrutiny is not equal weight.", "methodological principle", "working", 3, 4, True, True, "that symmetry means a draw; that operation through B1 shows origination by B1", "two parties in a courtroom with the same burden"),
+ "cap-expr-orig": ("Capability, conditions of expression, origination", "What a capability is; the configurations and mechanisms through which it becomes consequential (operation and formation); how it first became available. Explaining expression is not explaining origination; development within a domain is not a new domain.", "working definition", "working", 3, 4, True, True, "that a full mechanism explains origin; that learning to fly founds a domain", "an orchestra, its hall and instruments, and how it came to exist"),
+ "descriptive-tiers": ("Three descriptive tiers", "Component mechanisms; higher-order organisation; whole-agent capability. Levels of investigation, not domains or creative acts; evidence at one tier does not answer another.", "methodological principle", "working", 3, 3, False, True, "that tiers are new domains; that Tier 1 observations are worthless", "players, team play and a whole match"),
+ "evidential-audit": ("Comparative evidential audit", "For each account and tier: observed, inferred, assumed; the observed column identical for every account; historical evidence in its own row; exposes explanatory debts.", "methodological principle", "working", 3, 4, True, True, "that it manufactures proof; that favourable evidence can be kept by one side", "chemical droplets in a maze appear in every account's table"),
+ "absence-kinds": ("Four kinds of absence", "Not yet made; sought but not obtained; reasonably expected; inaccessible to present methods. Absence counts only when expectation, opportunity and sensitivity are warranted; never by itself proof of impossibility.", "methodological principle", "working", 3, 3, True, False, "that absence of evidence proves impossibility; that technology must already have reproduced every transition", "searching the drawer versus glancing across the garden"),
+ "fully-costed": ("Fully costed ontology", "Every account declares commitments, support, dependencies, achievements, unresolved questions, added assumptions, and what would weaken it.", "methodological principle", "working", 2, 3, False, True, "that listing debts concedes defeat", "a business plan that declares both revenues and debts"),
+ "tcr-modes": ("Propagation, retention, transduction", "Three functional modes of carriage: preservation across space, across time without travel, and across changes of physical embodiment. Complementary and composable; not stages; no new substrate operation.", "working definition (within RS hypothesis)", "working", 3, 3, True, True, "a compulsory multi-stage pipeline; new fundamental operations; information without embodiment", "ripples, a footprint, a telephone call; stopped light in atoms"),
 }
 
 # Evidence and Scripture nodes (sources, not reader concepts)
@@ -397,6 +406,12 @@ EDGES = [
  ("dependency-types", R, "discontinuity-unity"), ("dependency-types", R, "tcr-domains"),
  ("b0", "NOT_IDENTICAL_TO", "possibility"), ("macro-agency", "NOT_IDENTICAL_TO", "life"), ("tcr-domains", "NOT_IDENTICAL_TO", "bara-acts"),
  ("suitability", "DISTINGUISHES", "non-emergence"),
+ ("warrant-proof", R, "proof-senses"), ("evidential-symmetry", R, "equal-standards"), ("evidential-symmetry", R, "warrant-proof"),
+ ("cap-expr-orig", R, "suitability"), ("cap-expr-orig", "DISTINGUISHES", "non-emergence"), ("descriptive-tiers", R, "cap-expr-orig"),
+ ("evidential-audit", R, "descriptive-tiers"), ("evidential-audit", R, "evidential-symmetry"), ("evidential-audit", R, "fully-costed"),
+ ("absence-kinds", R, "evidential-symmetry"), ("fully-costed", R, "equal-standards"), ("non-emergence", "CONSTRAINS", "evidential-audit"),
+ ("tcr-modes", R, "carry"), ("tcr-modes", "NOT_IDENTICAL_TO", "tcr-domains"), ("tcr-domains", R, "tcr-modes"),
+ ("macro-agency", R, "descriptive-tiers"),
  ("non-emergence", "DISTINGUISHES", "two-emergences"), ("three-coherences", "DISTINGUISHES", "coherence"),
  ("anticipatory-coherence", "SUPPORTS", "global-coherence"), ("anticipatory-coherence", "EXPLAINS", "bridge"),
  ("tcr-domains", "EXPLAINS", "bridge"), ("non-emergence", "CONSTRAINS", "emergence-grammar"), ("non-emergence", "CONSTRAINS", "bridge"),
@@ -487,7 +502,8 @@ METHOD = {"scripture", "creator-creature", "creation-real", "darkness", "descrip
           "assumptions", "epistemic-levels", "coherence", "local-coherence", "regional-coherence", "global-coherence",
           "knowing-coherence", "coherence-not-fidelity", "empirical-constraint", "not-proof", "analogy-vs-identity",
           "category", "connectivity", "boundary-validity", "propagation-cycle", "bidirectional", "three-coherences",
-        "creaturely-access", "proof-senses", "equal-standards", "central-question"}
+        "creaturely-access", "proof-senses", "equal-standards", "central-question",
+        "warrant-proof", "evidential-symmetry", "cap-expr-orig", "descriptive-tiers", "evidential-audit", "absence-kinds", "fully-costed"}
 PHYS = {"relation", "object-first", "interoperability", "t0-open", "reachable", "tcr-recursive", "causation", "substrate", "runtime", "mediation", "possibility", "admissibility", "tendency",
         "actualisation", "stochasticity", "constrained-stochasticity", "identity-invariant", "persistence",
         "information-loss", "memory-configuration", "difference", "equivalence", "provenance",
@@ -495,7 +511,7 @@ PHYS = {"relation", "object-first", "interoperability", "t0-open", "reachable", 
         "recovery-kinds", "endogenous-carrier", "individual-continuity", "transmit", "carry", "substitutability", "receive",
         "tcr", "nested-tcr", "coordination", "local-global", "regularity", "mathematics", "time", "matter",
         "manifestation", "purpose-upstream", "non-agentic", "constraint-generative", "capability-domain", "closure",
-        "suitability", "tcr-domains", "theatre"}
+        "suitability", "tcr-domains", "theatre", "tcr-modes"}
 
 
 def main():
@@ -605,7 +621,8 @@ def main():
              "identity-invariant": ["invariant"], "substrate": ["Relational Substrate"],
              "global-coherence": ["globally coherent"], "regularity": ["effective determinism"],
              "bara-acts": ["creative acts", "B1", "B2", "B3"], "non-emergence": ["non-emergence principle"],
-             "suitability": ["suitability", "anticipatorily suitable"], "capability-domain": ["capability domains"]}
+             "suitability": ["suitability", "anticipatorily suitable"], "capability-domain": ["capability domains"],
+             "tcr-modes": ["propagation", "retention", "transduction"], "descriptive-tiers": ["descriptive tiers"], "cap-expr-orig": ["conditions of expression", "origination"]}
     terms = []
     for k, v in N.items():
         short = {"equivalence": "equivalence class", "provenance": "provenance", "projection": "projection",

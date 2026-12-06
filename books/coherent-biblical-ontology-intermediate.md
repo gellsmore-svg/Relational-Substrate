@@ -4,7 +4,7 @@
 
 *A Scripture-first account of a relational creation*
 
-Intermediate edition, October 2026, drawn from the second edition (revision 2.7). It replaces the earlier GCSE edition. A shorter Beginner's edition and a fuller A-level edition are also available, and the full second edition goes deeper still.
+Intermediate edition, December 2026, drawn from the second edition (revision 2.8.2). It replaces the earlier GCSE edition. A shorter Beginner's edition and a fuller A-level edition are also available, and the full second edition goes deeper still.
 
 ---
 
@@ -105,7 +105,19 @@ This matters because the book will propose a deepest created order of the physic
 
 ## Kinds of reality
 
-Genesis describes distinct kinds of reality. The Hebrew verb *bara*, "create", used only with God as subject, marks three thresholds: the beginning of everything (Genesis 1:1), animal life (1:21) and humanity (1:27). Genesis 2 shows the inner structure of the last:
+Genesis describes distinct kinds of reality. It uses three verbs for God's work: *bara* ("create"), *asah* ("make") and *yatsar* ("form"). They overlap, but *bara* is special in two ways: in Genesis 1 only God is ever its subject, and it never says what something was made *from*. In Genesis 1 it appears at just three places: the beginning of everything (1:1), the first animals that move (1:21), and humanity (1:27).
+
+The author reads these as **three creative acts**, called B1, B2 and B3. Each brings into creation a new kind of ability that was not there before and could not have come from what was there.
+
+- **B1:** the physical world, with everything physical things can do.
+- **B2:** animals that sense, move and act in their world as whole creatures. The author calls this **macroscale integrated agency** (Chapter 11).
+- **B3:** human persons, made in God's image, able to know God and answer to him (Chapter 12).
+
+This is the author's interpretation. The Hebrew fits it but does not prove it. Plants are alive, but Genesis brings them forth without *bara* (1:11-12), so life itself is not one of the three acts. **B0** is a label for "before Genesis 1:1": no created world yet, though God and his purpose were there.
+
+The order of the acts is not improvisation. Isaiah 45:18 says God "formed it to be inhabited": the earth was made with its inhabitants in mind. The author calls this **anticipatory coherence**: earlier parts of creation were made from the start with the later ones in view. Think of an architect's drawing. It is finished before the foundations are dug, and it decides how deep they go, yet the house is still built from the ground up. Purpose runs from the end to the beginning; building runs from the beginning to the end. Nothing travels backwards in time.
+
+Genesis 2 shows the inner structure of the last act:
 
 > `And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.`
 > *Genesis 2:7*
@@ -142,6 +154,8 @@ Scripture rules out a good deal: a self-made or eternal world, and matter as evi
 - Scripture sets the boundaries; the book's proposal never borrows Scripture's authority.
 - The world is real from the start; God upholds it, and it is not God. The substrate, if it exists, is a creature.
 - Creation contains distinct categories, and structural analogy is not identity.
+- On the author's reading, *bara* marks three creative acts: the physical world (B1), animate creatures (B2) and human persons (B3). Each adds a new kind of ability.
+- Anticipatory coherence: creation was made from the start with what would come later in view.
 
 ---
 
@@ -228,6 +242,20 @@ So three judgments are different:
 
 The third is often unavailable. The second can still be justified.
 
+## Proof and strong evidence
+
+Two kinds of certainty are easy to confuse. A **proof** in mathematics is certain *given its starting rules*: change the rules, and the proof may fail. **Strong evidence** in science is built up by measurement and testing. It can be strong enough to trust your life to, as when you cross a bridge, but it never becomes a mathematical proof, and it tells us how things behave rather than everything about what they are. We know the world from inside it, through what reaches us and our instruments. No account of reality, the book's included, can be proved from outside.
+
+## The same questions for both sides
+
+When people ask whether animals and humans could have come about by natural processes alone, one side is often asked for proof while the other is simply assumed. That is like a trial in which one side must prove its case and the other only has to seem possible. The book's rule is **evidential symmetry**: both sides answer the same questions, and neither gets a head start for being familiar.
+
+It helps to separate different claims. That an animal's abilities **work through** chemistry is one claim. That chemistry **produced** those abilities in the first place is another. The first can be observed; the second cannot be observed by anyone and is worked out by reasoning. Showing the first does not show the second. But failing to find how something was produced does not prove it couldn't have been. The author's belief that each creative act added something new comes from Scripture, not from gaps in science. The book's motto for this: a claim that survives being placed beside uncomfortable evidence is worth more than one that survives only by being kept away from it.
+
+## When something isn't found
+
+If your keys are not in the drawer where you always keep them, and you searched it properly, that tells you something. If you glanced across a long, overgrown garden and didn't see them, it tells you very little. Not finding something only counts as evidence when you had good reason to expect it, a real chance to look, and a search good enough to find it. Otherwise, absence is just absence.
+
 ## Coherence is not truth
 
 A detailed, consistent story about a flat Earth is still false. Coherence is not truth. Observation rules out accounts that contradict it and tests specific proposals, but it rarely picks out a single winner. So the warrant this book offers is a **global coherence argument**: what it proposes, why, what supports it, what would count against it, and what remains unknown.
@@ -239,6 +267,8 @@ The right posture is **disciplined confidence**. Confidence must not outrun its 
 - Describing behaviour does not by itself settle what a thing is, and no explanation may stretch to fit whatever turns up.
 - Global coherence tests the whole account, the usual picture of physics included.
 - Plausibility can be compared without numbers; coherence is a guide, not a guarantee of truth.
+- Mathematical proof and strong scientific evidence are different; we know reality from inside it.
+- Evidential symmetry: both sides answer the same questions; "works through" is not "produced by"; not finding something counts only under the right conditions.
 
 ---
 
@@ -414,11 +444,18 @@ This protects two truths. The world is not an accident, since its very possibili
 
 It avoids two older mistakes: that created things have no real operations of their own, and that God made the world and withdrew. And one caution: to say the substrate intends nothing is not to say God is confined to its possibilities. The primitive order is fixed for every creature that works within it. It is not fixed for its Creator. The book describes the ordinary working of what God made, not the manner of his action in miracles or redemption.
 
+## Made for, but not able to produce
+
+A concert hall can be built before its orchestra exists. Its shape and materials are chosen with the music in mind, and the orchestra will need it. But an empty hall will never produce an orchestra, however long you wait. The book uses two words for this. The physical world is **suitable** for animals and people: they can live in it, and on the author's view it was made for them. But it is not **sufficient** to produce them on its own.
+
+The hall also shows three different questions you can ask about an ability, such as an orchestra's ability to play a symphony. *What is the ability?* *How does it work?* (the hall, the instruments, the players' fingers). *Where did it come from?* (how there came to be an orchestra at all). Explaining how it works is not the same as explaining where it came from.
+
 ## Chapter recap
 
 - Forbidding (admissibility) and favouring (tendency) differ, and only forbidding changes what is reachable.
 - What has happened changes what can happen next; chance events can carry necessary constraints.
 - Nothing inside creation chooses; purpose belongs to the Creator, who is not confined by it.
+- Suitable is not sufficient: the physical world supports animals and people without, on the author's view, being able to produce them; how an ability works is a different question from where it came from.
 
 ---
 
@@ -658,6 +695,18 @@ In a world of constrained chance a cause need not *produce* a fixed effect. It c
 
 For a hidden relational order to show up as stones and light at all, differences in it must make a difference to the world we meet. The book claims only that. It does not assume that something invisible rises through layers into view; how the two are linked is open.
 
+## Three ways of keeping a difference
+
+Carrying a difference can happen in three ways. **Propagation** carries it across space, like ripples on a pond. **Retention** keeps it over time without moving, like a footprint in mud or a memory. **Transduction** changes the kind of thing carrying it, like your voice becoming an electrical signal, then radio waves, then sound again. Real processes often mix all three.
+
+A striking experiment shows all three at once. At Harvard, Lene Vestergaard Hau's team slowed light from 300,000 kilometres a second to about 17 metres a second, by shining it into a cloud of sodium atoms colder than anything in nature. Then they switched off a control laser while the light was inside. The light disappeared, but its pattern was stored in the atoms. When they switched the laser back on, a new pulse of light came out with the same pattern. In a later version the pattern even moved, as a wave of atoms, to a second cloud, and the light came out there. No bit of light made the journey. What survived was the pattern.
+
+Ordinary physics fully explains how this works. What the book takes from it is a clear example of an idea it cares about: a pattern can stay the same while the stuff carrying it changes completely. That does not prove the book's proposal, and it does not mean the pattern ever existed without something carrying it.
+
+## One grammar, three domains
+
+The same grammar runs through the three creative acts. In the physical world, light changes a molecule in an eye. In an animal, such as a blackbird, that change is taken up into the whole bird's response: it sees the stone as a perch. In a person, it becomes meaning: you notice the stone, find it beautiful, and tell someone why. The grammar is the same each time. What changes is what the receiver can take in and do with it. The grammar does not explain where those new abilities came from.
+
 ## T-C-R and God's word
 
 > `So shall my word be that goeth forth out of my mouth: it shall not return unto me void, but it shall accomplish that which I please, and it shall prosper in the thing whereto I sent it.`
@@ -673,6 +722,8 @@ The shape is unmistakable: something sent, carried and received. In a creation m
 - T-C-R: a difference able to affect something else, a dependency that preserves it, and a change that depends on it.
 - Nothing needs to travel; reception is consequence and depends on compatibility.
 - God's word shares the shape as a structural analogy, not as the same kind of thing.
+- Propagation, retention and transduction are three ways a difference is carried; the stopped-light experiments show a pattern surviving a complete change of carrier.
+- The same grammar runs through the physical world, animals and persons, without explaining their new abilities.
 
 ---
 
@@ -879,7 +930,13 @@ The relational picture does not tell you that you *ought* to keep your promise. 
 
 "Promises don't exist among particles; they *emerge*, as wetness emerges from molecules that are not wet. Why can't constitutive relation emerge from a base without it?"
 
-The book accepts emergence fully. But in familiar cases what emerges expresses capacities the base already has, as wetness expresses the attraction molecules have for one another. If the base contains only things complete before relation, constitutive relation must appear from nowhere: the gap step 2 names. The book's claim is not to derive morality from physics. It is that what emerges in personal and moral life arises from a base that already has its form.
+The answer separates three questions. **How does an ability work?** An animal's movements run on chemistry, and the book disputes none of that. **How do new arrangements form?** Here the book accepts emergence fully: crystals, cells and ecosystems are genuinely new organisations *within* their domain. **Where did the ability come from in the first place?** On this third question the author holds the **non-emergence principle**: new things emerge within each domain, but the defining abilities of animals did not emerge from the physical world alone, and those of persons did not emerge from animals. Each was added by a creative act. This comes from the author's reading of Scripture. It is a starting point the book reasons from, not a conclusion it claims to have proved, and it disputes no observation of science.
+
+There is also a second, separate point. In familiar cases what emerges expresses capacities the base already has, as wetness expresses the attraction molecules have for one another. If the base contains only things complete before relation, constitutive relation must appear from nowhere: the gap step 2 names. The book's claim is not to derive morality from physics. It is that what emerges in personal and moral life arises from a base that already has its form.
+
+## Weighing the evidence fairly
+
+To weigh the two sides fairly, the book sorts evidence into three levels, like judging a football team by its players, by how they play together, and by whole matches. **Parts:** a bacterium swimming towards food, a tendon storing energy. **Organisation:** a slime mould finding the shortest route through a maze, cells forming a colony. **Whole creatures:** a falcon hunting, a jay hiding food for tomorrow. For each side the book lists what has been **observed**, what is **inferred**, and what is **assumed**, and the observed list is the same for both sides. Two results follow. Nobody observes whether the earlier world was *enough* to produce animals or persons; everyone infers it. And both sides make their biggest assumption at the same step: from organised life to whole creatures that act. Accepting evolution as a process is not the same as believing nothing exists beyond nature, and many Christians hold that God worked through natural processes.
 
 ## The poisoned river
 
@@ -921,6 +978,8 @@ And error has an anatomy. In "2 + 2 = 5" almost everything is sound; only the as
 - Relation-first makes relation constitutive at the base, leaving fewer unexplained gaps between stones and persons, if the physics holds.
 - This is continuity of form, never reduction.
 - Coherence can mislead; independent convergence is the safeguard.
+- Emergence is welcomed within each domain; on the author's view the defining abilities of animals and persons were added by creative acts (non-emergence).
+- Evidence is sorted into parts, organisation and whole creatures, with the same observations listed for both sides.
 
 ---
 
@@ -975,6 +1034,14 @@ The book takes this directedness to be real, and built into the form a living th
 
 God's forming of a living thing does not compete with its development. It works through it.
 
+## The second creative act: creatures that act
+
+Lift the stone and the woodlouse scurries off; the root beside it stays put. On the author's reading, the woodlouse shows what the second creative act added: **macroscale integrated agency**, the ability of a whole creature to sense, move and act in its world. It includes bodies, limbs and muscles, ways of moving (walking, swimming, flying), finding its way, adapting what it does, and playing a part in the life around it. It is not a checklist: an eagle, a kangaroo, a dolphin and a woodlouse each show different parts of it.
+
+"Macroscale" does not mean big. A hurricane is huge and is not an animal; a fruit fly is tiny and is one. It means acting as a whole creature among *things*: stones, cracks, food, other creatures. Some cases are hard, and the book says so. A sponge is an animal but stays fixed and has no nerves, so it shows only a little of this ability. Plants respond (a Venus flytrap snaps shut) but do not travel around their world. Drones can chase a target using the same mathematics that describes a falcon's dive, but they were designed by people.
+
+What has been observed? Bacteria swim towards food, and so do oil droplets with nothing alive in them. In the laboratory, single-celled yeast have evolved into clusters big enough to see, about ten thousand times tougher than their ancestors. That is uncomfortable for the author's view, and the book says so. But those clusters cannot move, sense or act. Whether creatures that act are simply more of the same kind of organisation, or something new, is exactly what the two sides disagree about, and the evidence does not settle it.
+
 ## What life is not
 
 - Life is **not a special substance or force** added to matter, a "vital spark". Living things are built from the same created order as stones.
@@ -987,6 +1054,8 @@ That leaves living things where Genesis puts them: real, fruitful, ordered after
 - Life is God's gift; the book describes how it operates, not where it comes from.
 - Life is sustained organisation, and constrained chance yields reliable form within bounded variation.
 - Life is neither a vital spark nor "nothing but chemistry".
+- On the author's reading, B2 added macroscale integrated agency: whole creatures that sense, move and act; size, movement and sensing alone are not the test.
+- Laboratory evolution of large yeast clusters is uncomfortable for the author's view but shows no creatures that act.
 
 ---
 
@@ -1055,6 +1124,14 @@ Genesis joins the image of God to a charge: humanity is made in God's image *and
 
 What makes a person *this* person is not finally a configuration of dust, however stable. It is being known, called and named by God.
 
+## Planning with a conscience
+
+Animals plan: jays hide food where they will be hungry tomorrow, and apes keep a tool for later. What the author proposes as special about people is planning that can be thought about, explained to others, and above all **answered for**: people are addressed by God and responsible for what they aim at. The ant gathers food in summer, but it does not ask whether its gathering is fair.
+
+Scientists can now measure brain activity linked to conscious experience very precisely, but the leading theories of consciousness were both partly challenged in a major 2025 test. So the evidence shows neither that consciousness has been explained nor that it never could be.
+
+One thing must be said clearly. **None of this is a test of who counts as a person.** A newborn baby, someone with advanced dementia, or someone with a profound disability is fully a person, because personhood rests on God's knowing and calling, not on what someone can do.
+
 ## The identity of a person
 
 Chapter 6 showed how things stay the same kind through change. Persons resemble that: your material is replaced while you remain you, and your character and memories carry your history. The resemblance is real and helps explain why replacing atoms does not threaten who you are. But it is a structural analogy, not a definition. Personal identity is grounded more deeply, in the continuity of the inner person and in God's knowing and calling. That is why death does not end a person, and why resurrection is the raising of the same person, not a copy (Chapter 15).
@@ -1064,6 +1141,8 @@ Chapter 6 showed how things stay the same kind through change. Persons resemble 
 - Humans are dust and breath; an act and its moral reality are causally connected, not identical.
 - Personhood is deeper than embodiment, and the soul is not a configuration of the substrate.
 - The book does not explain consciousness; personal identity rests on God's knowing and calling.
+- Human planning is distinctive chiefly because people answer for their ends; consciousness is neither explained nor shown to be inexplicable.
+- Personhood never depends on what someone can do.
 
 ---
 
@@ -1343,6 +1422,8 @@ Because the physical world is relational from its foundation, life, persons, mor
 | Open | How matter emerges; what gravity is; consciousness; the fossil-record interface | Named, not hidden |
 
 That calls for **disciplined confidence**: confidence where the grounds are strong, openness where they are not, and honesty about which is which. The models have also marked limits, such as no relational account of gravity's effect on clocks (Chapter 9).
+
+The three creative acts, anticipatory coherence and non-emergence are the author's beliefs drawn from Scripture, not scientific results. When they are weighed fairly against other views, with the same evidence in front of each, nobody observes whether the earlier world was enough to produce animals and persons, and recent laboratory results are uncomfortable for the author's view without settling the question. The author notices that the biggest unexplained leaps in what we know fall where Genesis uses *bara*. Because other views do not expect a laboratory to reproduce those leaps, this counts for only a little: it is a real point, not a proof.
 
 ## The limits of creaturely knowing
 

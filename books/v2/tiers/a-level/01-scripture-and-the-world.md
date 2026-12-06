@@ -43,12 +43,28 @@ This boundary will be tested, because the Relational Substrate is proposed as th
 
 ## Kinds of reality
 
-The Hebrew verb *bara*, used only with God as subject, marks three thresholds in Genesis 1: the beginning of everything (1:1), animate life (1:21) and humanity (1:27). The book does not rest its argument on one word, but the pattern is clear: creation is not one flat category. Genesis 2:7 shows the inner structure of the last threshold:
+Three Hebrew verbs carry the account: *bara* ("create"), *asah* ("make") and *yatsar* ("form"). They overlap and are used side by side of one work (Isaiah 43:7), so they are not three dictionary boxes. Two things set *bara* apart: in the verbal form used in Genesis 1 it takes only God as subject, and it never names a material. Within Genesis 1 it occurs five times at three places: the beginning of everything (1:1), the "moving creature that hath life" (1:21), and humanity, three times in one verse (1:27).
+
+The author reads these as **three creative acts**, each introducing a kind of capability that what came before did not contain and could not produce by itself.
+
+- **B1 (Genesis 1:1):** physical existence and its foundational relational capabilities.
+- **B2 (Genesis 1:21):** **macroscale integrated agency**, a coherent repertoire of animate capability (Chapter 11).
+- **B3 (Genesis 1:27):** human persons in the image of God, able to know, answer and respond to their Maker (Chapter 12).
+
+**B0** names the absence of the created material order before Genesis 1:1. It is not the absence of God or of his intention, and it is never to be confused with T0 (Chapter 4), which belongs to what B1 introduces. **Status:** the distribution of the verb is in the text; that the three places mark three introductions of capability is the author's interpretation, which the Hebrew is consistent with and does not entail.
+
+The reading keeps three questions apart: *creation* (what God brings into being), *formation* (how what exists is shaped and brought forth within it, most of Genesis 1) and *ontology* (what kind of reality results). Genesis 2:7 shows the inner structure of the last threshold:
 
 > `And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.`
 > *Genesis 2:7*
 
 The book calls kinds of reality **categories**: the material, the living, the personal, the spiritual. God is not a category within creation but its Creator. Categories matter because the book will claim that relation runs through every category, and a careless reader or author could slide from "relation appears everywhere" to "everything is the same kind of thing". That slide would be a serious error.
+
+Categories and creative acts are not the same list. Plants are living things, yet Genesis brings them forth with no *bara* (1:11-12), so life as such is formed within B1. And the moral and spiritual orders are not products of any creative act: on the author's premise they are prior to the material order in being and purpose.
+
+## One intention, progressively realised
+
+Isaiah 45:18 says God "formed it to be inhabited": the earth's founding had its inhabitants in view. The author names this **anticipatory coherence**: "the intentional constitution of present capabilities, constraints and relationships in view of an intended future whole". Two orders are kept apart. In the **order of creative intention**, the intended culmination, persons in relationship with God, shapes what earlier creation must bear (B3 informs B2, both inform B1). In the **order of creative realisation**, creation comes to be from the foundation upward (B0 → B1 → B2 → B3). These are not rival causal flows, and nothing in them is retrocausal: an architect's drawing decides how deep the foundations go, but the house is still built from the ground up. **Status:** the author's theological premise.
 
 ## The same word is not the same thing
 
@@ -73,3 +89,5 @@ Some of its language provokes questions without answering them. God "stretcheth 
 - Creation is real from the beginning; visibility is not the measure of reality.
 - The Creator–creature distinction is absolute: the substrate, if it exists, is a creature.
 - Categories are distinct; four relations across categories are distinguished, and ontological identity is rejected.
+- On the author's reading, *bara* marks three creative acts (B1, B2, B3), each introducing new capability; categories and creative acts are different lists.
+- Anticipatory coherence (author's premise): earlier creation was constituted in view of later; intention and realisation are two orders, neither retrocausal.

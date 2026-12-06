@@ -1,6 +1,6 @@
 # Tiered editions of *Coherent Biblical Ontology*
 
-Three shorter editions derived from the second edition, revision 2.7. The source of truth is `books/v2/manuscript/` together with its governance record, Appendix E (`21-appendix-e-ontology.md`). Revision 2.7 itself serves as the bachelor's tier. Nothing in a tier may claim more, or claim it more firmly, than the source does. If a tier and the source disagree, the source wins and the tier is regenerated.
+Three shorter editions derived from the second edition. They were first written from revision 2.7 (October 2026) and brought up to revision 2.8.2 in December 2026. The source of truth is `books/v2/manuscript/` together with its governance record, Appendix E (`21-appendix-e-ontology.md`). Revision 2.7 itself serves as the bachelor's tier. Nothing in a tier may claim more, or claim it more firmly, than the source does. If a tier and the source disagree, the source wins and the tier is regenerated.
 
 These replace the May 2026 tier files in `~/RS-claude/` (Beginner v1, GCSE v2, A-level v2, Bachelor's v2). Those were built on the first-edition framework: the ontological stack, the transformation tier, matter as settled "knots" and the vorton taught as fact. None of that framework is carried over.
 
@@ -15,6 +15,8 @@ Method: the `narrative-arc` skill (one reader role per tier, budget set before d
 | **A-level** | A student of about 16 to 18 in philosophy, RE or physics, or an adult comfortable with structured argument | Some philosophy of religion or science; comfortable with definitions and objections | *Evaluate*: identify premises, statuses and objections, and decide what to make of the case; be ready for the full edition | 22,000 words (about 110 minutes), plus an on-demand status table | Medium: technical terms used, always defined at first use; at most four interacting new ideas in a passage |
 
 Budgets allow ±10%. Read-time is at 200 words a minute.
+
+**Update for revision 2.8.2.** The author's "Readability Over Compression" direction (`../prompts/v2.8.2-readability-direction.md`) sets aside length budgets as measures of success. For the tiers, the budgets above are kept as *guidance on depth*: each tier stays shorter and simpler than the one above it, but none is cut to meet a number. After the 2.8.2 update the tiers are about 11,000 (Beginner), 20,400 (Intermediate) and 28,000 (A-level) words.
 
 ## Integrity set
 
@@ -38,12 +40,18 @@ Every tier must carry each item below, in its own reader's language. Scoping may
 | I14 | The Relational Substrate does not explain consciousness | Ch 8 | Ch 12 | Ch 12 |
 | I15 | Earlier mechanisms (knots, the vorton) are candidates only and are not relied on | Before you begin | About this edition | About this edition, status table |
 | I16 | Coherence is tested both ways: the familiar metaphysics of physics is a proposal too | Ch 2 | Ch 2 | Ch 2 |
+| I17 | (2.8) *Bara* marks three creative acts on the author's reading; the Hebrew is consistent with it and does not entail it; anticipatory coherence is the author's premise, not retrocausal | Ch 1 | Ch 1 | Ch 1, 4 |
+| I18 | (2.8) Non-emergence: emergence is welcomed within domains; the defining capabilities of later domains were introduced, on the author's premise; operation and formation are not origin | Ch 4, 8 | Ch 4, 10 | Ch 4, 10 |
+| I19 | (2.8.1–2.8.2) Knowing from inside creation; proof is not strong evidence; evidential symmetry; absence counts only under three conditions | Ch 2 | Ch 2 | Ch 2 |
+| I20 | (2.8.2) Laboratory organisational novelty is uncomfortable for the author's position and shows no agency; no account observes sufficiency | Ch 8 | Ch 10, 11 | Ch 10, 11, 16 |
+| I21 | (2.8.2) Propagation, retention, transduction; stopped light shows a pattern surviving a change of carrier without establishing RS or information without embodiment | Ch 7 | Ch 7 | Ch 7 |
+| I22 | (2.8.2) Personhood is never a test of performance | Ch 8 | Ch 12 | Ch 12 |
 
 ## Chapter map
 
 Each tier follows the source's own order. The intermediate and A-level tiers keep its sixteen chapters, so a reader moving up a tier finds the same arc at greater depth. The beginner tier merges them into twelve.
 
-| Source (2.7) | Beginner | Intermediate | A-level |
+| Source (2.7; 2.8.2 additions placed in the same chapters) | Beginner | Intermediate | A-level |
 | --- | --- | --- | --- |
 | Preface | Before you begin | Before you begin | Preface |
 | 1 Scripture and the world | 1 | 1 | 1 |

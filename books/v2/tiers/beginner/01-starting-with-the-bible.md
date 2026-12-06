@@ -58,6 +58,10 @@ Genesis also shows that creation contains different kinds of things. God creates
 
 So there are different kinds of reality: things like stones, living things, persons and spiritual realities. God is not one more kind among them. He is the Maker of them all.
 
+Genesis has a special word for "create", *bara*. Only God ever does it. In the first chapter it comes in just three places: when God makes the world, when he makes the first animals that move about, and when he makes people. The author of this book thinks these are three great acts of creation. Each one added something new that was not there before. First came the physical world. Then came animals that can move, look around and act. Then came people, who can know God and answer to him. This is the author's way of reading Genesis. The Bible fits it, but does not spell it out.
+
+The author also thinks God had the whole plan in mind from the start. Before a house is built, an architect draws the finished house, and the drawing decides how deep the foundations must go. In the same way, the world was made ready for the animals and people who would come later.
+
 ## The same word, not the same thing
 
 Here is a trap to avoid. The Bible uses the word *light* for the light God made in Genesis 1, for Jesus ("I am the light of the world", John 8:12) and for God himself ("God is light", 1 John 1:5). Does that mean God is made of sunlight? Of course not.
@@ -69,3 +73,4 @@ The word is not used by accident, though. Light makes things visible, and Jesus 
 - The Bible sets the boundaries, and the book's own ideas never borrow its authority.
 - The world is real from the start; God holds it together, and it is not God.
 - Creation has different kinds of reality, and a shared pattern is not a shared nature.
+- On the author's reading, Genesis shows three great acts of creation: the world, animals that move and act, and people. God had the whole plan in mind from the start.

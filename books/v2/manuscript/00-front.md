@@ -4,7 +4,7 @@
 
 *A Scripture-first account of a relational creation: how physical order, life, persons, corruption and restoration belong to one world without collapsing into one kind of thing.*
 
-Second edition, revision 2.8.1, November 2026. Companion volumes: *The Relational Substrate* (technical), *A Coherent World* (general), *How to Hug the Right Tree* (devotional).
+Second edition, revision 2.8.2, December 2026. Companion volumes: *The Relational Substrate* (technical), *A Coherent World* (general), *How to Hug the Right Tree* (devotional).
 
 ---
 
@@ -31,12 +31,12 @@ The standard is *global coherence*. A proposal about what exists must hold toget
 
 The book makes several kinds of claim and labels them. Some things are stated because Scripture states them. Some are observed and measured. Some are inferences. Some are working hypotheses of this project, and some questions are simply open. Chapter 2 sets out these levels. Appendix E gathers the book's current ontology in one place, with the status of each claim. A reader who rejects one claim can see exactly which others depend on it.
 
-We know created reality from inside it, through what becomes consequential to us, so no set of measurements could display its deepest structure directly. No ontology can be demonstrated from outside creation, this one included, and the book asks of rival accounts nothing it does not ask of its own. Its warrant for the Relational Substrate is therefore that of a global coherence argument, not of experiment. It states a hypothesis clearly enough to be wrong, shows why it is believed, shows what supports it and what would count against it, and follows its consequences to the end. The way of reasoning it uses, inference that tests itself against the whole and revises itself where it fails, is part of what it offers.
+We know created reality from inside it, through what becomes consequential to us, so no set of measurements could display its deepest structure directly. No ontology can be demonstrated from outside creation, this one included, and the book asks of rival accounts nothing it does not ask of its own. It also gives its own account no head start. Where it compares its claims with their strongest rivals, it sets the same observations in front of each, asks each what it infers and what it assumes, and shows where each still owes an explanation, its own included. Its warrant for the Relational Substrate is therefore that of a global coherence argument, not of experiment. It states a hypothesis clearly enough to be wrong, shows why it is believed, shows what supports it and what would count against it, and follows its consequences to the end. The way of reasoning it uses, inference that tests itself against the whole and revises itself where it fails, is part of what it offers.
 
 ## About this edition
 
 The book is written for an intelligent reader with no specialist training in physics, philosophy or theology who is willing to think carefully. Each technical term is explained where it is first needed. The opening chapter introduces one ordinary scene, seeing a stone in daylight, which returns throughout as a common reference point.
 
-This is revision 2.8.1 of the second edition. The first edition rested on specific mechanisms that later work did not support. The second rebuilds the book on more foundational ideas, and Appendix B records what changed and why. The research behind the book is the work of one author, carried out with extensive computational and AI-assisted exploration. Its records are public, and Appendix B notes what they do and do not show.
+This is revision 2.8.2 of the second edition. The first edition rested on specific mechanisms that later work did not support. The second rebuilds the book on more foundational ideas, and Appendix B records what changed and why. The research behind the book is the work of one author, carried out with extensive computational and AI-assisted exploration. Its records are public, and Appendix B notes what they do and do not show.
 
 A free electronic edition of this book is available, offered as an open intellectual contribution to encourage reading, sharing and honest discussion. Updated versions and related materials can be found through the project website at <https://relational-substrate.blogspot.com/> and the public research repository at <https://github.com/gellsmore-svg/Relational-Substrate>.
