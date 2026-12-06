@@ -90,7 +90,15 @@ The layers of Chapter 2 apply here with full force. What physics measures about 
 
 What a field is, whether spacetime is a thing or an ordering of relations, whether quantum chance is fundamental, and what a particle is between measurements are questions of interpretation, and they remain open. The equations do not dictate the answers. When an answer is presented as though they did, a metaphysical assumption has borrowed the authority of a measurement. The remedy is not to distrust measurement. It is to notice the assumption, and to test it for coherence like any other proposal.
 
-Quantum field theory, the framework in which the particles of physics are described, needs particular care, because it is where the slide from description to ontology is easiest. Five things are distinct here: the mathematical formalism, which assigns mathematical objects to the points of spacetime; the measurable phenomena it predicts so superbly, such as scattering rates and spectral lines; interpretations of what its states and operators represent; the claim that fields are the fundamental realities; and the claim that whatever is fundamental is material. The success of the mathematics bears directly on the second. It does not by itself establish the third, fourth or fifth. Chapter 6 noted that the same mathematics of quantised excitations describes vibrations in a crystal, where nobody concludes that a new material entity exists. That does not show that electrons are like crystal vibrations. It shows that the formalism alone does not decide. Equally, nothing in the formalism proves the relational substrate. What the book asks is compatibility: whatever the substrate is, it must yield what the formalism predicts.
+Quantum field theory, the framework in which the particles of physics are described, needs particular care, because it is where the slide from description to ontology is easiest. Five different things are easily run together here, and it helps to set them out one by one.
+
+1. The **mathematical formalism** itself, which assigns mathematical objects to the points of spacetime.
+2. The **measurable phenomena** it predicts so superbly, such as the rates at which particles scatter and the lines in a spectrum.
+3. **Interpretations** of what its states and operators represent.
+4. The claim that **fields are the fundamental realities**.
+5. The claim that **whatever is fundamental is material**.
+
+The success of the mathematics bears directly on the second. It does not by itself establish the third, fourth or fifth. Chapter 6 noted that the same mathematics of quantised excitations describes vibrations in a crystal, where nobody concludes that a new material entity exists. That does not show that electrons are like crystal vibrations. It shows that the formalism alone does not decide. Equally, nothing in the formalism proves the relational substrate. What the book asks is compatibility: whatever the substrate is, it must yield what the formalism predicts.
 
 ## Gravity and time in the simplest models
 

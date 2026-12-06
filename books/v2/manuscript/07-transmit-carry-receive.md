@@ -154,7 +154,14 @@ The book's working formulation is this:
 
 The formulation was checked against the project's simplest relational models before being adopted. In them, a three-way condition changes the likelihood of the next two-way event: a present distinction modifies what happens next by weighting it, without determining it. The initial value of that same condition is soon forgotten: within a short run, nothing in the visible state depends on it any longer. On the formulation, the initial distinction has stopped being causal for that state, because no dependency preserves it, while the condition's *current* value goes on mattering. That is the T-C-R test at work. Rules that forbid a change alter what can be reached at all, and rules that merely favour it alter only how likely it is. Those are two distinct ways of being causal. **Status:** working hypothesis. It fits the models. Whether it is the right account of causation in nature is a question of coherence, not of those models.
 
-The account also disciplines a common word. To say that one change "enabled" another can mean four different things: that it came first (*precedence*); that it removed competitors, so the other became the likelier next event (*competitive clearance*; the project's model reports call this "opportunity", a word this book keeps for the occasion of Chapter 4); that it changed the other's own tendency (*rate*); or that it made the other possible at all (*support*). Only the last two are changes of admissibility or tendency, and only support is the work of a forbidding rule. In the project's later models the senses came apart cleanly. Most soft "enabling" turned out to be competitive clearance.
+The account also disciplines a common word. To say that one change "enabled" another sounds simple, but it can mean four quite different things.
+
+- It may only have **come first**. Call this *precedence*.
+- It may have **removed competitors**, so that the other became the likelier next event. Call this *competitive clearance*. (The project's model reports call it "opportunity", but this book keeps that word for the occasion of Chapter 4.)
+- It may have **changed the other's own tendency** to happen. Call this *rate*.
+- It may have **made the other possible at all**. Call this *support*.
+
+Only the last two are changes of admissibility or tendency, and only support is the work of a forbidding rule. In the project's later models the senses came apart cleanly. Most soft "enabling" turned out to be competitive clearance.
 
 ## Manifestation
 
