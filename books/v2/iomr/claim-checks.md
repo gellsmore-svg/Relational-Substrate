@@ -26,3 +26,16 @@ These local identifiers are review handles, not a new status register or indepen
 | Ch. 11: a plant example was qualified after a source check | Evidence correction, not mere decompression. The research record reports the sources checked and the qualification. Keep that link and don't change the status of the wider agency argument on this basis. |
 
 A simple negative check for the next reviewer: a rewrite saying that quantum evidence *proves* all physical processes are fundamentally stochastic should fail status, proof/warrant and claim-delta review even if it is shorter or more readable. A separate failure example is wording that makes the optical analogy prove a common mechanism across B1–B3. These are editorial review examples, not a claim that SCL mechanically detects semantic drift in prose.
+
+## Additional negative review examples — 6 December author direction
+
+These are human/AI-assisted semantic review cases, not automated SCL validation claims. See [author direction](author-direction-2026-12-06.md).
+
+| Example of drift | Requirement that should surface it |
+| --- | --- |
+| A conventional metaphysical assumption is presented as an empirical finding and used as a prerequisite for accepting the author's interpretation. | `requirement-cbo-foundational-authority`, `requirement-cbo-assumption-hygiene`, `requirement-cbo-symmetry` |
+| Relevant positive argument is moved to an appendix solely for being unconventional or burdened with repeated disclaimers. | `requirement-cbo-constructive-purpose`, `requirement-cbo-disciplined-confidence` |
+| A conclusion in another discipline is treated as settled without explaining the inferential bridge. | `requirement-cbo-disciplinary-interfaces`, `requirement-cbo-global-coherence` |
+| Authorial creation/physical-order wording is silently replaced by universe; a cited title is mechanically changed. | `requirement-cbo-created-order-language` |
+| A coherent but unresolved mechanism is declared impossible, or silently adopted, because it is unverified. | `requirement-cbo-protected-indeterminacy`, `requirement-cbo-coherence-material` |
+| The reader can repeat the TCR labels but cannot explain their relationships or apply them in a fresh context. | `requirement-cbo-read-through`, `requirement-cbo-tcr` |

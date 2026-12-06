@@ -2,6 +2,14 @@
   "title": "First CBO second-edition editorial and research model",
   "changes": [
     {
+      "op": "declare_source",
+      "source": {
+        "alias": "author-20261206",
+        "path": "author-direction-2026-12-06.md",
+        "ref": "CBO author discussion 2026-12-06; review synthesis v1 (this versioned file)"
+      }
+    },
+    {
       "op": "add_record",
       "record": {
         "id": "project-cbo-second-edition",
@@ -109,13 +117,14 @@
         "id": "intent-cbo-coherent-account",
         "type": "Intent",
         "name": "Present a coherent Scripture-first ontology",
-        "description": "Present a unified account of created reality without conflating capability domains or disguising premises as findings.",
+        "description": "Constructively present and explain a unified, globally coherent ontology of created reality, with Scripture as the authoritative ontological source. Preserve the author's positive account and distinguish the text, interpretation, observation and inference.",
         "status": "proposed",
         "metadata": {
           "basis": "inferred",
-          "inference": "First-pass editorial model derived from the pinned manuscript and review records; requires author review.",
+          "inference": "Existing draft revised in light of the 6 December author discussion; assistant formulation remains proposed for review.",
           "evidence": [
-            "cbo:evidence.md#Purpose and ontology"
+            "cbo:evidence.md#Purpose and ontology",
+            "author-20261206:author-direction-2026-12-06.md#Foundational authority"
           ]
         }
       }
@@ -126,13 +135,14 @@
         "id": "intent-cbo-fair-inquiry",
         "type": "Intent",
         "name": "Make ontological inquiry accountable",
-        "description": "Make the strengths and limits of the book's argument and strongest alternatives inspectable under the same standard.",
+        "description": "Make the grounds, coherence and limits of consequential reasoning inspectable. Examine relevant evidence and rival metaphysical interpretations without privileging conventional assumptions or making debate the primary purpose of the book.",
         "status": "proposed",
         "metadata": {
           "basis": "inferred",
-          "inference": "First-pass editorial model derived from the pinned manuscript and review records; requires author review.",
+          "inference": "Existing draft revised in light of the 6 December author discussion; assistant formulation remains proposed for review.",
           "evidence": [
-            "cbo:evidence.md#Warrant and competing accounts"
+            "cbo:evidence.md#Warrant and competing accounts",
+            "author-20261206:author-direction-2026-12-06.md#Assumption hygiene and symmetrical scrutiny"
           ]
         }
       }
@@ -142,14 +152,15 @@
       "record": {
         "id": "intent-cbo-faithful-revision",
         "type": "Intent",
-        "name": "Improve comprehension without meaning drift",
-        "description": "Make the book teachable across revisions and editions while preserving author control and the force of each claim.",
+        "name": "Transfer understanding without meaning drift",
+        "description": "Enable the intended reader to understand, reconstruct and apply the book's reasoning independently; preserve authorial voice, control and warranted confidence across revisions and editions.",
         "status": "proposed",
         "metadata": {
           "basis": "inferred",
-          "inference": "First-pass editorial model derived from the pinned manuscript and review records; requires author review.",
+          "inference": "Existing draft revised in light of the 6 December author discussion; assistant formulation remains proposed for review.",
           "evidence": [
-            "cbo:evidence.md#Readability and edition integrity"
+            "cbo:evidence.md#Readability and edition integrity",
+            "author-20261206:author-direction-2026-12-06.md#Comprehension"
           ]
         }
       }
@@ -469,16 +480,17 @@
       "record": {
         "id": "outcome-cbo-decompression",
         "type": "Outcome",
-        "name": "Explanations are easier to follow without strengthening claims",
-        "description": "A non-specialist reader can explain key distinctions; examples and bridges improve comprehension while preserving status and scope.",
+        "name": "Readers understand and can apply the reasoning",
+        "description": "A non-specialist reader can explain key distinctions and their significance, reconstruct the reasoning, and apply them to an unfamiliar example without changing scope, status or warranted confidence.",
         "status": "proposed",
         "metadata": {
           "basis": "inferred",
-          "inference": "First-pass editorial model derived from the pinned manuscript and review records; requires author review.",
+          "inference": "Existing draft revised in light of the 6 December author discussion; assistant formulation remains proposed for review.",
           "evidence": [
-            "cbo:evidence.md#Readability and edition integrity"
+            "cbo:evidence.md#Readability and edition integrity",
+            "author-20261206:author-direction-2026-12-06.md#Comprehension"
           ],
-          "measure": "A human reading samples each changed chapter and records whether the reader can restate its pivotal distinctions and their limits."
+          "measure": "A human reading samples pivotal distinctions in each changed chapter, records whether a reader can restate the reasoning and apply it to a new example, and flags remaining friction and limits."
         }
       }
     },
@@ -760,15 +772,16 @@
         "id": "requirement-cbo-status",
         "type": "Requirement",
         "name": "Preserve ontology status",
-        "description": "The CBO revision workflow SHALL mark a premise, working hypothesis, empirical observation/inference and open question distinctly; do not strengthen any of them by rewording.",
+        "description": "The revision SHALL distinguish premises, working definitions, hypotheses, observations, inferences, and open questions, preserving both the strength and the limitations of each; neither elevation nor unjustified weakening is permitted.",
         "status": "proposed",
         "metadata": {
           "basis": "inferred",
-          "inference": "First-pass editorial model derived from the pinned manuscript and review records; requires author review.",
+          "inference": "Existing draft revised in light of the 6 December author discussion; assistant formulation remains proposed for review.",
           "evidence": [
-            "cbo:evidence.md#Purpose and ontology"
+            "cbo:evidence.md#Purpose and ontology",
+            "author-20261206:author-direction-2026-12-06.md#Constructive purpose and disciplined confidence"
           ],
-          "acceptance": "Given changes to a load-bearing claim, a before/after comparison identifies scope, modality, confidence and Appendix E status; any material difference has explicit author disposition."
+          "acceptance": "Before/after review records claim scope, modality, confidence, grounds and Appendix E status; material strengthening or weakening requires explicit author disposition."
         }
       }
     },
@@ -844,15 +857,16 @@
         "id": "requirement-cbo-terminology",
         "type": "Requirement",
         "name": "Keep definitions consistent across chapters",
-        "description": "The CBO revision workflow SHALL track stable terms and approved aliases in the glossary and Appendix E, and identify changed meanings rather than silently substituting them.",
+        "description": "The revision SHALL preserve stable definitions and authorised aliases in the glossary and Appendix E; it SHALL flag rather than silently introduce conventional synonyms, assumptions or changes in scope.",
         "status": "proposed",
         "metadata": {
           "basis": "inferred",
-          "inference": "First-pass editorial model derived from the pinned manuscript and review records; requires author review.",
+          "inference": "Existing draft revised in light of the 6 December author discussion; assistant formulation remains proposed for review.",
           "evidence": [
-            "cbo:evidence.md#Review and unresolved matters"
+            "cbo:evidence.md#Review and unresolved matters",
+            "author-20261206:author-direction-2026-12-06.md#Terminology and authorial voice"
           ],
-          "acceptance": "A cross-chapter review checks capability, expression, origin, suitability, sufficiency and the reserved sense of opportunity; unresolved wording is flagged rather than normalised without review."
+          "acceptance": "A cross-chapter review checks capability, expression, origin, suitability, sufficiency, opportunity and created-order language; flagged changes are resolved against the glossary and author direction rather than normalised by habit."
         }
       }
     },
@@ -872,15 +886,16 @@
         "id": "requirement-cbo-scripture",
         "type": "Requirement",
         "name": "Distinguish Scripture from interpretation",
-        "description": "The CBO revision workflow SHALL keep Scripture quotations, translation identifiers, interpretation and attendant metaphysical claims distinguishable.",
+        "description": "The revision SHALL distinguish Scripture as the book's authoritative ontological source from the fallible human interpretation, translation choices and attendant metaphysical inferences.",
         "status": "proposed",
         "metadata": {
           "basis": "inferred",
-          "inference": "First-pass editorial model derived from the pinned manuscript and review records; requires author review.",
+          "inference": "Existing draft revised in light of the 6 December author discussion; assistant formulation remains proposed for review.",
           "evidence": [
-            "cbo:evidence.md#Research provenance"
+            "cbo:evidence.md#Research provenance",
+            "author-20261206:author-direction-2026-12-06.md#Foundational authority"
           ],
-          "acceptance": "A modified quotation is checked against its stated edition; a paraphrase is labelled and a theological inference is not styled as the literal words of the text."
+          "acceptance": "A modified quotation is checked against its stated edition, paraphrase is labelled, and theological inference is not represented as verbatim Scripture. Lack of independent empirical confirmation is not by itself a reason to demote a revelatory premise; a material conflict with evidence is identified and examined."
         }
       }
     },
@@ -900,15 +915,16 @@
         "id": "requirement-cbo-symmetry",
         "type": "Requirement",
         "name": "Apply evidential symmetry",
-        "description": "The CBO revision workflow SHALL ask the same material evidential questions of the author's account and the strongest included rival accounts without assigning equal weight by default.",
+        "description": "The revision SHALL apply equivalent evidential and logical standards to the author's account and relevant competing propositions without importing one account's metaphysics as a neutral standard or presuming equal evidential weight. Comparisons serve constructive explanation and inquiry.",
         "status": "proposed",
         "metadata": {
           "basis": "inferred",
-          "inference": "First-pass editorial model derived from the pinned manuscript and review records; requires author review.",
+          "inference": "Existing draft revised in light of the 6 December author discussion; assistant formulation remains proposed for review.",
           "evidence": [
-            "cbo:evidence.md#Warrant and competing accounts"
+            "cbo:evidence.md#Warrant and competing accounts",
+            "author-20261206:author-direction-2026-12-06.md#Assumption hygiene and symmetrical scrutiny"
           ],
-          "acceptance": "For B1→B2 and B2→B3, compare physicalist, non-reductive/powers and theological natural-emergence accounts with the book using a shared observed column, with separate inferences, assumptions and unresolved questions."
+          "acceptance": "For a material B1→B2 or B2→B3 comparison, record shared observations, distinct premises and metaphysical inferences, and what discriminates between the accounts. Retain significant contrary empirical evidence; do not require the author to satisfy an undeclared rival metaphysics."
         }
       }
     },
@@ -1068,15 +1084,16 @@
         "id": "requirement-cbo-tcr",
         "type": "Requirement",
         "name": "Bound TCR analogies",
-        "description": "The CBO revision workflow SHALL distinguish propagation, retention and transduction; record what is carried or reconstructed and what remains merely analogous across domains.",
+        "description": "The revision SHALL distinguish propagation, retention and transduction as complementary Carry modes that can overlap and recur, not new primitives or sequential stages. Specify consequentially relevant distinctions carried or reconstructed, and preserve the limits of cross-category analogy.",
         "status": "proposed",
         "metadata": {
           "basis": "inferred",
-          "inference": "First-pass editorial model derived from the pinned manuscript and review records; requires author review.",
+          "inference": "Existing draft revised in light of the 6 December author discussion; assistant formulation remains proposed for review.",
           "evidence": [
-            "cbo:evidence.md#TCR and optical examples"
+            "cbo:evidence.md#TCR and optical examples",
+            "author-20261206:author-direction-2026-12-06.md#TCR"
           ],
-          "acceptance": "A Hau passage distinguishes retained recoverable information and provenance from persistence of the same light; no optical result is presented as proof of B2 or B3 origination."
+          "acceptance": "An explanation permits combinations of modes (e.g. streamed music), distinguishes pattern/provenance from identity of the physical carrier, and does not claim that the optical result proves a common cross-category mechanism or B2/B3 origination."
         }
       }
     },
@@ -1152,15 +1169,16 @@
         "id": "requirement-cbo-read-through",
         "type": "Requirement",
         "name": "Check changed chapters by reading them",
-        "description": "The CBO revision workflow SHALL check edited chapters in reading order for introduced terms, inferential bridges and understandable examples; metrics only flag review targets.",
+        "description": "The revision SHALL check edited chapters in reading order for prerequisites, defined terms, inferential bridges, useful examples and accessible narrative; metrics only flag review targets.",
         "status": "proposed",
         "metadata": {
           "basis": "inferred",
-          "inference": "First-pass editorial model derived from the pinned manuscript and review records; requires author review.",
+          "inference": "Existing draft revised in light of the 6 December author discussion; assistant formulation remains proposed for review.",
           "evidence": [
-            "cbo:evidence.md#Readability and edition integrity"
+            "cbo:evidence.md#Readability and edition integrity",
+            "author-20261206:author-direction-2026-12-06.md#Comprehension"
           ],
-          "acceptance": "A reviewer can retell the distinction and its significance, records remaining friction and separates unread chapters from completed review."
+          "acceptance": "A reader can retell the distinction, explain why it matters and apply it to another example. Remaining friction and unreviewed chapters are recorded. Concision is not accepted as a substitute for understanding."
         }
       }
     },
@@ -1292,15 +1310,16 @@
         "id": "requirement-cbo-register",
         "type": "Requirement",
         "name": "Preserve review and open-question ownership",
-        "description": "The CBO revision workflow SHALL log author decisions and unresolved alternatives with a source, owner and affected chapters or requirements.",
+        "description": "The revision SHALL log author decisions and unresolved alternatives with source, owner, affected claims and scope. Distinguish unresolved evidence or mechanism from possible structural limits of access; do not treat uncertainty as a defect to fix by assumption.",
         "status": "proposed",
         "metadata": {
           "basis": "inferred",
-          "inference": "First-pass editorial model derived from the pinned manuscript and review records; requires author review.",
+          "inference": "Existing draft revised in light of the 6 December author discussion; assistant formulation remains proposed for review.",
           "evidence": [
-            "cbo:evidence.md#Review and unresolved matters"
+            "cbo:evidence.md#Review and unresolved matters",
+            "author-20261206:author-direction-2026-12-06.md#Coherence material and uncertainty"
           ],
-          "acceptance": "Admissibility versus reachability, stochasticity scope and engineered-system implications remain unresolved until recorded author dispositions; any changed decision is traceable to the prior position."
+          "acceptance": "Admissibility versus reachability, stochasticity scope and engineered-system implications remain open until recorded author dispositions; any changed decision traces to the prior position. A coherent possibility is not automatically demoted or adopted merely because knowledge is incomplete."
         }
       }
     },
@@ -1347,14 +1366,15 @@
       "record": {
         "id": "policy-cbo-no-elevation",
         "type": "Policy",
-        "name": "No epistemic elevation by paraphrase",
-        "description": "Readability revisions do not silently increase ontological or evidential commitment.",
+        "name": "No epistemic elevation or attenuation by paraphrase",
+        "description": "Readability revisions do not silently increase or decrease warranted ontological or evidential commitment.",
         "status": "proposed",
         "metadata": {
           "basis": "inferred",
-          "inference": "First-pass editorial model derived from the pinned manuscript and review records; requires author review.",
+          "inference": "Existing draft revised in light of the 6 December author discussion; assistant formulation remains proposed for review.",
           "evidence": [
-            "cbo:evidence.md#Review and unresolved matters"
+            "cbo:evidence.md#Review and unresolved matters",
+            "author-20261206:author-direction-2026-12-06.md#Constructive purpose and disciplined confidence"
           ]
         }
       }
@@ -1395,13 +1415,14 @@
         "id": "policy-cbo-fairness",
         "type": "Policy",
         "name": "Comparable burdens of evidence",
-        "description": "Apply the same test to each candidate account without implying equal weight.",
+        "description": "Apply comparable standards to candidate accounts without implying equal weight; distinguish empirical findings from metaphysical interpretation and reject undeclared conventional metaphysical privilege.",
         "status": "proposed",
         "metadata": {
           "basis": "inferred",
-          "inference": "First-pass editorial model derived from the pinned manuscript and review records; requires author review.",
+          "inference": "Existing draft revised in light of the 6 December author discussion; assistant formulation remains proposed for review.",
           "evidence": [
-            "cbo:evidence.md#Warrant and competing accounts"
+            "cbo:evidence.md#Warrant and competing accounts",
+            "author-20261206:author-direction-2026-12-06.md#Assumption hygiene and symmetrical scrutiny"
           ]
         }
       }
@@ -1638,6 +1659,441 @@
         "Blocks": "requirement-cbo-read-through, requirement-cbo-pinned-input",
         "Resolution": "unresolved",
         "Evidence": "cbo:evidence.md#Readability and edition integrity"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-cbo-foundational-authority",
+        "type": "Requirement",
+        "name": "Preserve Scripture's foundational ontological authority",
+        "description": "The book SHALL take Scripture as its authoritative ontological source, not as an empirical hypothesis or a premise subordinate to a competing metaphysics. Interpretations remain examinable and do not inherit infallibility.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant formulation of the 6 December author direction; subject to author review and the existing SCL approval lifecycle.",
+          "evidence": [
+            "author-20261206:author-direction-2026-12-06.md#Foundational authority"
+          ],
+          "acceptance": "A reviewer traces a consequential theological premise to Scripture and separates text, interpretation and inference. A proposed revision requiring conformity to naturalism as a condition of legitimacy fails; a genuine empirical challenge to an interpretation is investigated."
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "specifies",
+        "from": "requirement-cbo-foundational-authority",
+        "to": "model-cbo-meaning",
+        "rationale": "Constrains this review interaction in service of its outcome.",
+        "id": "requirement-cbo-foundational-authority-specifies-model-cbo-meaning"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-cbo-constructive-purpose",
+        "type": "Requirement",
+        "name": "Prioritise constructive explanation",
+        "description": "The book SHALL principally develop its positive coherent account; discussion of alternatives SHALL serve understanding, relevant inquiry or a genuine tension rather than repeated defensive legitimation.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant formulation of the 6 December author direction; subject to author review and the existing SCL approval lifecycle.",
+          "evidence": [
+            "author-20261206:author-direction-2026-12-06.md#Constructive purpose and disciplined confidence"
+          ],
+          "acceptance": "A chapter's opening and narrative arc explain the book's account on its own terms. Comparison is retained when its contribution is identified, and relevant material is not relocated solely because it challenges convention."
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "specifies",
+        "from": "requirement-cbo-constructive-purpose",
+        "to": "model-cbo-decompression",
+        "rationale": "Constrains this review interaction in service of its outcome.",
+        "id": "requirement-cbo-constructive-purpose-specifies-model-cbo-decompression"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-cbo-disciplined-confidence",
+        "type": "Requirement",
+        "name": "Protect warranted confidence in both directions",
+        "description": "The revision SHALL articulate positively warranted ideas clearly without reflexive hedging or apologetic repetition. Material qualifications, actual counterevidence and genuine tensions SHALL remain visible.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant formulation of the 6 December author direction; subject to author review and the existing SCL approval lifecycle.",
+          "evidence": [
+            "author-20261206:author-direction-2026-12-06.md#Constructive purpose and disciplined confidence"
+          ],
+          "acceptance": "A revision that adds repeated disclaimers, weakens an adopted proposition, or moves a relevant coherent argument out of the main narrative solely because it is unconventional fails. Any material change in confidence names the actual warrant or counterevidence."
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "specifies",
+        "from": "requirement-cbo-disciplined-confidence",
+        "to": "model-cbo-decompression",
+        "rationale": "Constrains this review interaction in service of its outcome.",
+        "id": "requirement-cbo-disciplined-confidence-specifies-model-cbo-decompression"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-cbo-assumption-hygiene",
+        "type": "Requirement",
+        "name": "Expose imported metaphysical assumptions",
+        "description": "The revision SHALL distinguish observations, operational or mathematical descriptions, theoretical interpretation and metaphysical commitments. No premise enters the authorial account solely through AI familiarity, conventionality, or an undeclared worldview.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant formulation of the 6 December author direction; subject to author review and the existing SCL approval lifecycle.",
+          "evidence": [
+            "author-20261206:author-direction-2026-12-06.md#Assumption hygiene and symmetrical scrutiny"
+          ],
+          "acceptance": "Given an assertion that conventional science establishes a metaphysical conclusion, the reviewer identifies the observation, model, inference and independent assumptions. Unsupported importation is rejected or raised as a proposed change; actual observations remain eligible for scrutiny."
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "specifies",
+        "from": "requirement-cbo-assumption-hygiene",
+        "to": "model-cbo-comparison",
+        "rationale": "Constrains this review interaction in service of its outcome.",
+        "id": "requirement-cbo-assumption-hygiene-specifies-model-cbo-comparison"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-cbo-global-coherence",
+        "type": "Requirement",
+        "name": "Apply bidirectional global coherence",
+        "description": "The inquiry SHALL assess the coherence of the whole account, including interfaces among disciplines, without presuming the truth of any competing metaphysical framework. Local predictive success is not identical to global ontological coherence.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant formulation of the 6 December author direction; subject to author review and the existing SCL approval lifecycle.",
+          "evidence": [
+            "author-20261206:author-direction-2026-12-06.md#Global coherence and disciplinary interfaces"
+          ],
+          "acceptance": "For a consequential tension, record whether it is an observed conflict, logical contradiction, missing interface, or disagreement of premises; state which account and which assumption is affected and what grounds the assessment."
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "specifies",
+        "from": "requirement-cbo-global-coherence",
+        "to": "model-cbo-comparison",
+        "rationale": "Constrains this review interaction in service of its outcome.",
+        "id": "requirement-cbo-global-coherence-specifies-model-cbo-comparison"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-cbo-disciplinary-interfaces",
+        "type": "Requirement",
+        "name": "Preserve cross-disciplinary inference boundaries",
+        "description": "The revision SHALL treat disciplines as overlapping human perspectives on the same inquiry, not distinct realities. Explicitly identify the bridge, scope, provenance and additional assumptions when an inference crosses a disciplinary or descriptive boundary.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant formulation of the 6 December author direction; subject to author review and the existing SCL approval lifecycle.",
+          "evidence": [
+            "author-20261206:author-direction-2026-12-06.md#Global coherence and disciplinary interfaces"
+          ],
+          "acceptance": "A claim relating physics to metaphysics or theology to biology names the relationship and does not silently promote mathematical fit, correlation, analogy or a theological premise to empirical mechanism. Genuine links remain visible."
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "specifies",
+        "from": "requirement-cbo-disciplinary-interfaces",
+        "to": "model-cbo-evidence",
+        "rationale": "Constrains this review interaction in service of its outcome.",
+        "id": "requirement-cbo-disciplinary-interfaces-specifies-model-cbo-evidence"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-cbo-created-order-language",
+        "type": "Requirement",
+        "name": "Protect created-order terminology",
+        "description": "The authorial narrative SHALL use creation, created order, physical order or another scope-appropriate expression rather than unexamined use of universe; faithful quotations, proper names and clearly attributed rival terminology are excepted.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant formulation of the 6 December author direction; subject to author review and the existing SCL approval lifecycle.",
+          "evidence": [
+            "author-20261206:author-direction-2026-12-06.md#Terminology and authorial voice"
+          ],
+          "acceptance": "Search for universe and related variants and inspect context; each authorial occurrence is replaced with a meaning-preserving term or has explicit author-approved rationale. Quotations and titles are not silently altered."
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "specifies",
+        "from": "requirement-cbo-created-order-language",
+        "to": "model-cbo-meaning",
+        "rationale": "Constrains this review interaction in service of its outcome.",
+        "id": "requirement-cbo-created-order-language-specifies-model-cbo-meaning"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-cbo-protected-indeterminacy",
+        "type": "Requirement",
+        "name": "Protect coherent unresolved possibilities",
+        "description": "The revision SHALL distinguish what is incompatible with constraints, admissible but not positively warranted, supported, adopted, or unresolved; do not assume a final taxonomy or treat incomplete knowledge as incoherence. Preserve potential structural limits to access.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant formulation of the 6 December author direction; subject to author review and the existing SCL approval lifecycle.",
+          "evidence": [
+            "author-20261206:author-direction-2026-12-06.md#Coherence material and uncertainty"
+          ],
+          "acceptance": "A proposed mechanism compatible with the framework but lacking discriminatory evidence is presented, if relevant, at its actual status. The AI neither adopts nor excludes it merely because the mechanism is inaccessible or not yet established."
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "specifies",
+        "from": "requirement-cbo-protected-indeterminacy",
+        "to": "model-cbo-governance",
+        "rationale": "Constrains this review interaction in service of its outcome.",
+        "id": "requirement-cbo-protected-indeterminacy-specifies-model-cbo-governance"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-cbo-coherence-material",
+        "type": "Requirement",
+        "name": "Record the grounds and limits of coherence factors",
+        "description": "Coherence material SHALL retain provenance, scope, independence, discriminating power, dependencies, tensions and revision triggers. Mere consistency is distinct from positive support; no single numerical threshold is assumed.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant formulation of the 6 December author direction; subject to author review and the existing SCL approval lifecycle.",
+          "evidence": [
+            "author-20261206:author-direction-2026-12-06.md#Coherence material and uncertainty"
+          ],
+          "acceptance": "For a consequential inference the reviewer can distinguish shared or repeated evidence from independent convergence, identify relevance and counterevidence, and explain why the relation is admissible for reuse or remains a candidate."
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "specifies",
+        "from": "requirement-cbo-coherence-material",
+        "to": "model-cbo-evidence",
+        "rationale": "Constrains this review interaction in service of its outcome.",
+        "id": "requirement-cbo-coherence-material-specifies-model-cbo-evidence"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-cbo-constraint-catalogue",
+        "type": "Requirement",
+        "name": "Maintain an inspectable constraint catalogue",
+        "description": "The revision workflow SHALL maintain a traceable catalogue of positive commitments, exclusions, stable meanings, methodological constraints and protected unresolved questions, using current IOMR requirements and the pinned Appendix E reference until a richer metamodel is reviewed.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant formulation of the 6 December author direction; subject to author review and the existing SCL approval lifecycle.",
+          "evidence": [
+            "author-20261206:author-direction-2026-12-06.md#Scope of this increment"
+          ],
+          "acceptance": "Each load-bearing boundary has an identifier, source, rationale, scope and affected claims; missing or contradictory entries are surfaced rather than silently reconstructed. A catalogue is a review aid, not an independent approved ontology or a claim that historical recovery is complete."
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "specifies",
+        "from": "requirement-cbo-constraint-catalogue",
+        "to": "model-cbo-governance",
+        "rationale": "Constrains this review interaction in service of its outcome.",
+        "id": "requirement-cbo-constraint-catalogue-specifies-model-cbo-governance"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-cbo-authorial-voice",
+        "type": "Requirement",
+        "name": "Preserve authorial voice and attribution",
+        "description": "The book SHALL convey the reasoning warmly and clearly in the voice of its single human author, accurately acknowledging AI assistance without implying an institutional research team or independent evidential confirmation by AI agreement.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant formulation of the 6 December author direction; subject to author review and the existing SCL approval lifecycle.",
+          "evidence": [
+            "author-20261206:author-direction-2026-12-06.md#Terminology and authorial voice"
+          ],
+          "acceptance": "A revision uses accurate attribution, avoids institutional we when not warranted, and preserves the intended explanatory tone rather than defensive or artificially terse prose."
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "specifies",
+        "from": "requirement-cbo-authorial-voice",
+        "to": "model-cbo-decompression",
+        "rationale": "Constrains this review interaction in service of its outcome.",
+        "id": "requirement-cbo-authorial-voice-specifies-model-cbo-decompression"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "policy-cbo-foundational-authority",
+        "type": "Policy",
+        "name": "Scripture-first ontological authority",
+        "description": "The book is governed by Scripture as authoritative ontological source. Distinguish interpretation from the source, and never substitute a competing metaphysical premise as an unstated governing authority. Relevant observations and sound reasoning remain fully examinable.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Explicit author direction formulated as a governing policy; approval remains pending.",
+          "evidence": [
+            "author-20261206:author-direction-2026-12-06.md#Foundational authority"
+          ]
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "constrains",
+        "from": "policy-cbo-foundational-authority",
+        "to": "project-cbo-second-edition",
+        "rationale": "The book's explicitly declared foundational authority governs this record.",
+        "id": "policy-cbo-foundational-authority-constrains-project-cbo-second-edition"
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "constrains",
+        "from": "policy-cbo-foundational-authority",
+        "to": "intent-cbo-coherent-account",
+        "rationale": "The book's explicitly declared foundational authority governs this record.",
+        "id": "policy-cbo-foundational-authority-constrains-intent-cbo-coherent-account"
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "constrains",
+        "from": "policy-cbo-foundational-authority",
+        "to": "requirement-cbo-foundational-authority",
+        "rationale": "The book's explicitly declared foundational authority governs this record.",
+        "id": "policy-cbo-foundational-authority-constrains-requirement-cbo-foundational-authority"
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "constrains",
+        "from": "policy-cbo-foundational-authority",
+        "to": "requirement-cbo-assumption-hygiene",
+        "rationale": "The book's explicitly declared foundational authority governs this record.",
+        "id": "policy-cbo-foundational-authority-constrains-requirement-cbo-assumption-hygiene"
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "constrains",
+        "from": "policy-cbo-no-elevation",
+        "to": "requirement-cbo-disciplined-confidence",
+        "rationale": "Preserve status and warranted confidence in both directions.",
+        "id": "policy-cbo-no-elevation-constrains-requirement-cbo-disciplined-confidence"
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "constrains",
+        "from": "policy-cbo-no-elevation",
+        "to": "requirement-cbo-protected-indeterminacy",
+        "rationale": "Preserve status and warranted confidence in both directions.",
+        "id": "policy-cbo-no-elevation-constrains-requirement-cbo-protected-indeterminacy"
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "constrains",
+        "from": "policy-cbo-fairness",
+        "to": "requirement-cbo-assumption-hygiene",
+        "rationale": "No metaphysical privilege or hidden cross-disciplinary inference.",
+        "id": "policy-cbo-fairness-constrains-requirement-cbo-assumption-hygiene"
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "constrains",
+        "from": "policy-cbo-fairness",
+        "to": "requirement-cbo-global-coherence",
+        "rationale": "No metaphysical privilege or hidden cross-disciplinary inference.",
+        "id": "policy-cbo-fairness-constrains-requirement-cbo-global-coherence"
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "constrains",
+        "from": "policy-cbo-fairness",
+        "to": "requirement-cbo-disciplinary-interfaces",
+        "rationale": "No metaphysical privilege or hidden cross-disciplinary inference.",
+        "id": "policy-cbo-fairness-constrains-requirement-cbo-disciplinary-interfaces"
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "constrains",
+        "from": "policy-cbo-readability-first",
+        "to": "requirement-cbo-constructive-purpose",
+        "rationale": "Optimise for constructive communication and understanding.",
+        "id": "policy-cbo-readability-first-constrains-requirement-cbo-constructive-purpose"
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "constrains",
+        "from": "policy-cbo-readability-first",
+        "to": "requirement-cbo-authorial-voice",
+        "rationale": "Optimise for constructive communication and understanding.",
+        "id": "policy-cbo-readability-first-constrains-requirement-cbo-authorial-voice"
       }
     }
   ],
