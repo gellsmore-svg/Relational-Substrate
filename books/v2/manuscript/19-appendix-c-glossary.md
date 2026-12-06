@@ -2,6 +2,8 @@
 
 Each term is used in this book in the single sense given here. The chapter in brackets is where the term is first explained. For the status of each claim, and the structure of the ontology as a whole, see Appendix E.
 
+**Absence, four kinds of.** An observation may be absent because it has not yet been made; because it was sought and not obtained; because a hypothesis led us reasonably to expect it and it did not appear; or because present methods cannot reach it. Only the third can count in comparing accounts, and only when the expectation, the opportunity and the sensitivity of the search are all warranted. Absence is never by itself proof of impossibility. (Ch 2, Ch 16)
+
 **Actuality, actualisation (T1).** Actualisation is the coming-to-be of one admissible configuration or transition among those that are possible. Actuality is what has come to be, and it is not a memoryless snapshot: it carries the relational traces of its own past. (Ch 4, Ch 6)
 
 **Admissibility.** Whether a transition is possible at all within created physical order: a hard boundary of the possible. Not to be confused with moral permission. Chapter 13 distinguishes physical, operational and moral admissibility; unqualified, the word means physical. (Ch 4)
@@ -38,7 +40,11 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Coherence: ontological, epistemological, moral.** *Ontological coherence* is the relational constitution of reality, which on the author's premise belongs first to God's creative intention. *Epistemological coherence* is human recognition of that order and the recursive refinement of understanding. *Moral coherence* is the responsible orientation of agency toward truth, goodness and right relationship. Connected, not identical: consistency is not goodness. (Ch 2, Ch 12)
 
+**Comparative evidential audit.** The book's method for weighing accounts at a creative threshold. For each account, and at each descriptive tier, it records what is *observed*, what is *inferred* and what is *assumed*. The observed column is the same for every account. Its purpose is to expose each account's explanatory debts, not to conceal them. (Ch 10, Ch 11, Ch 12)
+
 **Competitive clearance.** One sense of "enabling": a change that removes competing alternatives, so that another event becomes the likelier next one without its own rate or possibility changing. The project's model reports call this "opportunity". (Ch 7)
+
+**Conditions of expression.** The configurations, mechanisms and circumstances through which a capability becomes consequential: the hall, instruments and trained fingers through which an orchestra's music is heard. Explaining them is not explaining the capability's *origination*. Chapter 10's *operation* and *formation* are the two halves of this question. (Ch 4, Ch 10)
 
 **Configuration closure; capability closure.** The *configuration closure* of a set of capabilities is every configuration and actualisation reachable with them under a domain's admissible rules, over any history. The *capability closure* is every capability those configurations can realise under the same rules. Emergence within a domain stays inside its capability closure. Working definitions in a formal model (Appendix E.11), which clarify a premise and do not prove it. (Ch 10)
 
@@ -56,6 +62,10 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Creaturely accessibility.** The principle that created observers investigate reality from within it, so that empirical access is mediated by consequential relations compatible with their reception (in the book's proposal, T-C-R). Instruments extend reception without giving access to intrinsic constitution. Inference and revelation reach further by other routes. (Ch 2, Ch 7)
 
+**Deductive proof; empirical warrant.** A deductive proof establishes its conclusion within stated axioms, definitions and rules, with a certainty relative to those starting points. Empirical warrant is knowledge constrained by observation; it can become strong enough to stake lives on, as in engineering, without becoming deductive proof or exhaustive knowledge of what things ultimately are. (Ch 2)
+
+**Descriptive tiers.** Three levels at which evidence about a capability is gathered: *component mechanisms* (individual processes such as a nerve firing), *higher-order organisation* (many components coordinated, where organisational emergence is found) and *whole-agent capability* (an integrated creature or person acting as a whole). Levels of investigation, not domains of reality or creative acts. Evidence at one tier does not answer questions at another. (Ch 10)
+
 **Determinism.** Given a complete preceding configuration and the governing relations that apply to it, exactly one subsequent configuration follows. Necessary constraint is not determinism. See also *effective* and *mathematical determinism*. (Ch 5, Ch 9)
 
 **Disciplined confidence.** Commitment proportionate to warrant: confidence must not outrun the warrant, and justified insight must not be discounted for want of exhaustive knowledge. (Ch 2, Ch 16)
@@ -68,7 +78,11 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Equivalence class.** All the states that count as "the same" for a given purpose: those that no relevant interaction could tell apart. (Ch 6)
 
+**Evidential symmetry.** The principle that neither emergence nor non-emergence receives a head start because it belongs to a familiar scientific, philosophical or theological framework; each is asked the same questions. Equal scrutiny is not equal weight: accounts examined by one standard may differ greatly in plausibility. (Ch 2, Ch 10)
+
 **Formation.** The shaping, dividing, gathering, filling and bringing forth of what exists within a created domain, by ordinary process or by God's formative work, as distinct from the creative introduction of a new capability. Most of Genesis 1 is formation. (Ch 1)
+
+**Fully costed ontology.** An account of reality that declares its foundational commitments, observational support, inferential dependencies, explanatory achievements, unresolved questions, additional assumptions, and what would materially weaken it. The book asks this of every account, its own included. (Ch 3, Ch 10)
 
 **Gathering.** In the project's models, a time-weighted preference for relation to a reference structure. Distinct from *succession*; neither is gravity. A claim of gathering must name its clock and survive adjustment for density. (Ch 9)
 
@@ -126,6 +140,8 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Order of creative intention; order of creative realisation.** In intention, the culmination informs what earlier domains must be able to bear (B3 → B2 → B1). In realisation, creation comes to be from its foundation upward (B0 → B1 → B2 → B3). The first is the order of a purpose, the second the order of its carrying out; neither is retrocausal. (Ch 1, Ch 4)
 
+**Origination.** How a capability first became available within created order, as distinct from what the capability is and from its conditions of expression. Chapter 10 calls it *origin*. Observing a creature acquire a capability by development is not observing the origination of a capability domain. (Ch 4, Ch 10)
+
 **Persistence.** Continued re-actualisation within the same relevant equivalence class, against some kind of disturbance, over some length of time; for a continuing individual, along an unbroken history. (Ch 6)
 
 **Person.** A centre of awareness, relation, agency, address and responsibility. Personhood is deeper than embodiment; human persons are persons in an embodied, creaturely mode. (Ch 12)
@@ -135,6 +151,8 @@ Each term is used in this book in the single sense given here. The chapter in br
 **Proof.** Used without qualification: sufficient warrant, under declared premises, scope and constraints, for an inferred relation to serve as a coherence factor in further reasoning. Proof is never possession of the whole truth. Four senses are distinguished: *formal proof*, conclusive derivation from stated axioms and rules; *empirical demonstration*, strong evidence under stated conditions and measurement assumptions; *ontological inference*, reasoning about ultimate constitution from evidence that may not determine it uniquely; and *exhaustive ontological proof*, a claim to have established ultimate reality conclusively, which no account possesses and which is not a threshold for legitimate inquiry. (Ch 2)
 
 **Projection (coarse-graining).** A description that maps several distinct underlying states onto one visible state. It can hide distinctions that later matter. (Ch 6, Ch 9)
+
+**Propagation; retention; transduction.** Three functional modes of carriage in T-C-R. *Propagation* preserves a distinction across space, as ripples cross a pond. *Retention* preserves it across time without travel, keeping it available for later reception, as a footprint or a memory does. *Transduction* preserves or systematically transforms it across a change in the physical form that embodies it, as a voice becomes current and then light. Complementary, combinable and recurring; not stages of a pipeline, and not new operations of the substrate. (Ch 7)
 
 **Provenance.** Past distinctions that survive in present relational structure. Part of a thing's identity where some reachable future could draw on them; safely ignored where none could. (Ch 6)
 
@@ -161,6 +179,8 @@ Each term is used in this book in the single sense given here. The chapter in br
 **Succession.** The directed relational order of actual consequence: this, then that, because of this. On the author's premise it is fundamental and prior to any measurement of it. Distinct from *gathering*. (In the project's models, a model exhibits direction only with a non-gradient tendency or a one-way rule; that is a fact about models.) (Ch 6)
 
 **Sufficient to support; sufficient to originate.** A domain is sufficient to support a capability when that capability can operate through what the domain makes possible; it would be sufficient to originate it if it could produce the capability itself. The physical order is anticipatorily suitable for animate creatures and persons: sufficient to support them, not sufficient to originate them. (Ch 4)
+
+**Suitability; sufficiency.** An earlier domain is *suitable* for a later capability when it can support it; it is *sufficient* when it can originate it. On the author's premise the physical order is comprehensively suitable for animate creatures and persons without being sufficient to originate them. See *Sufficient to support; sufficient to originate*. (Ch 4)
 
 **T0.** The book's label for whatever conditions actualisation. That much is a firm commitment. What kind of thing T0 is remains open; "constrained possibility" is the working reading (Appendix E). T0 is created and belongs to what B1 introduces; it is not B0. (Ch 4)
 
