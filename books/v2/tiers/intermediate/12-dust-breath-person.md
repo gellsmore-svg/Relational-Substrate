@@ -63,6 +63,14 @@ Genesis joins the image of God to a charge: humanity is made in God's image *and
 
 What makes a person *this* person is not finally a configuration of dust, however stable. It is being known, called and named by God.
 
+## Planning with a conscience
+
+Animals plan: jays hide food where they will be hungry tomorrow, and apes keep a tool for later. What the author proposes as special about people is planning that can be thought about, explained to others, and above all **answered for**: people are addressed by God and responsible for what they aim at. The ant gathers food in summer, but it does not ask whether its gathering is fair.
+
+Scientists can now measure brain activity linked to conscious experience very precisely, but the leading theories of consciousness were both partly challenged in a major 2025 test. So the evidence shows neither that consciousness has been explained nor that it never could be.
+
+One thing must be said clearly. **None of this is a test of who counts as a person.** A newborn baby, someone with advanced dementia, or someone with a profound disability is fully a person, because personhood rests on God's knowing and calling, not on what someone can do.
+
 ## The identity of a person
 
 Chapter 6 showed how things stay the same kind through change. Persons resemble that: your material is replaced while you remain you, and your character and memories carry your history. The resemblance is real and helps explain why replacing atoms does not threaten who you are. But it is a structural analogy, not a definition. Personal identity is grounded more deeply, in the continuity of the inner person and in God's knowing and calling. That is why death does not end a person, and why resurrection is the raising of the same person, not a copy (Chapter 15).
@@ -72,3 +80,5 @@ Chapter 6 showed how things stay the same kind through change. Persons resemble 
 - Humans are dust and breath; an act and its moral reality are causally connected, not identical.
 - Personhood is deeper than embodiment, and the soul is not a configuration of the substrate.
 - The book does not explain consciousness; personal identity rests on God's knowing and calling.
+- Human planning is distinctive chiefly because people answer for their ends; consciousness is neither explained nor shown to be inexplicable.
+- Personhood never depends on what someone can do.

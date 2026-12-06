@@ -83,8 +83,15 @@ This protects two truths. The world is not an accident, since its very possibili
 
 It avoids two older mistakes: that created things have no real operations of their own, and that God made the world and withdrew. And one caution: to say the substrate intends nothing is not to say God is confined to its possibilities. The primitive order is fixed for every creature that works within it. It is not fixed for its Creator. The book describes the ordinary working of what God made, not the manner of his action in miracles or redemption.
 
+## Made for, but not able to produce
+
+A concert hall can be built before its orchestra exists. Its shape and materials are chosen with the music in mind, and the orchestra will need it. But an empty hall will never produce an orchestra, however long you wait. The book uses two words for this. The physical world is **suitable** for animals and people: they can live in it, and on the author's view it was made for them. But it is not **sufficient** to produce them on its own.
+
+The hall also shows three different questions you can ask about an ability, such as an orchestra's ability to play a symphony. *What is the ability?* *How does it work?* (the hall, the instruments, the players' fingers). *Where did it come from?* (how there came to be an orchestra at all). Explaining how it works is not the same as explaining where it came from.
+
 ## Chapter recap
 
 - Forbidding (admissibility) and favouring (tendency) differ, and only forbidding changes what is reachable.
 - What has happened changes what can happen next; chance events can carry necessary constraints.
 - Nothing inside creation chooses; purpose belongs to the Creator, who is not confined by it.
+- Suitable is not sufficient: the physical world supports animals and people without, on the author's view, being able to produce them; how an ability works is a different question from where it came from.

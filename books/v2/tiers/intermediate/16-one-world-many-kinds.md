@@ -24,6 +24,8 @@ Because the physical world is relational from its foundation, life, persons, mor
 
 That calls for **disciplined confidence**: confidence where the grounds are strong, openness where they are not, and honesty about which is which. The models have also marked limits, such as no relational account of gravity's effect on clocks (Chapter 9).
 
+The three creative acts, anticipatory coherence and non-emergence are the author's beliefs drawn from Scripture, not scientific results. When they are weighed fairly against other views, with the same evidence in front of each, nobody observes whether the earlier world was enough to produce animals and persons, and recent laboratory results are uncomfortable for the author's view without settling the question. The author notices that the biggest unexplained leaps in what we know fall where Genesis uses *bara*. Because other views do not expect a laboratory to reproduce those leaps, this counts for only a little: it is a real point, not a proof.
+
 ## The limits of creaturely knowing
 
 > `Where wast thou when I laid the foundations of the earth? declare, if thou hast understanding.`

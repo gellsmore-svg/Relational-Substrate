@@ -66,6 +66,18 @@ In a world of constrained chance a cause need not *produce* a fixed effect. It c
 
 For a hidden relational order to show up as stones and light at all, differences in it must make a difference to the world we meet. The book claims only that. It does not assume that something invisible rises through layers into view; how the two are linked is open.
 
+## Three ways of keeping a difference
+
+Carrying a difference can happen in three ways. **Propagation** carries it across space, like ripples on a pond. **Retention** keeps it over time without moving, like a footprint in mud or a memory. **Transduction** changes the kind of thing carrying it, like your voice becoming an electrical signal, then radio waves, then sound again. Real processes often mix all three.
+
+A striking experiment shows all three at once. At Harvard, Lene Vestergaard Hau's team slowed light from 300,000 kilometres a second to about 17 metres a second, by shining it into a cloud of sodium atoms colder than anything in nature. Then they switched off a control laser while the light was inside. The light disappeared, but its pattern was stored in the atoms. When they switched the laser back on, a new pulse of light came out with the same pattern. In a later version the pattern even moved, as a wave of atoms, to a second cloud, and the light came out there. No bit of light made the journey. What survived was the pattern.
+
+Ordinary physics fully explains how this works. What the book takes from it is a clear example of an idea it cares about: a pattern can stay the same while the stuff carrying it changes completely. That does not prove the book's proposal, and it does not mean the pattern ever existed without something carrying it.
+
+## One grammar, three domains
+
+The same grammar runs through the three creative acts. In the physical world, light changes a molecule in an eye. In an animal, such as a blackbird, that change is taken up into the whole bird's response: it sees the stone as a perch. In a person, it becomes meaning: you notice the stone, find it beautiful, and tell someone why. The grammar is the same each time. What changes is what the receiver can take in and do with it. The grammar does not explain where those new abilities came from.
+
 ## T-C-R and God's word
 
 > `So shall my word be that goeth forth out of my mouth: it shall not return unto me void, but it shall accomplish that which I please, and it shall prosper in the thing whereto I sent it.`
@@ -81,3 +93,5 @@ The shape is unmistakable: something sent, carried and received. In a creation m
 - T-C-R: a difference able to affect something else, a dependency that preserves it, and a change that depends on it.
 - Nothing needs to travel; reception is consequence and depends on compatibility.
 - God's word shares the shape as a structural analogy, not as the same kind of thing.
+- Propagation, retention and transduction are three ways a difference is carried; the stopped-light experiments show a pattern surviving a complete change of carrier.
+- The same grammar runs through the physical world, animals and persons, without explaining their new abilities.

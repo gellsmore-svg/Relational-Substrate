@@ -57,7 +57,19 @@ This matters because the book will propose a deepest created order of the physic
 
 ## Kinds of reality
 
-Genesis describes distinct kinds of reality. The Hebrew verb *bara*, "create", used only with God as subject, marks three thresholds: the beginning of everything (Genesis 1:1), animal life (1:21) and humanity (1:27). Genesis 2 shows the inner structure of the last:
+Genesis describes distinct kinds of reality. It uses three verbs for God's work: *bara* ("create"), *asah* ("make") and *yatsar* ("form"). They overlap, but *bara* is special in two ways: in Genesis 1 only God is ever its subject, and it never says what something was made *from*. In Genesis 1 it appears at just three places: the beginning of everything (1:1), the first animals that move (1:21), and humanity (1:27).
+
+The author reads these as **three creative acts**, called B1, B2 and B3. Each brings into creation a new kind of ability that was not there before and could not have come from what was there.
+
+- **B1:** the physical world, with everything physical things can do.
+- **B2:** animals that sense, move and act in their world as whole creatures. The author calls this **macroscale integrated agency** (Chapter 11).
+- **B3:** human persons, made in God's image, able to know God and answer to him (Chapter 12).
+
+This is the author's interpretation. The Hebrew fits it but does not prove it. Plants are alive, but Genesis brings them forth without *bara* (1:11-12), so life itself is not one of the three acts. **B0** is a label for "before Genesis 1:1": no created world yet, though God and his purpose were there.
+
+The order of the acts is not improvisation. Isaiah 45:18 says God "formed it to be inhabited": the earth was made with its inhabitants in mind. The author calls this **anticipatory coherence**: earlier parts of creation were made from the start with the later ones in view. Think of an architect's drawing. It is finished before the foundations are dug, and it decides how deep they go, yet the house is still built from the ground up. Purpose runs from the end to the beginning; building runs from the beginning to the end. Nothing travels backwards in time.
+
+Genesis 2 shows the inner structure of the last act:
 
 > `And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.`
 > *Genesis 2:7*
@@ -94,3 +106,5 @@ Scripture rules out a good deal: a self-made or eternal world, and matter as evi
 - Scripture sets the boundaries; the book's proposal never borrows Scripture's authority.
 - The world is real from the start; God upholds it, and it is not God. The substrate, if it exists, is a creature.
 - Creation contains distinct categories, and structural analogy is not identity.
+- On the author's reading, *bara* marks three creative acts: the physical world (B1), animate creatures (B2) and human persons (B3). Each adds a new kind of ability.
+- Anticipatory coherence: creation was made from the start with what would come later in view.

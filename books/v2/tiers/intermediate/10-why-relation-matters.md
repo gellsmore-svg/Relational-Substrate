@@ -40,7 +40,13 @@ The relational picture does not tell you that you *ought* to keep your promise. 
 
 "Promises don't exist among particles; they *emerge*, as wetness emerges from molecules that are not wet. Why can't constitutive relation emerge from a base without it?"
 
-The book accepts emergence fully. But in familiar cases what emerges expresses capacities the base already has, as wetness expresses the attraction molecules have for one another. If the base contains only things complete before relation, constitutive relation must appear from nowhere: the gap step 2 names. The book's claim is not to derive morality from physics. It is that what emerges in personal and moral life arises from a base that already has its form.
+The answer separates three questions. **How does an ability work?** An animal's movements run on chemistry, and the book disputes none of that. **How do new arrangements form?** Here the book accepts emergence fully: crystals, cells and ecosystems are genuinely new organisations *within* their domain. **Where did the ability come from in the first place?** On this third question the author holds the **non-emergence principle**: new things emerge within each domain, but the defining abilities of animals did not emerge from the physical world alone, and those of persons did not emerge from animals. Each was added by a creative act. This comes from the author's reading of Scripture. It is a starting point the book reasons from, not a conclusion it claims to have proved, and it disputes no observation of science.
+
+There is also a second, separate point. In familiar cases what emerges expresses capacities the base already has, as wetness expresses the attraction molecules have for one another. If the base contains only things complete before relation, constitutive relation must appear from nowhere: the gap step 2 names. The book's claim is not to derive morality from physics. It is that what emerges in personal and moral life arises from a base that already has its form.
+
+## Weighing the evidence fairly
+
+To weigh the two sides fairly, the book sorts evidence into three levels, like judging a football team by its players, by how they play together, and by whole matches. **Parts:** a bacterium swimming towards food, a tendon storing energy. **Organisation:** a slime mould finding the shortest route through a maze, cells forming a colony. **Whole creatures:** a falcon hunting, a jay hiding food for tomorrow. For each side the book lists what has been **observed**, what is **inferred**, and what is **assumed**, and the observed list is the same for both sides. Two results follow. Nobody observes whether the earlier world was *enough* to produce animals or persons; everyone infers it. And both sides make their biggest assumption at the same step: from organised life to whole creatures that act. Accepting evolution as a process is not the same as believing nothing exists beyond nature, and many Christians hold that God worked through natural processes.
 
 ## The poisoned river
 
@@ -82,3 +88,5 @@ And error has an anatomy. In "2 + 2 = 5" almost everything is sound; only the as
 - Relation-first makes relation constitutive at the base, leaving fewer unexplained gaps between stones and persons, if the physics holds.
 - This is continuity of form, never reduction.
 - Coherence can mislead; independent convergence is the safeguard.
+- Emergence is welcomed within each domain; on the author's view the defining abilities of animals and persons were added by creative acts (non-emergence).
+- Evidence is sorted into parts, organisation and whole creatures, with the same observations listed for both sides.
