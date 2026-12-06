@@ -60,9 +60,18 @@ This protects purpose (the world's possibilities were given with intent) and cre
 
 One caution, developed in Chapter 15: God is not one more cause among the world's causes. The primitive order is fixed for every creature operating within it; it is not fixed for its Creator. The book describes the ordinary operation of creation, and makes no claim about the manner of God's action in miracles, providence or redemption.
 
+## Possibility shaped in view of the whole
+
+On the author's premise of anticipatory coherence (Chapter 1), the physical order was constituted in view of capabilities it does not itself contain. Light shows the shape of the claim: the band of wavelengths the Sun emits most strongly, that air and clear water let through, and that can change a molecule's shape without tearing it apart, is the band eyes use. The physical facts are mainstream; reading them as anticipatory belongs to the premise, which they fit without establishing.
+
+A concert hall built before its orchestra exists makes the key distinction. Its acoustics are chosen with the music in view, and the orchestra depends on it, but no time in an empty hall produces an orchestra. **Suitability** is the capacity to support; **sufficiency**, in this book, means sufficiency to originate. The physical order is comprehensively suitable for animate creatures and persons; on the author's premise it is not sufficient to originate them.
+
+The hall also separates three questions about any capability. **Capability:** what can be done (perform this symphony). **Conditions of expression:** the configurations and mechanisms through which it becomes consequential (acoustics, instruments, trained fingers). **Origination:** how the capability first became available (how there came to be an orchestra at all). A complete account of the second is not an account of the third, and a violinist learning her part acquires a capability within an orchestra that already exists, without founding orchestras. Dependence runs upward in the order of realisation; purpose runs downward in the order of intention: **holistic mutual coherence under asymmetric dependence**. **Status:** anticipatory coherence is the author's premise; suitability/sufficiency and the three questions are working definitions.
+
 ## What this chapter establishes
 
 - T0, whatever conditions actualisation, is a confident minimal commitment; its nature is open.
 - Admissibility and tendency are distinct (model result; RS hypothesis for created order); only forbidding changes reachability.
 - Actual history alters what is currently reachable; explicit and implicit constraints differ in level; chance configurations can carry necessary constraints.
 - Non-agentic runtime: purpose belongs to the Creator, the substrate intends nothing, and God is not confined by the primitive order.
+- Anticipatory suitability: the physical order supports later capabilities without, on the author's premise, being sufficient to originate them; capability, conditions of expression and origination are three different questions.

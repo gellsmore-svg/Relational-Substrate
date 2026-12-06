@@ -45,11 +45,21 @@ Living things are directed: seeds toward plants, embryos through ordered stages,
 
 God's directing of formation does not compete with the process of development; it works through it.
 
+## A second threshold: the repertoire of animate life
+
+Lift the stone and the woodlouse turns from the light, hurries across the soil and is gone; the root beside it stays. On the author's reading, what the woodlouse shows is the repertoire introduced at the second creative act (B2): **macroscale integrated agency**. It includes specialised structures, skeletons, joints and muscles; locomotion; perception and navigation; coordinated sensing and movement; adaptive behaviour; reproduction and continuity as an organism; ecological participation; and interdependent bodily systems sustaining integrated action. It is not a checklist: an eagle, a kangaroo, a dolphin and a woodlouse express different selections. B1 is sufficient to support it (a woodlouse is chemistry through and through) and, on the author's premise, not sufficient to originate it. **Status:** the author's interpretation.
+
+*Macroscale* is not size. B1 has hurricanes, rivers and redwoods; B2 has fruit flies. It names the level at which agency operates: a whole organism acting in an environment of *things*, as distinct from a bacterium responding to concentrations. To avoid circularity, the repertoire is described without the premise, by six marks a biologist could observe: **coordination at the level of the whole organism**; **navigation in an environment of things**; **locomotion by specialised structures** (common, not universal); **flexible, adaptive behaviour**; **sustained individual identity**; and **consequential participation in an ecosystem**. No single mark is the test, and the marks describe expression, not origin.
+
+**Hard cases**, discussed openly. *Sponges* are animals with no nerves that stay fixed as adults, though they coordinate a slow whole-body "sneeze" and their larvae swim: they express a small part of the repertoire, and B2 is described by repertoire, not by taxonomy. *Sessile animals* (barnacles, corals) express more of it as larvae. *Colonial organisms* such as the Portuguese man o' war raise the question of what the organism is; the book leaves it open. *Giant single cells*, such as the maze-solving slime mould, confirm that size and route-finding are not criteria. *Plants* respond (a Venus flytrap usually shuts on a second touch signal) but do not navigate as agents. *Machines* that intercept targets using the same guidance law that describes a peregrine falcon's attack share the *expression* of pursuit; they were designed by persons, so they are not B1 originating agency, and the book refuses to define B2 as "whatever machines cannot do".
+
+**The evidence at this threshold.** Observed, for every account alike: single bacteria climb chemical gradients, and so do oil droplets with nothing living in them; a slime-mould cell keeps the shortest route through a maze; multicellularity has evolved afresh in the laboratory in yeast and algae, and in 2023 yeast selected for size over about 3,000 generations became visible to the naked eye and about ten thousand times tougher, though such clusters do not move, sense or act; falcons pursue by a precise guidance law; jays and apes plan; fossils, genomes and anatomy record a long history of animal life. Every account agrees B1 is suitable for B2 and originates organisational novelty. The disagreement is whether integrated agency is a further step of the same kind. The laboratory results are genuinely uncomfortable for the author's position: if agency is organisation of the same kind, they narrow the gap and the author's assumption is the heaviest debt; if it differs in kind, the emergentist's extrapolation from clusters to creatures is the heavier debt. The evidence does not decide which, and between the author's account and theological natural emergence it gives no ordering at all.
+
 ## What life is not
 
 Life is **not a vital substance or force** added to matter; living things are built from the same created order as stones, and their life is that order's most demanding coordination. Nor is life **nothing but chemistry**: organisation is real and explanatory, the living whole is a unity rather than a heap, and Scripture insists life is given and sustained by God. The breath God sends and withdraws (Psalm 104:29-30) is not one more chemical in the cell.
 
-That leaves living things where Genesis places them, real, fruitful, ordered after their kinds and dependent on their Creator, and brings the book to the threshold Genesis marks with a third use of *bara*.
+That leaves living things where Genesis places them, real, fruitful, ordered after their kinds and dependent on their Creator, and brings the book to the threshold Genesis marks with its third creative act.
 
 ## What this chapter establishes
 
@@ -57,3 +67,5 @@ That leaves living things where Genesis places them, real, fruitful, ordered aft
 - Life is sustained organisation, using transmission and templates (DNA as constraint map within a larger web).
 - Constrained chance yields reliable development; variation is bounded and its historical range left open.
 - Higher-order wholes arise through aligned coupling; living directedness is real and built into given form.
+- On the author's reading, B2 introduced macroscale integrated agency, described by six observable marks, not a checklist; size, locomotion and sensing are not criteria; hard cases are treated openly.
+- At this threshold no account observes sufficiency; laboratory organisational novelty is uncomfortable for the author's position and does not touch agency.

@@ -4,7 +4,7 @@
 
 *A Scripture-first account of a relational creation: physical order, life, persons, corruption and restoration*
 
-A-level edition, October 2026, drawn from the second edition (revision 2.7). Beginner's and Intermediate editions are also available. The full second edition develops every argument here at greater length, with appendices on the research record, sources and the book's current ontology.
+A-level edition, December 2026, drawn from the second edition (revision 2.8.2). Beginner's and Intermediate editions are also available. The full second edition develops every argument here at greater length, with appendices on the research record, sources and the book's current ontology.
 
 ---
 
@@ -81,12 +81,28 @@ This boundary will be tested, because the Relational Substrate is proposed as th
 
 ## Kinds of reality
 
-The Hebrew verb *bara*, used only with God as subject, marks three thresholds in Genesis 1: the beginning of everything (1:1), animate life (1:21) and humanity (1:27). The book does not rest its argument on one word, but the pattern is clear: creation is not one flat category. Genesis 2:7 shows the inner structure of the last threshold:
+Three Hebrew verbs carry the account: *bara* ("create"), *asah* ("make") and *yatsar* ("form"). They overlap and are used side by side of one work (Isaiah 43:7), so they are not three dictionary boxes. Two things set *bara* apart: in the verbal form used in Genesis 1 it takes only God as subject, and it never names a material. Within Genesis 1 it occurs five times at three places: the beginning of everything (1:1), the "moving creature that hath life" (1:21), and humanity, three times in one verse (1:27).
+
+The author reads these as **three creative acts**, each introducing a kind of capability that what came before did not contain and could not produce by itself.
+
+- **B1 (Genesis 1:1):** physical existence and its foundational relational capabilities.
+- **B2 (Genesis 1:21):** **macroscale integrated agency**, a coherent repertoire of animate capability (Chapter 11).
+- **B3 (Genesis 1:27):** human persons in the image of God, able to know, answer and respond to their Maker (Chapter 12).
+
+**B0** names the absence of the created material order before Genesis 1:1. It is not the absence of God or of his intention, and it is never to be confused with T0 (Chapter 4), which belongs to what B1 introduces. **Status:** the distribution of the verb is in the text; that the three places mark three introductions of capability is the author's interpretation, which the Hebrew is consistent with and does not entail.
+
+The reading keeps three questions apart: *creation* (what God brings into being), *formation* (how what exists is shaped and brought forth within it, most of Genesis 1) and *ontology* (what kind of reality results). Genesis 2:7 shows the inner structure of the last threshold:
 
 > `And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.`
 > *Genesis 2:7*
 
 The book calls kinds of reality **categories**: the material, the living, the personal, the spiritual. God is not a category within creation but its Creator. Categories matter because the book will claim that relation runs through every category, and a careless reader or author could slide from "relation appears everywhere" to "everything is the same kind of thing". That slide would be a serious error.
+
+Categories and creative acts are not the same list. Plants are living things, yet Genesis brings them forth with no *bara* (1:11-12), so life as such is formed within B1. And the moral and spiritual orders are not products of any creative act: on the author's premise they are prior to the material order in being and purpose.
+
+## One intention, progressively realised
+
+Isaiah 45:18 says God "formed it to be inhabited": the earth's founding had its inhabitants in view. The author names this **anticipatory coherence**: "the intentional constitution of present capabilities, constraints and relationships in view of an intended future whole". Two orders are kept apart. In the **order of creative intention**, the intended culmination, persons in relationship with God, shapes what earlier creation must bear (B3 informs B2, both inform B1). In the **order of creative realisation**, creation comes to be from the foundation upward (B0 → B1 → B2 → B3). These are not rival causal flows, and nothing in them is retrocausal: an architect's drawing decides how deep the foundations go, but the house is still built from the ground up. **Status:** the author's theological premise.
 
 ## The same word is not the same thing
 
@@ -111,6 +127,8 @@ Some of its language provokes questions without answering them. God "stretcheth 
 - Creation is real from the beginning; visibility is not the measure of reality.
 - The Creator–creature distinction is absolute: the substrate, if it exists, is a creature.
 - Categories are distinct; four relations across categories are distinguished, and ontological identity is rejected.
+- On the author's reading, *bara* marks three creative acts (B1, B2, B3), each introducing new capability; categories and creative acts are different lists.
+- Anticipatory coherence (author's premise): earlier creation was constituted in view of later; intention and realisation are two orders, neither retrocausal.
 
 ---
 
@@ -182,6 +200,22 @@ Human understanding normally assembles the most coherent account available from 
 
 **Proof**, in the book's bounded sense, is the achievement of sufficient warrant, under stated premises, scope and constraints, for an inferred relation to be relied on in further reasoning: to become a **coherence factor**. Formal proof is conclusive relative to its axioms and rules; experimental, philosophical and theological warrant differ in kind. A coherence factor keeps its scope, source, uncertainties and dependencies visible so it can be revised. The aim of inquiry is **inferential precision**, not possession of the whole truth.
 
+## Knowing from inside creation
+
+We investigate created reality from within it. Something becomes observable when a difference in it makes a difference that reaches us, and instruments extend that reception without stepping outside it. On the book's proposal, **creaturely empirical access is mediated by consequential relations compatible with creaturely reception** (Chapter 7). Three routes to knowledge are kept apart: **empirical access**, **inference** (disciplined reasoning from evidence and premises) and **revelation**. **Status:** RS working hypothesis (the first); ontological inference (the three routes).
+
+**Deductive proof** establishes a conclusion within stated axioms and rules; its certainty is relative to them. **Empirical warrant** is observationally constrained knowledge. It can be strong enough to stake lives on, as an engineer does with a bridge, without becoming deductive proof or exhaustive knowledge of what things are. A successful mathematical description of behaviour is not a proof about intrinsic ontology, and not every kind of confidence is a probability. The book claims formal proof where mathematics gives it, empirical demonstration where experiment gives it, and ontological inference for its ontology. It does not claim **exhaustive ontological proof**, and it rejects the **ontological proof fallacy**: moving from an increasingly accurate description of behaviour to an established ultimate ontology.
+
+## The same scrutiny on both sides
+
+In research discussions behind the book, the author's claim that later creative domains do not emerge from earlier ones was at first asked for a demonstration, while the rival claim that they do emerge was treated as the default. The asymmetry was recognised and corrected. The book's remedy is **evidential symmetry**: neither emergence nor non-emergence gets a head start because its framework is familiar, scientific or theological. Seven propositions are kept apart: (1) organisation emerges; (2) development and adaptation happen; (3) history is continuous; (4) a capability is expressed; (5) the **mechanism** through which it operates; (6) its **origination**; (7) the **sufficiency** of an earlier domain to originate it. The first five are open to observation. The last two are inferred by every account.
+
+That a capability operates through chemistry does not show that chemistry originated it; failure to find an origination mechanism does not show that none exists. The author's premise of non-emergence comes from Scripture, not from gaps in science, and it would face a direct challenge if sufficiency were demonstrated. Symmetry of scrutiny is not equality of weight. **Status:** methodological principle. The author's maxim: "A claim that survives being placed alongside uncomfortable evidence is worth more than one that only survives being kept away from it."
+
+## When something keeps not turning up
+
+An absence can mean four things: an observation **not yet made**; one **sought but not obtained**; one a hypothesis would lead us **reasonably to expect**; one **inaccessible** to present methods. A careful search of the drawer where you always keep your keys tells you something; a glance across a long-grassed garden tells you little. **Absence counts in comparing accounts only when the expectation, the access and the sensitivity of the search are all warranted.** It is never by itself proof of impossibility. **Status:** methodological principle.
+
 ## What observation decides
 
 **Coherence is not truth**: a consistent flat-Earth story is still false. Observation rules out accounts that contradict it, reveals regularities any account must respect, and tests specific proposals; several of the project's have failed, and the failures are recorded. It narrows the field without displaying the deepest structure of reality. The book's warrant is therefore a global coherence argument, held with **disciplined confidence**: confidence must not outrun warrant, and justified understanding should not be discounted for falling short of exhaustive knowledge.
@@ -192,6 +226,8 @@ Human understanding normally assembles the most coherent account available from 
 - Metaphysical elasticity is excluded for every account, including RS.
 - Global coherence, tested both ways, is the standard; plausibility can be compared rigorously without numbers.
 - Proof is bounded warrant yielding a coherence factor; coherence is not truth, and disciplined confidence is the posture.
+- Creaturely access runs through consequential relations; deductive proof and empirical warrant differ; no account has exhaustive ontological proof.
+- Evidential symmetry: seven propositions kept apart; operation is not origination; absence counts only under three conditions.
 
 ---
 
@@ -325,12 +361,21 @@ This protects purpose (the world's possibilities were given with intent) and cre
 
 One caution, developed in Chapter 15: God is not one more cause among the world's causes. The primitive order is fixed for every creature operating within it; it is not fixed for its Creator. The book describes the ordinary operation of creation, and makes no claim about the manner of God's action in miracles, providence or redemption.
 
+## Possibility shaped in view of the whole
+
+On the author's premise of anticipatory coherence (Chapter 1), the physical order was constituted in view of capabilities it does not itself contain. Light shows the shape of the claim: the band of wavelengths the Sun emits most strongly, that air and clear water let through, and that can change a molecule's shape without tearing it apart, is the band eyes use. The physical facts are mainstream; reading them as anticipatory belongs to the premise, which they fit without establishing.
+
+A concert hall built before its orchestra exists makes the key distinction. Its acoustics are chosen with the music in view, and the orchestra depends on it, but no time in an empty hall produces an orchestra. **Suitability** is the capacity to support; **sufficiency**, in this book, means sufficiency to originate. The physical order is comprehensively suitable for animate creatures and persons; on the author's premise it is not sufficient to originate them.
+
+The hall also separates three questions about any capability. **Capability:** what can be done (perform this symphony). **Conditions of expression:** the configurations and mechanisms through which it becomes consequential (acoustics, instruments, trained fingers). **Origination:** how the capability first became available (how there came to be an orchestra at all). A complete account of the second is not an account of the third, and a violinist learning her part acquires a capability within an orchestra that already exists, without founding orchestras. Dependence runs upward in the order of realisation; purpose runs downward in the order of intention: **holistic mutual coherence under asymmetric dependence**. **Status:** anticipatory coherence is the author's premise; suitability/sufficiency and the three questions are working definitions.
+
 ## What this chapter establishes
 
 - T0, whatever conditions actualisation, is a confident minimal commitment; its nature is open.
 - Admissibility and tendency are distinct (model result; RS hypothesis for created order); only forbidding changes reachability.
 - Actual history alters what is currently reachable; explicit and implicit constraints differ in level; chance configurations can carry necessary constraints.
 - Non-agentic runtime: purpose belongs to the Creator, the substrate intends nothing, and God is not confined by the primitive order.
+- Anticipatory suitability: the physical order supports later capabilities without, on the author's premise, being sufficient to originate them; capability, conditions of expression and origination are three different questions.
 
 ---
 
@@ -478,6 +523,12 @@ Carriage need not be travel. A pebble's ripples reach the bank though no water c
 
 Chapter 6 does work here. A carrier must preserve the source distinction's **relevant equivalence class**: whatever the receiver's possible responses can tell apart. A telephone line can drop vocal texture but not the difference between "yes" and "no". **Provenance** must be carried where the receiver's response depends on it, as with signatures or chains of custody. Carriage is constrained, degrading under noise, and is persistence of something, against some disturbance, over some time.
 
+## Three ways a distinction is kept
+
+Carriage can preserve a distinction in three functional modes. **Propagation** preserves it across space (ripples crossing a pond). **Retention** preserves it across time without travel, keeping it available for later reception (a footprint in mud, a memory). **Transduction** preserves or systematically transforms it across a change of physical embodiment (a voice becoming current, radio and light), and depends on compatibility between the forms. The modes overlap, compose and recur; they are not compulsory stages, and they add no new operation to the substrate. **Status:** working definitions within the RS working hypothesis.
+
+One series of experiments shows all three. In 1999 Lene Vestergaard Hau's group slowed light to 17 metres a second in an ultracold sodium gas. In 2001 they switched off the controlling laser with the pulse inside the cloud: the light was depleted, its amplitude and phase relations were stored in a coherence of the atoms' internal states, and switching the laser back on regenerated a pulse with the original's shape. An independent group did the same in warm rubidium vapour. In 2007 the stored pattern travelled as a matter wave to a second cloud 160 micrometres away, and light emerged there. The distinction was propagated, transduced, retained, propagated again and transduced back. No photon made the journey; what survived was a pattern of relations. Standard quantum optics explains this completely (the excitation is a *dark-state polariton*, a hybrid of light and atomic excitation), and the experiments do not show information without embodiment, the survival of an original individual, or that RS is uniquely required. They are a clean case of **continuity of relational information coming apart from continuity of physical vehicle**. **Status:** empirical observation; reading the survivor as a relational invariant is an RS working hypothesis.
+
 ## Reception and compatibility
 
 Light passing through a car window leaves the window unchanged in any way dependent on the stone; the light arrived but the distinction was not received. At the retina, a molecule changes shape on absorption, starting a cascade: reception. A letter unopened on the mat has arrived; read and acted on, it has been received.
@@ -510,6 +561,10 @@ For the substrate to be manifest as material and experienced reality, there must
 
 **Status overall.** Emission, propagation and absorption are established physics, which T-C-R organises without replacing; it has not been shown to predict anything the physics does not. Open: whether created order generates its own carriers from minimal relations (in every model so far the carriers were designed), and the architecture of manifestation.
 
+## One grammar, three domains
+
+Follow the light from the stone through the three creative acts. In the physical domain a molecule in an eye changes because of it: **registration**. In a blackbird the change is taken up into a whole creature's response, the stone seen as perch or cover: **perception**, meaning integrated organismic perception, environmental interpretation and adaptive action. In a person it becomes meaning, judged, communicated and answered for: **reflective interpretation**. The grammar is the same each time; what differs is what the receiver can **receive, integrate and make consequential**. The three modes recur too: rock magnetism retains, the blackbird's eye transduces, a promise retains a commitment across years. Three cautions: the three acts do not correspond to Transmit, Carry and Receive; a common grammar is a structural analogy, not a common nature; and the grammar gives interoperability between domains its common form without explaining the new capability on the far side of each boundary. Why receivers are compatible with what reaches them is, on the author's account, anticipatory coherence. **Status:** RS working hypothesis (interpretive development).
+
 ## T-C-R across categories
 
 > `So shall my word be that goeth forth out of my mouth: it shall not return unto me void, but it shall accomplish that which I please, and it shall prosper in the thing whereto I sent it.`
@@ -523,6 +578,8 @@ Isaiah's image is physical rain; its subject is God's word. Paul traces sending,
 - Carriage preserves the relevant equivalence class; reception depends on receiver compatibility.
 - Identity organiser and coherer are functional roles (RS hypothesis); T-C-R as the form of consequential relation and an account of cause are working hypotheses.
 - Cross-category use is structural analogy, possibly representation, never identity.
+- Propagation, retention and transduction are functional modes of carriage; stopped-light experiments show relational information surviving complete changes of embodiment, without establishing RS.
+- One grammar runs through registration, perception and reflective interpretation; it explains interoperability, not novel capability.
 
 ---
 
@@ -696,7 +753,17 @@ Moral obligation is not a field; love is not covariance; sin is not entropy; the
 
 ## The emergence objection
 
-"Promises *emerge*, as wetness emerges from molecules that are not wet." The book accepts emergence fully; living organisation is genuinely new and explanatory at its level (Chapter 11). The disagreement is narrower. In familiar cases what emerges expresses capacities the base already has: wetness expresses molecular attraction; life expresses chemistry that already includes catalysis and templating. The question is whether the base contains the **relational resources** that make emergent structures intelligible. If its entities are individuated independently of relation, constitutive relation emerges from a base where nothing is so constituted: assertible, but precisely the discontinuity of step 2. Powers ontologies narrow the gap, which the book counts as convergence, not refutation. Its claim is **continuity of structural capacity**, not derivation of moral truth from physics, and its warrant is comparative.
+"Promises *emerge*, as wetness emerges from molecules that are not wet." The reply separates three questions. **Operation**: how a creature exercises its capabilities through physical mechanisms; nothing here disputes biology's account. **Formation**: how configurations and designs are realised within a domain once its capabilities are given; here the book accepts emergence fully, and living organisation is genuinely new and explanatory at its level (Chapter 11). **Origin**: where a domain's defining capabilities come from. Operation and formation are the two halves of a capability's *conditions of expression* (Chapter 4); an answer to them is not an answer to origin.
+
+On origin the author's position is the **non-emergence principle**: *emergence is permitted within each domain, but the defining capabilities of a later creative domain do not emerge from the earlier ones.* Its source is theological: if the second domain's capabilities were already generable by the first, the second creative act would have no ontological work to do. It is a premise reasoned from, not a conclusion awaiting proof that no mechanism could ever produce B2, a proof no ontology has for its foundations. The domains are cumulative, compatible and coupled; the discontinuity concerns origin, not a gap in the physical chain. The author's formulas: *ontological discontinuity within teleological unity*; *distinct in origin, irreducible in capability, inseparable in intended function*. Against evolutionary biology the premise disputes no observation; it concerns the levels of sufficiency and ultimate interpretation, where the mainstream claim is also an inference. **Status:** the author's theological and metaphysical premise.
+
+A second, separate disagreement concerns form. In familiar cases what emerges expresses capacities the base already has: wetness expresses molecular attraction; life expresses chemistry that already includes catalysis and templating. The question is whether the base contains the **relational resources** that make emergent structures intelligible. If its entities are individuated independently of relation, constitutive relation emerges from a base where nothing is so constituted: assertible, but precisely the discontinuity of step 2. Powers ontologies narrow the gap, which the book counts as convergence, not refutation. Its claim is **continuity of structural capacity**, not derivation of moral truth from physics, and its warrant is comparative.
+
+## Weighing the evidence fairly
+
+Evidence about a capability comes in three **descriptive tiers**: **component mechanisms** (a bacterium climbing a chemical gradient, a tendon storing energy), **higher-order organisation** (a slime mould keeping the shortest route through a maze, cells forming a colony) and **whole-agent capability** (a falcon's pursuit, a jay caching food for tomorrow). They are levels of investigation, not domains. For each rival account and tier the book records what is **observed**, **inferred** and **assumed**, with **the same observed column for every account**. The accounts compared are physicalist emergence, non-reductive physicalism and powers ontologies, theological accounts that permit natural emergence, and the author's. Accepting evolutionary mechanisms is not metaphysical naturalism. Each account is **fully costed**: commitments, support, dependencies, achievements, unresolved questions, added assumptions, and what would weaken it.
+
+Two results hold at both thresholds. **No account observes sufficiency**; every account infers it or its absence. And every account carries its heaviest assumption at the step from organised complexity to integrated agency: the emergentist that the step is of the same kind as those before it, the author that it is not. The emergentist owes a demonstrated mechanism; the author owes a positive description of the repertoire given independently of the premise, and an account of how creative introduction relates to the fossil record. Appendix E's formal statement of the premise makes it precise but cannot decide it: the rival can be written in the same notation by asserting the opposite. **Status:** methodological principle.
 
 ## The poisoned river
 
@@ -725,7 +792,8 @@ Physical relation is constraint, equivalence, coordination and carried distincti
 
 - The serious alternatives contain relation; the question is where it enters and at what cost.
 - The central argument: constitutive relation at the base yields fewer discontinuities between physics and persons, conditionally on fitting observation.
-- Continuity of form, never reduction; emergence is accepted, with continuity of structural capacity.
+- Continuity of form, never reduction; emergence is accepted *within* each domain; on the author's premise the defining capabilities of a later domain do not emerge from earlier ones (non-emergence).
+- Operation and formation are not origin; evidence is weighed by tiers, with a shared observed column; no account observes sufficiency.
 - Coherence can mislead; independent convergence and error anatomy are methodological safeguards.
 
 ---
@@ -777,11 +845,21 @@ Living things are directed: seeds toward plants, embryos through ordered stages,
 
 God's directing of formation does not compete with the process of development; it works through it.
 
+## A second threshold: the repertoire of animate life
+
+Lift the stone and the woodlouse turns from the light, hurries across the soil and is gone; the root beside it stays. On the author's reading, what the woodlouse shows is the repertoire introduced at the second creative act (B2): **macroscale integrated agency**. It includes specialised structures, skeletons, joints and muscles; locomotion; perception and navigation; coordinated sensing and movement; adaptive behaviour; reproduction and continuity as an organism; ecological participation; and interdependent bodily systems sustaining integrated action. It is not a checklist: an eagle, a kangaroo, a dolphin and a woodlouse express different selections. B1 is sufficient to support it (a woodlouse is chemistry through and through) and, on the author's premise, not sufficient to originate it. **Status:** the author's interpretation.
+
+*Macroscale* is not size. B1 has hurricanes, rivers and redwoods; B2 has fruit flies. It names the level at which agency operates: a whole organism acting in an environment of *things*, as distinct from a bacterium responding to concentrations. To avoid circularity, the repertoire is described without the premise, by six marks a biologist could observe: **coordination at the level of the whole organism**; **navigation in an environment of things**; **locomotion by specialised structures** (common, not universal); **flexible, adaptive behaviour**; **sustained individual identity**; and **consequential participation in an ecosystem**. No single mark is the test, and the marks describe expression, not origin.
+
+**Hard cases**, discussed openly. *Sponges* are animals with no nerves that stay fixed as adults, though they coordinate a slow whole-body "sneeze" and their larvae swim: they express a small part of the repertoire, and B2 is described by repertoire, not by taxonomy. *Sessile animals* (barnacles, corals) express more of it as larvae. *Colonial organisms* such as the Portuguese man o' war raise the question of what the organism is; the book leaves it open. *Giant single cells*, such as the maze-solving slime mould, confirm that size and route-finding are not criteria. *Plants* respond (a Venus flytrap usually shuts on a second touch signal) but do not navigate as agents. *Machines* that intercept targets using the same guidance law that describes a peregrine falcon's attack share the *expression* of pursuit; they were designed by persons, so they are not B1 originating agency, and the book refuses to define B2 as "whatever machines cannot do".
+
+**The evidence at this threshold.** Observed, for every account alike: single bacteria climb chemical gradients, and so do oil droplets with nothing living in them; a slime-mould cell keeps the shortest route through a maze; multicellularity has evolved afresh in the laboratory in yeast and algae, and in 2023 yeast selected for size over about 3,000 generations became visible to the naked eye and about ten thousand times tougher, though such clusters do not move, sense or act; falcons pursue by a precise guidance law; jays and apes plan; fossils, genomes and anatomy record a long history of animal life. Every account agrees B1 is suitable for B2 and originates organisational novelty. The disagreement is whether integrated agency is a further step of the same kind. The laboratory results are genuinely uncomfortable for the author's position: if agency is organisation of the same kind, they narrow the gap and the author's assumption is the heaviest debt; if it differs in kind, the emergentist's extrapolation from clusters to creatures is the heavier debt. The evidence does not decide which, and between the author's account and theological natural emergence it gives no ordering at all.
+
 ## What life is not
 
 Life is **not a vital substance or force** added to matter; living things are built from the same created order as stones, and their life is that order's most demanding coordination. Nor is life **nothing but chemistry**: organisation is real and explanatory, the living whole is a unity rather than a heap, and Scripture insists life is given and sustained by God. The breath God sends and withdraws (Psalm 104:29-30) is not one more chemical in the cell.
 
-That leaves living things where Genesis places them, real, fruitful, ordered after their kinds and dependent on their Creator, and brings the book to the threshold Genesis marks with a third use of *bara*.
+That leaves living things where Genesis places them, real, fruitful, ordered after their kinds and dependent on their Creator, and brings the book to the threshold Genesis marks with its third creative act.
 
 ## What this chapter establishes
 
@@ -789,6 +867,8 @@ That leaves living things where Genesis places them, real, fruitful, ordered aft
 - Life is sustained organisation, using transmission and templates (DNA as constraint map within a larger web).
 - Constrained chance yields reliable development; variation is bounded and its historical range left open.
 - Higher-order wholes arise through aligned coupling; living directedness is real and built into given form.
+- On the author's reading, B2 introduced macroscale integrated agency, described by six observable marks, not a checklist; size, locomotion and sensing are not criteria; hard cases are treated openly.
+- At this threshold no account observes sufficiency; laboratory organisational novelty is uncomfortable for the author's position and does not touch agency.
 
 ---
 
@@ -846,6 +926,8 @@ Here the book applies its guard at full force. **The soul is not a configuration
 
 Consciousness depends on body and brain: damage the brain and awareness changes or ceases. Yet why there is anything it is like to see grey, the *hard problem*, remains unsolved by any physics, mainstream or relational, and may exceed creaturely comprehension. **The Relational Substrate does not explain consciousness.** It claims something smaller: a relational world, in which differences already become consequences for something else, is a more fitting setting for conscious persons than a world of sealed objects. The step from a changed retinal molecule to the experience of seeing is not taken by the substrate. **Status:** open question.
 
+Two questions must be kept apart: **functional cognition** (what a creature can do with information: notice, remember, report) and **subjective experience** (that there is something it is like to see grey). Progress on the first is not yet progress on the second. In 2025 a preregistered adversarial test of the two leading scientific theories of consciousness found results that matched some predictions of each and challenged key parts of both. By evidential symmetry, the evidence shows neither that consciousness has been explained by brain activity nor that it never could be.
+
 ## Knowing and choosing as events
 
 Knowing is itself something that happens. In recognising the stone, a received distinction is related to what you already know, and you know something new: observation supplies a distinction, inference receives it, often without deliberate attention. Persons can also hold the not-yet-actual in view and choose among alternatives, and a choice actualises one configuration rather than another: the stone is now somewhere it would not otherwise be. **Knowing and choosing are actualisations in persons.** **Status:** ontological inference. Reasoning about represented relationships at this level the book calls **relational inference**.
@@ -861,6 +943,14 @@ The image of God has been read as reason, moral capacity, dominion, relationship
 
 Addressed to Israel, the verse reveals a pattern for personal identity: what makes a person *this* person is not finally a configuration of dust but being known, called and named by God.
 
+## The image and the making of futures
+
+Exodus 31:1-5 says God filled Bezaleel "to devise cunning works": to design. The author proposes **human anticipatory coherence** as a finite, derivative expression of the image: conceiving a future, understanding what it requires, reasoning back to enabling conditions, establishing capabilities and constraints, realising progressively, evaluating and refining (compare Luke 14:28-30). Animals plan: scrub jays cache food where they will be hungry next morning, apes keep tools for later use, rhesus monkeys behave as though they know when their memory is weak. What is proposed as distinctive is anticipation held in concepts, communicable, oriented to the coherence of the whole, and above all **accountable**: being addressed by God and answerable for one's ends, the mark not treated as a matter of degree (Jeremiah 8:7). Three coherences are distinguished: **ontological** (reality's constitution), **epistemological** (understanding) and **moral** (right orientation); consistency is not goodness. **Status:** the author's theological proposition; the animal observations are empirical.
+
+## The evidence at the third threshold
+
+**Nothing here is a test of personhood.** A newborn, a person with advanced dementia and a person with profound disability are each fully a person; personhood rests on God's knowing and calling, not on performance. The tiers apply as at B2. Component mechanisms: brain processes on which conscious states depend. Organisation: large-scale neural integration, with its leading theories unsettled. Whole-agent capability: *functional* capacities, some shared in rudiment with animals, and *personal* ones (reflective self-understanding, interpretation of meaning, moral reasoning, accountability, spiritual relationship) whose expressions are observable but whose nature is not measured. **Observable moral behaviour** is distinct from **moral accountability**, which is a theological and ontological claim. Subjective experience is unexplained on every account, and no account is excused. *If* accountability is a real answerability and not a useful fiction, accounts that keep it without reinterpretation are more globally coherent; that condition is stated, not assumed. Many theological accounts of natural emergence hold that the soul or image is given directly by God, and with them the disagreement at this threshold largely disappears.
+
 ## The identity of a person
 
 Chapter 6 proposed that physical things remain the same kind through equivalence and the same individual through lineage. Persons resemble this: bodily material is replaced while you remain, and character and memory carry history. The resemblance explains why replacing atoms does not threaten identity. But it is a **structural analogy**, not a definition. Personal identity is grounded more deeply, in the continuity of the inner person and ultimately in God's knowing and calling. Hence death does not end a person, and resurrection raises the same person rather than producing a copy (Chapter 15).
@@ -871,6 +961,8 @@ Chapter 6 proposed that physical things remain the same kind through equivalence
 - An embodied act and its moral reality are causally connected, not identical.
 - Personhood is deeper than embodiment (from the Trinity); the soul is not a substrate configuration.
 - RS does not explain consciousness; knowing and choosing are actualisations in persons; personal identity rests on God's knowing and calling.
+- On the author's reading, B3 introduced creaturely persons in the image; human anticipatory coherence is distinctive chiefly by accountability; three coherences are connected, not identical.
+- Functional cognition is not subjective experience; the evidence at this threshold is weighed symmetrically, and personhood is never a performance test.
 
 ---
 
@@ -1121,6 +1213,8 @@ Because material reality is relational from its foundation, life, personhood, mo
 
 **The RS proposal itself**: relation as foundational, constrained stochastic actualisation, relational equivalence, T-C-R, emergent materiality, and a recursive grammar of emergence. These are hypotheses. The models show them coherent and workable, not that nature works this way, and they mark limits, such as no relational account of gravity's effect on clocks. The case for them is Chapter 10's: together they make the whole of what we know hang together better than the alternatives.
 
+**Creation's structure**: anticipatory coherence, the three creative acts, non-emergence across their boundaries, and making with intention as an expression of the image are the author's theological and metaphysical premises, read from Scripture, not experimental results. Set beside their strongest rivals with the same observations in front of each, no account observes sufficiency, every account carries its heaviest assumption at the step to integrated agency, and recent laboratory results are uncomfortable for the author's position without touching agency. One observation of the author's is weighed with care: the largest unbridged discontinuities of capability in what we know fall where Genesis 1 uses *bara*. Because the rival accounts do not predict laboratory reproduction of these transitions, their absence does not count heavily against them. The correspondence remains a **candidate coherence factor of limited weight**: the discontinuities may be gaps in knowledge; judging the "largest" is qualitative; and the boundaries were drawn by readers who knew the text.
+
 That calls for **disciplined confidence**: confidence where grounds are strong, openness where they are not, and honesty about which is which. The status table that follows gathers the main claims.
 
 ## The limits of creaturely knowing
@@ -1216,3 +1310,18 @@ This table condenses the second edition's Appendix E, which remains the authorit
 | Moral freedom did not require actualised evil | Scriptural/theological constraint (inference from the text) | 15 |
 | Human death is not humanity's intended end; resurrection is God's act | Scriptural/theological constraint | 15 |
 | Beauty; wonder | Working definitions | 13, 16 |
+| *Bara* marks three creative acts (B1, B2, B3), each introducing capability | Scriptural/theological constraint (author's interpretation; lexicon consistent, not entailing) | 1 |
+| Anticipatory coherence: earlier creation constituted in view of later | Scriptural/theological constraint (author's premise) | 1, 4 |
+| Creaturely empirical access is mediated by consequential relations | RS working hypothesis | 2, 7 |
+| Deductive proof and empirical warrant differ; no account has exhaustive ontological proof | Methodological principle; ontological inference | 2 |
+| Evidential symmetry; seven propositions; four kinds of absence | Methodological principles | 2 |
+| Suitability (support) and sufficiency (origination); capability, conditions of expression, origination | Working definitions | 4 |
+| Propagation, retention, transduction | Working definitions (within RS hypothesis) | 7 |
+| Light's amplitude and phase relations survive storage in atoms and transfer as a matter wave | Empirical observation | 7 |
+| Non-emergence: emergence within domains; later domains' defining capabilities not from earlier | Scriptural/theological constraint (author's premise) | 10 |
+| Three descriptive tiers; observed/inferred/assumed audit; fully costed accounts | Methodological principles | 10 |
+| B2: macroscale integrated agency, described by six marks | Author's interpretation; working description | 11 |
+| Organisational novelty, including macroscopic multicellularity, can evolve in the laboratory | Empirical observation | 11 |
+| Human anticipatory coherence, distinctive chiefly by accountability | Author's theological proposition | 12 |
+| The correspondence of creative acts and persisting discontinuities | Candidate coherence factor (limited weight) | 16 |
+| Whether integrated agency differs in kind from organisation | Open question | 10, 11 |
