@@ -29,7 +29,13 @@ Three things need to be kept apart here.
 
 *The author's interpretation.* The curse is a deliberate divine realignment of the created runtime order to the consequences of spiritual disobedience. Its purpose is that creation should go on telling the truth. A world in which the breach between humanity and God had no visible consequence would teach falsely about what had happened. On this reading creation remains an instructor after the Fall, and what it now teaches includes decay, toil and loss. The thesis concerns what changed in creation, not the manner of God's action (Chapter 4). **Status:** theological interpretation.
 
-*The mechanism, which is open.* The author's thesis is that God realigned the primitives themselves, the explicitly intrinsic constraints of Chapter 4: the conditions of the primitive order, fixed for every creature but not for its Creator. Two other readings belong in view. God may have changed settings within a primitive order that otherwise stayed as it was. Or he may have brought about a new state of creation under its original constraints, so that the new conditions follow as implicitly intrinsic constraints. These are different claims, and they would explain different things. Genesis describes none of them. Appendix E records them as a research question.
+*The mechanism, which is open.* Three readings of what changed belong in view.
+
+- **The author's thesis:** God realigned the primitives themselves, the explicitly intrinsic constraints of Chapter 4. These are the conditions of the primitive order, fixed for every creature but not for its Creator.
+- **A second reading:** God changed settings within a primitive order that otherwise stayed as it was.
+- **A third reading:** God brought about a new state of creation under its original constraints, so that the new conditions follow from that state as implicitly intrinsic constraints.
+
+These are different claims, and they would explain different things. Genesis describes none of them. Appendix E records them as a research question.
 
 The principle behind the author's thesis is the one that underlies the three creative acts. The primitive order is fixed for every creature and not for its Creator. At the second and third creative acts God introduced capabilities the earlier creation did not contain. After the Fall, on the author's reading, he realigned the conditions of the order he had made. Neither is something a creature produces, and neither is the system adjusting itself. Both are acts of the Creator on what he made.
 
@@ -73,7 +79,11 @@ The grammar of transmission goes on working through all of this, which is why th
 
 ## Corruption as persisting misalignment
 
-Chapter 13 described alignment as fitting the order one is made for. Misalignment, a departure from that order, is not by itself the whole of corruption. Every growing creature departs from its mature form, and every learner makes mistakes. A wrong act is wrong in itself, whether or not it is ever repeated: a single lie, swiftly repented of, was still a lie, and a single act of cruelty is still cruel. Its wrongness lies in what it is and whom it wrongs, judged by the moral order of Chapter 13, not in how long it lasts. What persistence explains is something else: how wrongdoing **entrenches**. Misalignment that is not restored persists and spreads, hardening into habit, narrowing what a person can see and choose, and reaching into others. Corruption, in the full sense this chapter describes, includes both the wrong and its entrenchment.
+Chapter 13 described alignment as fitting the order one is made for. Misalignment, a departure from that order, is not by itself the whole of corruption. Every growing creature departs from its mature form, and every learner makes mistakes, and neither is corruption.
+
+A wrong act, on the other hand, is wrong in itself, whether or not it is ever repeated: a single lie, swiftly repented of, was still a lie, and a single act of cruelty is still cruel. Its wrongness lies in what it is and whom it wrongs, judged by the moral order of Chapter 13, not in how long it lasts.
+
+What persistence explains is something else: how wrongdoing **entrenches**. Misalignment that is not restored persists and spreads, hardening into habit, narrowing what a person can see and choose, and reaching into others. Corruption, in the full sense this chapter describes, includes both the wrong and its entrenchment.
 
 Scripture describes sin in exactly these terms: not as a series of isolated lapses but as a trajectory that hardens, enslaves and narrows:
 
@@ -88,13 +98,17 @@ Scripture describes sin in exactly these terms: not as a series of isolated laps
 
 Lust conceives and brings forth sin. Sin, finished, brings forth death. Sin hardens and enslaves. Misalignment that is not restored does not stay where it is. It propagates, entrenches and steadily narrows the very capacity that might have turned it back.
 
-Chapter 6 helps here, in two of the senses Chapter 1 distinguished. It proposed, as a hypothesis, that the past can live on in present configuration, changing what is likely or possible next. The bent paper clip carries its bending in its crystal structure. Something with the same form is visible in human character: a habit of deceit makes the next deceit easier and honesty harder, and a grievance nursed reshapes what a person is able to see. Scripture's "hardened" is a strikingly physical word for this. Sin itself belongs to persons, in their relation to God, and is no configuration of the substrate. Its embodied consequences are real configurations, causally connected to it: the habit is actually carried in a person's dispositions, body and relations. And the form of corruption, a persisting past that narrows the future, is the same form that runs through history-bearing physical order. In that sense corruption works with the grain of a relational world, against the purpose for which that world was made.
+Chapter 6 helps here, in two of the senses Chapter 1 distinguished. It proposed, as a hypothesis, that the past can live on in present configuration, changing what is likely or possible next. The bent paper clip carries its bending in its crystal structure. Something with the same form is visible in human character: a habit of deceit makes the next deceit easier and honesty harder, and a grievance nursed reshapes what a person is able to see. Scripture's "hardened" is a strikingly physical word for this.
+
+The two senses need to be kept straight, because it would be easy to say too much. Sin itself belongs to persons, in their relation to God, and is no configuration of the substrate. Its embodied consequences are real configurations, causally connected to it: the habit is actually carried in a person's dispositions, body and relations. And the form of corruption, a persisting past that narrows the future, is the same form that runs through history-bearing physical order. In that sense corruption works with the grain of a relational world, against the purpose for which that world was made.
 
 ## Corruption in transmission
 
 The grammar of Chapter 7 gives a second lens, again used only where it clarifies.
 
-Much human wrongdoing is wrongdoing in what is *transmitted*. A lie sends out a false distinction: a claim that the world is otherwise than it is, offered to be received and acted on. Slander sends out a false distinction about a person. A broken promise breaks a carriage that was relied on: a commitment that should have persisted from the day it was made to the day it was due, and did not. Gossip distorts in carriage, so that what arrives is no longer what was released. And a deception shows how far consequence can reach. A lie believed changes what someone does; what they do changes others; within a few steps the effects have passed into decisions, relationships and circumstances that will never be traced back to it. That history is real, carried in all those changed relations, which is the only record created order keeps (Chapter 6). Nothing guarantees that a creature can recover it. Consequence persists where provenance is lost. Scripture's long catalogue of sins of the tongue reflects how much of human corruption runs through what people send to one another:
+Much human wrongdoing is wrongdoing in what is *transmitted*. A lie sends out a false distinction: a claim that the world is otherwise than it is, offered to be received and acted on. Slander sends out a false distinction about a person. A broken promise breaks a carriage that was relied on: a commitment that should have persisted from the day it was made to the day it was due, and did not. Gossip distorts in carriage, so that what arrives is no longer what was released.
+
+A deception also shows how far consequence can reach. A lie believed changes what someone does; what they do changes others; within a few steps the effects have passed into decisions, relationships and circumstances that will never be traced back to it. That history is real, carried in all those changed relations, which is the only record created order keeps (Chapter 6). Nothing guarantees that a creature can recover it. Consequence persists where provenance is lost. Scripture's long catalogue of sins of the tongue reflects how much of human corruption runs through what people send to one another:
 
 > `Death and life are in the power of the tongue: and they that love it shall eat the fruit thereof.`
 > *Proverbs 18:21*
@@ -169,7 +183,7 @@ If corruption is misalignment that persists and hardens, what holds a people ali
 > `And he took bread, and gave thanks, and brake it, and gave unto them, saying, This is my body which is given for you: this do in remembrance of me.`
 > *Luke 22:19*
 
-The Passover, the memorial stones, the appointed feasts, the written law, the retelling of the exodus and the Lord's Supper are not incidental rituals. They are the means by which a people's alignment is renewed across generations. Each is a deliberate, repeated return to the order the people belong to. In the terms of this book, remembrance is how a people keeps carrying what was given to it, so that what God did long ago is received again, in each generation, as a present reality. Forgetting is one of the ordinary roads into the slow drift that becomes corruption.
+The Passover, the memorial stones, the appointed feasts, the written law, the retelling of the exodus and the Lord's Supper are not incidental rituals. They are the means by which a people's alignment is renewed across generations. Each is a deliberate, repeated return to the order the people belong to. In the terms of this book, remembrance is how a people keeps carrying what was given to it, so that what God did long ago is received again, in each generation, as a present reality. Chapter 7 called the keeping of a distinction across time *retention*. Remembrance is retention made deliberate and shared: not a trace that happens to survive, like a footprint in mud, but a keeping that a people chooses, renews and hands on, because what it keeps must be received again to do its work. Forgetting is one of the ordinary roads into the slow drift that becomes corruption.
 
 ## Corruption is not the last word
 
