@@ -1,0 +1,1431 @@
+{
+  "title": "Record the proving-ground model with unresolved pins.",
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo-bachelors",
+        "path": "books/coherent-biblical-ontology-bachelors.md",
+        "ref": "8a7eb665cedeb9715b9a2e91a7cda7cf4746b33a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo-alevel",
+        "path": "books/coherent-biblical-ontology-a-level.md",
+        "ref": "0fe7c605eca3fffad6c10946c2088704f484da62"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "constraint-lab-engine",
+        "path": "constraint-lab/tests/test_engine.py",
+        "ref": "ddbbe5ea1d90761d067bada0f97bc8d2821eb381"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "foundation-relational-substrate",
+        "type": "Foundation",
+        "name": "Relational Substrate",
+        "description": "Common substrate identity for the book and research realisations. The manuscript text stays in its source file.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "basis": "inferred"
+        }
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "realisation-book",
+        "type": "Realisation",
+        "name": "Coherent Biblical Ontology book",
+        "description": "Book realisation of the shared substrate identity.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "realisation-research",
+        "type": "Realisation",
+        "name": "Research",
+        "description": "Research realisation of the shared substrate identity.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "realisation-delivery",
+        "type": "Realisation",
+        "name": "Software delivery",
+        "description": "Delivery realisation that consumes one pin of the shared contract.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "realisation-verification",
+        "type": "Realisation",
+        "name": "Independent verification",
+        "description": "Verification realisation that keeps its own pin of the shared contract.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "domain-physics",
+        "type": "Domain",
+        "name": "Physics",
+        "description": "Physics working context. A domain is not a truth value.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "domain-metaphysics",
+        "type": "Domain",
+        "name": "Metaphysics",
+        "description": "Metaphysics working context. The cited three-level sentence says ontology. This domain name is the model's label for that level.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "domain-theology",
+        "type": "Domain",
+        "name": "Theology",
+        "description": "Theology working context. A domain is not a truth value.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "actor-reader",
+        "type": "Actor",
+        "name": "Reader",
+        "description": "The person who reads a realisation of the model.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "system-model-service",
+        "type": "System",
+        "name": "Model service",
+        "description": "The service that stores the consumer model.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "system-constraint-lab",
+        "type": "System",
+        "name": "Constraint lab",
+        "description": "The test baseline named by the shared contract. The test file is not edited.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "project-relational-substrate",
+        "type": "Project",
+        "name": "Relational Substrate",
+        "description": "Consumer project for the proving-ground model. The manuscript remains in the book files.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "intent-shared",
+        "type": "Intent",
+        "name": "Shared intent",
+        "description": "Why the Shared use keeps one substrate identity.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "foundation-relational-substrate",
+            "kind": "foundation"
+          },
+          "evidence": [
+            "cbo-bachelors:books/coherent-biblical-ontology-bachelors.md#L253",
+            "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1156"
+          ],
+          "basis": "inferred"
+        }
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "outcome-shared",
+        "type": "Outcome",
+        "name": "Shared outcome",
+        "description": "What can be inspected for the Shared use without copying the manuscript.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "foundation-relational-substrate",
+            "kind": "foundation"
+          },
+          "evidence": [
+            "cbo-bachelors:books/coherent-biblical-ontology-bachelors.md#L253",
+            "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1156"
+          ],
+          "measure": "The Shared use names its pin and leaves the cited source file unchanged.",
+          "basis": "inferred"
+        }
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "model-shared",
+        "type": "Model",
+        "name": "Shared interaction",
+        "description": "A reader uses the model service for the Shared use.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "foundation-relational-substrate",
+            "kind": "foundation"
+          },
+          "evidence": [
+            "cbo-bachelors:books/coherent-biblical-ontology-bachelors.md#L253",
+            "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1156"
+          ],
+          "basis": "inferred"
+        },
+        "interaction": [
+          "human-system"
+        ]
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-shared-substrate",
+        "type": "Requirement",
+        "name": "Shared substrate identity",
+        "description": "Book and research resolve one substrate identity. The manuscript text stays in its source file and is not copied into this requirement.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "foundation-relational-substrate",
+            "kind": "foundation"
+          },
+          "evidence": [
+            "cbo-bachelors:books/coherent-biblical-ontology-bachelors.md#L253",
+            "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1156"
+          ],
+          "acceptance": "Given the book and research realisations, both reference the one foundation, and this requirement does not replace the cited manuscript.",
+          "basis": "inferred"
+        }
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "outcome-shared-delivers-intent-shared",
+        "type": "delivers",
+        "from": "outcome-shared",
+        "to": "intent-shared",
+        "rationale": "The Shared outcome is how that intent is observed."
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "model-shared-serves-outcome-shared",
+        "type": "serves",
+        "from": "model-shared",
+        "to": "outcome-shared",
+        "rationale": "The Shared interaction is what produces that outcome."
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-shared-substrate-specifies-model-shared",
+        "type": "specifies",
+        "from": "requirement-shared-substrate",
+        "to": "model-shared",
+        "rationale": "The Shared requirement constrains that interaction."
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "model-shared-involves-actor-reader",
+        "type": "involves",
+        "from": "model-shared",
+        "to": "actor-reader",
+        "rationale": "The Shared interaction includes actor-reader."
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "model-shared-involves-system-model-service",
+        "type": "involves",
+        "from": "model-shared",
+        "to": "system-model-service",
+        "rationale": "The Shared interaction includes system-model-service."
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "intent-shared-belongs_to-project-relational-substrate",
+        "type": "belongs_to",
+        "from": "intent-shared",
+        "to": "project-relational-substrate",
+        "rationale": "The Shared intent belongs to the Relational Substrate project."
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "intent-book",
+        "type": "Intent",
+        "name": "Book intent",
+        "description": "Why the Book use keeps one substrate identity.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "realisation-book",
+            "kind": "realisation"
+          },
+          "evidence": [
+            "cbo-bachelors:books/coherent-biblical-ontology-bachelors.md#L1295",
+            "cbo-bachelors:books/coherent-biblical-ontology-bachelors.md#L1326"
+          ],
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "outcome-book",
+        "type": "Outcome",
+        "name": "Book outcome",
+        "description": "What can be inspected for the Book use without copying the manuscript.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "realisation-book",
+            "kind": "realisation"
+          },
+          "evidence": [
+            "cbo-bachelors:books/coherent-biblical-ontology-bachelors.md#L1295",
+            "cbo-bachelors:books/coherent-biblical-ontology-bachelors.md#L1326"
+          ],
+          "measure": "The Book use names its pin and leaves the cited source file unchanged.",
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "model-book",
+        "type": "Model",
+        "name": "Book interaction",
+        "description": "A reader uses the model service for the Book use.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "realisation-book",
+            "kind": "realisation"
+          },
+          "evidence": [
+            "cbo-bachelors:books/coherent-biblical-ontology-bachelors.md#L1295",
+            "cbo-bachelors:books/coherent-biblical-ontology-bachelors.md#L1326"
+          ],
+          "basis": "inferred"
+        },
+        "interaction": [
+          "human-system"
+        ]
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-book-local",
+        "type": "Requirement",
+        "name": "Book local note",
+        "description": "The book realisation keeps a local constraint beside the shared substrate identity.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "realisation-book",
+            "kind": "realisation"
+          },
+          "evidence": [
+            "cbo-bachelors:books/coherent-biblical-ontology-bachelors.md#L1295",
+            "cbo-bachelors:books/coherent-biblical-ontology-bachelors.md#L1326"
+          ],
+          "acceptance": "A book-scoped label group accepts a book-local requirement and rejects a research-only requirement.",
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "outcome-book-delivers-intent-book",
+        "type": "delivers",
+        "from": "outcome-book",
+        "to": "intent-book",
+        "rationale": "The Book outcome is how that intent is observed."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "model-book-serves-outcome-book",
+        "type": "serves",
+        "from": "model-book",
+        "to": "outcome-book",
+        "rationale": "The Book interaction is what produces that outcome."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-book-local-specifies-model-book",
+        "type": "specifies",
+        "from": "requirement-book-local",
+        "to": "model-book",
+        "rationale": "The Book requirement constrains that interaction."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "model-book-involves-actor-reader",
+        "type": "involves",
+        "from": "model-book",
+        "to": "actor-reader",
+        "rationale": "The Book interaction includes actor-reader."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "model-book-involves-system-model-service",
+        "type": "involves",
+        "from": "model-book",
+        "to": "system-model-service",
+        "rationale": "The Book interaction includes system-model-service."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "intent-book-belongs_to-project-relational-substrate",
+        "type": "belongs_to",
+        "from": "intent-book",
+        "to": "project-relational-substrate",
+        "rationale": "The Book intent belongs to the Relational Substrate project."
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "intent-research",
+        "type": "Intent",
+        "name": "Research intent",
+        "description": "Why the Research use keeps one substrate identity.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "realisation-research",
+            "kind": "realisation"
+          },
+          "evidence": [
+            "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1178"
+          ],
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "outcome-research",
+        "type": "Outcome",
+        "name": "Research outcome",
+        "description": "What can be inspected for the Research use without copying the manuscript.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "realisation-research",
+            "kind": "realisation"
+          },
+          "evidence": [
+            "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1178"
+          ],
+          "measure": "The Research use names its pin and leaves the cited source file unchanged.",
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "model-research",
+        "type": "Model",
+        "name": "Research interaction",
+        "description": "A reader uses the model service for the Research use.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "realisation-research",
+            "kind": "realisation"
+          },
+          "evidence": [
+            "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1178"
+          ],
+          "basis": "inferred"
+        },
+        "interaction": [
+          "human-system"
+        ]
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-research-local",
+        "type": "Requirement",
+        "name": "Research local note",
+        "description": "The research realisation keeps a local constraint beside the shared substrate identity.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "realisation-research",
+            "kind": "realisation"
+          },
+          "evidence": [
+            "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1178"
+          ],
+          "acceptance": "A change to this local requirement does not write a foundation contract revision.",
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "outcome-research-delivers-intent-research",
+        "type": "delivers",
+        "from": "outcome-research",
+        "to": "intent-research",
+        "rationale": "The Research outcome is how that intent is observed."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "model-research-serves-outcome-research",
+        "type": "serves",
+        "from": "model-research",
+        "to": "outcome-research",
+        "rationale": "The Research interaction is what produces that outcome."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-research-local-specifies-model-research",
+        "type": "specifies",
+        "from": "requirement-research-local",
+        "to": "model-research",
+        "rationale": "The Research requirement constrains that interaction."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "model-research-involves-actor-reader",
+        "type": "involves",
+        "from": "model-research",
+        "to": "actor-reader",
+        "rationale": "The Research interaction includes actor-reader."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "model-research-involves-system-model-service",
+        "type": "involves",
+        "from": "model-research",
+        "to": "system-model-service",
+        "rationale": "The Research interaction includes system-model-service."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "intent-research-belongs_to-project-relational-substrate",
+        "type": "belongs_to",
+        "from": "intent-research",
+        "to": "project-relational-substrate",
+        "rationale": "The Research intent belongs to the Relational Substrate project."
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "intent-delivery",
+        "type": "Intent",
+        "name": "Delivery intent",
+        "description": "Why the Delivery use keeps one substrate identity.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "realisation-delivery",
+            "kind": "realisation"
+          },
+          "evidence": [
+            "constraint-lab-engine:constraint-lab/tests/test_engine.py#L1"
+          ],
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "outcome-delivery",
+        "type": "Outcome",
+        "name": "Delivery outcome",
+        "description": "What can be inspected for the Delivery use without copying the manuscript.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "realisation-delivery",
+            "kind": "realisation"
+          },
+          "evidence": [
+            "constraint-lab-engine:constraint-lab/tests/test_engine.py#L1"
+          ],
+          "measure": "The Delivery use names its pin and leaves the cited source file unchanged.",
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "model-delivery",
+        "type": "Model",
+        "name": "Delivery interaction",
+        "description": "A reader uses the model service for the Delivery use.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "realisation-delivery",
+            "kind": "realisation"
+          },
+          "evidence": [
+            "constraint-lab-engine:constraint-lab/tests/test_engine.py#L1"
+          ],
+          "basis": "inferred"
+        },
+        "interaction": [
+          "human-system"
+        ]
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-delivery-local",
+        "type": "Requirement",
+        "name": "Delivery consumes the engine baseline",
+        "description": "Delivery pins the shared contract that names constraint-lab/tests/test_engine.py as the generation-0 baseline. The test file is not edited here.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "realisation-delivery",
+            "kind": "realisation"
+          },
+          "evidence": [
+            "constraint-lab-engine:constraint-lab/tests/test_engine.py#L1"
+          ],
+          "acceptance": "Given a later move of the delivery pin, the verification pin is unchanged and the test file is unchanged.",
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "outcome-delivery-delivers-intent-delivery",
+        "type": "delivers",
+        "from": "outcome-delivery",
+        "to": "intent-delivery",
+        "rationale": "The Delivery outcome is how that intent is observed."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "model-delivery-serves-outcome-delivery",
+        "type": "serves",
+        "from": "model-delivery",
+        "to": "outcome-delivery",
+        "rationale": "The Delivery interaction is what produces that outcome."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-delivery-local-specifies-model-delivery",
+        "type": "specifies",
+        "from": "requirement-delivery-local",
+        "to": "model-delivery",
+        "rationale": "The Delivery requirement constrains that interaction."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "model-delivery-involves-actor-reader",
+        "type": "involves",
+        "from": "model-delivery",
+        "to": "actor-reader",
+        "rationale": "The Delivery interaction includes actor-reader."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "model-delivery-involves-system-constraint-lab",
+        "type": "involves",
+        "from": "model-delivery",
+        "to": "system-constraint-lab",
+        "rationale": "The Delivery interaction includes system-constraint-lab."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "intent-delivery-belongs_to-project-relational-substrate",
+        "type": "belongs_to",
+        "from": "intent-delivery",
+        "to": "project-relational-substrate",
+        "rationale": "The Delivery intent belongs to the Relational Substrate project."
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "intent-verification",
+        "type": "Intent",
+        "name": "Verification intent",
+        "description": "Why the Verification use keeps one substrate identity.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "realisation-verification",
+            "kind": "realisation"
+          },
+          "evidence": [
+            "constraint-lab-engine:constraint-lab/tests/test_engine.py#L1"
+          ],
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "outcome-verification",
+        "type": "Outcome",
+        "name": "Verification outcome",
+        "description": "What can be inspected for the Verification use without copying the manuscript.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "realisation-verification",
+            "kind": "realisation"
+          },
+          "evidence": [
+            "constraint-lab-engine:constraint-lab/tests/test_engine.py#L1"
+          ],
+          "measure": "The Verification use names its pin and leaves the cited source file unchanged.",
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "model-verification",
+        "type": "Model",
+        "name": "Verification interaction",
+        "description": "A reader uses the model service for the Verification use.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "realisation-verification",
+            "kind": "realisation"
+          },
+          "evidence": [
+            "constraint-lab-engine:constraint-lab/tests/test_engine.py#L1"
+          ],
+          "basis": "inferred"
+        },
+        "interaction": [
+          "human-system"
+        ]
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-verification-local",
+        "type": "Requirement",
+        "name": "Verification keeps its own pin",
+        "description": "Independent verification pins the same shared contract and the same test baseline. Its pin is not rewritten when delivery moves.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "realisation-verification",
+            "kind": "realisation"
+          },
+          "evidence": [
+            "constraint-lab-engine:constraint-lab/tests/test_engine.py#L1"
+          ],
+          "acceptance": "After the delivery pin moves, this realisation still resolves the earlier contract.",
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "outcome-verification-delivers-intent-verification",
+        "type": "delivers",
+        "from": "outcome-verification",
+        "to": "intent-verification",
+        "rationale": "The Verification outcome is how that intent is observed."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "model-verification-serves-outcome-verification",
+        "type": "serves",
+        "from": "model-verification",
+        "to": "outcome-verification",
+        "rationale": "The Verification interaction is what produces that outcome."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-verification-local-specifies-model-verification",
+        "type": "specifies",
+        "from": "requirement-verification-local",
+        "to": "model-verification",
+        "rationale": "The Verification requirement constrains that interaction."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "model-verification-involves-actor-reader",
+        "type": "involves",
+        "from": "model-verification",
+        "to": "actor-reader",
+        "rationale": "The Verification interaction includes actor-reader."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "model-verification-involves-system-constraint-lab",
+        "type": "involves",
+        "from": "model-verification",
+        "to": "system-constraint-lab",
+        "rationale": "The Verification interaction includes system-constraint-lab."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "intent-verification-belongs_to-project-relational-substrate",
+        "type": "belongs_to",
+        "from": "intent-verification",
+        "to": "project-relational-substrate",
+        "rationale": "The Verification intent belongs to the Relational Substrate project."
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-created-world",
+        "type": "Proposition",
+        "name": "Created world",
+        "description": "The manuscript status table marks this row as a scriptural/theological constraint. This record copies that label. It does not restate the doctrine.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "foundation-relational-substrate",
+            "kind": "foundation"
+          },
+          "evidence": [
+            "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1162"
+          ],
+          "epistemic": {
+            "statement_type": "premise",
+            "warrant": {
+              "kind": "revelation",
+              "grounds": [
+                "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1162"
+              ]
+            },
+            "adoption": "adopted"
+          },
+          "basis": "inferred"
+        }
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-relational-primacy",
+        "type": "Proposition",
+        "name": "Relational primacy",
+        "description": "The manuscript status table marks this row as an RS working hypothesis and the central thesis. This record keeps it provisional. It does not adopt it as a proof.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "foundation-relational-substrate",
+            "kind": "foundation"
+          },
+          "evidence": [
+            "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1178"
+          ],
+          "epistemic": {
+            "statement_type": "hypothesis",
+            "warrant": {
+              "kind": "unresolved",
+              "grounds": []
+            },
+            "warrants": [
+              {
+                "kind": "compatibility",
+                "grounds": [
+                  "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1178"
+                ]
+              }
+            ],
+            "adoption": "provisional"
+          },
+          "basis": "inferred"
+        }
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-runtime-order",
+        "type": "Proposition",
+        "name": "Runtime order",
+        "description": "The manuscript status table marks this row as a working definition. The experimental vocabulary has no working-definition status, so this record uses definition and stays provisional.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "foundation-relational-substrate",
+            "kind": "foundation"
+          },
+          "evidence": [
+            "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1179"
+          ],
+          "epistemic": {
+            "statement_type": "definition",
+            "warrant": {
+              "kind": "unresolved",
+              "grounds": []
+            },
+            "adoption": "provisional"
+          },
+          "basis": "inferred"
+        }
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-admissibility",
+        "type": "Proposition",
+        "name": "Admissibility and tendency",
+        "description": "The manuscript status table splits this row into a mathematical result in models and an RS hypothesis for created order. The demonstration ground cites that label and does not reproduce a proof. The hypothesis part stays unresolved.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "foundation-relational-substrate",
+            "kind": "foundation"
+          },
+          "evidence": [
+            "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1182"
+          ],
+          "epistemic": {
+            "statement_type": "hypothesis",
+            "warrant": {
+              "kind": "demonstration",
+              "grounds": [
+                "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1182"
+              ]
+            },
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": []
+              }
+            ],
+            "adoption": "provisional"
+          },
+          "basis": "inferred"
+        }
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-coherence-not-truth",
+        "type": "Proposition",
+        "name": "Coherence is not truth",
+        "description": "The manuscript status table marks this row rejected. This record does not use coherence as a warrant that the account is true.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "authority": {
+            "context": "foundation-relational-substrate",
+            "kind": "foundation"
+          },
+          "evidence": [
+            "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1173"
+          ],
+          "epistemic": {
+            "statement_type": "inference",
+            "warrant": {
+              "kind": "unresolved",
+              "grounds": []
+            },
+            "adoption": "rejected"
+          },
+          "basis": "inferred"
+        }
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-created-world-owned_by-domain-theology",
+        "type": "owned_by",
+        "from": "proposition-created-world",
+        "to": "domain-theology",
+        "rationale": "The created-world claim is reviewed in the theology domain."
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-relational-primacy-owned_by-domain-metaphysics",
+        "type": "owned_by",
+        "from": "proposition-relational-primacy",
+        "to": "domain-metaphysics",
+        "rationale": "The central thesis is reviewed in the metaphysics domain. The manuscript's word in the three-level sentence is ontology."
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-runtime-order-owned_by-domain-physics",
+        "type": "owned_by",
+        "from": "proposition-runtime-order",
+        "to": "domain-physics",
+        "rationale": "The runtime-order definition is reviewed in the physics domain."
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-admissibility-owned_by-domain-physics",
+        "type": "owned_by",
+        "from": "proposition-admissibility",
+        "to": "domain-physics",
+        "rationale": "The admissibility row is reviewed in the physics domain."
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-coherence-not-truth-owned_by-domain-metaphysics",
+        "type": "owned_by",
+        "from": "proposition-coherence-not-truth",
+        "to": "domain-metaphysics",
+        "rationale": "The rejected coherence row is reviewed in the metaphysics domain."
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-book-local-depends_on-requirement-shared-substrate",
+        "type": "depends_on",
+        "from": "requirement-book-local",
+        "to": "requirement-shared-substrate",
+        "rationale": "The book-local note depends on the shared substrate identity and does not copy it."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-research-local-depends_on-requirement-shared-substrate",
+        "type": "depends_on",
+        "from": "requirement-research-local",
+        "to": "requirement-shared-substrate",
+        "rationale": "The research-local note depends on the shared substrate identity and does not copy it."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-delivery-local-depends_on-requirement-shared-substrate",
+        "type": "depends_on",
+        "from": "requirement-delivery-local",
+        "to": "requirement-shared-substrate",
+        "rationale": "Delivery depends on the shared contract and names the test baseline."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-verification-local-depends_on-requirement-shared-substrate",
+        "type": "depends_on",
+        "from": "requirement-verification-local",
+        "to": "requirement-shared-substrate",
+        "rationale": "Verification depends on the shared contract and keeps its own pin."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "realisation-book-references-foundation-relational-substrate",
+        "type": "references",
+        "from": "realisation-book",
+        "to": "foundation-relational-substrate",
+        "rationale": "The book realisation names the shared foundation. The placeholder pin is not a content address.",
+        "pin": {
+          "revision": "rev-unpinned",
+          "compatibility": "exact"
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "realisation-research-references-foundation-relational-substrate",
+        "type": "references",
+        "from": "realisation-research",
+        "to": "foundation-relational-substrate",
+        "rationale": "The research realisation names the shared foundation. The placeholder pin is not a content address.",
+        "pin": {
+          "revision": "rev-unpinned",
+          "compatibility": "exact"
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "realisation-delivery-references-foundation-relational-substrate",
+        "type": "references",
+        "from": "realisation-delivery",
+        "to": "foundation-relational-substrate",
+        "rationale": "Delivery names the shared foundation. The placeholder pin is not a content address.",
+        "pin": {
+          "revision": "rev-unpinned",
+          "compatibility": "exact"
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "realisation-verification-references-foundation-relational-substrate",
+        "type": "references",
+        "from": "realisation-verification",
+        "to": "foundation-relational-substrate",
+        "rationale": "Verification names the shared foundation. The placeholder pin is not a content address.",
+        "pin": {
+          "revision": "rev-unpinned",
+          "compatibility": "exact"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "linkage-levels",
+        "type": "Linkage",
+        "name": "Three levels of one inquiry",
+        "description": "One linkage for the manuscript sentence that theology, ontology and physics speak at different levels. The sentence is quoted as the relation meaning.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "endpoints": [
+            "proposition-created-world",
+            "proposition-relational-primacy",
+            "proposition-runtime-order"
+          ],
+          "relations": [
+            {
+              "meaning": "theology, ontology, and physics speak at different levels within one truth-bearing inquiry",
+              "participants": [
+                "proposition-created-world",
+                "proposition-relational-primacy",
+                "proposition-runtime-order"
+              ],
+              "rationale": "Chapter 10 states this as one relation. The model does not split the sentence into pairs."
+            }
+          ],
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "linkage-primacy-runtime",
+        "type": "Linkage",
+        "name": "Primacy and runtime order",
+        "description": "One binary surface between the central-thesis row and the runtime-order row. It does not add a physical claim.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "endpoints": [
+            "proposition-relational-primacy",
+            "proposition-runtime-order"
+          ],
+          "relations": [
+            {
+              "from": "proposition-relational-primacy",
+              "to": "proposition-runtime-order",
+              "meaning": "paired in the status table",
+              "rationale": "Both rows are in the manuscript status table. This direction only records that pairing."
+            },
+            {
+              "from": "proposition-runtime-order",
+              "to": "proposition-relational-primacy",
+              "meaning": "paired in the status table",
+              "rationale": "Both rows are in the manuscript status table. This direction only records that pairing."
+            }
+          ],
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "linkage-admissibility-primacy",
+        "type": "Linkage",
+        "name": "Admissibility and primacy",
+        "description": "A second entity pair on the physics and metaphysics domains. Pair checking stays off.",
+        "status": "planned",
+        "metadata": {
+          "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+          "endpoints": [
+            "proposition-admissibility",
+            "proposition-relational-primacy"
+          ],
+          "relations": [
+            {
+              "from": "proposition-admissibility",
+              "to": "proposition-relational-primacy",
+              "meaning": "separate status rows",
+              "rationale": "The manuscript lists these as separate rows. This link records the shared review surface."
+            },
+            {
+              "from": "proposition-relational-primacy",
+              "to": "proposition-admissibility",
+              "meaning": "separate status rows",
+              "rationale": "The manuscript lists these as separate rows. This link records the shared review surface."
+            }
+          ],
+          "basis": "inferred"
+        }
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "ID": "OQ-001",
+        "Question": "The manuscript status vocabulary does not map onto statement_type, warrant and adoption without loss.",
+        "Context": "The a-level status table uses Scriptural/theological constraint, Empirical observation, Mathematical/physical constraint, Ontological inference, RS working hypothesis, Mechanism candidate, Open question, Rejected, working definition and methodological principle. The experimental object has no working-definition status. The three-level sentence says ontology while this model names that domain metaphysics.",
+        "Raised by": "implementation agent",
+        "Date raised": "2026-12-06",
+        "Status": "open",
+        "Risk Level": "High",
+        "Owner": "maintainer",
+        "Blocks": "model-epistemic-integrity",
+        "Resolution": "unresolved",
+        "Evidence": "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1158"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "ID": "OQ-002",
+        "Question": "The 37 capture proposals on iomr/consumer-root were left unintegrated.",
+        "Context": "Branch iomr/consumer-root at afa01bb holds capture proposals that copy documents. This proving ground cites the manuscript and the test file and does not approve those proposals.",
+        "Raised by": "implementation agent",
+        "Date raised": "2026-12-06",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "maintainer",
+        "Blocks": "consumer-capture-integration",
+        "Resolution": "unresolved",
+        "Evidence": "iomr/consumer-root at afa01bb, cherry-picked here as e2e71e0, 37 .scl/proposals left unapproved."
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "ID": "OQ-003",
+        "Question": "A pin names an IOMR contract revision, not a manuscript byte revision.",
+        "Context": "A revision file stores id, type, name, description and acceptance for foundation-governed records. It does not store the cited chapter. A historical read cannot return the manuscript bytes.",
+        "Raised by": "implementation agent",
+        "Date raised": "2026-12-06",
+        "Status": "open",
+        "Risk Level": "High",
+        "Owner": "maintainer",
+        "Blocks": "model-shared-foundation",
+        "Resolution": "unresolved",
+        "Evidence": "Service revision files are contract snapshots. books/coherent-biblical-ontology-bachelors.md is not one of those files."
+      }
+    }
+  ],
+  "base_revision": "d5b1779a38b4a83e68c425111f2e9c9c602f82529c86710d0c65e8197d0b64f4",
+  "origin": "ai-inferred",
+  "author": "grok",
+  "state": "committed",
+  "id": "proposal-ba639cc4adb0c0923bdf17fd",
+  "approval": {
+    "identity": "gellsmore-svg"
+  },
+  "committed_revision": "25fe4aa60512c2fc95e4f65817e463df2fdc3973651158e98cbef7dbbc6267a3"
+}

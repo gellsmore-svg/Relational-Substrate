@@ -1,0 +1,33 @@
+{
+  "title": "Move only the delivery pin.",
+  "changes": [
+    {
+      "op": "remove_relationship",
+      "id": "realisation-delivery-references-foundation-relational-substrate",
+      "reason": "The placeholder pin is replaced by a content-addressed contract revision."
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "realisation-delivery-references-foundation-relational-substrate",
+        "type": "references",
+        "from": "realisation-delivery",
+        "to": "foundation-relational-substrate",
+        "rationale": "The realisation now names a stored contract revision. The pin does not rewrite the manuscript.",
+        "pin": {
+          "revision": "b44a19a995b9f783e5c9359477151b6be8c7576fbba195a8b9ba12e5274f1334",
+          "compatibility": "exact"
+        }
+      }
+    }
+  ],
+  "base_revision": "d7fd3dd823da8a494d2de1e931135a61781dfdfcaf6f9d111a8895944a45840e",
+  "origin": "ai-inferred",
+  "author": "grok",
+  "state": "committed",
+  "id": "proposal-75f7224ed83acb3a98688405",
+  "approval": {
+    "identity": "gellsmore-svg"
+  },
+  "committed_revision": "39f6181e8ca3b2894e79dcf9b7ed8778ae463d1f995fb65420bc8a29118c550b"
+}

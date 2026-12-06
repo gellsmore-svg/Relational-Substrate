@@ -1,0 +1,21 @@
+{
+  "title": "Edit the research-local requirement without a foundation revision.",
+  "changes": [
+    {
+      "op": "update_record",
+      "id": "requirement-research-local",
+      "patch": {
+        "description": "The research realisation keeps a local constraint beside the shared substrate identity. This sentence is a local edit and is not a foundation contract."
+      }
+    }
+  ],
+  "base_revision": "39f6181e8ca3b2894e79dcf9b7ed8778ae463d1f995fb65420bc8a29118c550b",
+  "origin": "ai-inferred",
+  "author": "grok",
+  "state": "committed",
+  "id": "proposal-1e138c2d7312a73afabecc76",
+  "approval": {
+    "identity": "gellsmore-svg"
+  },
+  "committed_revision": "45b79e6e2811ca5feb7a0a38530e75f8481b270feca6936211bec05a4b8f6e1c"
+}

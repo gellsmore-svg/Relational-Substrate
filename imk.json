@@ -2,6 +2,22 @@
   "metamodel": "iomr-evolved",
   "metamodelVersion": "2.1.0",
   "model": "meta/iomr-model",
-  "sources": [],
+  "sources": [
+    {
+      "alias": "cbo-bachelors",
+      "path": "books/coherent-biblical-ontology-bachelors.md",
+      "ref": "8a7eb665cedeb9715b9a2e91a7cda7cf4746b33a"
+    },
+    {
+      "alias": "cbo-alevel",
+      "path": "books/coherent-biblical-ontology-a-level.md",
+      "ref": "0fe7c605eca3fffad6c10946c2088704f484da62"
+    },
+    {
+      "alias": "constraint-lab-engine",
+      "path": "constraint-lab/tests/test_engine.py",
+      "ref": "ddbbe5ea1d90761d067bada0f97bc8d2821eb381"
+    }
+  ],
   "expect": []
 }

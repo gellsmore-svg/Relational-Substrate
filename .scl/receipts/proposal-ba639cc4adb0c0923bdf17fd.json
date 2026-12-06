@@ -1,0 +1,43 @@
+{
+  "payload": {
+    "protocol": "scl-iomr-v1",
+    "proposal_id": "proposal-ba639cc4adb0c0923bdf17fd",
+    "proposal_digest": "f38909218bc9d56bd1867a8907b6c2f99c93092e61fdc8857304ced1f769f3ae",
+    "reviewer": "gellsmore-svg",
+    "before": {
+      "TRACEABILITY.md": null,
+      "docs/REQUIREMENTS-developer-appendix.md": null,
+      "docs/REQUIREMENTS-developer.md": null,
+      "docs/REQUIREMENTS-power-user-appendix.md": null,
+      "docs/REQUIREMENTS-power-user.md": null,
+      "docs/REQUIREMENTS-tester-appendix.md": null,
+      "docs/REQUIREMENTS-tester.md": null,
+      "imk.json": "479250b3da6b5e90ada347388f61046c5f4e92f257f2ef52416cefd533611098",
+      "meta/iomr-model/metamodel.json": "49664fe1bcedb5760a908da4e293c3bed2f4b98ff22552dbb8ce6c3cebe8c0b5",
+      "meta/open-questions.md": "29fc5c0cca3e4bd8831d167e216526f8aa0237ca10c98faea1805e17b51e3a66"
+    },
+    "after": {
+      "TRACEABILITY.md": "ff7be51f0047c1d62583a55ec6b45395daf7a7a2ee5585447f0b41ca888e87da",
+      "books/coherent-biblical-ontology-a-level.md": "d41db71c64309acd0c4a5877dc2c289c62a379bdb5ed989aff126f3adecd28b4",
+      "books/coherent-biblical-ontology-bachelors.md": "ca91338ac9a18ed48eb140e9c366c2eb1c58a60658d57332279c36f81e7466f3",
+      "constraint-lab/tests/test_engine.py": "20dd52eb89b85eae0ab31b4d090c9d372c109bf17a7143bf1c383c30e6494cec",
+      "docs/REQUIREMENTS-developer-appendix.md": null,
+      "docs/REQUIREMENTS-developer.md": "6f15ac481ce68d204f9a73ef81e9bd81ebbf5b16621357adfddb6105da08d21b",
+      "docs/REQUIREMENTS-power-user-appendix.md": null,
+      "docs/REQUIREMENTS-power-user.md": "61663e2b4e4869104373668af180eeb1c162b9dc246dc58dcf3fdaf17fc4dde3",
+      "docs/REQUIREMENTS-tester-appendix.md": null,
+      "docs/REQUIREMENTS-tester.md": "d4842408d7696cf6b06420b5fab74b6b335643424e5461c7a04887ec3125d955",
+      "imk.json": "246f58737865175fb4ccb25203f058f6eb6087c10dad10278d48a339f3cfb8b5",
+      "meta/iomr-model/metamodel.json": "49664fe1bcedb5760a908da4e293c3bed2f4b98ff22552dbb8ce6c3cebe8c0b5",
+      "meta/iomr-model/nodes/records.json": "b625e8c0870c396ff17bd057020a60bc697e01524821309f165028e2603035c7",
+      "meta/iomr-model/relationships/links.json": "2581a599a13e5ec48a464fd8a324a7431166a4b68115deff2eac38897fb3a207",
+      "meta/open-questions.md": "0dfefccc2e2434eea7e36d4c8ae793428b5f36761e6ddbaa9dcfee6711b0da4b",
+      "revisions/b44a19a995b9f783e5c9359477151b6be8c7576fbba195a8b9ba12e5274f1334.json": "b44a19a995b9f783e5c9359477151b6be8c7576fbba195a8b9ba12e5274f1334"
+    },
+    "base_revision": "d5b1779a38b4a83e68c425111f2e9c9c602f82529c86710d0c65e8197d0b64f4",
+    "candidate_revision": "25fe4aa60512c2fc95e4f65817e463df2fdc3973651158e98cbef7dbbc6267a3"
+  },
+  "approval": {
+    "identity": "gellsmore-svg"
+  }
+}

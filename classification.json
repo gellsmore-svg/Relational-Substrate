@@ -1,0 +1,72 @@
+{
+  "assignments": [
+    {
+      "group": "book.reading",
+      "labels": [
+        "book-provisional"
+      ],
+      "record": "proposition-relational-primacy"
+    },
+    {
+      "group": "book.reading",
+      "labels": [
+        "shared-noted"
+      ],
+      "record": "requirement-shared-substrate"
+    },
+    {
+      "group": "research.reading",
+      "labels": [
+        "research-provisional"
+      ],
+      "record": "proposition-relational-primacy"
+    },
+    {
+      "group": "research.reading",
+      "labels": [
+        "shared-noted"
+      ],
+      "record": "requirement-shared-substrate"
+    }
+  ],
+  "groups": [
+    {
+      "entity_types": [
+        "Proposition",
+        "Requirement"
+      ],
+      "id": "book.reading",
+      "labels": [
+        "book-adopted",
+        "book-provisional",
+        "shared-noted"
+      ],
+      "max": 2,
+      "min": 0,
+      "name": "reading",
+      "namespace": "book",
+      "realisations": [
+        "realisation-book"
+      ]
+    },
+    {
+      "entity_types": [
+        "Proposition",
+        "Requirement"
+      ],
+      "id": "research.reading",
+      "labels": [
+        "research-open",
+        "research-provisional",
+        "shared-noted"
+      ],
+      "max": 2,
+      "min": 0,
+      "name": "reading",
+      "namespace": "research",
+      "realisations": [
+        "realisation-research"
+      ]
+    }
+  ]
+}
