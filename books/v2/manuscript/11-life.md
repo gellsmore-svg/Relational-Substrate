@@ -1,17 +1,28 @@
 # Chapter 11: Life
 
-Turn the stone over. Underneath, in the damp, there is a woodlouse, a pale root, a thread of fungus, perhaps a small seed beginning to split. A moment ago the book was concerned with a lump of mineral. Now it faces things that feed, grow, respond, repair themselves and make more of their own kind.
+Turn the stone over. Underneath, in the damp, there is a woodlouse, a pale root, a thread of fungus, perhaps a small seed beginning to split. A moment ago the book was concerned with a lump of mineral. Now it faces things that feed, grow, respond, repair themselves and make more of their own kind. And one of them, as soon as the light reaches it, runs.
 
-Life is one of the clearest realities in the world, and one of the hardest for any account of reality to place well. Some pictures of the world are confident as long as they deal with inert matter and become hesitant once life appears in earnest. If the relational account is right, life should not need a separate explanatory afterthought. Nor should it be flattened into chemistry that merely happens to be complicated. This chapter asks what life is, within a relational creation, and where Scripture draws its boundaries.
+Life is one of the clearest realities in the world, and one of the hardest for any account of reality to place well. Some pictures of the world are confident as long as they deal with inert matter and become hesitant once life appears in earnest. If the relational account is right, life should not need a separate explanatory afterthought. Nor should it be flattened into chemistry that merely happens to be complicated. This chapter asks what life is, within a relational creation, and where Scripture draws its boundaries. It also reaches the second of Chapter 1's three creative acts.
+
+## Two kinds of life in Genesis 1
+
+Genesis 1 speaks of life twice, and in different ways. On the third day:
+
+> `And God said, Let the earth bring forth grass, the herb yielding seed, and the fruit tree yielding fruit after his kind, whose seed is in itself, upon the earth: and it was so. And the earth brought forth grass, and herb yielding seed after his kind, and the tree yielding fruit, whose seed was in itself, after his kind: and God saw that it was good.`
+> *Genesis 1:11-12*
+
+On the fifth and sixth:
+
+> `And God said, Let the waters bring forth abundantly the moving creature that hath life, and fowl that may fly above the earth in the open firmament of heaven. And God created great whales, and every living creature that moveth, which the waters brought forth abundantly, after their kind, and every winged fowl after his kind: and God saw that it was good. And God blessed them, saying, Be fruitful, and multiply, and fill the waters in the seas, and let fowl multiply in the earth. And the evening and the morning were the fifth day. And God said, Let the earth bring forth the living creature after his kind, cattle, and creeping thing, and beast of the earth after his kind: and it was so. And God made the beast of the earth after his kind, and cattle after their kind, and every thing that creepeth upon the earth after his kind: and God saw that it was good.`
+> *Genesis 1:20-25*
+
+The plants are brought forth by the earth at God's word, and the text does not use *bara*. The creatures of the waters and the air are brought forth too, but here the text says that God *created* them: the first *bara* since the first verse. Here too the phrase *nephesh hayyah*, "living creature", appears for the first time: "the moving creature that hath life", "every living creature that moveth". These are the first creatures God blesses. The land animals of the sixth day are brought forth and made with no new *bara*. On the author's reading they are formed within the kind of life created the day before. And when God gives food, the text keeps the two apart: "every green herb" is given to the creatures "wherein there is life" (Genesis 1:30).
+
+So there are two things to explain. One is **life** in the sense every living thing shares, plants, fungi and micro-organisms included: organisation that maintains, repairs and reproduces itself. The other is the repertoire of animate capability that the second creative act introduces, which the author calls **macroscale integrated agency**: creatures that perceive, move and act in their world as unified agents. The chapter takes them in that order. The text distinguishes the two. Reading the fifth-day *bara* as the introduction of new capability is the interpretation set out in Chapter 1, and placing the shared life of plants within the physical domain follows from it.
 
 ## Life is given
 
-Scripture places life near the centre of creation, and it speaks of it in a particular way. Life is commanded and ordered:
-
-> `And God said, Let the earth bring forth the living creature after his kind, cattle, and creeping thing, and beast of the earth after his kind: and it was so.`
-> *Genesis 1:24*
-
-And life is given, held and sustained by God, not possessed by living things in their own right:
+Whichever life is in view, Scripture speaks of it in a particular way. Life is given, held and sustained by God, not possessed by living things in their own right:
 
 > `The Spirit of God hath made me, and the breath of the Almighty hath given me life.`
 > *Job 33:4*
@@ -22,7 +33,7 @@ And life is given, held and sustained by God, not possessed by living things in 
 > `Neither is worshipped with men's hands, as though he needed any thing, seeing he giveth to all life, and breath, and all things.`
 > *Acts 17:25*
 
-The pattern is consistent. Living things are real, active and their own: Genesis says the earth *brings forth* them, and they bring forth after their kind. Yet their life is never self-grounding. It is given, upheld and, in the end, withdrawn by God. The book holds both together. The account of living organisation that follows describes how life operates within created order. It does not describe where life ultimately comes from, which Scripture locates in the gift of God.
+The pattern is consistent. Living things are real, active and their own: Genesis says the earth *brings forth* them, and they bring forth after their kind. Yet their life is never self-grounding. Psalm 104 uses the verb of creation, *bara*, for each new generation of creatures ("they are created"), one reason the book does not treat the verb as a technical term (Chapter 1). It is given, upheld and, in the end, withdrawn by God. The book holds both together. The account of living organisation that follows describes how life operates within created order. It does not describe where life ultimately comes from, which Scripture locates in the gift of God.
 
 ## Life as sustained organisation
 
@@ -31,6 +42,8 @@ What distinguishes the woodlouse from the stone? Both are configurations within 
 The stone persists largely by being left alone: its crystal structure is stable, and the changes it ordinarily undergoes do not disturb it. A living thing persists in the opposite way. It is constantly taking in matter and energy, transforming them, and expelling what it no longer needs. A woodlouse is not a fixed collection of molecules. It is a pattern of organisation that keeps re-establishing itself through a continuous flow of material, like the flame of Chapter 6, but enormously more intricate and active. It maintains itself, repairs damage, responds to its surroundings, grows according to a characteristic pattern and reproduces.
 
 So life is **sustained organisation**: persistence that is actively maintained, under many layers of constraint, by the continual work of the living thing itself. In the terms of Chapter 6, a living thing maintains its organised continuity by continually *re-actualising* itself within its relevant equivalence class, where the stone keeps its own largely by being undisturbed, and by actively correcting departures from it. Its continuing individuality also depends on the unbroken history of that living process. A living thing does not merely persist. It works to stay what it is.
+
+This is what the root, the fungus and the woodlouse share. On the reading of Chapter 1 it belongs to the physical domain: the possibilities of chemistry, organised and sustained, brought forth at God's word. Life in this sense is new organisation, not a new kind of capability. It is the most demanding formation the physical order admits.
 
 ## Signals within signals
 
@@ -54,7 +67,7 @@ Living things are full of chance at the molecular level. Molecules inside a cell
 
 Yet development is astonishingly reliable. A fertilised egg grows into an organism of its kind, with the right organs in the right places, again and again, despite all the noise. Biologists describe this robustness in terms of feedback, redundancy and buffering, ways in which developing tissues correct for fluctuations rather than amplifying them. In the language of this book, development is a striking case of **constrained chance producing reliable form**. Countless open molecular events, coordinated and constrained by the organisation of the developing body, add up to a characteristic outcome. The pattern of Chapters 5 and 9 appears here in its most impressive form.
 
-Chance also plays a part in variation. The occasional errors in copying are one source of the differences between generations. Scripture's phrase "after his kind" speaks of patterned continuity in living things. Kinds reproduce kinds. It does not speak of rigid sameness. Living order includes both fidelity and variation: if inheritance were total rigidity, life would be lifeless repetition, and if variation were sheer randomness, nothing would be inherited at all. The first edition called this **bounded generativity**, and the phrase is worth keeping. Variation belongs *inside* ordered continuity, within the admissible range that the created order allows. How wide that range is, and how far living kinds have changed over history, are questions on which Christians who share this book's commitments disagree, and the book does not settle them. It claims only that variation is bounded, ordered and real, and that life's capacity to vary is itself part of what God has made.
+Chance also plays a part in variation. The occasional errors in copying are one source of the differences between generations. Scripture's phrase "after his kind" speaks of patterned continuity in living things. Kinds reproduce kinds. It does not speak of rigid sameness. Living order includes both fidelity and variation: if inheritance were total rigidity, life would be lifeless repetition, and if variation were sheer randomness, nothing would be inherited at all. The first edition called this **bounded generativity**, and the phrase is worth keeping. Variation belongs *inside* ordered continuity, within the admissible range that the created order allows. How wide that range is, and how far living kinds have changed over history, are questions on which Christians who share this book's commitments disagree, and the book does not settle them. The principle of Chapter 10 does not settle them either. It concerns where the defining capability of a domain comes from, not how far the forms within the domain have varied. The book claims only that variation is bounded, ordered and real, and that life's capacity to vary is itself part of what God has made.
 
 ## Wholes that are more than their parts
 
@@ -75,12 +88,45 @@ The book takes this directedness to be real. It is not imposed on the living thi
 
 The psalmist praises God for his formation in the womb. The language is of God's work, yet it is the ordinary process of development the psalmist describes. God's directing of a living thing's formation does not compete with the formation; it works through it.
 
+## A second threshold: the repertoire of animate life
+
+Watch the woodlouse when the stone comes up. It does not merely persist. It turns from the light, hurries across the soil, finds a crack, and is gone. The root beside it is just as alive, and it stays where it is.
+
+What the woodlouse shows is not one new mechanism. It is a whole repertoire of capability working together, and on the author's reading that repertoire is what the second creative act introduced. The physical order (B1) provides a reality able to support it. The second act (B2) introduces an entirely new, holistically coherent repertoire of creaturely capabilities. The author's name for it is **macroscale integrated agency**. It is *integrated* because the creature senses and acts as one organism. It is *agency* because the creature acts on its world, with consequences. And it is *macroscale* because it acts at the scale of the world it moves through, where stones, paths, water and other creatures are things to use, avoid or contest.
+
+The repertoire includes:
+
+- specialised structures of body and limb;
+- skeletal and joint arrangements, and the muscles that move them;
+- locomotion: walking, jumping, swimming and flight;
+- perception of the environment, and navigation through it;
+- sensing and movement coordinated by the whole organism;
+- adaptive behaviour at the level of the organism;
+- reproduction, and continuity as an organism;
+- a part in the life of an ecosystem, with wide-ranging consequences for it;
+- interdependent bodily systems that together sustain integrated action.
+
+This is not a checklist that every animal must satisfy. It is the repertoire available within the domain. An eagle, a kangaroo, a dolphin and a woodlouse each express a different selection and combination of it. A box of children's building bricks gives the idea. A set of components, and the ways they fit together, can support a great many different constructions, and no single construction uses every piece. The analogy maps one thing: the difference between creating the available repertoire and the many formations realised within it. It does not mean that living creatures are assembled from fixed modules, and it does not by itself establish design.
+
+Take the kangaroo. Its jump is not simply motion. It is the integrated achievement of specialised joints, the geometry of its skeleton and its musculature. Its tendons store energy on landing and return it in the next bound. Its senses and balance keep it upright at speed, and the whole animal chooses where to go. Every one of those mechanical interactions is physical, and biomechanics describes them well. The author's claim is that the coherent creaturely repertoire expressed through them belongs to B2. That is a claim about where the domain came from, not a denial of biomechanics.
+
+The same distinction shows what the repertoire is not. It is not the first appearance of movement, sensing or complexity. Bacteria swim and steer, a slime mould can find its way through a maze, and plants turn toward light. Life before and beside animals is responsive and intricate, and none of that is the repertoire of animate creatures. Nor does an adult animal that stays fixed in place, such as a sponge or a barnacle, count against it. A creature may belong to a domain while expressing only part of its possibilities, sometimes only at one stage of life. Nor is scale a matter of size: Genesis 1:21 includes "great whales" and also "every living creature that moveth". Which organisms express which parts of the repertoire is a good question for biology. It is not a defect in the account of the domain.
+
+B2 depends on B1 throughout. A woodlouse is chemistry through and through. Its nerves are chains of transmission of the kind Chapter 7 described, its muscles turn chemical energy into force, and every one of its cells lives by the sustained organisation described earlier in this chapter. Take away the physical order and nothing of it remains. The physical order is sufficient to support animate life. On the author's premise it is not sufficient to originate it: the repertoire is introduced, not derived (Chapter 10). Biology describes how the repertoire operates and how its many forms are realised, and nothing here disputes the description.
+
+The second domain also looks forward. On the author's premise it was constituted with the third in view.
+
+> `And out of the ground the LORD God formed every beast of the field, and every fowl of the air; and brought them unto Adam to see what he would call them: and whatsoever Adam called every living creature, that was the name thereof. And Adam gave names to all cattle, and to the fowl of the air, and to every beast of the field; but for Adam there was not found an help meet for him.`
+> *Genesis 2:19-20*
+
+The animals are brought to the man "to see what he would call them". Creatures that perceive and act are fitted to be perceived, named and understood by persons, to work beside them, and to be cared for by them: "A righteous man regardeth the life of his beast" (Proverbs 12:10). Yet none of them is the companion the man needs, and the passage says so. And the capabilities B2 introduced are the ones human beings use every waking moment: eyes that turn toward what moves, hands that reach and grip, a body that keeps its balance on a rough path. Persons do not merely live alongside animate creation. They live through the capabilities it brought into the world. Distinct in origin, irreducible in capability, inseparable in intended function: Chapter 10's formula describes this relation exactly.
+
 ## What life is not
 
 Two boundaries close the chapter.
 
-Life is not a special substance or force added to matter, a "vital spark" outside the order of created physical reality. On the relational account, living things are built from the same created order as stones, and their life is the most demanding coordination of that order's possibilities. There is no hidden life-fluid.
+Life is not a special substance or force added to matter, a "vital spark" outside the order of created physical reality. On the relational account, living things are built from the same created order as stones, and their life is the most demanding coordination of that order's possibilities. There is no hidden life-fluid. Nor is the agency of animate creatures a substance. What the second creative act introduced was a repertoire of capability, realised in bodies built from the same created order, not a fluid poured into them.
 
 Nor is life *nothing but* chemistry. Organisation is real and explanatory, and the living whole is a genuine unity, not a heap. More importantly, Scripture insists that life is given and sustained by God. The account of living organisation describes how life operates. It does not make life self-explaining. The breath that God sends forth and takes away (Psalm 104:29-30) is not one more chemical in the cell.
 
-This leaves living things where Genesis places them: real, active, fruitful, ordered after their kinds, and dependent on their Creator for every moment of their life. And it leaves the book at the threshold of the next category, the one Genesis marks with a third act of creation. Among the living things God made is one formed from the dust of the ground, into whose nostrils he breathed the breath of life. The next chapter turns to humanity.
+This leaves living things where Genesis places them: real, active, fruitful, ordered after their kinds, and dependent on their Creator for every moment of their life. And it leaves the book at the third threshold, which Genesis marks with its third act of creation. Among the living things God made is one formed from the dust of the ground, into whose nostrils he breathed the breath of life. The next chapter turns to humanity.

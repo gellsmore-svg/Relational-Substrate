@@ -8,7 +8,7 @@ Drafting rule: every term below is used **only** in the stated sense. Where ordi
 | relational substrate (substrate) | the proposed created relational order within which physical things are constituted and act | matter, ether, field, God, soul, a second world | Ch 3 |
 | runtime | created order as operating; ordinary physical process | software execution; "God's operating system" | Ch 3 |
 | T0 | whatever conditions actualisation (minimal commitment); ontology open; working reading: constrained possibility | a realm, store or second world; the July ladder's "substrate at rest" | Ch 4, App E |
-| T1 / actualisation, actuality | the coming-to-be of one admissible configuration; actuality carries its own history | creation from nothing (that is *bara*, a divine act) | Ch 4 |
+| T1 / actualisation, actuality | the coming-to-be of one admissible configuration; actuality carries its own history | a divine creative act (Ch 1: *bara* is not simply "creation from nothing") | Ch 4 |
 | manifestation (T2 label retired in v2.1) | created order presenting itself to other things; physical, distinct from awareness | an explanation of consciousness | Ch 6 |
 | admissible / admissibility | whether a transition is possible at all (physical layer). In Ch 13 it is qualified as *physical*, *operational* or *moral* admissibility, and the unqualified word then always means physical | morally permitted | Ch 4 |
 | tendency | relative likelihood among admissible transitions | necessity; desire | Ch 4 |
@@ -75,5 +75,24 @@ Drafting rule: every term below is used **only** in the stated sense. Where ordi
 | time / time as moral opportunity | ordering of actualisation directed by consequence, measured by comparing cadences / time's significance for persons relative to capacity, conditions and history | two kinds of time; a clock unit of moral opportunity | Ch 6, Ch 13 |
 | beauty | apprehensible expression of the relational patterns of goodness, spiritual in origin | symmetry; preference | Ch 16 |
 | wonder | creaturely response to coherence intelligible yet exceeding present comprehension | ignorance; the end of inquiry | Ch 16 |
+| anticipatory coherence | the author's definition: the intentional constitution of present capabilities, constraints and relationships in view of an intended future whole; applied to creation, the author's premise | retrocausality; adaptation after the fact; a proof of design | Ch 1, Ch 4 |
+| human anticipatory coherence | the finite, derivative human counterpart: conceive, understand, reason back, establish, realise, evaluate; proposed as an expression of the image | creation from nothing; anticipation as such (animals anticipate) | Ch 12 |
+| order of creative intention / order of creative realisation | culmination informing earlier requirements (B3 → B2 → B1) / coming-to-be from the foundation (B0 → B1 → B2 → B3) | two opposed causal flows; time running backwards | Ch 1, Ch 4 |
+| B0 | the absence of the created material and perceptual order | T0; a state, realm or time; the absence of God | Ch 1 |
+| B1, B2, B3; creative act | the author's reading of the three *bara* places of Genesis 1, introducing physical existence, macroscale integrated agency and human persons | "level", "layer", "stage of emergence"; T, C and R | Ch 1 |
+| *bara*, *asah*, *yatsar* | create, make, form; overlapping verbs, *bara* taking only God as subject in Genesis 1's form | three dictionary boxes | Ch 1 |
+| creation / formation / ontology | introduction of new capability / shaping within a domain / what kind of reality results | synonyms | Ch 1 |
+| capability; repertoire; capability domain | a kind of consequential operation (not a substance); a set of capabilities realised together as an integrated whole; what a creative act introduces, cumulatively | *order* of organisation (a level in the grammar of emergence); category; a single primitive operation | Ch 8, Ch 10, Ch 11 |
+| configuration closure / capability closure; creative introduction | configurations reachable with given capabilities / capabilities those configurations realise (App E.11); adding a repertoire whose integration lies outside the capability closure | one undifferentiated "closure"; evidence of discontinuity; a research requirement | Ch 10, App E.11 |
+| non-emergence | the author's premise: emergence within domains; defining capabilities of later domains not generable from earlier | a thesis awaiting proof that every alternative is impossible; denial of biological mechanism; a vital fluid | Ch 10 |
+| ontological discontinuity within teleological unity | domains differ in fundamental capability and belong to one intention | disconnection; one kind at different complexities | Ch 10 |
+| sufficient to support / sufficient to originate (anticipatory suitability) | a capability can operate through what a domain makes possible / the domain could produce the capability | interchangeable; bare "sufficient" | Ch 4 |
+| macroscale integrated agency | the author's name for B2's integrated repertoire of animate capabilities | a checklist; one mechanism or substance; motion; sensing; complexity; body size | Ch 11 |
+| registration / perception / reflective interpretation | reception in B1 / integrated organismic perception, environmental interpretation and adaptive action in B2 / reflective understanding, conceptual interpretation, moral judgment and responsible agency in B3 | conscious perception in B1; animal behaviour as mechanical; awareness beginning at B3 | Ch 7 |
+| theatre of stochasticity ("deterministically created") | creative acts determine capabilities and constraints; outcomes not all fixed | Ch 5 *determinism* (exactly one successor); moral freedom | Ch 5, Ch 13 |
+| ontological / epistemological / moral coherence | coherence of reality / of understanding / of responsible agency | synonyms; consistency as goodness | Ch 2, Ch 12 |
+| creaturely accessibility | empirical access mediated by consequential relations compatible with creaturely reception | exhaustive access; the claim that what is unobserved is unknowable | Ch 2, Ch 7 |
+| proof (four senses) | formal proof / empirical demonstration / ontological inference / exhaustive ontological proof; unqualified *proof* = warrant for a coherence factor | certainty; possession of the whole truth | Ch 2 |
+| ontological proof fallacy | the step from accurate description of observable behaviour to established ultimate ontology | a charge against scientists generally | Ch 2 |
 
 **Avoided first-edition terms:** closure knot (the technical volume only); five operations A–E; T1A–T1D2; dialect; Model B; exponential reduction (used once, lower-case, in Ch 2); containment note.

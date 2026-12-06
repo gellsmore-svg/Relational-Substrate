@@ -64,28 +64,43 @@ The distinction cuts both ways. Created things are not divine, so nothing in cre
 > `For by him were all things created, that are in heaven, and that are in earth, visible and invisible, whether they be thrones, or dominions, or principalities, or powers: all things were created by him, and for him: And he is before all things, and by him all things consist.`
 > *Colossians 1:16-17*
 
-> `God that made the world and all things therein, seeing that he is Lord of heaven and earth, dwelleth not in temples made with hands… For in him we live, and move, and have our being.`
-> *Acts 17:24, 28*
-
 "By him all things consist" means that all things hold together in him. Creation is coherent because it is held. This does not mean God is a part of creation, or that creation is a part of God. It means creation's coherence is never self-generated. Whatever the deepest physical order turns out to be, it is upheld, moment by moment, by the One who made it.
 
 This boundary will be tested later, because the Relational Substrate is proposed as the deepest created order of the physical world. A deepest created order can easily be mistaken for something more than created. It can be imagined as a cosmic mind, a world-soul, or a quiet substitute for God. Scripture closes that door before the proposal is even stated. The substrate, if it exists, is a creature. It is not divine essence, not a rival principle, not intelligent in itself, and not the source of its own order.
 
-## Kinds of reality
+## Three creative acts
 
-Genesis does more than say that God made a world. It describes a world with distinct kinds of reality in it.
+Genesis does more than say that God made a world. It describes a world with distinct kinds of reality in it, and it marks where new kinds begin.
 
-The opening chapter is marked by three uses of the Hebrew verb *bara*, "create", the verb used only with God as subject. It appears at the beginning of everything (Genesis 1:1). It appears again when animate creaturely life appears: "God created great whales, and every living creature that moveth" (Genesis 1:21). And it appears a third time, three times in one verse, when humanity is made:
+Three Hebrew verbs carry the account. God *created* (*bara*). God *made* (*asah*): the firmament, the lights, the beasts of the earth, and at the end "every thing that he had made" (Genesis 1:7, 16, 25, 31). And in Genesis 2, God *formed* (*yatsar*) the man from the dust of the ground, and the beasts and birds out of the ground (Genesis 2:7, 19). It would be convenient if these were three dictionary boxes, one for making from nothing, one for making from something, one for shaping. They are not. Scripture uses them side by side of a single work: "I have created him for my glory, I have formed him; yea, I have made him" (Isaiah 43:7). Humanity receives all three in Genesis 1 and 2. Two things do set *bara* apart. In the verbal form used in Genesis 1, the Old Testament never gives it any subject but God. And it never names a material out of which the thing is created. The verb is not reserved for a single moment, either. It is used of creatures that God brings into being generation after generation (Psalm 104:30), and of a clean heart (Psalm 51:10).
+
+Within Genesis 1 itself, *bara* is used sparingly: five times, at three places. It appears at the beginning of everything (Genesis 1:1). It appears again when the waters bring forth "the moving creature that hath life": "God created great whales, and every living creature that moveth" (Genesis 1:21). And it appears three times in a single verse when humanity is made:
 
 > `So God created man in his own image, in the image of God created he him; male and female created he them.`
 > *Genesis 1:27*
 
-The book does not rest its argument on a single Hebrew word. But the pattern the text shows is clear. Creation is not one flat category in which everything is the same sort of thing at different sizes. There is the material world. There is living creaturely life. There is humanity, made in the image of God. Genesis 2 shows the inner structure of that last threshold:
+Everything else in the chapter is told in other words: God divides, gathers, calls, says "Let the earth bring forth", and makes.
+
+The author reads this pattern as marking three distinct creative acts. Each introduces into creation a kind of capability that what came before did not contain and could not produce by itself.
+
+- **B1 (Genesis 1:1)** introduces physical existence and its foundational relational capabilities: the possibility of material things, of interaction, of persistence and of coherent organisation. Chapters 3 to 9 explore this domain.
+- **B2 (Genesis 1:21)** introduces what the author calls **macroscale integrated agency**: a coherent repertoire of animate capability, in creatures that sense, move through and act on their world as unified agents. Chapter 11 describes it.
+- **B3 (Genesis 1:27)** introduces human persons, made in the image of God and able to know, to answer for what they do, and to respond to their Maker. Chapter 12 takes this up.
+
+The B stands for *bara*. One more label marks the starting point. **B0** names the absence of the created material and perceptual order: what there is not, before Genesis 1:1. It does not mean the absence of God, of spiritual reality or of God's intention, all of which Scripture places before and beyond the material creation. Nor is B0 a state of creation, or a "nothing" with properties of its own. Chapter 4 will introduce a different label, T0, for whatever conditions what happens within created order. T0 belongs to what B1 brings into being. B0 is the absence of all of it. The two are never interchangeable.
+
+**Status:** the distribution of the verbs is in the text. That the three places mark three introductions of new capability is the author's interpretation. The Hebrew is consistent with it and does not establish it by itself, because *bara* is not a technical term for one kind of act.
+
+The reading separates three questions that are easily run together. The first is *creation*: what God brings into being that was not there before, in the strong sense the three places mark. The second is *formation*: how what exists is divided, gathered, shaped, filled and brought forth within what has been created. Most of Genesis 1 is formation. The land animals of Genesis 1:24-25, for example, are "brought forth" and "made" within the kind of life created at 1:21. The third is *ontology*: what kind of reality results. The questions overlap, since humanity is both created and "formed of the dust", but they are not the same question, and they have different answers.
+
+Creation, then, is not one flat category in which everything is the same sort of thing at different sizes. Genesis 2 shows the inner structure of the last threshold:
 
 > `And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.`
 > *Genesis 2:7*
 
 Dust, breath and living soul: a body formed from the same material as the rest of creation, life imparted by God, and a living person who is more than the dust and yet not separable from it in this life. Chapter 12 will return to this verse at length. For now the point is simpler. Scripture distinguishes kinds of reality, which the book will call **categories**. The material is one category. The living is another, built on the material but not reducible to it. The personal is another. The spiritual is another. And God is not a category within creation at all, but its Creator.
+
+Categories and creative acts are not the same list. There are more kinds of reality than there are creative acts. Plants are living things, yet Genesis brings them forth with no *bara* (Genesis 1:11-12). It also separates the creatures "wherein there is life" from "every green herb" given to them for food (Genesis 1:30); the Hebrew phrase there, *nephesh hayyah*, "living creature", is first used of the creatures of 1:20-21. And the moral and spiritual orders are not the product of any of the three acts. On the author's premise they are prior to the material creation in being and purpose: the material order depends on them and, by design, represents them (Appendix E). The three acts say where new capability enters the created order. The categories say what kinds of reality there are. Chapters 10 and 11 show how the two fit together.
 
 Categories matter because the argument of this book has a particular risk. It will claim that physical reality is relational at its foundation, and later that relation also runs through life, persons, morality and redemption. A careless reader, or a careless author, could slide from "relation appears everywhere" to "everything is the same kind of thing". That slide would be a serious error, and Scripture itself shows why.
 
@@ -125,8 +140,31 @@ Language like this sits uneasily with the habit of imagining space as an empty c
 
 Beginning here also gives inquiry its focus. An inquiry that treats every conceivable account of origins as equally likely has nowhere to start; beginning from one Creator and one created order narrows the field to what can actually be investigated.
 
+## One intention, progressively realised
+
+The three acts come in order: the physical world first, then animate creatures, then humanity. It would be easy to read that order as improvisation, each stage added when the last was finished and the earlier stages adapted afterwards to what came next. Scripture points the other way.
+
+> `For thus saith the LORD that created the heavens; God himself that formed the earth and made it; he hath established it, he created it not in vain, he formed it to be inhabited: I am the LORD; and there is none else.`
+> *Isaiah 45:18*
+
+All three verbs appear together here, and the purpose is stated outright. The earth was formed "to be inhabited". Its founding had its inhabitants in view. Elsewhere God speaks of himself as the one who knows the end before it comes:
+
+> `Remember the former things of old: for I am God, and there is none else; I am God, and there is none like me, Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure:`
+> *Isaiah 46:9-10*
+
+Paul, speaking in Athens, puts the same thought in terms of history and response:
+
+> `God that made the world and all things therein, seeing that he is Lord of heaven and earth, dwelleth not in temples made with hands; Neither is worshipped with men's hands, as though he needed any thing, seeing he giveth to all life, and breath, and all things; And hath made of one blood all nations of men for to dwell on all the face of the earth, and hath determined the times before appointed, and the bounds of their habitation; That they should seek the Lord, if haply they might feel after him, and find him, though he be not far from every one of us: For in him we live, and move, and have our being; as certain also of your own poets have said, For we are also his offspring.`
+> *Acts 17:24-28*
+
+God set "the times before appointed, and the bounds of their habitation", so that people "should seek the Lord". The ordering of the world serves a relationship. Colossians 1:16, quoted above, says the same in four words: all things were created "by him, and for him".
+
+The author names the pattern **anticipatory coherence**: "the intentional constitution of present capabilities, constraints and relationships in view of an intended future whole". Applied to creation, it means that God established reality with complete knowledge of what it was for, including what the later creative acts would introduce. The earlier creation was not patched afterwards to fit the later. It was constituted from the beginning with the later in view.
+
+Two orders therefore have to be told apart. In the **order of creative intention**, the intended culmination, persons in relationship with God, shapes what the earlier creation must be able to bear: B3 informs B2, and both inform B1. In the **order of creative realisation**, creation comes to be from its foundation upward: from B0, through B1 and B2, to B3. These are not two causal flows pulling against each other, and nothing here means that the future reaches back and alters the past. The first is the order of a purpose. The second is the order in which the purpose is carried out. An architect's drawing of the finished house comes before the foundations are poured, and it decides how deep they go, but the house is still built from the ground up. **Status:** the texts are Isaiah's and Paul's. That they disclose a structure running through all three creative acts is the author's theological premise. Chapter 4 develops it, and Chapter 2 asks what it means for knowing.
+
 ## The questions the book will answer
 
-Return to the stone on the path. Scripture has told us that the stone and the light and the one who sees them all belong to a real, created, ordered, dependent world. It has told us that the world is not God, that it holds together in Christ, and that its deepest order is not necessarily visible. It has told us that creation contains distinct kinds of reality, which may share forms of relation without sharing a nature.
+Return to the stone on the path. Scripture has told us that the stone and the light and the one who sees them all belong to a real, created, ordered, dependent world. It has told us that the world is not God, that it holds together in Christ, and that its deepest order is not necessarily visible. It has told us that creation contains distinct kinds of reality, which may share forms of relation without sharing a nature. And on the author's reading it has told us that the scene holds all three creative acts at once. The stone and the light belong to the first. The eye that takes the light up into a living creature's perception, a capability humans share with animals, belongs to the second. The person who sees belongs to the third. And the first was made with the others in view.
 
 That is the frame. It does not yet tell us what the stone is, how the light reaches us, or why the stone will still be a stone tomorrow. Those questions belong together, because the same world answers them all, and any account of the stone must also leave room for the one who sees it and for everything Scripture says about that person. To ask them well, one more thing is needed first. We need to be clear about the difference between describing how something behaves and knowing what it is, and about how human beings come to know anything at all when the deepest things cannot simply be seen. That is the work of the next chapter.

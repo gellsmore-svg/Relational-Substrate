@@ -158,6 +158,28 @@ N = {
  "history-record": ("History as its own record", "Consequential history is carried in present relations with no separate ledger; consequence can persist where provenance is lost; God knows the whole.", "RS working hypothesis (with theological premise)", "working", 3, 4, False, False, "that persistence means recoverability", "a deception's effects untraceable to the lie"),
  "subjection": ("The subjection of creation", "God subjected creation after the Fall; the author reads it as a deliberate realignment of primitive conditions so creation remains a truthful instructor; the mechanism is open.", "theological interpretation", "frontier", 4, 4, True, True, "that Genesis describes microphysics; that every suffering is personal sin", "Genesis 3:17-19; Romans 8:20"),
  "wonder": ("Wonder and beauty", "Wonder responds to coherence intelligible yet exceeding comprehension; beauty is the apprehensible expression of the patterns of goodness.", "working definitions", "working", 2, 3, False, False, "that beauty is symmetry or preference", "John 14:6 read as way, truth and life"),
+ # ---- revision 2.8
+ "creaturely-access": ("Creaturely accessibility", "Created observers investigate reality from within it: empirical access is mediated by consequential relations compatible with creaturely reception (T-C-R). Instruments extend reception without giving access to intrinsic constitution; inference and revelation are distinct routes.", "RS working hypothesis (epistemic) + ontological inference", "working", 3, 4, True, True, "that what is unobserved is unreal or unknowable; that instruments give access to constitution", "a gravitational-wave detector is a better receiver, not a view from outside"),
+ "proof-senses": ("Four senses of proof; the ontological proof fallacy", "Formal proof, empirical demonstration, ontological inference, exhaustive ontological proof; no account possesses the fourth and it is no threshold. The fallacy: from accurate description of behaviour to established ultimate ontology.", "philosophical", "working", 3, 4, False, True, "that rejecting exhaustive proof means nothing can be established; that scientists generally commit the fallacy", "Newton to Einstein: predictive success, explanatory scope and ontology are different questions"),
+ "equal-standards": ("One epistemic standard for every ontology", "Every account is asked the same questions (observed, described, inferred, assumed, unexplained, accessible, integrated); no proof threshold for one account alone; no immunity for theological premises; reproducibility for empirical claims only.", "methodological principle", "settled", 3, 4, True, True, "that RS must meet a standard rivals are excused; that theological premises exempt RS from criticism", "the seven questions of Chapter 2"),
+ "central-question": ("The central question", "What account most coherently explains why this entire arrangement exists as the particular, mutually enabling whole that it is? More fundamental than whether a system could operate.", "methodological principle", "settled", 3, 4, False, True, "that the question is only whether the system works", "light suited to eyes, bodies suited to agency"),
+ "anticipatory-coherence": ("Anticipatory coherence", "The author's definition: the intentional constitution of present capabilities, constraints and relationships in view of an intended future whole. Applied to creation (the author's premise): earlier domains constituted from inception in view of later ones; coherence belongs to creative intention, not only to created reality.", "theological premise (author) + working definition", "working", 4, 5, True, True, "retrocausality; that later domains are adaptations of, or emergences from, earlier ones", "light fitted to eyes before there was any eye"),
+ "two-orders": ("Orders of intention and realisation", "In intention the culmination informs earlier requirements (B3 → B2 → B1); in realisation creation comes to be from its foundation (B0 → B1 → B2 → B3). Not opposed causal flows; not retrocausal.", "ontological inference", "working", 3, 4, False, True, "that the future acts on the past", "an architect's drawing decides the depth of the foundations"),
+ "bara-acts": ("Three creative acts (B1, B2, B3)", "The author's reading of the three places Genesis 1 uses bara (1:1; 1:21; 1:27; five occurrences): physical existence; macroscale integrated agency; human persons. Cumulative domains. Consistent with the Hebrew, not entailed by it.", "theological interpretation (author)", "working", 3, 4, True, True, "that bara, asah and yatsar are three dictionary boxes; that the lexicon proves the reading", "Genesis 1:1, 1:21, 1:27"),
+ "b0": ("B0", "The absence of the created material and perceptual order; not the absence of God, spiritual reality or divine intention; not a state, realm or time; not T0.", "working definition", "working", 2, 4, False, False, "that B0 is T0; that B0 is a 'nothing' with properties", "before Genesis 1:1"),
+ "creation-formation": ("Creation, formation and ontology", "Three questions: what God brings into being as new capability; how what exists is shaped and brought forth within a domain; what kind of reality results.", "ontological inference", "working", 2, 3, False, False, "that every 'let the earth bring forth' is a new creation", "land animals brought forth and made within the life created at 1:21"),
+ "capability-domain": ("Capability and capability domain", "A capability is a kind of consequential operation (what configurations can be, receive, integrate and make consequential); a capability domain is what a creative act introduces, cumulatively. Distinct from an order of organisation within the grammar of emergence.", "working definition", "working", 3, 4, False, True, "that a capability is a substance; that climbing orders reaches a new domain", "a melody is a new identity in air, not a new power of air"),
+ "non-emergence": ("Non-emergence principle", "Emergence is permitted within each domain; the defining capabilities of a later creative domain do not emerge from the earlier ones; a distinct creative act introduces what was not already generable. Concerns origin, not operation or formation.", "author's theological/metaphysical premise", "working", 4, 5, True, True, "that it denies biology's mechanisms; that it awaits proof that every alternative is impossible; that it needs a vital fluid", "how a woodlouse moves versus where its repertoire comes from"),
+ "closure": ("Configuration and capability closure", "Conf(C): configurations reachable with capabilities C under admissible rules; Cap(C): capabilities those configurations realise; a repertoire R is introduced when its integration ⟨R⟩ ∉ Cap(C). Constituents may be shared. Clarifies the premise; proves nothing; sets no research requirement.", "working definition (formal)", "working", 4, 5, False, False, "one closure mixing capabilities and configurations; a demand to compute closures or disprove every mechanism", "Appendix E.11"),
+ "discontinuity-unity": ("Ontological discontinuity within teleological unity", "Domains differ in what they are fundamentally able to do and belong to one intention; distinct in origin, irreducible in capability, inseparable in intended function.", "ontological inference (from author's premises)", "working", 4, 5, False, True, "that discontinuity means disconnection; that unity means one kind", "a person acts through an animal body in a physical world"),
+ "suitability": ("Sufficient to support, not to originate", "B1 is anticipatorily suitable for B2 and B3: sufficient to support them (they operate within its possibilities), not sufficient to originate their defining capabilities.", "ontological inference", "working", 3, 4, False, True, "that 'made for' means 'able to produce'", "a concert hall built before its orchestra"),
+ "macro-agency": ("Macroscale integrated agency (B2 repertoire)", "An integrated, holistically coherent repertoire of animate capabilities (structures, joints and musculature, locomotion, perception and navigation, coordinated sensing and movement, adaptive behaviour, reproduction and continuity, ecological consequence), expressed in different selections by different creatures.", "theological interpretation (author)", "working", 3, 4, True, True, "a checklist every animal must meet; one mechanism or substance; motion, sensing or size", "a kangaroo's jump; an eagle, a dolphin and a woodlouse expressing different selections"),
+ "tcr-domains": ("T-C-R across the three domains", "One grammar through registration (B1), organismic perception and environmental interpretation (B2) and reflective interpretation (B3); novelty shows as what a receiver can receive, integrate and make consequential. The acts are not T, C and R. Gives interoperability between domains its common form; receiver compatibility is explained by anticipatory coherence; explains no novel capability.", "RS working hypothesis (interpretive)", "frontier", 3, 4, False, True, "B1 = transmit, B2 = carry, B3 = receive; shared grammar = shared nature", "light on the stone, a blackbird's perception, a person's recognition"),
+ "theatre": ("Theatre of stochasticity", "The author's phrase: creation is 'a deterministically created theatre of stochasticity'. Creative acts determine capabilities and constraints; outcomes are not all fixed; persons act. Stochasticity is not freedom.", "theological interpretation (author)", "working", 3, 4, False, True, "that 'determined' means Ch5 determinism; that chance explains choice", "the stage is built as intended; the performances are not recordings"),
+ "human-ac": ("Human anticipatory coherence (image)", "Reflective, accountable, communicable, coherence-seeking anticipation (conceive, understand, reason back, establish, realise, evaluate): the author's proposed finite expression of the image of God. Not creation from nothing; animal planning acknowledged.", "theological interpretation (author)", "working", 3, 4, True, True, "that animals do not plan; that human making is ex nihilo", "the tower builder who counts the cost (Luke 14:28-30)"),
+ "three-coherences": ("Ontological, epistemological and moral coherence", "The coherence of reality, of understanding, and of responsible agency: connected, not identical; consistency is not goodness.", "ontological inference", "working", 3, 4, False, True, "that a consistent plan is thereby good", "Babel: coherent and wrong"),
+ "intention-fulfilled": ("Redemption fulfils the intention", "The original comprehensive intention included redemption; the culmination is reached through it without erasing history; resurrection as firstfruits; the image renewed in knowledge and righteousness.", "theological inference", "working", 3, 4, False, True, "that redemption is a second plan; that the Fall was necessary", "1 Corinthians 15:20-23"),
+ "dependency-types": ("Six relations among domains", "Ontological origin, capability dependency, operational enablement, relational interoperability, teleological orientation, consequential interaction: a relational system, neither stack nor tree; no new primitive.", "ontological inference", "working", 3, 4, False, False, "that the domains form a simple stack", "Appendix E.11 diagram"),
 }
 
 # Evidence and Scripture nodes (sources, not reader concepts)
@@ -185,6 +207,10 @@ E = {
  "E-cl3": "Constraint Laboratory Generation 3 (2026-10-03): hidden triadic relation yields non-Markov pairwise process",
  "E-cl8": "Constraint Laboratory Generations 4–8D (2026-10): current gate efficacy versus forgotten initial value; two-gate log-weight composition",
  "E-conv": "Author-supplied conversational research (502-series, ring, hidden fibres, coherence dimensions); not repository experiments",
+ "E-lex": "Hebrew lexica on bara, asah and yatsar (BDB 1906; HALOT): consistent with the B-reading, not entailing it",
+ "E-fitness": "Fitness of the environment (Henderson 1913): consistent with anticipatory coherence, not proof of it",
+ "E-animal": "Animal planning (Raby et al. 2007; Mulcahy and Call 2006)",
+ "E-bio": "Responsiveness without animal agency (Berg and Brown 1972; Nakagaki et al. 2000; Leys 2015)",
 }
 S = {
  "S-gen1": "Genesis 1:1–5", "S-gen27": "Genesis 2:7", "S-col1": "Colossians 1:16–17",
@@ -197,6 +223,9 @@ S = {
  "S-gen216": "Genesis 2:16–17; 1:31", "S-isa4022": "Isaiah 40:22",
  "S-gen3": "Genesis 3:6, 17–21", "S-john146": "John 14:6; 10:30", "S-1pet120": "1 Peter 1:18–20",
  "S-ps9012": "Psalm 90:12; Luke 12:48", "S-gen114": "Genesis 1:14",
+ "S-isa4518": "Isaiah 45:18; 46:9-10", "S-acts1724": "Acts 17:24-28", "S-gen120": "Genesis 1:11-12, 20-25, 30; 2:19-20",
+ "S-luke1428": "Luke 14:28-30; Exodus 31:1-5; Proverbs 6:6-8; Jeremiah 8:7", "S-john316": "John 3:16-21; Romans 1:19-20; Proverbs 16:9; Ephesians 2:10",
+ "S-eph110": "Ephesians 1:9-10; 1 Corinthians 15:20-23; Colossians 1:15-20; 3:10", "S-gen65": "Genesis 6:5; 9:6; 11:4-6", "S-ps5110": "Psalm 51:10",
 }
 
 R = "REQUIRES"
@@ -355,6 +384,34 @@ EDGES = [
  ("subjection", "SCRIPTURALLY_BOUNDED_BY", "S-rom8"), ("wonder", "SCRIPTURALLY_BOUNDED_BY", "S-john146"),
  ("history-record", "SCRIPTURALLY_BOUNDED_BY", "S-1pet120"), ("moral-opportunity", "SCRIPTURALLY_BOUNDED_BY", "S-ps9012"),
  ("cadence", "SCRIPTURALLY_BOUNDED_BY", "S-gen114"), ("bridge-relations", "SCRIPTURALLY_BOUNDED_BY", "S-rom120"),
+ # revision 2.8
+ ("bara-acts", R, "scripture"), ("bara-acts", R, "creation-real"), ("b0", R, "bara-acts"), ("creation-formation", R, "bara-acts"),
+ ("anticipatory-coherence", R, "bara-acts"), ("anticipatory-coherence", R, "creator-creature"), ("two-orders", R, "anticipatory-coherence"),
+ ("suitability", R, "anticipatory-coherence"), ("suitability", R, "possibility"), ("theatre", R, "constrained-stochasticity"),
+ ("theatre", R, "purpose-upstream"), ("tcr-domains", R, "tcr"), ("tcr-domains", R, "compatibility"), ("tcr-domains", R, "bara-acts"),
+ ("capability-domain", R, "bara-acts"), ("capability-domain", R, "emergence-grammar"), ("non-emergence", R, "capability-domain"),
+ ("non-emergence", R, "two-emergences"), ("closure", R, "non-emergence"), ("closure", R, "admissibility"),
+ ("discontinuity-unity", R, "non-emergence"), ("discontinuity-unity", R, "anticipatory-coherence"), ("non-emergence", "CONSTRAINS", "macro-agency"),
+ ("macro-agency", R, "life"), ("macro-agency", R, "bara-acts"), ("human-ac", R, "image"), ("human-ac", R, "anticipatory-coherence"), ("three-coherences", R, "human-ac"),
+ ("three-coherences", R, "inferential-logic"), ("intention-fulfilled", R, "restoration"), ("intention-fulfilled", R, "two-orders"),
+ ("dependency-types", R, "discontinuity-unity"), ("dependency-types", R, "tcr-domains"),
+ ("b0", "NOT_IDENTICAL_TO", "possibility"), ("macro-agency", "NOT_IDENTICAL_TO", "life"), ("tcr-domains", "NOT_IDENTICAL_TO", "bara-acts"),
+ ("suitability", "DISTINGUISHES", "non-emergence"),
+ ("non-emergence", "DISTINGUISHES", "two-emergences"), ("three-coherences", "DISTINGUISHES", "coherence"),
+ ("anticipatory-coherence", "SUPPORTS", "global-coherence"), ("anticipatory-coherence", "EXPLAINS", "bridge"),
+ ("tcr-domains", "EXPLAINS", "bridge"), ("non-emergence", "CONSTRAINS", "emergence-grammar"), ("non-emergence", "CONSTRAINS", "bridge"),
+ ("bara-acts", "EVIDENCED_BY", "E-lex"), ("bara-acts", "NOT_ESTABLISHED_BY", "E-lex"), ("suitability", "EVIDENCED_BY", "E-fitness"),
+ ("anticipatory-coherence", "NOT_ESTABLISHED_BY", "E-fitness"), ("human-ac", "CONSTRAINED_BY", "E-animal"), ("macro-agency", "CONSTRAINED_BY", "E-bio"),
+ ("anticipatory-coherence", "SCRIPTURALLY_BOUNDED_BY", "S-isa4518"), ("two-orders", "SCRIPTURALLY_BOUNDED_BY", "S-acts1724"),
+ ("macro-agency", "SCRIPTURALLY_BOUNDED_BY", "S-gen120"), ("creation-formation", "SCRIPTURALLY_BOUNDED_BY", "S-gen120"),
+ ("human-ac", "SCRIPTURALLY_BOUNDED_BY", "S-luke1428"), ("theatre", "SCRIPTURALLY_BOUNDED_BY", "S-john316"),
+ ("intention-fulfilled", "SCRIPTURALLY_BOUNDED_BY", "S-eph110"), ("three-coherences", "SCRIPTURALLY_BOUNDED_BY", "S-gen65"),
+ ("intention-fulfilled", "SCRIPTURALLY_BOUNDED_BY", "S-ps5110"), ("dependency-types", "SCRIPTURALLY_BOUNDED_BY", "S-eph110"),
+ # revision 2.8.1
+ ("creaturely-access", R, "desc-not-ont"), ("proof-senses", R, "not-proof"), ("proof-senses", R, "desc-not-ont"),
+ ("equal-standards", R, "bidirectional"), ("equal-standards", R, "global-coherence"), ("central-question", R, "global-coherence"),
+ ("central-question", R, "anticipatory-coherence"), ("tcr", "EXPLAINS", "creaturely-access"), ("creaturely-access", "SUPPORTS", "knowing-coherence"),
+ ("proof-senses", "CONSTRAINS", "non-emergence"), ("equal-standards", "CONSTRAINS", "non-emergence"), ("anticipatory-coherence", "EXPLAINS", "central-question"),
 ]
 
 # Chapter of first introduction under the selected architecture (see architecture-candidates.md).
@@ -429,14 +486,16 @@ def metrics():
 METHOD = {"scripture", "creator-creature", "creation-real", "darkness", "description", "ontology", "desc-not-ont",
           "assumptions", "epistemic-levels", "coherence", "local-coherence", "regional-coherence", "global-coherence",
           "knowing-coherence", "coherence-not-fidelity", "empirical-constraint", "not-proof", "analogy-vs-identity",
-          "category", "connectivity", "boundary-validity", "propagation-cycle", "bidirectional"}
+          "category", "connectivity", "boundary-validity", "propagation-cycle", "bidirectional", "three-coherences",
+        "creaturely-access", "proof-senses", "equal-standards", "central-question"}
 PHYS = {"relation", "object-first", "interoperability", "t0-open", "reachable", "tcr-recursive", "causation", "substrate", "runtime", "mediation", "possibility", "admissibility", "tendency",
         "actualisation", "stochasticity", "constrained-stochasticity", "identity-invariant", "persistence",
         "information-loss", "memory-configuration", "difference", "equivalence", "provenance",
         "discriminability", "projection", "compatibility", "joint-process", "aggregation", "layered-stability",
         "recovery-kinds", "endogenous-carrier", "individual-continuity", "transmit", "carry", "substitutability", "receive",
         "tcr", "nested-tcr", "coordination", "local-global", "regularity", "mathematics", "time", "matter",
-        "manifestation", "purpose-upstream", "non-agentic", "constraint-generative"}
+        "manifestation", "purpose-upstream", "non-agentic", "constraint-generative", "capability-domain", "closure",
+        "suitability", "tcr-domains", "theatre"}
 
 
 def main():
@@ -544,7 +603,9 @@ def main():
     alias = {"tcr": ["T-C-R", "TCR", "Transmit, Carry, Receive"], "possibility": ["T0"], "actualisation": ["T1", "actualised"],
              "manifestation": ["T2"], "stochasticity": ["stochastic"], "admissibility": ["admissible"],
              "identity-invariant": ["invariant"], "substrate": ["Relational Substrate"],
-             "global-coherence": ["globally coherent"], "regularity": ["effective determinism"]}
+             "global-coherence": ["globally coherent"], "regularity": ["effective determinism"],
+             "bara-acts": ["creative acts", "B1", "B2", "B3"], "non-emergence": ["non-emergence principle"],
+             "suitability": ["suitability", "anticipatorily suitable"], "capability-domain": ["capability domains"]}
     terms = []
     for k, v in N.items():
         short = {"equivalence": "equivalence class", "provenance": "provenance", "projection": "projection",
@@ -560,7 +621,9 @@ def main():
                  "analogy-vs-identity": "structural analogy", "category": "category",
                  "true-logic": "true logic", "inferential-logic": "inferential logic", "coherence-factor": "coherence factor",
                  "opportunity": "opportunity", "succession": "succession", "cadence": "cadence",
-                 "convergence": "independent relational convergence", "constraint-levels": "intrinsic constraint"}.get(k)
+                 "convergence": "independent relational convergence", "constraint-levels": "intrinsic constraint",
+                 "anticipatory-coherence": "anticipatory coherence", "bara-acts": "creative act", "macro-agency": "macroscale integrated agency",
+                 "non-emergence": "non-emergence", "capability-domain": "capability domain", "suitability": "suitable"}.get(k)
         if short:
             terms.append({"id": k, "term": short, "aliases": alias.get(k, []),
                           "requires": [p for p in sorted(req[k]) if p in {
@@ -570,7 +633,8 @@ def main():
                               "admissibility", "tendency", "stochasticity", "relation", "personhood", "corruption",
                               "alignment", "restoration", "analogy-vs-identity", "category",
                               "true-logic", "inferential-logic", "coherence-factor", "opportunity", "succession", "cadence",
-                              "convergence", "constraint-levels"}]})
+                              "convergence", "constraint-levels", "anticipatory-coherence", "bara-acts",
+                              "macro-agency", "non-emergence", "capability-domain", "suitability"}]})
     (OUT / "terms-edition2.json").write_text(json.dumps({"terms": terms}, indent=1, ensure_ascii=False) + "\n")
     print("top load-bearing:", ", ".join(N[k][0] for k in ranked[:15]))
 

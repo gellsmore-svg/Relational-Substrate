@@ -41,8 +41,8 @@ It is natural to think of constraint as negative: a limit, a fence, a restrictio
 
 Scripture presents created order in exactly these terms. Its account of creation is an account of division and bounding:
 
-> `Who shut up the sea with doors, when it brake forth, as if it had issued out of the womb?… And said, Hitherto shalt thou come, but no further: and here shall thy proud waves be stayed?`
-> *Job 38:8, 11*
+> `Or who shut up the sea with doors, when it brake forth, as if it had issued out of the womb? When I made the cloud the garment thereof, and thick darkness a swaddlingband for it, And brake up for it my decreed place, and set bars and doors, And said, Hitherto shalt thou come, but no further: and here shall thy proud waves be stayed?`
+> *Job 38:8-11*
 
 > `Thou hast set a bound that they may not pass over; that they turn not again to cover the earth.`
 > *Psalm 104:9*
@@ -82,7 +82,7 @@ If nobody inside created order chooses, is the world purposeless? Scripture says
 > `While the earth remaineth, seedtime and harvest, and cold and heat, and summer and winter, and day and night shall not cease.`
 > *Genesis 8:22*
 
-> `Thus saith the LORD, which giveth the sun for a light by day, and the ordinances of the moon and of the stars for a light by night… If those ordinances depart from before me, saith the LORD, then the seed of Israel also shall cease from being a nation before me for ever.`
+> `Thus saith the LORD, which giveth the sun for a light by day, and the ordinances of the moon and of the stars for a light by night, which divideth the sea when the waves thereof roar; The LORD of hosts is his name: If those ordinances depart from before me, saith the LORD, then the seed of Israel also shall cease from being a nation before me for ever.`
 > *Jeremiah 31:35-36*
 
 The order of the heavens is called *ordinances*, and God binds his own faithfulness to it. The regularity of seedtime and harvest is promised. Creation's order is purposed through and through.
@@ -99,6 +99,20 @@ Two older mistakes are avoided. One is the view that God acts in every event as 
 
 One more caution belongs here, and Chapter 15 will develop it. To say that physical order runs without the substrate intending anything is not to say that God's action is confined to the substrate's possibilities. God is not one more cause among the causes of the world. He is the Creator of all its possibilities. The primitive order of creation is fixed for every creature that operates within it. It is not fixed for its Creator. The book makes no claim to describe the manner of God's action in miracles, in providence or in redemption. It describes the ordinary operation of what he has made.
 
+## Possibility shaped in view of the whole
+
+Purpose, then, shapes possibility. Chapter 1 adds something about *how*. On the author's premise of anticipatory coherence, the physical order was not given its shape for its own sake alone. It was constituted in view of capabilities it does not itself contain, which later creative acts would introduce: creatures that perceive and act (B2), and persons who know and answer (B3). The shape of constrained possibility given in the first creative act was set with the whole in view.
+
+Light shows what this means. Light belongs to the physical order, and Genesis gives it on the first day, before there is any eye. Yet consider which light reaches the stone on the path. Much of the Sun's output falls within a narrow band of wavelengths. The air lets that band through while absorbing much of the ultraviolet on one side and parts of the infrared on the other. Clear water, which absorbs most other wavelengths strongly, is most transparent within the same band. Light in that band carries enough energy to change the shape of particular molecules, which is how an eye registers it, and not so much that it tears most molecules apart. That is the band living eyes use, and it is the band in which you see the stone. Nothing in the physics of light requires an eye. But the physical order in which light exists is one in which seeing is possible. On the author's premise that is not a coincidence noticed afterwards. It is part of what the order was made for. The physical facts are mainstream. Reading them as anticipatory belongs to the theological premise, not to the physics; observations of this kind, long discussed as *the fitness of the environment*, fit the premise without establishing it.
+
+The point needs a careful distinction, because it is easy to slide from "made for" to "able to produce". Think of a concert hall built before its orchestra has been formed. Its proportions, materials and acoustics are chosen with the music in view, so that sound will carry, blend and reach every seat. When the orchestra comes, it fits the hall, and it depends on the hall to be heard as it should be. Yet no amount of time in an empty hall produces an orchestra. The hall is **sufficient to support** the music without being **sufficient to originate** it. The analogy maps three things: earlier structure constituted in view of later activity; later activity depending on that structure; and the structure not generating the activity. It fails at one point, and the failure matters. A hall's builder and an orchestra's founder are usually different people, and the hall can stand empty for ever. In creation one Creator constitutes the physical order, introduces what comes later, and upholds both.
+
+That is the shape of the book's claim. The physical domain is *anticipatorily suitable* for animate creatures and for persons. It is sufficient to support them: they can live and act within its possibilities, and it was constituted so that they could. It is not sufficient to originate them: what is new in them is not stored in it, waiting to unfold. Chapter 10 states this as a principle.
+
+Two directions, then, run through created order without contradicting each other. *Dependence* runs upward, in the order of realisation. Animate creatures operate within the possibilities of the physical order, and persons within and through both. *Purpose* runs downward, in the order of intention. The physical order was constituted with animate creatures and persons in view, and animate creatures with persons in view. The book calls this **holistic mutual coherence under asymmetric dependence**: each domain depends on those before it for its possibilities, while all were shaped together by one intention. That is more than a sequence of stages, each built on the last. It is more than a set of parts adjusted afterwards to fit. It is one relational whole, progressively realised.
+
+This also places T0. Whatever conditions actualisation is part of what B1 introduced, and its shape was set in view of what B2 and B3 would need. It is not B0, which is the absence of created order altogether (Chapter 1). **Status:** anticipatory coherence is the author's theological premise; the distinction between supporting and originating, and the two directions of dependence and purpose, are inferences from it.
+
 ## The stone, again
 
-The stone on the path, then, is a configuration drawn from a structured space of possibility: the crystal forms its elements admit, the ways its grains could settle, the shapes erosion could leave. That space was shaped by its Creator's purpose. Within it, the stone's actual history unfolded through admissible transitions. Some were weighted more than others, and one history among the admissible ones became actual. How that can be is the subject of the next chapter, which turns to a word that is very easily misunderstood: chance.
+The stone on the path, then, is a configuration drawn from a structured space of possibility: the crystal forms its elements admit, the ways its grains could settle, the shapes erosion could leave. That space was shaped by its Creator's purpose, and shaped in view of more than stones: the light that falls on the stone was fitted, from the beginning, to eyes and to those who would see. Within it, the stone's actual history unfolded through admissible transitions. Some were weighted more than others, and one history among the admissible ones became actual. How that can be is the subject of the next chapter, which turns to a word that is very easily misunderstood: chance.

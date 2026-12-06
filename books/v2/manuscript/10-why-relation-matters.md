@@ -24,7 +24,7 @@ The serious alternatives already contain a great deal of relation.
 - **Process philosophies** take events and their connections to be more basic than enduring substances.
 - **Structural realism** holds that what our best theories most securely describe is structure, the pattern of relations.
 
-These are serious positions held by serious people. Several of them converge, in important ways, with the view this book defends. The question is therefore not whether the alternatives can make room for relation. Many of them can. It is *where* relation enters, and what that costs. Chapter 3 named one cost every ontology must meet: independently located things everywhere share one grammar of interaction. Where an alternative supplies that common interface through a field, a law, a form or a set of powers, the fair question is what work that common structure is doing, and whether it is constitutive relation under another name.
+These are serious positions held by serious people. Several of them converge, in important ways, with the view this book defends. Each of them, like this book's proposal, is an ontological interpretation of the same physics, so each is judged here by the questions of Chapter 2, and none is asked for an exhaustive proof from which the others are excused. The question is therefore not whether the alternatives can make room for relation. Many of them can. It is *where* relation enters, and what that costs. Chapter 3 named one cost every ontology must meet: independently located things everywhere share one grammar of interaction. Where an alternative supplies that common interface through a field, a law, a form or a set of powers, the fair question is what work that common structure is doing, and whether it is constitutive relation under another name.
 
 ## Where relation enters
 
@@ -49,7 +49,7 @@ The central argument of the book can now be stated in steps:
 
 1. Human life, as we live it and as Scripture describes it, is pervaded by constitutive relation, identity through change, consequence that passes from one person to another, and responsibility.
 2. A physical ontology whose fundamental entities are individuated independently of constitutive relation must introduce constitutive relationality for the first time at some higher level, as a new kind of reality.
-3. A physical ontology in which relation is constitutive at the base already contains the form of these features, so that living, personal and moral relation are continuous in form with the physical order they arise in, while remaining distinct in kind.
+3. A physical ontology in which relation is constitutive at the base already contains the form of these features, so that living, personal and moral relation are continuous in form with the physical order they appear in, while remaining distinct in kind.
 4. Other things being equal, an account with fewer unexplained discontinuities and fewer ad hoc bridge assumptions between its domains is more globally coherent, by the tests of connection and faithful translation.
 5. Therefore, *if* a relation-first picture of physical order is consistent with everything we observe, it is to be preferred on grounds of global coherence.
 
@@ -72,11 +72,59 @@ The relational picture does not tell you that you ought to keep your promise. Ch
 
 ## The strongest objection: emergence
 
-The most serious reply runs like this. Nobody claims that promises exist among particles. They *emerge*. Complex arrangements display properties their parts lack: wetness emerges from molecules that are not wet, and life from chemistry that is not alive. Why should constitutive relation not emerge in the same way, from a base without it?
+The most serious reply runs like this. Nobody claims that promises exist among particles. They *emerge*. Complex arrangements display properties their parts lack: wetness emerges from molecules that are not wet, and life from chemistry that is not alive. Why should constitutive relation, or anything else in personal life, not emerge in the same way from a base without it?
 
-The book accepts emergence fully. Chapter 11 will argue that living organisation is genuinely new and genuinely explanatory at its own level. The disagreement is narrower. In familiar cases, what emerges is a new and higher expression of capacities the base already has. Wetness expresses the attraction molecules already have for one another. Life expresses chemistry that already includes catalysis, templating and self-assembly. The question is not whether new properties appear. It is whether the base already contains the *relational resources* that make the emergent structures intelligible.
+The reply runs three questions together, and they need to be separated.
 
-If the base contains entities individuated independently of their relations, whose relations are always something added or exercised, then constitutive relation emerges from a base where nothing is constituted by its relations. That can be asserted, but it is precisely the kind of discontinuity step 2 names. A powers ontology narrows the gap, because powers are already other-directed, and the book counts that as convergence. It does not count it as refutation. The relational picture's claim is a claim of *continuity of structural capacity*: what emerges in living, personal and moral life is new in kind, and it emerges from a base that already has its form. It is not a claim to derive moral truth from physics. That is a more coherent position, and its warrant is comparative: it rests on global coherence.
+The first is **operation**: how a creature uses physical mechanisms to exercise its capabilities. A woodlouse's legs move by muscle, its muscles by chemistry, its nerves by chains of electrical change. All of that is physics and chemistry, and biology describes it with growing precision. Nothing in this book disputes a word of it.
+
+The second is **formation**: how varied configurations and creaturely designs are realised within a domain once its capabilities are given. Here the book accepts emergence fully. Wetness expresses the attraction molecules already have for one another. Crystals, flames, cells and ecosystems are genuine new organisations, real and explanatory at their own level, and Chapter 8 traced how organisation climbs from order to order. The sustained organisation that every living thing shares expresses capacities the physical domain already has, such as catalysis, templating and self-assembly (Chapter 11). Genesis brings forth plants with "Let the earth bring forth" and no *bara* (Genesis 1:11-12). That fits this reading, though the text says nothing about process.
+
+The third is **origin**: where a domain's defining capabilities come from. That question is different from the other two, and an answer to them is not an answer to it. A complete account of how an animal's movements are produced, molecule by molecule, describes how its agency is exercised through matter. It does not thereby show that the capability for integrated agency is something matter alone could have produced. Chapter 6 met the same structure at the foundation of the book. Physics describes the behaviour of material things superbly, and yet the book holds, on the author's premise, that matter is constituted within an order that is not itself material. A complete description of operation in one vocabulary does not settle origin.
+
+On that third question the author's position is definite. The next section states it.
+
+## Ontological discontinuity within teleological unity
+
+The author's principle can be put in one sentence. **Emergence is permitted within each domain, but the defining capabilities of a later creative domain do not emerge from the earlier ones.** The book calls this the **non-emergence principle**.
+
+Within the physical domain (B1), structures and higher-order properties may develop through the permitted processes of constrained chance and regular law: atoms, crystals, stones and stars, and the sustained organisation of living cells. Within the domain of animate creatures (B2), bodies, behaviours, kinds and ecosystems may develop by the processes available there. Within the domain of persons (B3), knowledge, language, culture, technology, institutions and relationships develop through the exercise of human capabilities. All of that is emergence and formation, and the book welcomes it.
+
+But the defining repertoire of B2, the integrated capabilities of animate creatures (Chapter 11), is not derivable from B1 alone. And the defining capabilities of B3, personal, moral and spiritual agency (Chapter 12), are not derivable from B2, nor from B1 and B2 together. They required distinct creative introduction.
+
+The reason for holding this is theological. On the author's reading of Genesis 1, God's distinct creative acts are purposeful and meaningful. If the defining capabilities of the second domain were already entirely generable by the first, the second creative act would have no corresponding ontological work to do. The distinct act is understood as introducing genuinely new capability. That is a foundational premise of the framework. The book reasons from it, and does not treat it as a conclusion waiting on proof that no conceivable natural mechanism could ever produce what B2 introduced. No ontology establishes its foundational premises by eliminating every imaginable alternative, and none is asked to here.
+
+This does not mean that animals have no physics, or that persons lack what animals have. The domains are **cumulative**: each includes what came before. They are **mutually compatible**: what is introduced later works with and through what was already there. And they are **intrinsically coupled**: an animal's agency is exercised through chemistry, and a person's choice through a body. The discontinuity concerns the origin of a capability. It is not a gap in the physical chain of operation.
+
+The author compresses this into two formulas, and each phrase does work.
+
+*Ontological discontinuity within teleological unity.* The domains differ in what they are fundamentally able to do, and the later is not the unfolding of the earlier: that is the discontinuity. Yet they belong to one intention and were constituted together for one purpose (Chapter 4): that is the unity, *teleological* because it is a unity of end or purpose. Neither cancels the other. Discontinuity without unity would give a world of unconnected kinds, joined by interfaces nobody could explain. Unity without discontinuity would give one kind of thing at different degrees of complexity, the flat world Chapter 1 refused.
+
+*Distinct in origin, irreducible in capability, inseparable in intended function.* Distinct in origin: each domain begins in its own creative act. Irreducible in capability: what is new in it is not a rearrangement of what came before, however sophisticated. Inseparable in intended function: none was made to stand alone. The physical order was made to be lived in by creatures and persons. Animate creatures were made to share a world with persons. Persons were made to act through bodies, among creatures, within a physical world. Take away the earlier domain and the later cannot act. Take away the purpose of the later, and the earlier loses what it was for.
+
+What does "not derivable" mean? Appendix E states it with care, keeping apart two things that are easily confused: *configurations*, the arrangements a domain can form, and *capabilities*, what those arrangements can do. The physical domain can form an immense range of configurations, and they can do a great deal, including the self-maintaining life of a cell. The principle says that the integrated repertoire of animate creatures is not among the things the physical domain's configurations can do by themselves, although many of its constituents are: motion, chemical sensing, the springiness of a tendon. The definitions clarify the premise. They do not prove it, and they set no programme of testing every conceivable mechanism.
+
+Where this meets evolutionary biology, five things should be kept apart:
+
+1. the observations: fossils, genomes, comparative anatomy and development;
+2. the theoretical explanations that organise them;
+3. the reconstruction of biological history;
+4. inferences about which mechanisms were sufficient;
+5. the ultimate interpretation of origin.
+
+Evolutionary theory is supported by substantial evidence and gives detailed explanatory models of that history, and nothing here dismisses them. The author's premise disputes no observation. It concerns the last two levels: whether the processes biology describes were by themselves sufficient to originate the capability domains of animate and personal life, and what that origin ultimately is. At those levels the mainstream claim of sufficiency is also an inference and an interpretation, not an observation. The two positions do not stand on the same kind of evidence, and their disagreement has not been settled empirically. The book states each as accurately as it can and leaves the comparison to the standards of Chapter 2. **Status:** the author's theological and metaphysical premise; the formal definitions are working definitions (Appendix E).
+
+The principle needs no hidden fluid, no special substance and no invented microphysics. What is introduced is a repertoire of capability, a new range of what creatures can receive, integrate and do, realised in bodies built from the same created order as everything else. And it concerns origin, not formation. How far living kinds have changed over time, and by what means, remains a question on which Christians who share this book's commitments disagree (Chapter 11).
+
+## Continuity of form, explained
+
+This changes the shape of the chapter's argument, and strengthens it.
+
+The argument said that a relation-first ontology offers continuity of form from the physical to the personal. That claim stands, but it must not be read as saying that personal life emerges from the physical. It does not. What appears in animate agency, and in personal and moral life, is new in kind. It is introduced by creative act, and it appears *within* a base that already has its form.
+
+Why should the base have that form at all? Until now the book could only observe the continuity. Anticipatory coherence explains it. The physical order was constituted in view of the creatures and persons who would live in it (Chapter 4). A relational foundation is what that anticipation looks like at the base. It is an order in which differences become consequences, identities carry their history, and wholes are held together by the relations of their parts. That is fitting, because the persons for whom it was made live by promise, memory and belonging.
+
+The comparison with object-first ontologies sharpens too. Every account must cross the boundaries between physical, animate and personal reality somehow. On this framework, a gap of *capability* lies at each of those boundaries for every ontology, and the book's theology fills it by creative act. An ontology whose fundamental entities are individuated apart from constitutive relation faces a second gap as well, a gap of *form*. Constitutive relation has to appear for the first time at some higher level, with nothing in the base fitted to receive it. A relation-first ontology faces only the first gap, because its base is fitted to what is introduced into it. A powers ontology narrows the second gap, since powers are already directed beyond their bearers, and the book counts that as convergence, not refutation. None of this derives moral truth from physics. And it answers more than the question whether a world built this way could work. It offers an account of why this arrangement exists as the mutually fitted whole it is: a physical order whose very form anticipates the creatures and persons who live in it. Its warrant is comparative, and it rests on global coherence.
 
 ## A second case: the poisoned river
 
@@ -89,8 +137,8 @@ Scripture speaks of exactly this reach, in which human wrongdoing is received by
 > `Hear the word of the LORD, ye children of Israel: for the LORD hath a controversy with the inhabitants of the land, because there is no truth, nor mercy, nor knowledge of God in the land. By swearing, and lying, and killing, and stealing, and committing adultery, they break out, and blood toucheth blood. Therefore shall the land mourn, and every one that dwelleth therein shall languish, with the beasts of the field, and with the fowls of heaven; yea, the fishes of the sea also shall be taken away.`
 > *Hosea 4:1-3*
 
-> `For the earnest expectation of the creature waiteth for the manifestation of the sons of God. For the creature was made subject to vanity, not willingly, but by reason of him who hath subjected the same in hope… For we know that the whole creation groaneth and travaileth in pain together until now.`
-> *Romans 8:19-20, 22*
+> `For the earnest expectation of the creature waiteth for the manifestation of the sons of God. For the creature was made subject to vanity, not willingly, but by reason of him who hath subjected the same in hope, Because the creature itself also shall be delivered from the bondage of corruption into the glorious liberty of the children of God. For we know that the whole creation groaneth and travaileth in pain together until now.`
+> *Romans 8:19-22*
 
 Hosea's land mourns because of the people's lying and killing. Paul's whole creation groans. Scripture consistently presents human moral life and the created world as bound together, so that wrong done by persons is received in the land, and the redemption of persons concerns the whole creation. The book does not claim that a relational physics *explains* these texts. Their explanation is theological. The claim is that a relational account of the material world sits naturally with the world they describe, while an account of sealed and indifferent objects makes them sound like poetry about a reality that is not really like that.
 
@@ -100,7 +148,7 @@ The author goes further. On the author's account the created order is designed t
 
 This argument bears on Christian faith in a particular way.
 
-Scripture describes a world in which relation is fundamental at every level. God makes humanity in his image and declares that it is not good for the man to be alone (Genesis 2:18). He binds himself to his people by covenant. He calls them to love, to keep faith and to bear one another's burdens. In Christ he reconciles "all things unto himself… whether they be things in earth, or things in heaven" (Colossians 1:20). If the physical world were, at bottom, a world in which nothing is constituted by its relations, this scriptural world would rest on a creation of a different kind, and the transition would need explaining. If the physical world is relational from its foundation, created by the God in whom "all things consist", then the relational life Scripture describes is the fulfilment, at its own level, of the grain of the whole creation. That does not prove the gospel. It removes one reason for thinking the gospel must be about a world other than the one we physically inhabit.
+Scripture describes a world in which relation is fundamental at every level. God makes humanity in his image and declares that it is not good for the man to be alone (Genesis 2:18). He binds himself to his people by covenant. He calls them to love, to keep faith and to bear one another's burdens. In Christ he reconciles "all things unto himself; by him, I say, whether they be things in earth, or things in heaven" (Colossians 1:20). If the physical world were, at bottom, a world in which nothing is constituted by its relations, this scriptural world would rest on a creation of a different kind, and the transition would need explaining. If the physical world is relational from its foundation, created by the God in whom "all things consist", then the relational life Scripture describes is the fulfilment, at its own level, of the grain of the whole creation. That does not prove the gospel. It removes one reason for thinking the gospel must be about a world other than the one we physically inhabit.
 
 ## Coherence, error and convergence
 
@@ -123,10 +171,12 @@ There is also a reason this matters for global coherence in particular. Global c
 The chapter can now complete what Chapter 1 began. Creation contains distinct categories of reality, and relation appears in each of them differently.
 
 - In the **physical** world, relation is constraint, equivalence, coordination and the carriage of distinctions (Chapters 3 to 9).
-- In the **living** world, it becomes metabolism, signalling, templating and repair (Chapter 11).
+- In the **living** world, it becomes metabolism, signalling, templating and repair, and in animate creatures perception, movement and pursuit (Chapter 11).
 - In the **personal** world, it becomes address and response, knowledge and love, promise and trust (Chapter 12).
 - In the **moral** world, it becomes obligation, rightness and wrong (Chapter 13).
 - In the **spiritual** world, it becomes communion with God.
 - God's relation to creation is that of Creator to creature. It belongs to no category within creation, and every created relation depends on it.
+
+These categories are not the same as the three creative domains of Chapter 1, and the difference matters for what follows. Categories are kinds of reality. Domains mark where new capability enters. The two cut across each other. The living category spans all three domains: a root, a blackbird and a person are all alive. The physical runs through all of them, since animals and persons are embodied. Animate agency belongs to the second domain, and persons share it. Personal and moral agency, as creaturely capacities, belong to the third. The spiritual and moral order itself is not a domain introduced by any of the three acts. On the author's premise it is prior to them all in being and purpose, and persons are created able to take part in it. Figure 5's caption says that the categories are "not layers built one out of another". The principle of the previous sections says the same of the domains.
 
 The same word, *relation*, is used across all these categories, and it is used truly. What runs through them is a continuity of form, not a single nature. The remaining chapters take the categories one at a time, beginning with life, and show how each stands within a relational creation without being swallowed by it.

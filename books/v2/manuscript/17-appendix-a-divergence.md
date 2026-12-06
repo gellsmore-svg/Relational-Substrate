@@ -30,6 +30,8 @@ The body of this book builds a positive account and spends little time on altern
 
 **Embodiment-constituted personhood.** This view holds that to be a person is simply to be a certain kind of body. *Divergence:* the Trinity (Chapter 12).
 
+**Unrestricted emergentism.** Many naturalist accounts, and some theistic ones, hold that animal agency, mind and personhood arise from physical organisation alone, by natural processes, as ever more complex arrangements of what was already there. *Divergence:* the book accepts emergence within each created domain, and every mechanism by which living and personal capacities operate (Chapters 10 and 11). It holds, as the author's premise, that the defining capabilities of animate creatures and of persons were introduced by distinct creative acts and are not derivable from what came before (Chapter 10). The disagreement concerns sufficiency and ultimate interpretation, not observation, and it has not been settled empirically.
+
 **Annihilationism and universalism without judgment.** The first holds that death ends the person. The second holds that all will be restored without moral reckoning. *Divergence:* Scripture teaches universal resurrection, to life or to judgment (John 5:28-29; Matthew 25:46).
 
 ## Knowledge

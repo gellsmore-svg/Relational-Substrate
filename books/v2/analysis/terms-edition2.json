@@ -340,6 +340,65 @@
     "opportunity",
     "succession"
    ]
+  },
+  {
+   "id": "anticipatory-coherence",
+   "term": "anticipatory coherence",
+   "aliases": [],
+   "requires": [
+    "bara-acts"
+   ]
+  },
+  {
+   "id": "bara-acts",
+   "term": "creative act",
+   "aliases": [
+    "creative acts",
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "requires": []
+  },
+  {
+   "id": "capability-domain",
+   "term": "capability domain",
+   "aliases": [
+    "capability domains"
+   ],
+   "requires": [
+    "bara-acts"
+   ]
+  },
+  {
+   "id": "non-emergence",
+   "term": "non-emergence",
+   "aliases": [
+    "non-emergence principle"
+   ],
+   "requires": [
+    "capability-domain"
+   ]
+  },
+  {
+   "id": "suitability",
+   "term": "suitable",
+   "aliases": [
+    "suitability",
+    "anticipatorily suitable"
+   ],
+   "requires": [
+    "anticipatory-coherence",
+    "possibility"
+   ]
+  },
+  {
+   "id": "macro-agency",
+   "term": "macroscale integrated agency",
+   "aliases": [],
+   "requires": [
+    "bara-acts"
+   ]
   }
  ]
 }
