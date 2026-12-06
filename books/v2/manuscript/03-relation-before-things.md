@@ -74,6 +74,34 @@ A also meets pressure from physics. Material individuals are created and destroy
 
 The comparison is clear without being final. B does best on economy and on integration across domains, provided its debt can be paid. On this comparison alone, C remains open. A in its plain form carries the heaviest burden. One caution keeps this honest. B is a family, not only this book's view. A realist reading of quantum fields, on which particles are excitations of a field that is not itself a material object, belongs to it too. The considerations from physics favour the family. They do not single out its relational member, which has to be argued for on its own grounds.
 
+## Counting the cost
+
+What the last few pages did with A, B and C has a name in this book, because it will be done again. An account of reality is like a business plan. It is easy to describe what a plan will achieve and harder to set out, honestly, everything it will cost. A plan that lists its revenues and leaves out its debts can look better than a sounder plan that declares both. The fair way to compare plans is to insist that every one of them is **fully costed**.
+
+A **fully costed ontology** declares seven things about itself:
+
+1. its **foundational commitments**, what it takes as basic;
+2. its **observational support**, what it can point to;
+3. its **inferential dependencies**, which steps of reasoning it relies on;
+4. its **explanatory achievements**, what it explains well;
+5. its **unresolved questions**, what it has not yet explained;
+6. its **additional assumptions**, what it has to add to make the account work;
+7. **what would materially weaken it**, the findings that would count against it.
+
+The comparison just made, set out in that form, looks like this.
+
+| | A: material fundamentality | B: non-material foundation (relational form) | C: two fundamental orders |
+| --- | --- | --- | --- |
+| Commitments | Material entities are basic | One relational created order is basic; matter is constituted within it | Material entities and a relational order are both basic |
+| Achieves | Simplicity of picture; fits everyday experience | Explains interoperability as part of what being constituted means; integrates across domains | Explains interoperability by a common order |
+| Unresolved | Why every kind's capacities match every other's | How stable material individuals arise within a non-material order (a debt of mechanism) | Why independent material entities fit the order so exactly |
+| Added assumptions | Directed natures, or a governing order, or brute matching | None beyond the order itself, if the debt is paid | A second fundamental order |
+| Weakened by | Failure to explain matching without becoming B or C | Failure, over time, to give any account of how individuals arise | An account showing the second order to be redundant |
+
+The table adds nothing new to the argument. What it does is make the debts as visible as the achievements, for B as much as for its rivals. That is the discipline of Chapter 2 applied to ontology: one standard, the same questions, and nothing kept off the books.
+
+One boundary needs marking clearly, because two questions are easily confused. The comparison of A, B and C concerns what *physical reality* is founded on. It does not concern whether the capabilities of animals and persons emerged from physical ones. These are separate questions, and their answers can be combined in any way. Someone could hold Proposition B and believe that animal and human capacities arose entirely by natural processes. Someone else could hold Proposition A and believe that animals and persons were specially created. The book holds B in its relational form, and, separately, the author's premise that later creative acts introduced new capability. The second question has its own costing, set out in Chapter 10 and applied in Chapters 11 and 12. Nothing in this chapter answers it.
+
 ## The claim: relation is foundational
 
 The Relational Substrate project makes a definite proposal in response. It can be stated in one sentence. **What is most fundamental about created physical reality is relation.** Whatever appears as a stable, distinct unit, such as an atom, a stone or a star, appears as a configuration within relation, never as an item that first exists independently and then participates in relations secondarily.
