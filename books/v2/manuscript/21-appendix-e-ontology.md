@@ -211,6 +211,29 @@ A definition is not a claim, so it takes no status. Where the register lists one
 | Coherence is not certainty; it is a logical rationale contributing to inferential precision | Ontological inference |
 | The central question: what account most coherently explains why this entire arrangement exists as the particular, mutually enabling whole that it is | Methodological principle |
 | Animals interpret their environment operationally; B3 interpretation is reflective, conceptual and accountable | Ontological inference (the author's distinction) |
+| **Revision 2.8.2 entries** (E.12) | |
+| Deductive proof (within axioms and rules) and empirical warrant (observationally constrained, possibly very strong, not exhaustive) are distinct achievements | Methodological principle |
+| A successful mathematical description of behaviour does not by itself establish the intrinsic ontology of what it describes | Ontological inference |
+| **Evidential symmetry**: neither emergence nor non-emergence is privileged by the familiarity of its framework; equal scrutiny is not equal weight | Methodological principle |
+| Seven propositions kept apart: organisational emergence, development and adaptation, historical continuity, expression, mechanism, origination, sufficiency | Methodological principle |
+| That a later domain operates through an earlier one does not establish that the earlier originates it; failure to find an origination mechanism does not establish impossibility | Ontological inference |
+| **Capability**, **conditions of expression**, **origination**; operation and formation explain conditions of expression, origin is origination | Working definitions |
+| **Suitability** (able to support) and **sufficiency** (able to originate) are distinct; earlier domains are suitable for later ones without being sufficient to originate them | Working definitions; the denial of sufficiency is the author's premise (E.11) |
+| Three descriptive tiers: component mechanisms, higher-order organisation, whole-agent capability; levels of investigation, not domains | Methodological principle |
+| The comparative evidential audit: observed, inferred and assumed columns, rows by tier, the same observed column for every account | Methodological principle |
+| Organisational novelty, including macroscopic multicellularity, can originate under laboratory selection | Empirical observation (`analysis/v2.8.2-research-record.md`) |
+| Gradient-following, route-finding and self-propulsion occur in non-living chemical systems | Empirical observation |
+| No established demonstration of the origination of an integrated animal repertoire from non-animal life was found in a bounded search | Empirical observation (scope-limited; not a survey) |
+| Four kinds of absence: not yet made; sought but not obtained; reasonably expected; inaccessible to present methods | Methodological principle |
+| The correspondence between Scripture's distinct creative acts and the persistence of major capability discontinuities in observational knowledge | Candidate coherence factor (weight conditional on the expectation question; E.12) |
+| **Fully costed ontology**: every account declares commitments, support, dependencies, achievements, unresolved questions, added assumptions, and what would weaken it | Methodological principle |
+| Accepting evolutionary mechanisms is not metaphysical naturalism | Ontological inference |
+| Three functional modes of carry: **propagation**, **retention**, **transduction**; complementary, composable, not stages | Working definitions (within the RS working hypothesis) |
+| Light's amplitude and phase relations can be mapped into atomic coherence, retained, moved as a matter wave and written back into light | Empirical observation (Liu et al. 2001; Phillips et al. 2001; Ginsberg et al. 2007) |
+| What survives such changes of embodiment is a relational invariant: a relevant equivalence class, not a continuing material individual | RS working hypothesis (agrees with the established polariton account at the level of mechanism) |
+| The functional modes recur across B1, B2 and B3 as structural analogy, without ontological identity, and explain no origination | RS working hypothesis (interpretive development) |
+| How expected-observation arguments apply to cross-domain origination, given timescales and population sizes | Open question (E.12) |
+| Whether laboratory organisational novelty alters the estimate of B1's reach toward the B2 repertoire | Open question (E.12) |
 
 ## E.3 T0
 
@@ -253,6 +276,14 @@ distinction → preserved dependency → consequence
 - an **identity coherer** is a relational organisation able to preserve or reconstruct consequentially relevant identity from variations received through a compatible interface. It works chiefly on the receiving side.
 
 Neither is a substance, a field or an oscillation by definition. The carrier's preservation of distinctions also does cohering work, and one process can organise and cohere at once. The working reading is that organiser and coherer are T-C-R's transmitting and receiving roles specialised to identities. Whether they are anything more basic is open.
+
+**Functional modes (revision 2.8.2).** The grammar does not require travel, a separate carrier or the continuity of one physical vehicle. Within it, three functional modes of *carry* are distinguished. They describe how a consequential distinction is preserved, and they add no new operation to the substrate.
+
+- **Propagation**: the preservation of consequential distinctions across spatial separation. Ripples on a pond, signal fires, light from the stone.
+- **Retention**: the preservation of consequential distinctions across temporal succession without requiring spatial propagation. What is retained stays available for later reception. A footprint, a written page, a memory, an atomic coherence holding the imprint of a stopped light pulse.
+- **Transduction**: the preservation or transformation of consequentially relevant distinctions across changes in their mode of physical embodiment. Voice to current to radio to light, or light to atomic state and back. Transduction requires compatibility between the two forms of embodiment, which joins it to receiver compatibility above.
+
+The modes are complementary. They overlap, compose and recur, and they are not stages in a fixed sequence. A single process can use all three. In the Hau-group experiments (Chapter 7; `analysis/v2.8.2-research-record.md`) the amplitude and phase relations of a light pulse are propagated as light, transduced into collective atomic coherence, retained there, propagated as a travelling matter wave to a second atom cloud, and transduced back into light. T-C-R is not replaced by a pipeline of five or six compulsory steps. **Status:** working definitions (functional vocabulary within the RS working hypothesis). The experiments themselves are empirical observations; the reading of what they preserve as a relational invariant is an RS working hypothesis.
 
 **Manifestation.** A consequence-preserving relationship holds between distinctions in the underlying order and the manifest world. Its architecture is not known. The substrate and the manifest world might be two descriptions of one fact, different resolutions of one order, related by an unknown mapping, or related in a way not yet conceived. The book does not say that the invisible is "transformed" into the visible.
 
@@ -518,6 +549,8 @@ not sufficient to          ⟨R2⟩ ∉ Cap(C1)
 
 The definitions clarify the premise. They do not prove ultimate ontology, and they set no research requirement: nothing in the book depends on computing Conf or Cap, or on showing that no conceivable mechanism could realise ⟨R2⟩. How the creative act stands to the configurations through which R2 operates, whether by making reachable what B1 admits but cannot reach or by adding to what is admissible, the model leaves open. **Status:** working definitions (formal). The two non-membership statements express the author's theological and metaphysical premise.
 
+*What the formalism does and does not do (revision 2.8.2).* The model specifies the author's proposition and draws out its implications. It does not independently demonstrate that ⟨R2⟩ lies outside Cap(C1), or that ⟨R3⟩ lies outside Cap(C2). A rival account can be written in exactly the same notation by asserting ⟨R2⟩ ∈ Cap(C1), and the notation cannot decide between the two. What decides between them, so far as anything does, is the comparative audit of E.12. The formalism's value is that it makes the two claims precise enough to compare. It also shows where each account carries its explanatory debt: the author's account at the creative act, and the emergentist account at a demonstration of sufficiency. The admissibility/reachability question above remains open. It is listed among the author's decisions in `analysis/v2.8.2-author-decisions.md`, and it is not settled here.
+
 **Principles (Chapters 4 and 10).**
 
 - *Non-emergence:* emergence is permitted within each domain; the defining capabilities of a later domain do not emerge from the earlier ones.
@@ -560,3 +593,65 @@ Capability dependency and operational enablement run in the order of realisation
 *Subordinate research questions, not defects in the model:* which organisms express which parts of the B2 repertoire; how the repertoire differs from engineered control in machines.
 
 **Not adopted.** Physical retrocausality. Any identification of B0 with T0. Any one-to-one dictionary mapping of *bara*, *asah* and *yatsar*. Any use of the formal model as evidence of discontinuity in nature. Any vital fluid, special substance or invented microphysics for creative introduction. Any single anatomical or behavioural characteristic, or any checklist, as the test of B2. Locomotion, sensing, complexity or size as its criterion. Any demand that the non-emergence premise wait on proof that no conceivable mechanism could realise B2. Any requirement to compute closures. Any correspondence between B1, B2, B3 and Transmit, Carry, Receive. Any claim that stochastic openness proves libertarian freedom. Any inference from the tidiness of the framework to divine design. Any argument for the Trinity from the number of creative acts. Any new ontological primitive added to make the diagram symmetrical.
+
+## E.12 Evidential symmetry, capability and the comparative audit (adopted in revision 2.8.2)
+
+Revision 2.8.2 adopts the entries below. Their source is the author's brief of 6 December 2026 (`prompts/v2.8.2-evidential-symmetry-brief.md`), which arose from the author's research discussion of 5–6 December 2026 and the optical investigation of 2 December 2026. The supplementary direction supplied with it (`prompts/v2.8.2-readability-direction.md`) removes every length budget from this revision. The research is recorded in `analysis/v2.8.2-research-record.md`, the audit in `analysis/v2.8.2-comparative-evidential-audit.md`, the integration in `analysis/v2.8.2-integration-record.md`, and the challenge in `analysis/v2.8.2-coherence-assessment.md`. Decisions left to the author are listed in `analysis/v2.8.2-author-decisions.md`.
+
+The occasion was a correction. In the collaborative discussion the author's non-emergence premise was at first held to a standard of evidential justification that was not being applied to the competing emergentist accounts. That asymmetry was recognised and corrected. The entries below make the correction part of the book's method, so that it binds the Relational Substrate as strictly as its rivals.
+
+**Empirical warrant and deductive proof (Chapter 2).** These are different achievements. *Deductive proof* establishes a conclusion within stated axioms, definitions and rules; it is the first of the four senses of proof (E.2, revision 2.8.1). *Empirical warrant* is observationally constrained knowledge. It can become extremely strong, strong enough for engineering, prediction and everyday reliance, without amounting to exhaustive ontological knowledge. A successful mathematical description of physical behaviour does not, by itself, establish the intrinsic ontology of what it describes. Not all physical processes are claimed to be stochastic, and not all scientific confidence can be expressed as a number. The book's account of proof as bounded warrant for admitting coherence factors (E.10) is unchanged.
+
+**Evidential symmetry (Chapters 2, 3 and 10).** Neither emergence nor non-emergence receives preferential ontological status merely because it belongs to a familiar scientific, philosophical or theological framework. Seven propositions are kept apart, because they have different kinds and strengths of warrant:
+
+1. observed organisational emergence;
+2. observed development and adaptation;
+3. inferred evolutionary and historical continuity;
+4. observed expression of a capability;
+5. the mechanism through which a capability operates;
+6. the origination of a capability;
+7. the ontological sufficiency of an earlier domain to originate a later capability.
+
+That B2 operates through B1 does not by itself establish that B1 originates B2. That B3 operates through B1 and B2 does not by itself establish that they originate B3. Conversely, failure to establish an origination mechanism does not establish that origination is impossible. The author's premise, that the distinct creative acts introduce capabilities not previously generable within created order, is theological in origin. It is not an argument from scientific ignorance, and the book does not present it as one. Any claim that the capabilities of later domains are wholly derivable from earlier ones receives equivalent scrutiny. Symmetry of scrutiny is not equality of weight: two accounts examined by the same standard may still differ greatly in plausibility, and the audit is how the difference is found.
+
+**Capability, conditions of expression, origination (Chapters 4, 10, 11 and 12).**
+
+- **Capability**: what a domain or entity is able to do.
+- **Conditions of expression**: the configurations, mechanisms and circumstances through which a capability becomes consequential.
+- **Origination**: how the capability first became available within created order.
+
+Chapter 10's three questions map onto these. *Operation* and *formation* are the two ways of explaining a capability's conditions of expression: how it is exercised through mechanisms, and how the configurations that exercise it come to be. *Origin* is origination. An explanation of the conditions of expression is not necessarily an explanation of origination. An observed developmental acquisition of a capability within an existing domain, such as a young bird learning to fly, is not necessarily the introduction of a new capability domain.
+
+**Suitability and sufficiency (Chapter 4).** An earlier domain may be comprehensively *suitable* to support later capabilities without being *sufficient* to originate them. This refines E.11's "sufficient to support, not sufficient to originate", using one word for each half. Suitability is what anticipatory coherence predicts. Sufficiency to originate is what the non-emergence premise denies. **Status:** working definitions; the denial is the author's premise (E.11).
+
+**Three descriptive tiers (Chapters 10, 11 and 12).** Evidence about a capability is sorted by the level it describes:
+
+- **Tier 1, component mechanisms**: individual physical, chemical, biological or neurological processes, such as molecular signalling, chemotaxis in a single cell, muscular action, neural activation and elastic energy storage;
+- **Tier 2, higher-order organisation**: the coordination of many components, including collective behaviour, feedback, self-organisation, multicellular development and functional integration. Genuine organisational emergence belongs here;
+- **Tier 3, whole-agent capability**: the consequential operation of an integrated agent as a whole, exercising a repertoire of mutually coordinated capabilities. At B2 this is macroscale integrated agency; at B3, embodied personal, relational, reflective and morally accountable agency.
+
+The tiers are levels of investigation. They are not further ontological domains and not further creative acts. Observations at different tiers are not interchangeable evidence for the origination of an integrated capability. Nor is a Tier 1 or Tier 2 observation dismissed because it does not by itself establish a whole transition; its cumulative significance is assessed.
+
+**The comparative evidential audit (Chapters 10, 11 and 12).** For each creative boundary, each account is set out in three columns: what is **observed** (measured or seen), what is **inferred** from the observations, and what is **assumed** (the further ontological, theological or philosophical commitments the account requires). Rows follow the three tiers, and historical evidence (fossil, genetic, developmental, comparative-anatomical) has its own row, as evidence for historical continuity. The observed column is identical for every account. Evidence is not allocated selectively to the ontology it favours. The audit for B1→B2 and B2→B3 is in `analysis/v2.8.2-comparative-evidential-audit.md`, and Chapters 11 and 12 summarise it. Its purpose is to expose explanatory debts, not to conceal them. The author's guiding observation: "A claim that survives being placed alongside uncomfortable evidence is worth more than one that only survives being kept away from it."
+
+**Four kinds of absence (Chapters 2 and 16).**
+
+1. an observation **not yet made**;
+2. an observation **actively sought but not obtained**;
+3. an observation that a hypothesis would lead us **reasonably to expect** under specified investigative conditions;
+4. an observation that existing methods **cannot adequately access**.
+
+The absence of an expected observation may legitimately bear on comparative plausibility when the expectation, the investigative opportunity and the sensitivity of detection are all sufficiently warranted. Absence is not automatically evidence of impossibility. Technological advance does not by itself guarantee that a historical or ontological transition should already have been reproduced. The author's observation concerns the correspondence between Scripture's distinction of creative acts and the apparent persistence of major capability discontinuities in observational knowledge. It is admitted as a *candidate coherence factor* (E.10), with a weight the audit's absence analysis sets. It is not admitted as evidence of discontinuity. **Status:** methodological principle (the four kinds); candidate coherence factor (the correspondence), conditional on the expectation question recorded as open below.
+
+**A fully costed ontology (Chapters 3 and 10).** Every competing account declares: its foundational commitments; its observational support; its inferential dependencies; its explanatory achievements; its unresolved questions; its additional ontological assumptions; and what would materially weaken its comparative plausibility. The accounts examined include physicalist emergence, non-reductive physicalism, powers ontologies, field-first ontologies, theological accounts that permit natural emergence, and the author's. Accepting evolutionary mechanisms is not metaphysical naturalism, and the two are never run together. Chapter 3's comparison of Propositions A, B and C, which concerns what physical reality is founded on, is a different question from cross-domain capability emergence, and the two comparisons are kept apart.
+
+**T-C-R across the domains, with the functional modes (Chapter 7).** Propagation, retention and transduction (E.4) recur at each domain. In B1 they appear as optical storage, physical propagation, material memory and signal conversion. In B2 they appear as sensory transduction, biological memory, integrated perception and adaptive action. In B3 they appear as the retention of meaning, communication, reflective interpretation and personal relationship. Four relations are kept apart (E.10): structural analogy, representation, causal connection and ontological identity. A common relational grammar does not make physical information, biological perception, conscious understanding and spiritual reality one kind of thing. Neither T-C-R nor its modes explains the origination of B2 or B3. **Status:** RS working hypothesis (interpretive development).
+
+**Open questions (added in revision 2.8.2).**
+
+- Whether laboratory origination of substantial organisational novelty (Tier 2; for example macroscopic multicellularity evolved under selection) should alter the comparative estimate of how far B1 reaches toward the B2 repertoire.
+- What expectation, if any, a sufficiency hypothesis generates for laboratory or field observation of the origination of integrated agency, given the timescales and population sizes involved. The weight of the absence-based coherence factor depends on the answer.
+- How engineered autonomous systems bear on the B2 criteria, given that they are designed and introduced by persons.
+- How a creative act is best represented in the admissibility/reachability distinction (E.11; carried forward).
+
+**Not adopted.** Any use of the audit to manufacture proof for the author's ontology. Any claim that continued non-observation demonstrates impossibility. Any numerical probability for cross-domain origination, for or against. Any claim that the optical experiments show information existing without embodiment, the survival of an original material individual, or the unique necessity of the Relational Substrate. Any new substrate operation for retention or transduction. Any compulsory multi-stage pipeline in place of T-C-R. Any definition of B2 as whatever B1 cannot produce, or of B3 as whatever animals cannot do. Any reduction of personhood to the observable performance of capabilities.
