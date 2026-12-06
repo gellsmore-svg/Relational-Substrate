@@ -17,6 +17,11 @@
       "alias": "constraint-lab-engine",
       "path": "constraint-lab/tests/test_engine.py",
       "ref": "ddbbe5ea1d90761d067bada0f97bc8d2821eb381"
+    },
+    {
+      "alias": "cbo-second-edition",
+      "path": "books/coherent-biblical-ontology-second-edition.md",
+      "ref": "479434c6172133d1c7d301ae18a620a7c5f321cf"
     }
   ],
   "expect": []

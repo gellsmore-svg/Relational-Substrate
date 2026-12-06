@@ -99,6 +99,8 @@ Relationships point up the chain: Requirement specifies Model serves Outcome del
 - `outcome-research-delivers-intent-research` delivers: `outcome-research` → `intent-research`
 - `outcome-shared-delivers-intent-shared` delivers: `outcome-shared` → `intent-shared`
 - `outcome-verification-delivers-intent-verification` delivers: `outcome-verification` → `intent-verification`
+- `proposition-admissibility-created-depends_on-proposition-admissibility` depends_on: `proposition-admissibility-created` → `proposition-admissibility`
+- `proposition-admissibility-created-owned_by-domain-physics` owned_by: `proposition-admissibility-created` → `domain-physics`
 - `proposition-admissibility-owned_by-domain-physics` owned_by: `proposition-admissibility` → `domain-physics`
 - `proposition-coherence-not-truth-owned_by-domain-metaphysics` owned_by: `proposition-coherence-not-truth` → `domain-metaphysics`
 - `proposition-created-world-owned_by-domain-theology` owned_by: `proposition-created-world` → `domain-theology`
@@ -108,10 +110,12 @@ Relationships point up the chain: Requirement specifies Model serves Outcome del
 - `realisation-delivery-references-foundation-relational-substrate` references: `realisation-delivery` → `foundation-relational-substrate`
 - `realisation-research-references-foundation-relational-substrate` references: `realisation-research` → `foundation-relational-substrate`
 - `realisation-verification-references-foundation-relational-substrate` references: `realisation-verification` → `foundation-relational-substrate`
+- `requirement-book-local-depends_on-proposition-relational-primacy` depends_on: `requirement-book-local` → `proposition-relational-primacy`
 - `requirement-book-local-depends_on-requirement-shared-substrate` depends_on: `requirement-book-local` → `requirement-shared-substrate`
 - `requirement-book-local-specifies-model-book` specifies: `requirement-book-local` → `model-book`
 - `requirement-delivery-local-depends_on-requirement-shared-substrate` depends_on: `requirement-delivery-local` → `requirement-shared-substrate`
 - `requirement-delivery-local-specifies-model-delivery` specifies: `requirement-delivery-local` → `model-delivery`
+- `requirement-research-local-depends_on-proposition-relational-primacy` depends_on: `requirement-research-local` → `proposition-relational-primacy`
 - `requirement-research-local-depends_on-requirement-shared-substrate` depends_on: `requirement-research-local` → `requirement-shared-substrate`
 - `requirement-research-local-specifies-model-research` specifies: `requirement-research-local` → `model-research`
 - `requirement-shared-substrate-specifies-model-shared` specifies: `requirement-shared-substrate` → `model-shared`

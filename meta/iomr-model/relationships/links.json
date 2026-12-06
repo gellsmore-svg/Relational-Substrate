@@ -315,5 +315,33 @@
       "revision": "b44a19a995b9f783e5c9359477151b6be8c7576fbba195a8b9ba12e5274f1334",
       "compatibility": "exact"
     }
+  },
+  {
+    "type": "owned_by",
+    "from": "proposition-admissibility-created",
+    "to": "domain-physics",
+    "rationale": "The created-order reading of admissibility stays in the physics domain with the model result.",
+    "id": "proposition-admissibility-created-owned_by-domain-physics"
+  },
+  {
+    "type": "depends_on",
+    "from": "proposition-admissibility-created",
+    "to": "proposition-admissibility",
+    "rationale": "The created-order hypothesis and the model result are distinct claims from one source row.",
+    "id": "proposition-admissibility-created-depends_on-proposition-admissibility"
+  },
+  {
+    "type": "depends_on",
+    "from": "requirement-book-local",
+    "to": "proposition-relational-primacy",
+    "rationale": "The book reading depends on the central thesis and does not absorb the rest of the foundation.",
+    "id": "requirement-book-local-depends_on-proposition-relational-primacy"
+  },
+  {
+    "type": "depends_on",
+    "from": "requirement-research-local",
+    "to": "proposition-relational-primacy",
+    "rationale": "The research reading depends on the central thesis and does not absorb the rest of the foundation.",
+    "id": "requirement-research-local-depends_on-proposition-relational-primacy"
   }
 ]

@@ -1053,23 +1053,25 @@
     "id": "proposition-created-world",
     "type": "Proposition",
     "name": "Created world",
-    "description": "The manuscript status table marks this row as a scriptural/theological constraint. This record copies that label. It does not restate the doctrine.",
+    "description": "God created a real world, distinct from himself, and upholds it.",
     "status": "planned",
     "metadata": {
-      "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+      "inference": "The claim is the Appendix E sentence. The scriptural label is role and warrant, not a substitute for the sentence.",
       "authority": {
         "context": "foundation-relational-substrate",
         "kind": "foundation"
       },
       "evidence": [
-        "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1162"
+        "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#God created a real world, distinct from himself, and upholds it"
       ],
       "epistemic": {
         "statement_type": "premise",
+        "role": "scriptural/theological constraint",
+        "applicability": "created world",
         "warrant": {
           "kind": "revelation",
           "grounds": [
-            "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1162"
+            "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#God created a real world, distinct from himself, and upholds it"
           ]
         },
         "adoption": "adopted"
@@ -1089,27 +1091,44 @@
           ],
           "reviewer": "gellsmore-svg",
           "previous_record_digest": null
+        },
+        {
+          "proposal_id": "proposal-8f7dd4b69e3b508f5559cab8",
+          "change_digest": "f40012e3f28ad7d1307ed0ecc961e3969400fbfb13ae8ba415571ee749024f71",
+          "origin": "ai-inferred",
+          "author_claim": "grok",
+          "original_basis": "derived",
+          "original_status": "planned",
+          "inference": "The claim is the Appendix E sentence. The scriptural label is role and warrant, not a substitute for the sentence.",
+          "evidence": [
+            "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#God created a real world, distinct from himself, and upholds it"
+          ],
+          "reviewer": "gellsmore-svg",
+          "previous_record_digest": "a9c65f9f7e9c9b0805179bc2a22d8d45a850fd1cab3639ef2e8efd6eedce283d"
         }
-      ]
+      ],
+      "statement": "God created a real world, distinct from himself, and upholds it."
     }
   },
   {
     "id": "proposition-relational-primacy",
     "type": "Proposition",
     "name": "Relational primacy",
-    "description": "The manuscript status table marks this row as an RS working hypothesis and the central thesis. This record keeps it provisional. It does not adopt it as a proof.",
+    "description": "Created physical order is relational at its foundation.",
     "status": "planned",
     "metadata": {
-      "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+      "inference": "Appendix E keeps this sentence as the central thesis and an RS working hypothesis. The record stays provisional.",
       "authority": {
         "context": "foundation-relational-substrate",
         "kind": "foundation"
       },
       "evidence": [
-        "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1178"
+        "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#Created physical order is relational at its foundation"
       ],
       "epistemic": {
         "statement_type": "hypothesis",
+        "role": "RS working hypothesis",
+        "applicability": "created physical order",
         "warrant": {
           "kind": "unresolved",
           "grounds": []
@@ -1118,7 +1137,7 @@
           {
             "kind": "compatibility",
             "grounds": [
-              "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1178"
+              "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#Created physical order is relational at its foundation"
             ]
           }
         ],
@@ -1139,32 +1158,49 @@
           ],
           "reviewer": "gellsmore-svg",
           "previous_record_digest": null
+        },
+        {
+          "proposal_id": "proposal-8f7dd4b69e3b508f5559cab8",
+          "change_digest": "f40012e3f28ad7d1307ed0ecc961e3969400fbfb13ae8ba415571ee749024f71",
+          "origin": "ai-inferred",
+          "author_claim": "grok",
+          "original_basis": "derived",
+          "original_status": "planned",
+          "inference": "Appendix E keeps this sentence as the central thesis and an RS working hypothesis. The record stays provisional.",
+          "evidence": [
+            "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#Created physical order is relational at its foundation"
+          ],
+          "reviewer": "gellsmore-svg",
+          "previous_record_digest": "f33b70d2c72d262fbbe8ef4e8f55601aca25c84be3c3fc45e322f055ece0a37e"
         }
-      ]
+      ],
+      "statement": "Created physical order is relational at its foundation."
     }
   },
   {
     "id": "proposition-runtime-order",
     "type": "Proposition",
     "name": "Runtime order",
-    "description": "The manuscript status table marks this row as a working definition. The experimental vocabulary has no working-definition status, so this record uses definition and stays provisional.",
+    "description": "the operating, non-conscious created relational order that expresses itself materially; not all that exists",
     "status": "planned",
     "metadata": {
-      "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+      "inference": "Appendix E lists this cell as a working definition. A definition is not given an adoption.",
       "authority": {
         "context": "foundation-relational-substrate",
         "kind": "foundation"
       },
       "evidence": [
-        "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1179"
+        "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#the operating, non-conscious created relational order that expresses itself materially; not all that exists"
       ],
       "epistemic": {
         "statement_type": "definition",
+        "role": "working definition",
+        "applicability": "created runtime order",
         "warrant": {
           "kind": "unresolved",
           "grounds": []
         },
-        "adoption": "provisional"
+        "adoption": "undetermined"
       },
       "basis": "derived",
       "provenance": [
@@ -1181,40 +1217,51 @@
           ],
           "reviewer": "gellsmore-svg",
           "previous_record_digest": null
+        },
+        {
+          "proposal_id": "proposal-8f7dd4b69e3b508f5559cab8",
+          "change_digest": "f40012e3f28ad7d1307ed0ecc961e3969400fbfb13ae8ba415571ee749024f71",
+          "origin": "ai-inferred",
+          "author_claim": "grok",
+          "original_basis": "derived",
+          "original_status": "planned",
+          "inference": "Appendix E lists this cell as a working definition. A definition is not given an adoption.",
+          "evidence": [
+            "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#the operating, non-conscious created relational order that expresses itself materially; not all that exists"
+          ],
+          "reviewer": "gellsmore-svg",
+          "previous_record_digest": "1e1e0fd90e9a4ca92be5dea370d8a84c0354f24f120f1a0dd945f86b5edb3cbc"
         }
-      ]
+      ],
+      "statement": "the operating, non-conscious created relational order that expresses itself materially; not all that exists"
     }
   },
   {
     "id": "proposition-admissibility",
     "type": "Proposition",
-    "name": "Admissibility and tendency",
-    "description": "The manuscript status table splits this row into a mathematical result in models and an RS hypothesis for created order. The demonstration ground cites that label and does not reproduce a proof. The hypothesis part stays unresolved.",
+    "name": "Admissibility in models",
+    "description": "Admissibility (forbidding) is distinct from tendency (favouring).",
     "status": "planned",
     "metadata": {
-      "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+      "inference": "Appendix E gives this one row two statuses. This record keeps the mathematical result in models.",
       "authority": {
         "context": "foundation-relational-substrate",
         "kind": "foundation"
       },
       "evidence": [
-        "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1182"
+        "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#Admissibility (forbidding) is distinct from tendency (favouring)"
       ],
       "epistemic": {
-        "statement_type": "hypothesis",
+        "statement_type": "inference",
+        "role": "mathematical result",
+        "applicability": "formal models",
         "warrant": {
           "kind": "demonstration",
           "grounds": [
-            "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1182"
+            "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#Admissibility (forbidding) is distinct from tendency (favouring)"
           ]
         },
-        "warrants": [
-          {
-            "kind": "unresolved",
-            "grounds": []
-          }
-        ],
-        "adoption": "provisional"
+        "adoption": "adopted"
       },
       "basis": "derived",
       "provenance": [
@@ -1231,30 +1278,49 @@
           ],
           "reviewer": "gellsmore-svg",
           "previous_record_digest": null
+        },
+        {
+          "proposal_id": "proposal-8f7dd4b69e3b508f5559cab8",
+          "change_digest": "f40012e3f28ad7d1307ed0ecc961e3969400fbfb13ae8ba415571ee749024f71",
+          "origin": "ai-inferred",
+          "author_claim": "grok",
+          "original_basis": "derived",
+          "original_status": "planned",
+          "inference": "Appendix E gives this one row two statuses. This record keeps the mathematical result in models.",
+          "evidence": [
+            "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#Admissibility (forbidding) is distinct from tendency (favouring)"
+          ],
+          "reviewer": "gellsmore-svg",
+          "previous_record_digest": "2cd4431b9f599d7ba6255441fe5f7f073517df8059def98b46f8d31d6516c862"
         }
-      ]
+      ],
+      "statement": "Admissibility (forbidding) is distinct from tendency (favouring)."
     }
   },
   {
     "id": "proposition-coherence-not-truth",
     "type": "Proposition",
     "name": "Coherence is not truth",
-    "description": "The manuscript status table marks this row rejected. This record does not use coherence as a warrant that the account is true.",
+    "description": "A coherent account is thereby true.",
     "status": "planned",
     "metadata": {
-      "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
+      "inference": "Appendix E rejects this sentence. The record keeps the rejected sentence and does not replace it with its negation.",
       "authority": {
         "context": "foundation-relational-substrate",
         "kind": "foundation"
       },
       "evidence": [
-        "cbo-alevel:books/coherent-biblical-ontology-a-level.md#L1173"
+        "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#A coherent account is thereby true"
       ],
       "epistemic": {
-        "statement_type": "inference",
+        "statement_type": "hypothesis",
+        "role": "rejected claim",
+        "applicability": "accounts of created order",
         "warrant": {
-          "kind": "unresolved",
-          "grounds": []
+          "kind": "contrary",
+          "grounds": [
+            "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#A coherent account is thereby true"
+          ]
         },
         "adoption": "rejected"
       },
@@ -1273,8 +1339,23 @@
           ],
           "reviewer": "gellsmore-svg",
           "previous_record_digest": null
+        },
+        {
+          "proposal_id": "proposal-8f7dd4b69e3b508f5559cab8",
+          "change_digest": "f40012e3f28ad7d1307ed0ecc961e3969400fbfb13ae8ba415571ee749024f71",
+          "origin": "ai-inferred",
+          "author_claim": "grok",
+          "original_basis": "derived",
+          "original_status": "planned",
+          "inference": "Appendix E rejects this sentence. The record keeps the rejected sentence and does not replace it with its negation.",
+          "evidence": [
+            "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#A coherent account is thereby true"
+          ],
+          "reviewer": "gellsmore-svg",
+          "previous_record_digest": "385708efa1b3395a24600714e57798fd9134d0aa82c3c7cc192f84bd93c6c7fb"
         }
-      ]
+      ],
+      "statement": "A coherent account is thereby true."
     }
   },
   {
@@ -1398,6 +1479,59 @@
           "original_status": "planned",
           "inference": "Experimental consumer model. The record organises a cited manuscript label or a software baseline. It does not restate or revise the source.",
           "evidence": [],
+          "reviewer": "gellsmore-svg",
+          "previous_record_digest": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "proposition-admissibility-created",
+    "type": "Proposition",
+    "name": "Admissibility for created order",
+    "description": "Admissibility (forbidding) is distinct from tendency (favouring).",
+    "status": "planned",
+    "metadata": {
+      "basis": "derived",
+      "statement": "Admissibility (forbidding) is distinct from tendency (favouring).",
+      "inference": "Appendix E gives the same sentence a second status: an RS working hypothesis for created order. It is not the model result.",
+      "authority": {
+        "context": "foundation-relational-substrate",
+        "kind": "foundation"
+      },
+      "evidence": [
+        "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#Admissibility (forbidding) is distinct from tendency (favouring)"
+      ],
+      "epistemic": {
+        "statement_type": "hypothesis",
+        "role": "RS working hypothesis",
+        "applicability": "created order",
+        "warrant": {
+          "kind": "unresolved",
+          "grounds": []
+        },
+        "warrants": [
+          {
+            "kind": "compatibility",
+            "grounds": [
+              "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#Admissibility (forbidding) is distinct from tendency (favouring)"
+            ]
+          }
+        ],
+        "adoption": "provisional"
+      },
+      "provenance": [
+        {
+          "proposal_id": "proposal-8f7dd4b69e3b508f5559cab8",
+          "change_digest": "f40012e3f28ad7d1307ed0ecc961e3969400fbfb13ae8ba415571ee749024f71",
+          "origin": "ai-inferred",
+          "author_claim": "grok",
+          "original_basis": "inferred",
+          "original_status": "planned",
+          "inference": "Appendix E gives the same sentence a second status: an RS working hypothesis for created order. It is not the model result.",
+          "evidence": [
+            "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#Admissibility (forbidding) is distinct from tendency (favouring)"
+          ],
           "reviewer": "gellsmore-svg",
           "previous_record_digest": null
         }
