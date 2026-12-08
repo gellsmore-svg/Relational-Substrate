@@ -1,3 +1,9 @@
+# OWNER DIRECTION — frontier-first model execution (8 December 2026)
+
+Use frontier models for any model-dependent evaluation in this development programme. In Claude/Opus 5.5 sessions, use Opus 5.5 directly for substantive reasoning, not local LLaMA/Gemma/Ollama. Local models are optional future compatibility experiments, never the default or automatic fallback. Capture actual model identity, inputs, outputs and independent evaluation; distinguish coding-agent work, deterministic tests and genuine cognitive execution. No separate paid API, credentials transfer or new mandatory provider without explicit authority. If frontier execution is unavailable, report the actual blocker; deterministic protocol, persistence, schema and boundary tests require no LLM. Preserve existing scoped development tasks.
+
+---
+
 # CURRENT NEXT TRANCHE — 7 December 2026
 Coordinate with SCL #39/#89 and RS PR #24, #20 and #23. The governed migration mechanism is now merged in SCL #94; claimed_basis preservation is merged in #93. Do not create competing book/foundation baselines or repeat the scratch rehearsal as if it were canonical integration.
 
