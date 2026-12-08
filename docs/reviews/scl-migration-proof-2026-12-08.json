@@ -1,0 +1,347 @@
+{
+  "main": {
+    "head": "d2084057006cc8cea61c244f848b9e74996c8a9a",
+    "appendix_e_sha256": "e57ce91d18e0a7e5f039b92d5a85924dab144c8308f3a2c7b8e23eb3354de6a5",
+    "open_proposals": []
+  },
+  "#20": {
+    "head": "a6232f100c89fca89a28825d943c74004fb11ca1",
+    "appendix_e_sha256": "1ab3f1eea39c46e3a7d5c67312eec0de160997d7e4c171198f9b794c76faadbe",
+    "open_proposals": [
+      {
+        "id": "proposal-0abf0df9addc0f0c4d1d0725",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-0afc982d4550cf83502185b6",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-10b8aae3a994d78d1d5ed24d",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-23b68cc59d955c8bcc136ece",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-24dbb354db7aa140240f3b90",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-28b60e43300fe253a96d8189",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-2b62d09332b3805d6cd0645a",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-398371ebd0cfcffd3316448e",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-3bd9f4865f2e8677782d1d51",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-476cc76aa333223122af72fc",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-4a5ee1d86a0f7b75c92f4121",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-4b1f24b9a92fe7e30cdf784b",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-50d8a24685898a2f11c0f06d",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-52fb2a2e9114213f3999c91b",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-58fbd56d03f45e9d6880d9b0",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-60288d2c9cf8e001bd5a1153",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-63989bfdd88c1deee84282fb",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-65cd06ae05449406e8941a14",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-696ca85433639bf3a632ea76",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-73346cc8683092e5e8cc98d8",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-8d9cbd6d82cfde6454df9400",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-9683e609cac58fd6a784eb6f",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-a1ad05e84689fe13c1aebc1f",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-abc2a173df8c8323e5dd6816",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-b2e70fa4cc07c31a508407f7",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-b42d935284ea465b77914fa3",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-bf919bbbcfde6f9c0312b69b",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-c4b2d3768e80f9a2323c5fdb",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-c517a51de7b1868b980621f2",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-c6d16601dadfe144090879fc",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-cda1e244b17f45e6c4c68875",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-d7e508f555285bdbeffa08c3",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-da16348e970c341265a53c7b",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-da7324e76b26163261474bc9",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-dbc45aa0335c3f6574dfa70a",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-e24e3eeb449e7f7c2201010b",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-f0ca1791f8c414906fbb3ebe",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-fc921ec35584fdf81dec750c",
+        "state": "proposed"
+      }
+    ]
+  },
+  "#23": {
+    "head": "3b6b384ec2e9e38b81ed2ef75781f9efd8e0bc1a",
+    "appendix_e_sha256": "efa14cc587e4c78330c1271603629309d9e34812f67a9187d7ea72a411025a33",
+    "open_proposals": []
+  },
+  "#24": {
+    "head": "1fe784cdb5ce795a6905a98ea1df4cbc2a23e5f1",
+    "appendix_e_sha256": "efa14cc587e4c78330c1271603629309d9e34812f67a9187d7ea72a411025a33",
+    "open_proposals": [
+      {
+        "id": "proposal-0abf0df9addc0f0c4d1d0725",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-0afc982d4550cf83502185b6",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-10b8aae3a994d78d1d5ed24d",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-23b68cc59d955c8bcc136ece",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-24dbb354db7aa140240f3b90",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-28b60e43300fe253a96d8189",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-2b62d09332b3805d6cd0645a",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-398371ebd0cfcffd3316448e",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-3bd9f4865f2e8677782d1d51",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-476cc76aa333223122af72fc",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-4a5ee1d86a0f7b75c92f4121",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-4b1f24b9a92fe7e30cdf784b",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-50d8a24685898a2f11c0f06d",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-52fb2a2e9114213f3999c91b",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-58fbd56d03f45e9d6880d9b0",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-60288d2c9cf8e001bd5a1153",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-63989bfdd88c1deee84282fb",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-65cd06ae05449406e8941a14",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-696ca85433639bf3a632ea76",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-73346cc8683092e5e8cc98d8",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-8d9cbd6d82cfde6454df9400",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-9683e609cac58fd6a784eb6f",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-a1ad05e84689fe13c1aebc1f",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-abc2a173df8c8323e5dd6816",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-b2e70fa4cc07c31a508407f7",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-b42d935284ea465b77914fa3",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-bf919bbbcfde6f9c0312b69b",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-c4b2d3768e80f9a2323c5fdb",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-c6d16601dadfe144090879fc",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-cda1e244b17f45e6c4c68875",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-d7e508f555285bdbeffa08c3",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-da16348e970c341265a53c7b",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-da7324e76b26163261474bc9",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-dbc45aa0335c3f6574dfa70a",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-e24e3eeb449e7f7c2201010b",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-f0ca1791f8c414906fbb3ebe",
+        "state": "proposed"
+      },
+      {
+        "id": "proposal-fc921ec35584fdf81dec750c",
+        "state": "proposed"
+      }
+    ],
+    "base_revision": "6ea1ee51361a5ab81300d5e95b8a214f11e36fff7aa12d15399ef8cead965280",
+    "validation": [
+      {
+        "rule": "projection.missing",
+        "message": "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Copy it from the shipped 2.1.0 schema as a reviewed configuration edit.",
+        "record_id": ""
+      }
+    ],
+    "migration_steps": [
+      "This operation does not write. metamodel.json and imk.json are inside the signed snapshot.",
+      "Propose migration_change on its own with propose_change, then preview, approve and commit it like any change. It installs the shipped metamodel and sets the version (and model_id) in imk.json together, with a receipt and journal entry that trusted replay verifies. Do not edit either file by hand.",
+      "Record arrays are not rewritten. 2.0.0 records stay valid at 2.1.0.",
+      "Rebase any open proposal with update_proposal after the migration commits, and review it again.",
+      "Add model_id to migration_change: a stable, unique identity for this model. It cannot change later.",
+      "metadata.statement equal to description is redundant: alias_migration.changes removes it in an ordinary proposal. A divergent statement is listed under review and is never chosen automatically.",
+      "metamodel.json has no semantic_projection, so it differs from the shipped 2.1.0 metamodel and migrate_metamodel will not replace it. Restoring it is a customised-metamodel change: design it and take it through the exceptional, reviewed trust-root route."
+    ],
+    "isolated_preview": {
+      "changes": 6,
+      "exact_proposal_revision": "6198ab7ab94c0b48b6660cfb0e4a037fa7a28970c7fcb35d5ce91dcaa93fe767",
+      "validation": "valid",
+      "approval_verified": false
+    }
+  }
+}
