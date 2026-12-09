@@ -9277,6 +9277,140 @@
         "to": "model-research",
         "rationale": "Applies to relevant research."
       }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "author-temporal-order-20261209",
+        "path": "meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md",
+        "ref": "df47cea87f922acff824cfe56fb23ebbb40913b4"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-succession-not-originated-by-b1",
+        "type": "Proposition",
+        "name": "Ontological succession is not originated by B1",
+        "description": "Temporal succession, the relational before/after ordering of events and actual consequence, is prior to its quantification. The author affirms that B0-to-B1 introduces the physical order and its physical temporal capabilities, not succession itself. God is eternal, not outside all temporal ordering in the author's account; divine and angelic activity may exhibit succession without dependence on created physical clocks or spacetime. No pre-B1 physical metric, duration or chronology of angelic rebellion is asserted.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "author-temporal-order-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Temporal ordering and measured time — later voice review, 9 December"
+          ],
+          "epistemic": {
+            "statement_type": "inference",
+            "adoption": "adopted",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Explicit authorial metaphysical interpretation; full scriptural and inferential grounds remain for review. Ordered angelic activity does not establish a specific chronology relative to Genesis 1:1."
+              }
+            ],
+            "roles": [
+              "rs:temporal-ontology"
+            ],
+            "attribution": [
+              "author-temporal-order-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Temporal ordering and measured time — later voice review, 9 December"
+            ],
+            "applicability": "Shared RS metaphysical foundation; no physical time metric or universal simultaneity inferred."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-rs-temporal-order-measurement-distinction",
+        "type": "Requirement",
+        "name": "Distinguish ontological succession from physical time and measurement",
+        "description": "RS book and research SHALL preserve succession as distinct from physical time and its measurement by reference cadence. B1 introduces physical temporal capabilities but does not originate succession within the adopted interpretation. Do not equate divine eternity with absence of sequence, impose a physical time metric on divine or pre-B1 activity, or infer a date for angelic rebellion. External disagreement is not internal model dissonance.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant formulation of explicit author direction; candidate pending governed SCL validation.",
+          "authority": {
+            "context": "foundation-relational-substrate",
+            "kind": "foundation"
+          },
+          "evidence": [
+            "author-temporal-order-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Temporal ordering and measured time — later voice review, 9 December"
+          ],
+          "acceptance": "Relevant statements distinguish temporal ordering, physical temporal behaviour, and measured cadence; preserve the B0-to-B1 scope and manuscript source attribution; distinguish metaphysical interpretation from established physics and leave pre-B1 metric and angelic chronology unspecified."
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-succession-not-originated-by-b1-depends_on-proposition-cbo-e-084",
+        "type": "depends_on",
+        "from": "proposition-rs-succession-not-originated-by-b1",
+        "to": "proposition-cbo-e-084",
+        "rationale": "Refines the manuscript account of succession, preserving its original attribution."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-rs-temporal-order-measurement-distinction-depends_on-proposition-rs-succession-not-originated-by-b1",
+        "type": "depends_on",
+        "from": "requirement-rs-temporal-order-measurement-distinction",
+        "to": "proposition-rs-succession-not-originated-by-b1",
+        "rationale": "Constraining effect of the author-adopted temporal interpretation."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-rs-temporal-order-measurement-distinction-depends_on-proposition-cbo-e-085",
+        "type": "depends_on",
+        "from": "requirement-rs-temporal-order-measurement-distinction",
+        "to": "proposition-cbo-e-085",
+        "rationale": "Preserve opportunity and actualisation cadence distinctions."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-rs-temporal-order-measurement-distinction-depends_on-proposition-cbo-e-086",
+        "type": "depends_on",
+        "from": "requirement-rs-temporal-order-measurement-distinction",
+        "to": "proposition-cbo-e-086",
+        "rationale": "Preserve measured time as relative quantification against reference cadence."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-rs-temporal-order-measurement-distinction-specifies-model-rs-coherence-inquiry",
+        "type": "specifies",
+        "from": "requirement-rs-temporal-order-measurement-distinction",
+        "to": "model-rs-coherence-inquiry",
+        "rationale": "Shared foundational constraint governing temporal inquiry."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-rs-temporal-order-measurement-distinction-constrains-model-book",
+        "type": "constrains",
+        "from": "requirement-rs-temporal-order-measurement-distinction",
+        "to": "model-book",
+        "rationale": "Applies to the book's treatment of time, eternity and creation."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-rs-temporal-order-measurement-distinction-constrains-model-research",
+        "type": "constrains",
+        "from": "requirement-rs-temporal-order-measurement-distinction",
+        "to": "model-research",
+        "rationale": "Applies to relevant research, including physical time and cadence."
+      }
     }
   ]
 }
