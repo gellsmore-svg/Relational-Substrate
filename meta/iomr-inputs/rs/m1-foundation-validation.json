@@ -1,0 +1,562 @@
+{
+ "note": "M1 validation evidence for the author-directed foundation input. Isolated copy only; not a proposal to commit.",
+ "input": "meta/iomr-inputs/rs/unified-foundation-review-input.json @ 344f353 (unchanged)",
+ "isolated_base": {
+  "archive_of": "344f353",
+  "repair": "semantic_projection copied verbatim from SCL a84347d src/tooling/scl/metamodels/iomr-evolved-2.1.0.json; no other metamodel change"
+ },
+ "scl": "a84347d (contains reviewed 13f11014)",
+ "validation": {
+  "base": "7bedba8704da8e7fdd090a94de56ccad04533b7bf0c5836458147baa2ac14fec",
+  "proposal_id": "proposal-6488ac3a104782ba9bedba8d",
+  "proposal_revision": "c5a7ac103a7ba2c09f5ed4f0d77c022bc053612ea8a0d3c6d55a03daf2a12354",
+  "validation_status": "valid",
+  "changes": 408,
+  "affected_records": 254,
+  "destructive": [],
+  "candidate": "a31a1c67860af9f260257f0f5505aa4224124c55edc556e909606b7100726d35",
+  "digest": "2bd71b23e5ea6181846a793043469faf85032b90c3d1c750f943905cdbaf7e98",
+  "approval_verified": false,
+  "cycles": 0,
+  "intents": [
+   {
+    "id": "intent-book",
+    "traceable": true,
+    "product_ready": false,
+    "blockers": {
+     "uncommitted": 2
+    }
+   },
+   {
+    "id": "intent-cbo-coherent-account",
+    "traceable": true,
+    "product_ready": false,
+    "blockers": {
+     "open-question": 3,
+     "uncommitted": 10
+    }
+   },
+   {
+    "id": "intent-cbo-fair-inquiry",
+    "traceable": true,
+    "product_ready": false,
+    "blockers": {
+     "open-question": 7,
+     "uncommitted": 17
+    }
+   },
+   {
+    "id": "intent-cbo-faithful-revision",
+    "traceable": true,
+    "product_ready": false,
+    "blockers": {
+     "open-question": 5,
+     "uncommitted": 20
+    }
+   },
+   {
+    "id": "intent-delivery",
+    "traceable": true,
+    "product_ready": true,
+    "blockers": {}
+   },
+   {
+    "id": "intent-research",
+    "traceable": true,
+    "product_ready": false,
+    "blockers": {
+     "uncommitted": 2
+    }
+   },
+   {
+    "id": "intent-rs-coherence-inquiry",
+    "traceable": true,
+    "product_ready": false,
+    "blockers": {
+     "open-question": 15,
+     "uncommitted": 64
+    }
+   },
+   {
+    "id": "intent-shared",
+    "traceable": true,
+    "product_ready": false,
+    "blockers": {
+     "uncommitted": 1
+    }
+   },
+   {
+    "id": "intent-verification",
+    "traceable": true,
+    "product_ready": true,
+    "blockers": {}
+   }
+  ]
+ },
+ "foundation_change_flags_needed": [
+  [
+   324,
+   "add_record",
+   "intent-rs-coherence-inquiry"
+  ],
+  [
+   325,
+   "add_record",
+   "outcome-rs-coherence-inquiry"
+  ],
+  [
+   326,
+   "add_record",
+   "model-rs-coherence-inquiry"
+  ],
+  [
+   328,
+   "add_relationship",
+   "intent-rs-coherence-inquiry-belongs_to-project-rs-foundation"
+  ],
+  [
+   329,
+   "add_relationship",
+   "outcome-rs-coherence-inquiry-delivers-intent-rs-coherence-inquiry"
+  ],
+  [
+   330,
+   "add_relationship",
+   "model-rs-coherence-inquiry-serves-outcome-rs-coherence-inquiry"
+  ],
+  [
+   331,
+   "add_relationship",
+   "model-rs-coherence-inquiry-involves-actor-cbo-editor"
+  ],
+  [
+   332,
+   "add_relationship",
+   "model-rs-coherence-inquiry-involves-system-cbo-evidence"
+  ],
+  [
+   333,
+   "add_relationship",
+   "intent-cbo-fair-inquiry-refines-intent-rs-coherence-inquiry"
+  ],
+  [
+   334,
+   "add_relationship",
+   "requirement-cbo-assumption-hygiene-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   336,
+   "add_relationship",
+   "requirement-cbo-global-coherence-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   338,
+   "add_relationship",
+   "requirement-cbo-disciplinary-interfaces-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   340,
+   "add_relationship",
+   "requirement-cbo-coherence-material-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   342,
+   "add_relationship",
+   "requirement-cbo-protected-indeterminacy-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   344,
+   "add_relationship",
+   "requirement-cbo-proof-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   346,
+   "add_relationship",
+   "requirement-cbo-absence-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   348,
+   "add_relationship",
+   "requirement-cbo-source-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   350,
+   "add_relationship",
+   "requirement-cbo-symmetry-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   352,
+   "add_relationship",
+   "requirement-cbo-sufficiency-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   354,
+   "add_relationship",
+   "requirement-cbo-status-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   356,
+   "add_relationship",
+   "requirement-cbo-cost-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   359,
+   "add_relationship",
+   "requirement-rs-shared-scope-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   372,
+   "add_record",
+   "requirement-rs-commitment-without-entrenchment"
+  ],
+  [
+   373,
+   "add_relationship",
+   "requirement-rs-commitment-without-entrenchment-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   374,
+   "add_record",
+   "requirement-rs-constraint-first-class"
+  ],
+  [
+   375,
+   "add_relationship",
+   "requirement-rs-constraint-first-class-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   376,
+   "add_record",
+   "requirement-rs-bounded-proof"
+  ],
+  [
+   377,
+   "add_relationship",
+   "requirement-rs-bounded-proof-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   378,
+   "add_record",
+   "requirement-rs-authority-interpretation"
+  ],
+  [
+   379,
+   "add_relationship",
+   "requirement-rs-authority-interpretation-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   380,
+   "add_record",
+   "requirement-rs-dissonance-refinement"
+  ],
+  [
+   381,
+   "add_relationship",
+   "requirement-rs-dissonance-refinement-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   382,
+   "add_record",
+   "requirement-rs-historical-continuity"
+  ],
+  [
+   383,
+   "add_relationship",
+   "requirement-rs-historical-continuity-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   384,
+   "add_record",
+   "requirement-rs-ai-assumption-discipline"
+  ],
+  [
+   385,
+   "add_relationship",
+   "requirement-rs-ai-assumption-discipline-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   386,
+   "add_relationship",
+   "intent-cbo-coherent-account-refines-intent-rs-coherence-inquiry"
+  ],
+  [
+   387,
+   "add_relationship",
+   "intent-cbo-faithful-revision-refines-intent-rs-coherence-inquiry"
+  ],
+  [
+   388,
+   "add_relationship",
+   "intent-book-refines-intent-rs-coherence-inquiry"
+  ],
+  [
+   389,
+   "add_relationship",
+   "intent-research-refines-intent-rs-coherence-inquiry"
+  ],
+  [
+   390,
+   "add_relationship",
+   "intent-shared-refines-intent-rs-coherence-inquiry"
+  ],
+  [
+   391,
+   "add_relationship",
+   "requirement-rs-commitment-without-entrenchment-constrains-model-book"
+  ],
+  [
+   392,
+   "add_relationship",
+   "requirement-rs-commitment-without-entrenchment-constrains-model-research"
+  ],
+  [
+   393,
+   "add_relationship",
+   "requirement-rs-constraint-first-class-constrains-model-book"
+  ],
+  [
+   394,
+   "add_relationship",
+   "requirement-rs-constraint-first-class-constrains-model-research"
+  ],
+  [
+   395,
+   "add_relationship",
+   "requirement-rs-bounded-proof-constrains-model-book"
+  ],
+  [
+   396,
+   "add_relationship",
+   "requirement-rs-bounded-proof-constrains-model-research"
+  ],
+  [
+   397,
+   "add_relationship",
+   "requirement-rs-authority-interpretation-constrains-model-book"
+  ],
+  [
+   398,
+   "add_relationship",
+   "requirement-rs-authority-interpretation-constrains-model-research"
+  ],
+  [
+   399,
+   "add_relationship",
+   "requirement-rs-dissonance-refinement-constrains-model-book"
+  ],
+  [
+   400,
+   "add_relationship",
+   "requirement-rs-dissonance-refinement-constrains-model-research"
+  ],
+  [
+   401,
+   "add_relationship",
+   "requirement-rs-historical-continuity-constrains-model-book"
+  ],
+  [
+   402,
+   "add_relationship",
+   "requirement-rs-historical-continuity-constrains-model-research"
+  ],
+  [
+   403,
+   "add_relationship",
+   "requirement-rs-ai-assumption-discipline-constrains-model-book"
+  ],
+  [
+   404,
+   "add_relationship",
+   "requirement-rs-ai-assumption-discipline-constrains-model-research"
+  ],
+  [
+   405,
+   "add_record",
+   "requirement-rs-creator-creation-distinction"
+  ],
+  [
+   406,
+   "add_relationship",
+   "requirement-rs-creator-creation-distinction-specifies-model-rs-coherence-inquiry"
+  ],
+  [
+   407,
+   "add_relationship",
+   "requirement-rs-creator-creation-distinction-depends_on-proposition-cbo-e-001"
+  ]
+ ],
+ "reconciliation_candidates": {
+  "roots": [
+   "intent-delivery",
+   "intent-verification",
+   "intent-rs-coherence-inquiry"
+  ],
+  "proposition_candidates": [
+   [
+    "proposition-created-world",
+    "God created a real world, distinct from himself, and upholds it.",
+    [
+     [
+      1.0,
+      "proposition-cbo-e-001"
+     ],
+     [
+      0.1,
+      "proposition-cbo-e-015"
+     ],
+     [
+      0.1,
+      "proposition-cbo-e-012"
+     ]
+    ]
+   ],
+   [
+    "proposition-relational-primacy",
+    "Created physical order is relational at its foundation.",
+    [
+     [
+      0.83,
+      "proposition-cbo-e-012"
+     ],
+     [
+      0.25,
+      "proposition-cbo-e-028"
+     ],
+     [
+      0.21,
+      "proposition-cbo-e-063"
+     ]
+    ]
+   ],
+   [
+    "proposition-runtime-order",
+    "the operating, non-conscious created relational order that expresses itself materially; not all that exists",
+    [
+     [
+      0.91,
+      "proposition-cbo-e-063"
+     ],
+     [
+      0.27,
+      "proposition-cbo-e-028"
+     ],
+     [
+      0.25,
+      "proposition-cbo-e-012"
+     ]
+    ]
+   ],
+   [
+    "proposition-admissibility",
+    "Admissibility (forbidding) is distinct from tendency (favouring).",
+    [
+     [
+      0.83,
+      "proposition-cbo-e-015"
+     ],
+     [
+      0.12,
+      "proposition-cbo-e-052"
+     ],
+     [
+      0.12,
+      "proposition-cbo-e-082"
+     ]
+    ]
+   ],
+   [
+    "proposition-coherence-not-truth",
+    "A coherent account is thereby true.",
+    [
+     [
+      0.67,
+      "proposition-cbo-e-060"
+     ],
+     [
+      0.13,
+      "proposition-cbo-e-064"
+     ],
+     [
+      0.09,
+      "proposition-cbo-e-104"
+     ]
+    ]
+   ],
+   [
+    "proposition-admissibility-created",
+    "Admissibility (forbidding) is distinct from tendency (favouring).",
+    [
+     [
+      0.71,
+      "proposition-cbo-e-015"
+     ],
+     [
+      0.2,
+      "proposition-cbo-e-012"
+     ],
+     [
+      0.18,
+      "proposition-cbo-e-001"
+     ]
+    ]
+   ]
+  ],
+  "requirement_overlaps": [
+   [
+    0.18,
+    "requirement-rs-shared-scope",
+    "requirement-research-local"
+   ]
+  ]
+ },
+ "source_coverage": [
+  {
+   "alias": "cbo-main-e",
+   "citations": 168,
+   "path": "meta/iomr-inputs/rs/appendix-e-main-source.md",
+   "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a",
+   "present": true,
+   "declared_in_input": true
+  },
+  {
+   "alias": "cbo",
+   "citations": 54,
+   "path": "meta/iomr-inputs/cbo/evidence.md",
+   "ref": "https://github.com/gellsmore-svg/Relatio",
+   "present": true,
+   "declared_in_input": true
+  },
+  {
+   "alias": "author-20261206",
+   "citations": 25,
+   "path": "meta/iomr-inputs/cbo/author-direction-2026-12-06.md",
+   "ref": "https://github.com/gellsmore-svg/Relatio",
+   "present": true,
+   "declared_in_input": true
+  },
+  {
+   "alias": "rs-scope-20261206",
+   "citations": 18,
+   "path": "meta/iomr-inputs/cbo/root-scope-direction-2026-12-06.md",
+   "ref": "Author scope discussion 2026-12-06; vers",
+   "present": true,
+   "declared_in_input": true
+  },
+  {
+   "alias": "author-foundation-20261209",
+   "citations": 15,
+   "path": "meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md",
+   "ref": "57e9c8a1b1bb0c30ee0314550535e6c9c30d2479",
+   "present": true,
+   "declared_in_input": true
+  },
+  {
+   "alias": "history-rs",
+   "citations": 10,
+   "path": "meta/iomr-inputs/rs/historical-constraints.md",
+   "ref": "Research conversation synthesis, Novembe",
+   "present": true,
+   "declared_in_input": true
+  }
+ ]
+}
