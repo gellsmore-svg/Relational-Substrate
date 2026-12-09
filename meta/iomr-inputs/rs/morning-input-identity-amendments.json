@@ -1,0 +1,63 @@
+{
+  "status": "candidate amendment overlay; not a change to foundation or validated proposal",
+  "input_blob": "51b85f85661d6fc1bd4c0f8985fac42ce6e56126",
+  "purpose": "Preserve stable claim identities, ownership and change history while recording 2.8.2 attribution. Check against current base before materialising; additions of attribution require explicit foundation scope, not automatic foundation approval.",
+  "identity_map": [
+    {
+      "remove_staged_add_at_zero_based_index": 2,
+      "staged_id": "proposition-cbo-e-001",
+      "retain_ids": [
+        "proposition-created-world"
+      ],
+      "append_source_attribution": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L65"
+    },
+    {
+      "remove_staged_add_at_zero_based_index": 13,
+      "staged_id": "proposition-cbo-e-012",
+      "retain_ids": [
+        "proposition-relational-primacy"
+      ],
+      "append_source_attribution": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L76"
+    },
+    {
+      "remove_staged_add_at_zero_based_index": 16,
+      "staged_id": "proposition-cbo-e-015",
+      "retain_ids": [
+        "proposition-admissibility",
+        "proposition-admissibility-created"
+      ],
+      "append_source_attribution": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L79"
+    },
+    {
+      "remove_staged_add_at_zero_based_index": 61,
+      "staged_id": "proposition-cbo-e-060",
+      "retain_ids": [
+        "proposition-coherence-not-truth"
+      ],
+      "append_source_attribution": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L124"
+    },
+    {
+      "remove_staged_add_at_zero_based_index": 64,
+      "staged_id": "proposition-cbo-e-063",
+      "retain_ids": [
+        "proposition-runtime-order"
+      ],
+      "append_source_attribution": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L128"
+    }
+  ],
+  "edge_retarget": [
+    {
+      "zero_based_operation": 407,
+      "old_id": "requirement-rs-creator-creation-distinction-depends_on-proposition-cbo-e-001",
+      "new_id": "requirement-rs-creator-creation-distinction-depends_on-proposition-created-world",
+      "new_to": "proposition-created-world"
+    }
+  ],
+  "principles": [
+    "Keep both admissibility records: one is a result in formal models, the other a hypothesis about created order, with its existing dependency on the former. A third combined claim would erase scope and warrants.",
+    "The coherence-not-truth ID records the rejected sentence as written. Keep its rejection explicit in consumer views; do not invert the statement while retaining the rejected status.",
+    "Keep source attribution separate from independent warrant. Existing manifold grounds such as a manuscript restating its own claim must not be presented as Scripture or physical demonstration. Any change to the existing grounds or warrant is separately reviewable.",
+    "Rebase review-only crosswalk IDs for the five rows at materialisation; E-015 is one-to-many. Do not replace current author-source locators or delete historical receipts.",
+    "Preserve the manuscript status vocabulary and exact original row. Do not infer from reuse of a foundation claim identity that a revised manuscript or pinned realisation was approved."
+  ]
+}
