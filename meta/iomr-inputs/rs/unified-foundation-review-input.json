@@ -9292,13 +9292,14 @@
         "id": "proposition-rs-succession-not-originated-by-b1",
         "type": "Proposition",
         "name": "Ontological succession is not originated by B1",
-        "description": "Temporal succession, the relational before/after ordering of events and actual consequence, is prior to its quantification and is not originated by B1 in the author's account. Genesis 1:1 establishes the physical order, without specifying the onset of physical temporality. The first day (Genesis 1:3–5) expresses the day/night sequence; the fourth day (Genesis 1:14–19) assigns celestial lights their recurring timekeeping roles. Divine and angelic activity may exhibit succession without dependence on physical clocks or spacetime. The mechanism sustaining or measuring the first days, onset of physical cadence, pre-B1 metric and angelic chronology remain unspecified.",
+        "description": "Temporal succession, the relational before/after ordering of events and actual consequence, is prior to its quantification and is not originated by B1 in the author's account. Genesis 1:1 establishes the physical order, without specifying the onset of physical temporality. The first day (Genesis 1:3–5) expresses the day/night sequence; the fourth day (Genesis 1:14–19) assigns celestial lights their recurring timekeeping roles. Divine and angelic activity may exhibit succession without dependence on physical clocks or spacetime. The mechanism sustaining or measuring the first days, onset of physical cadence, pre-B1 metric and angelic chronology remain unspecified. The author understands measurable time as divine provision for finite human agency, an application of anticipatory coherence within a created environment of moral actualisation and consequence: reference cadences enable human quantification and coordination, while temporal mechanisms concern the whole creation and further purposes remain open. Divine omniscience does not require an external time reference; angelic faculties remain unspecified. Consequence is not exclusive to physical creation; embodied moral actions can have physical as well as spiritual ramifications, without implying exhaustive physical records or an established chronology of angelic rebellion.",
         "status": "proposed",
         "metadata": {
           "basis": "stated",
           "evidence": [
             "author-temporal-order-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Temporal ordering and measured time — later voice review, 9 December",
-            "author-temporal-order-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Chronological refinement of the temporal account — subsequent voice review, 9 December"
+            "author-temporal-order-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Chronological refinement of the temporal account — subsequent voice review, 9 December",
+            "author-temporal-provision-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Measurable time as provision within an environment of consequence — subsequent voice review, 9 December"
           ],
           "epistemic": {
             "statement_type": "inference",
@@ -9315,7 +9316,8 @@
             ],
             "attribution": [
               "author-temporal-order-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Temporal ordering and measured time — later voice review, 9 December",
-              "author-temporal-order-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Chronological refinement of the temporal account — subsequent voice review, 9 December"
+              "author-temporal-order-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Chronological refinement of the temporal account — subsequent voice review, 9 December",
+              "author-temporal-provision-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Measurable time as provision within an environment of consequence — subsequent voice review, 9 December"
             ],
             "applicability": "Shared RS metaphysical foundation; no physical time metric or universal simultaneity inferred."
           }
@@ -9328,7 +9330,7 @@
         "id": "requirement-rs-temporal-order-measurement-distinction",
         "type": "Requirement",
         "name": "Distinguish ontological succession from physical time and measurement",
-        "description": "RS book and research SHALL distinguish ontological succession from the first expressed day/night sequence and from the subsequent celestial provision for recurring timekeeping. Do not assign the origin of physical temporality to Genesis 1:1, infer that succession begins on the first day, equate divine eternity with absence of sequence, or impose a physical metric on divine or pre-B1 activity. Preserve first-day and fourth-day distinctions without asserting a physical mechanism or dating angelic rebellion.",
+        "description": "RS book and research SHALL distinguish ontological succession from the first expressed day/night sequence and from the subsequent celestial provision for recurring timekeeping. Do not assign the origin of physical temporality to Genesis 1:1, infer that succession begins on the first day, equate divine eternity with absence of sequence, or impose a physical metric on divine or pre-B1 activity. Preserve first-day and fourth-day distinctions without asserting a physical mechanism or dating angelic rebellion. Connect measured time as provision for finite agency to moral opportunity, anticipatory coherence and the consequential created order; do not reduce all consequences to physical observables or restrict the purpose of physical temporal mechanisms exclusively to humanity.",
         "status": "proposed",
         "metadata": {
           "basis": "inferred",
@@ -9339,9 +9341,10 @@
           },
           "evidence": [
             "author-temporal-order-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Temporal ordering and measured time — later voice review, 9 December",
-            "author-temporal-order-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Chronological refinement of the temporal account — subsequent voice review, 9 December"
+            "author-temporal-order-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Chronological refinement of the temporal account — subsequent voice review, 9 December",
+            "author-temporal-provision-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Measurable time as provision within an environment of consequence — subsequent voice review, 9 December"
           ],
-          "acceptance": "Relevant statements preserve the manuscript definitions and source attribution; distinguish Genesis 1:1 physical origination, Genesis 1:3–5 first expressed day/night sequence and Genesis 1:14–19 celestial timekeeping roles; leave the onset of physical cadence, sustaining or measuring mechanism for the first days, pre-B1 metric and angelic chronology unspecified. Do not infer nonliteral days or present the authorial interpretation as established physics."
+          "acceptance": "Relevant statements preserve the manuscript definitions and source attribution; distinguish Genesis 1:1 physical origination, Genesis 1:3–5 first expressed day/night sequence and Genesis 1:14–19 celestial timekeeping roles; leave the onset of physical cadence, sustaining or measuring mechanism for the first days, pre-B1 metric and angelic chronology unspecified. Do not infer nonliteral days or present the authorial interpretation as established physics. The interpretation preserves distinct spiritual and physical consequence, finite epistemic access to time, and the day-four/day-six anticipatory relationship without asserting exhaustive physical provenance, angelic limitations or exclusive human purpose."
         }
       }
     },
@@ -9413,6 +9416,54 @@
         "from": "requirement-rs-temporal-order-measurement-distinction",
         "to": "model-research",
         "rationale": "Applies to relevant research, including physical time and cadence."
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "author-temporal-provision-20261209",
+        "path": "meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md",
+        "ref": "08a90ca2182d4df5ee58726088fbb1f15de8a03f"
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-succession-not-originated-by-b1-depends_on-proposition-cbo-e-062",
+        "type": "depends_on",
+        "from": "proposition-rs-succession-not-originated-by-b1",
+        "to": "proposition-cbo-e-062",
+        "rationale": "Connects temporal provision to the existing created environment of moral actualisation, provenance and consequence."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-succession-not-originated-by-b1-depends_on-proposition-cbo-e-087",
+        "type": "depends_on",
+        "from": "proposition-rs-succession-not-originated-by-b1",
+        "to": "proposition-cbo-e-087",
+        "rationale": "Connects measurable time for finite agents to the existing account of time as moral opportunity."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-succession-not-originated-by-b1-depends_on-proposition-cbo-e-102",
+        "type": "depends_on",
+        "from": "proposition-rs-succession-not-originated-by-b1",
+        "to": "proposition-cbo-e-102",
+        "rationale": "Applies the existing definition of anticipatory coherence to the provision of reference cadences."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-succession-not-originated-by-b1-depends_on-proposition-cbo-e-103",
+        "type": "depends_on",
+        "from": "proposition-rs-succession-not-originated-by-b1",
+        "to": "proposition-cbo-e-103",
+        "rationale": "The fourth-day celestial provision precedes sixth-day humanity, within the adopted creation interpretation."
       }
     }
   ]
