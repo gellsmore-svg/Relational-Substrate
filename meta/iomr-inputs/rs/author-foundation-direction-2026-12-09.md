@@ -1,0 +1,31 @@
+# Author foundation direction — 9 December 2026 (voice review, first slice)
+
+Author-confirmed semantic direction, assistant-prepared synthesis, not a verbatim transcript or authenticated SCL approval. The author directed that this becomes foundational to the RS model, with downstream intents and requirements flowing from it. Manuscript 2.8.2 remains the starting authority for the book's stated position; this subsequent direction governs proposed model refinement. No manuscript edit or whole-model approval was requested.
+
+## Primary intent
+
+Pursue an increasingly coherent understanding of reality through wholehearted commitment to, and continual refinement of, an evolving system of coherence constraints. Commitment without entrenchment is central, not a leaf intent. The RS hypothesis serves inquiry, not the reverse. The book and research are realisations of this purpose, not competing foundations. Purpose in human existence was also raised by the author; its further ontological implications remain for review.
+
+## Bounded proof and truth
+
+Truth is distinct from our evolving understanding. No unconditional proof of reality is available independently of starting premises, axioms, inferential rules or local context; a proof can establish conclusions within an explicitly bounded system, not establish its own starting axioms independently of all premises. An axiom may be derived in a different system without becoming premise-free. Do not confuse this with denial of truth, knowledge, exact local proof, reliable empirical observation or effective action. The author frames this within a stochastic created world; do not silently elevate stochastic actualisation from its existing manuscript hypothesis status by treating it as a prerequisite for epistemic boundedness.
+
+## Coherence factors as constraints
+
+Coherence factors are first-class constraints, not merely optional evidence or confidence inputs. A proposition and its grounds, adoption, scope and constraining effects must be distinguishable and connected. Constraints may be binding within the currently adopted framework without being infallibly established. Do not promote every hypothesis into a global requirement: record applicability and distinguish a scoped trial from shared adoption. Historical theological agreement is a coherence factor, not an independent authority. Preserve source, interpretive steps, historical precedent (or unknown), relationships, applicability and actual consequences. No numerical confidence scoring or ranking as a substitute for reasoning; describe grounds and relations rather than inventing confidence values. Prior 'disciplined confidence' language should be reviewed against this direction rather than silently erased.
+
+## Commitment without entrenchment
+
+Wholeheartedly inhabit the current adopted coherence constraints in the inquiry. Develop their implications constructively and in depth rather than perpetually withholding commitment pending premise-free proof. Stay open to refinement; do not defend a commitment regardless of grounds or silently discard one when a rival account disagrees. Expose dissonance explicitly; investigate whether a new proposition, existing constraint, scope or inference bridge requires revision. Apply scrutiny symmetrically across theology, philosophy, physics and other domains; conventional corpus assumptions are not privileged. Do not treat absence of proof as falsity or as an automatic bar to scoped exploration.
+
+## Scripture and interpretation
+
+The author adopts Scripture as true and the highest ontological authority, known/believed through spiritual agency, not established through premise-free public proof. Human interpretation is fallible. Distinguish the revealed source from translation, interpretation, personal conviction, historical theological acceptance and cross-domain relationships. Spiritual knowledge is part of the author's epistemology, not to be recoded automatically as empirical proof or its absence as refutation. The Creator/creation distinction is a firmly adopted example; the positive ontology of darkness versus absence of light is a different interpretative claim whose historical precedent and grounds need mapping. Do not infer a new darkness claim status or historical conclusion from this conversation alone. No arbitrary score of interpretation or source authority.
+
+## Historical continuity and AI conduct
+
+Version coherence constraints and their meaningful relationships through reviewed amendments. Preserve previous positions, grounds, source locators, reason for changes and downstream effects in Git and SCL provenance. The evolving record is our understanding, not truth itself. AI must operate within declared applicable constraints; identify imported assumptions explicitly, surface contrary evidence and genuine dissonance, and never change authorial commitments by paraphrase, corpus convention or unapproved resolution. Test the same standard against rival and adopted accounts.
+
+## Review boundaries
+
+This is semantic direction for a primary intent and governing requirements. The exact record mapping, acceptance criteria, graph and implementation are proposed assistant formulations; full author review and actual SCL validation remain required. Do not alter historical rehearsal artifacts, canonical arrays, pins or manuscript by hand. Integrate through the governed SCL service on an authorised exact base after trust-root migration is resolved; preserve prior review history and report omissions.
