@@ -29,3 +29,13 @@ Version coherence constraints and their meaningful relationships through reviewe
 ## Review boundaries
 
 This is semantic direction for a primary intent and governing requirements. The exact record mapping, acceptance criteria, graph and implementation are proposed assistant formulations; full author review and actual SCL validation remain required. Do not alter historical rehearsal artifacts, canonical arrays, pins or manuscript by hand. Integrate through the governed SCL service on an authorised exact base after trust-root migration is resolved; preserve prior review history and report omissions.
+
+## B1 light: capability and manifestation — later voice review, 9 December
+
+The author explicitly adopts the reading that the physical capability for light belongs to B1, introduced in Genesis 1:1. Genesis 1:3 ("Let there be light") describes its subsequent manifestation/actualisation, not a further distinct ontological introduction of physical capability. Within the author's three-bara reading, no intervening bara precedes the manifestation of light. This is an authorial ontological interpretation, not an entailment of the Hebrew verb alone. Preserve the distinction between intrinsic capability and its actualised expression.
+
+The physical mechanism of the first manifestation is unresolved; the author explicitly excluded the illustrative lightbulb/energy-injection analogy as a proposed mechanism or model commitment. Do not infer a source, energy budget, physical process, or divine discovery of the result. Genesis 1:1–5 is the primary textual locator; historical parallel for research only: Vilna Gaon, Aderet Eliyahu on Genesis 1:3, https://www.sefaria.org/Aderet_Eliyahu%2C_Genesis.1.3?no_applink=1 (exact interpretation/translation to be reviewed independently; not a warrant for a physical theory).
+
+The author also raised Job 38:19–20 and the spatial language about light and darkness, and the possible structural correspondence between spiritual and physical light/darkness. Preserve these as research context and unresolved interpretive questions; do not infer that spatial language independently establishes a positive physical substance of darkness, or that spiritual corruption and physical darkness have identical ontology, causal mechanisms or temporal order. No new darkness status or cross-domain proposition is adopted by this increment.
+
+Scope: include B1 light capability and subsequent manifestation in the model and eventual book review. Preserve manuscript 2.8.2 as the starting baseline; no immediate manuscript edit or formal model approval. 
