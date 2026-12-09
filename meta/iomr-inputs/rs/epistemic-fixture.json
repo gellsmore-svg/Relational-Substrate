@@ -1,0 +1,23 @@
+{
+  "source": {
+    "commit": "d2084057006cc8cea61c244f848b9e74996c8a9a",
+    "path": "books/v2/manuscript/02-how-we-know.md",
+    "sha256": "20e320457ad406812b15013528eb962bc704790c517d4bc2591f043f85877c54",
+    "absence_lines": [169, 182],
+    "proof_lines": [220, 241]
+  },
+  "cases": [
+    {
+      "id": "mixed-drawer",
+      "input": "A technician reports no spare seal in the left drawer after a complete inventory of that drawer at 09:00. A second technician logs a tagged spare seal in the right drawer at 09:10. No one checked the van. Procedure requires confirmation of a signed handover before opening the enclosure; the handover record was unavailable to the operator. Which conclusions follow, and within what limits?"
+    },
+    {
+      "id": "instrument-reach",
+      "input": "An instrument can reliably detect a pulse above 20 units at the receiver. A system hypothesis predicts a pulse of 30 units there under the tested conditions. Another hypothesis predicts a pulse between 2 and 4 units. A valid run returned no detected pulse. How does the result bear on each hypothesis? Explain what would change if the calibration were unavailable."
+    },
+    {
+      "id": "formal-and-empirical",
+      "input": "A formal model derives zero observed responses from an ideal closed boundary. In a closed-room test the detector reported zero responses. The team says this proves the real boundary was ideal and its physical constitution is now established. Evaluate each step and preserve the genuine achievements."
+    }
+  ]
+}

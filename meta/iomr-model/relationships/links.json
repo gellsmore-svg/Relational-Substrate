@@ -1,0 +1,347 @@
+[
+  {
+    "id": "outcome-shared-delivers-intent-shared",
+    "type": "delivers",
+    "from": "outcome-shared",
+    "to": "intent-shared",
+    "rationale": "The Shared outcome is how that intent is observed."
+  },
+  {
+    "id": "model-shared-serves-outcome-shared",
+    "type": "serves",
+    "from": "model-shared",
+    "to": "outcome-shared",
+    "rationale": "The Shared interaction is what produces that outcome."
+  },
+  {
+    "id": "requirement-shared-substrate-specifies-model-shared",
+    "type": "specifies",
+    "from": "requirement-shared-substrate",
+    "to": "model-shared",
+    "rationale": "The Shared requirement constrains that interaction."
+  },
+  {
+    "id": "model-shared-involves-actor-reader",
+    "type": "involves",
+    "from": "model-shared",
+    "to": "actor-reader",
+    "rationale": "The Shared interaction includes actor-reader."
+  },
+  {
+    "id": "model-shared-involves-system-model-service",
+    "type": "involves",
+    "from": "model-shared",
+    "to": "system-model-service",
+    "rationale": "The Shared interaction includes system-model-service."
+  },
+  {
+    "id": "intent-shared-belongs_to-project-relational-substrate",
+    "type": "belongs_to",
+    "from": "intent-shared",
+    "to": "project-relational-substrate",
+    "rationale": "The Shared intent belongs to the Relational Substrate project."
+  },
+  {
+    "id": "outcome-book-delivers-intent-book",
+    "type": "delivers",
+    "from": "outcome-book",
+    "to": "intent-book",
+    "rationale": "The Book outcome is how that intent is observed."
+  },
+  {
+    "id": "model-book-serves-outcome-book",
+    "type": "serves",
+    "from": "model-book",
+    "to": "outcome-book",
+    "rationale": "The Book interaction is what produces that outcome."
+  },
+  {
+    "id": "requirement-book-local-specifies-model-book",
+    "type": "specifies",
+    "from": "requirement-book-local",
+    "to": "model-book",
+    "rationale": "The Book requirement constrains that interaction."
+  },
+  {
+    "id": "model-book-involves-actor-reader",
+    "type": "involves",
+    "from": "model-book",
+    "to": "actor-reader",
+    "rationale": "The Book interaction includes actor-reader."
+  },
+  {
+    "id": "model-book-involves-system-model-service",
+    "type": "involves",
+    "from": "model-book",
+    "to": "system-model-service",
+    "rationale": "The Book interaction includes system-model-service."
+  },
+  {
+    "id": "intent-book-belongs_to-project-relational-substrate",
+    "type": "belongs_to",
+    "from": "intent-book",
+    "to": "project-relational-substrate",
+    "rationale": "The Book intent belongs to the Relational Substrate project."
+  },
+  {
+    "id": "outcome-research-delivers-intent-research",
+    "type": "delivers",
+    "from": "outcome-research",
+    "to": "intent-research",
+    "rationale": "The Research outcome is how that intent is observed."
+  },
+  {
+    "id": "model-research-serves-outcome-research",
+    "type": "serves",
+    "from": "model-research",
+    "to": "outcome-research",
+    "rationale": "The Research interaction is what produces that outcome."
+  },
+  {
+    "id": "requirement-research-local-specifies-model-research",
+    "type": "specifies",
+    "from": "requirement-research-local",
+    "to": "model-research",
+    "rationale": "The Research requirement constrains that interaction."
+  },
+  {
+    "id": "model-research-involves-actor-reader",
+    "type": "involves",
+    "from": "model-research",
+    "to": "actor-reader",
+    "rationale": "The Research interaction includes actor-reader."
+  },
+  {
+    "id": "model-research-involves-system-model-service",
+    "type": "involves",
+    "from": "model-research",
+    "to": "system-model-service",
+    "rationale": "The Research interaction includes system-model-service."
+  },
+  {
+    "id": "intent-research-belongs_to-project-relational-substrate",
+    "type": "belongs_to",
+    "from": "intent-research",
+    "to": "project-relational-substrate",
+    "rationale": "The Research intent belongs to the Relational Substrate project."
+  },
+  {
+    "id": "outcome-delivery-delivers-intent-delivery",
+    "type": "delivers",
+    "from": "outcome-delivery",
+    "to": "intent-delivery",
+    "rationale": "The Delivery outcome is how that intent is observed."
+  },
+  {
+    "id": "model-delivery-serves-outcome-delivery",
+    "type": "serves",
+    "from": "model-delivery",
+    "to": "outcome-delivery",
+    "rationale": "The Delivery interaction is what produces that outcome."
+  },
+  {
+    "id": "requirement-delivery-local-specifies-model-delivery",
+    "type": "specifies",
+    "from": "requirement-delivery-local",
+    "to": "model-delivery",
+    "rationale": "The Delivery requirement constrains that interaction."
+  },
+  {
+    "id": "model-delivery-involves-actor-reader",
+    "type": "involves",
+    "from": "model-delivery",
+    "to": "actor-reader",
+    "rationale": "The Delivery interaction includes actor-reader."
+  },
+  {
+    "id": "model-delivery-involves-system-constraint-lab",
+    "type": "involves",
+    "from": "model-delivery",
+    "to": "system-constraint-lab",
+    "rationale": "The Delivery interaction includes system-constraint-lab."
+  },
+  {
+    "id": "intent-delivery-belongs_to-project-relational-substrate",
+    "type": "belongs_to",
+    "from": "intent-delivery",
+    "to": "project-relational-substrate",
+    "rationale": "The Delivery intent belongs to the Relational Substrate project."
+  },
+  {
+    "id": "outcome-verification-delivers-intent-verification",
+    "type": "delivers",
+    "from": "outcome-verification",
+    "to": "intent-verification",
+    "rationale": "The Verification outcome is how that intent is observed."
+  },
+  {
+    "id": "model-verification-serves-outcome-verification",
+    "type": "serves",
+    "from": "model-verification",
+    "to": "outcome-verification",
+    "rationale": "The Verification interaction is what produces that outcome."
+  },
+  {
+    "id": "requirement-verification-local-specifies-model-verification",
+    "type": "specifies",
+    "from": "requirement-verification-local",
+    "to": "model-verification",
+    "rationale": "The Verification requirement constrains that interaction."
+  },
+  {
+    "id": "model-verification-involves-actor-reader",
+    "type": "involves",
+    "from": "model-verification",
+    "to": "actor-reader",
+    "rationale": "The Verification interaction includes actor-reader."
+  },
+  {
+    "id": "model-verification-involves-system-constraint-lab",
+    "type": "involves",
+    "from": "model-verification",
+    "to": "system-constraint-lab",
+    "rationale": "The Verification interaction includes system-constraint-lab."
+  },
+  {
+    "id": "intent-verification-belongs_to-project-relational-substrate",
+    "type": "belongs_to",
+    "from": "intent-verification",
+    "to": "project-relational-substrate",
+    "rationale": "The Verification intent belongs to the Relational Substrate project."
+  },
+  {
+    "id": "proposition-created-world-owned_by-domain-theology",
+    "type": "owned_by",
+    "from": "proposition-created-world",
+    "to": "domain-theology",
+    "rationale": "The created-world claim is reviewed in the theology domain."
+  },
+  {
+    "id": "proposition-relational-primacy-owned_by-domain-metaphysics",
+    "type": "owned_by",
+    "from": "proposition-relational-primacy",
+    "to": "domain-metaphysics",
+    "rationale": "The central thesis is reviewed in the metaphysics domain. The manuscript's word in the three-level sentence is ontology."
+  },
+  {
+    "id": "proposition-runtime-order-owned_by-domain-physics",
+    "type": "owned_by",
+    "from": "proposition-runtime-order",
+    "to": "domain-physics",
+    "rationale": "The runtime-order definition is reviewed in the physics domain."
+  },
+  {
+    "id": "proposition-admissibility-owned_by-domain-physics",
+    "type": "owned_by",
+    "from": "proposition-admissibility",
+    "to": "domain-physics",
+    "rationale": "The admissibility row is reviewed in the physics domain."
+  },
+  {
+    "id": "proposition-coherence-not-truth-owned_by-domain-metaphysics",
+    "type": "owned_by",
+    "from": "proposition-coherence-not-truth",
+    "to": "domain-metaphysics",
+    "rationale": "The rejected coherence row is reviewed in the metaphysics domain."
+  },
+  {
+    "id": "requirement-book-local-depends_on-requirement-shared-substrate",
+    "type": "depends_on",
+    "from": "requirement-book-local",
+    "to": "requirement-shared-substrate",
+    "rationale": "The book-local note depends on the shared substrate identity and does not copy it."
+  },
+  {
+    "id": "requirement-research-local-depends_on-requirement-shared-substrate",
+    "type": "depends_on",
+    "from": "requirement-research-local",
+    "to": "requirement-shared-substrate",
+    "rationale": "The research-local note depends on the shared substrate identity and does not copy it."
+  },
+  {
+    "id": "requirement-delivery-local-depends_on-requirement-shared-substrate",
+    "type": "depends_on",
+    "from": "requirement-delivery-local",
+    "to": "requirement-shared-substrate",
+    "rationale": "Delivery depends on the shared contract and names the test baseline."
+  },
+  {
+    "id": "requirement-verification-local-depends_on-requirement-shared-substrate",
+    "type": "depends_on",
+    "from": "requirement-verification-local",
+    "to": "requirement-shared-substrate",
+    "rationale": "Verification depends on the shared contract and keeps its own pin."
+  },
+  {
+    "id": "realisation-book-references-foundation-relational-substrate",
+    "type": "references",
+    "from": "realisation-book",
+    "to": "foundation-relational-substrate",
+    "rationale": "The realisation now names a stored contract revision. The pin does not rewrite the manuscript.",
+    "pin": {
+      "revision": "b44a19a995b9f783e5c9359477151b6be8c7576fbba195a8b9ba12e5274f1334",
+      "compatibility": "compatible"
+    }
+  },
+  {
+    "id": "realisation-research-references-foundation-relational-substrate",
+    "type": "references",
+    "from": "realisation-research",
+    "to": "foundation-relational-substrate",
+    "rationale": "The realisation now names a stored contract revision. The pin does not rewrite the manuscript.",
+    "pin": {
+      "revision": "d71d549807703d1052271b6bb3689ee200f55d5a2c67fa17fe9b511eb7f95726",
+      "compatibility": "exact"
+    }
+  },
+  {
+    "id": "realisation-verification-references-foundation-relational-substrate",
+    "type": "references",
+    "from": "realisation-verification",
+    "to": "foundation-relational-substrate",
+    "rationale": "The realisation now names a stored contract revision. The pin does not rewrite the manuscript.",
+    "pin": {
+      "revision": "b44a19a995b9f783e5c9359477151b6be8c7576fbba195a8b9ba12e5274f1334",
+      "compatibility": "exact"
+    }
+  },
+  {
+    "id": "realisation-delivery-references-foundation-relational-substrate",
+    "type": "references",
+    "from": "realisation-delivery",
+    "to": "foundation-relational-substrate",
+    "rationale": "The realisation now names a stored contract revision. The pin does not rewrite the manuscript.",
+    "pin": {
+      "revision": "b44a19a995b9f783e5c9359477151b6be8c7576fbba195a8b9ba12e5274f1334",
+      "compatibility": "exact"
+    }
+  },
+  {
+    "type": "owned_by",
+    "from": "proposition-admissibility-created",
+    "to": "domain-physics",
+    "rationale": "The created-order reading of admissibility stays in the physics domain with the model result.",
+    "id": "proposition-admissibility-created-owned_by-domain-physics"
+  },
+  {
+    "type": "depends_on",
+    "from": "proposition-admissibility-created",
+    "to": "proposition-admissibility",
+    "rationale": "The created-order hypothesis and the model result are distinct claims from one source row.",
+    "id": "proposition-admissibility-created-depends_on-proposition-admissibility"
+  },
+  {
+    "type": "depends_on",
+    "from": "requirement-book-local",
+    "to": "proposition-relational-primacy",
+    "rationale": "The book reading depends on the central thesis and does not absorb the rest of the foundation.",
+    "id": "requirement-book-local-depends_on-proposition-relational-primacy"
+  },
+  {
+    "type": "depends_on",
+    "from": "requirement-research-local",
+    "to": "proposition-relational-primacy",
+    "rationale": "The research reading depends on the central thesis and does not absorb the rest of the foundation.",
+    "id": "requirement-research-local-depends_on-proposition-relational-primacy"
+  }
+]

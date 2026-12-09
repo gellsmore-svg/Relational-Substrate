@@ -1,0 +1,245 @@
+{
+  "title": "State Appendix E claims instead of status-table commentary",
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo-second-edition",
+        "path": "books/coherent-biblical-ontology-second-edition.md",
+        "ref": "479434c6172133d1c7d301ae18a620a7c5f321cf"
+      }
+    },
+    {
+      "op": "update_record",
+      "id": "proposition-created-world",
+      "foundation_change": true,
+      "patch": {
+        "description": "God created a real world, distinct from himself, and upholds it.",
+        "metadata": {
+          "statement": "God created a real world, distinct from himself, and upholds it.",
+          "inference": "The claim is the Appendix E sentence. The scriptural label is role and warrant, not a substitute for the sentence.",
+          "evidence": [
+            "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#God created a real world, distinct from himself, and upholds it"
+          ],
+          "epistemic": {
+            "statement_type": "premise",
+            "role": "scriptural/theological constraint",
+            "applicability": "created world",
+            "warrant": {
+              "kind": "revelation",
+              "grounds": [
+                "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#God created a real world, distinct from himself, and upholds it"
+              ]
+            },
+            "adoption": "adopted"
+          }
+        }
+      }
+    },
+    {
+      "op": "update_record",
+      "id": "proposition-relational-primacy",
+      "foundation_change": true,
+      "patch": {
+        "description": "Created physical order is relational at its foundation.",
+        "metadata": {
+          "statement": "Created physical order is relational at its foundation.",
+          "inference": "Appendix E keeps this sentence as the central thesis and an RS working hypothesis. The record stays provisional.",
+          "evidence": [
+            "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#Created physical order is relational at its foundation"
+          ],
+          "epistemic": {
+            "statement_type": "hypothesis",
+            "role": "RS working hypothesis",
+            "applicability": "created physical order",
+            "warrant": {
+              "kind": "unresolved",
+              "grounds": []
+            },
+            "warrants": [
+              {
+                "kind": "compatibility",
+                "grounds": [
+                  "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#Created physical order is relational at its foundation"
+                ]
+              }
+            ],
+            "adoption": "provisional"
+          }
+        }
+      }
+    },
+    {
+      "op": "update_record",
+      "id": "proposition-runtime-order",
+      "foundation_change": true,
+      "patch": {
+        "description": "the operating, non-conscious created relational order that expresses itself materially; not all that exists",
+        "metadata": {
+          "statement": "the operating, non-conscious created relational order that expresses itself materially; not all that exists",
+          "inference": "Appendix E lists this cell as a working definition. A definition is not given an adoption.",
+          "evidence": [
+            "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#the operating, non-conscious created relational order that expresses itself materially; not all that exists"
+          ],
+          "epistemic": {
+            "statement_type": "definition",
+            "role": "working definition",
+            "applicability": "created runtime order",
+            "warrant": {
+              "kind": "unresolved",
+              "grounds": []
+            },
+            "adoption": "undetermined"
+          }
+        }
+      }
+    },
+    {
+      "op": "update_record",
+      "id": "proposition-admissibility",
+      "foundation_change": true,
+      "patch": {
+        "name": "Admissibility in models",
+        "description": "Admissibility (forbidding) is distinct from tendency (favouring).",
+        "metadata": {
+          "statement": "Admissibility (forbidding) is distinct from tendency (favouring).",
+          "inference": "Appendix E gives this one row two statuses. This record keeps the mathematical result in models.",
+          "evidence": [
+            "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#Admissibility (forbidding) is distinct from tendency (favouring)"
+          ],
+          "epistemic": {
+            "statement_type": "inference",
+            "role": "mathematical result",
+            "applicability": "formal models",
+            "warrant": {
+              "kind": "demonstration",
+              "grounds": [
+                "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#Admissibility (forbidding) is distinct from tendency (favouring)"
+              ]
+            },
+            "adoption": "adopted"
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "foundation_change": true,
+      "record": {
+        "id": "proposition-admissibility-created",
+        "type": "Proposition",
+        "name": "Admissibility for created order",
+        "description": "Admissibility (forbidding) is distinct from tendency (favouring).",
+        "status": "planned",
+        "metadata": {
+          "basis": "inferred",
+          "statement": "Admissibility (forbidding) is distinct from tendency (favouring).",
+          "inference": "Appendix E gives the same sentence a second status: an RS working hypothesis for created order. It is not the model result.",
+          "authority": {
+            "context": "foundation-relational-substrate",
+            "kind": "foundation"
+          },
+          "evidence": [
+            "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#Admissibility (forbidding) is distinct from tendency (favouring)"
+          ],
+          "epistemic": {
+            "statement_type": "hypothesis",
+            "role": "RS working hypothesis",
+            "applicability": "created order",
+            "warrant": {
+              "kind": "unresolved",
+              "grounds": []
+            },
+            "warrants": [
+              {
+                "kind": "compatibility",
+                "grounds": [
+                  "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#Admissibility (forbidding) is distinct from tendency (favouring)"
+                ]
+              }
+            ],
+            "adoption": "provisional"
+          }
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "foundation_change": true,
+      "relationship": {
+        "type": "owned_by",
+        "from": "proposition-admissibility-created",
+        "to": "domain-physics",
+        "rationale": "The created-order reading of admissibility stays in the physics domain with the model result.",
+        "id": "proposition-admissibility-created-owned_by-domain-physics"
+      }
+    },
+    {
+      "op": "add_relationship",
+      "foundation_change": true,
+      "relationship": {
+        "type": "depends_on",
+        "from": "proposition-admissibility-created",
+        "to": "proposition-admissibility",
+        "rationale": "The created-order hypothesis and the model result are distinct claims from one source row.",
+        "id": "proposition-admissibility-created-depends_on-proposition-admissibility"
+      }
+    },
+    {
+      "op": "update_record",
+      "id": "proposition-coherence-not-truth",
+      "foundation_change": true,
+      "patch": {
+        "description": "A coherent account is thereby true.",
+        "metadata": {
+          "statement": "A coherent account is thereby true.",
+          "inference": "Appendix E rejects this sentence. The record keeps the rejected sentence and does not replace it with its negation.",
+          "evidence": [
+            "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#A coherent account is thereby true"
+          ],
+          "epistemic": {
+            "statement_type": "hypothesis",
+            "role": "rejected claim",
+            "applicability": "accounts of created order",
+            "warrant": {
+              "kind": "contrary",
+              "grounds": [
+                "cbo-second-edition:books/coherent-biblical-ontology-second-edition.md#A coherent account is thereby true"
+              ]
+            },
+            "adoption": "rejected"
+          }
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "depends_on",
+        "from": "requirement-book-local",
+        "to": "proposition-relational-primacy",
+        "rationale": "The book reading depends on the central thesis and does not absorb the rest of the foundation.",
+        "id": "requirement-book-local-depends_on-proposition-relational-primacy"
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "type": "depends_on",
+        "from": "requirement-research-local",
+        "to": "proposition-relational-primacy",
+        "rationale": "The research reading depends on the central thesis and does not absorb the rest of the foundation.",
+        "id": "requirement-research-local-depends_on-proposition-relational-primacy"
+      }
+    }
+  ],
+  "base_revision": "45b79e6e2811ca5feb7a0a38530e75f8481b270feca6936211bec05a4b8f6e1c",
+  "origin": "ai-inferred",
+  "author": "grok",
+  "state": "committed",
+  "id": "proposal-8f7dd4b69e3b508f5559cab8",
+  "approval": {
+    "identity": "gellsmore-svg"
+  },
+  "committed_revision": "6ea1ee51361a5ab81300d5e95b8a214f11e36fff7aa12d15399ef8cead965280"
+}

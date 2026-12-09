@@ -1,0 +1,50 @@
+{
+  "payload": {
+    "protocol": "scl-iomr-v1",
+    "proposal_id": "proposal-88090d51ae7867108f10e749",
+    "proposal_digest": "337109f7c95823871125578d897e0ca020e74a61d9804ba10dda82d9d38b34b9",
+    "reviewer": "gellsmore-svg",
+    "before": {
+      "TRACEABILITY.md": "ff7be51f0047c1d62583a55ec6b45395daf7a7a2ee5585447f0b41ca888e87da",
+      "books/coherent-biblical-ontology-a-level.md": "d41db71c64309acd0c4a5877dc2c289c62a379bdb5ed989aff126f3adecd28b4",
+      "books/coherent-biblical-ontology-bachelors.md": "ca91338ac9a18ed48eb140e9c366c2eb1c58a60658d57332279c36f81e7466f3",
+      "constraint-lab/tests/test_engine.py": "20dd52eb89b85eae0ab31b4d090c9d372c109bf17a7143bf1c383c30e6494cec",
+      "docs/REQUIREMENTS-developer-appendix.md": null,
+      "docs/REQUIREMENTS-developer.md": "6f15ac481ce68d204f9a73ef81e9bd81ebbf5b16621357adfddb6105da08d21b",
+      "docs/REQUIREMENTS-power-user-appendix.md": null,
+      "docs/REQUIREMENTS-power-user.md": "61663e2b4e4869104373668af180eeb1c162b9dc246dc58dcf3fdaf17fc4dde3",
+      "docs/REQUIREMENTS-tester-appendix.md": null,
+      "docs/REQUIREMENTS-tester.md": "d4842408d7696cf6b06420b5fab74b6b335643424e5461c7a04887ec3125d955",
+      "imk.json": "246f58737865175fb4ccb25203f058f6eb6087c10dad10278d48a339f3cfb8b5",
+      "meta/iomr-model/metamodel.json": "49664fe1bcedb5760a908da4e293c3bed2f4b98ff22552dbb8ce6c3cebe8c0b5",
+      "meta/iomr-model/nodes/records.json": "b625e8c0870c396ff17bd057020a60bc697e01524821309f165028e2603035c7",
+      "meta/iomr-model/relationships/links.json": "2581a599a13e5ec48a464fd8a324a7431166a4b68115deff2eac38897fb3a207",
+      "meta/open-questions.md": "0dfefccc2e2434eea7e36d4c8ae793428b5f36761e6ddbaa9dcfee6711b0da4b",
+      "revisions/b44a19a995b9f783e5c9359477151b6be8c7576fbba195a8b9ba12e5274f1334.json": "b44a19a995b9f783e5c9359477151b6be8c7576fbba195a8b9ba12e5274f1334"
+    },
+    "after": {
+      "TRACEABILITY.md": "ff7be51f0047c1d62583a55ec6b45395daf7a7a2ee5585447f0b41ca888e87da",
+      "books/coherent-biblical-ontology-a-level.md": "d41db71c64309acd0c4a5877dc2c289c62a379bdb5ed989aff126f3adecd28b4",
+      "books/coherent-biblical-ontology-bachelors.md": "ca91338ac9a18ed48eb140e9c366c2eb1c58a60658d57332279c36f81e7466f3",
+      "constraint-lab/tests/test_engine.py": "20dd52eb89b85eae0ab31b4d090c9d372c109bf17a7143bf1c383c30e6494cec",
+      "docs/REQUIREMENTS-developer-appendix.md": null,
+      "docs/REQUIREMENTS-developer.md": "d21703ab5187acc60dee9c403354533b23933fce78250ba889714209b1de6078",
+      "docs/REQUIREMENTS-power-user-appendix.md": null,
+      "docs/REQUIREMENTS-power-user.md": "61663e2b4e4869104373668af180eeb1c162b9dc246dc58dcf3fdaf17fc4dde3",
+      "docs/REQUIREMENTS-tester-appendix.md": null,
+      "docs/REQUIREMENTS-tester.md": "81a2c62090b018afd2d584f40a837b659497e2b26fcc4ee5587ec1600627a311",
+      "imk.json": "246f58737865175fb4ccb25203f058f6eb6087c10dad10278d48a339f3cfb8b5",
+      "meta/iomr-model/metamodel.json": "49664fe1bcedb5760a908da4e293c3bed2f4b98ff22552dbb8ce6c3cebe8c0b5",
+      "meta/iomr-model/nodes/records.json": "98f00ca6565f0aba121779faff7f3314a9d825738f0089a48009883c4d4d0420",
+      "meta/iomr-model/relationships/links.json": "2581a599a13e5ec48a464fd8a324a7431166a4b68115deff2eac38897fb3a207",
+      "meta/open-questions.md": "0dfefccc2e2434eea7e36d4c8ae793428b5f36761e6ddbaa9dcfee6711b0da4b",
+      "revisions/b44a19a995b9f783e5c9359477151b6be8c7576fbba195a8b9ba12e5274f1334.json": "b44a19a995b9f783e5c9359477151b6be8c7576fbba195a8b9ba12e5274f1334",
+      "revisions/d71d549807703d1052271b6bb3689ee200f55d5a2c67fa17fe9b511eb7f95726.json": "d71d549807703d1052271b6bb3689ee200f55d5a2c67fa17fe9b511eb7f95726"
+    },
+    "base_revision": "25fe4aa60512c2fc95e4f65817e463df2fdc3973651158e98cbef7dbbc6267a3",
+    "candidate_revision": "a8d6be4668ca81fc954dbc842fd316b9dd64a4eee03261898af9d854b9da85ee"
+  },
+  "approval": {
+    "identity": "gellsmore-svg"
+  }
+}

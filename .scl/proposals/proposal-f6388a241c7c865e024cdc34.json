@@ -1,0 +1,90 @@
+{
+  "title": "Point each realisation at a stored contract revision.",
+  "changes": [
+    {
+      "op": "remove_relationship",
+      "id": "realisation-book-references-foundation-relational-substrate",
+      "reason": "The placeholder pin is replaced by a content-addressed contract revision."
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "realisation-book-references-foundation-relational-substrate",
+        "type": "references",
+        "from": "realisation-book",
+        "to": "foundation-relational-substrate",
+        "rationale": "The realisation now names a stored contract revision. The pin does not rewrite the manuscript.",
+        "pin": {
+          "revision": "b44a19a995b9f783e5c9359477151b6be8c7576fbba195a8b9ba12e5274f1334",
+          "compatibility": "compatible"
+        }
+      }
+    },
+    {
+      "op": "remove_relationship",
+      "id": "realisation-research-references-foundation-relational-substrate",
+      "reason": "The placeholder pin is replaced by a content-addressed contract revision."
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "realisation-research-references-foundation-relational-substrate",
+        "type": "references",
+        "from": "realisation-research",
+        "to": "foundation-relational-substrate",
+        "rationale": "The realisation now names a stored contract revision. The pin does not rewrite the manuscript.",
+        "pin": {
+          "revision": "d71d549807703d1052271b6bb3689ee200f55d5a2c67fa17fe9b511eb7f95726",
+          "compatibility": "exact"
+        }
+      }
+    },
+    {
+      "op": "remove_relationship",
+      "id": "realisation-delivery-references-foundation-relational-substrate",
+      "reason": "The placeholder pin is replaced by a content-addressed contract revision."
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "realisation-delivery-references-foundation-relational-substrate",
+        "type": "references",
+        "from": "realisation-delivery",
+        "to": "foundation-relational-substrate",
+        "rationale": "The realisation now names a stored contract revision. The pin does not rewrite the manuscript.",
+        "pin": {
+          "revision": "d71d549807703d1052271b6bb3689ee200f55d5a2c67fa17fe9b511eb7f95726",
+          "compatibility": "exact"
+        }
+      }
+    },
+    {
+      "op": "remove_relationship",
+      "id": "realisation-verification-references-foundation-relational-substrate",
+      "reason": "The placeholder pin is replaced by a content-addressed contract revision."
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "realisation-verification-references-foundation-relational-substrate",
+        "type": "references",
+        "from": "realisation-verification",
+        "to": "foundation-relational-substrate",
+        "rationale": "The realisation now names a stored contract revision. The pin does not rewrite the manuscript.",
+        "pin": {
+          "revision": "b44a19a995b9f783e5c9359477151b6be8c7576fbba195a8b9ba12e5274f1334",
+          "compatibility": "exact"
+        }
+      }
+    }
+  ],
+  "base_revision": "a8d6be4668ca81fc954dbc842fd316b9dd64a4eee03261898af9d854b9da85ee",
+  "origin": "ai-inferred",
+  "author": "grok",
+  "state": "committed",
+  "id": "proposal-f6388a241c7c865e024cdc34",
+  "approval": {
+    "identity": "gellsmore-svg"
+  },
+  "committed_revision": "d7fd3dd823da8a494d2de1e931135a61781dfdfcaf6f9d111a8895944a45840e"
+}

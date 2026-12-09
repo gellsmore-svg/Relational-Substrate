@@ -1,0 +1,22 @@
+{
+  "title": "Revise the shared modelling sentence so two contract revisions exist.",
+  "changes": [
+    {
+      "op": "update_record",
+      "id": "requirement-shared-substrate",
+      "foundation_change": true,
+      "patch": {
+        "description": "Book and research resolve one substrate identity. The manuscript remains the cited source, and this requirement still does not copy it."
+      }
+    }
+  ],
+  "base_revision": "25fe4aa60512c2fc95e4f65817e463df2fdc3973651158e98cbef7dbbc6267a3",
+  "origin": "ai-inferred",
+  "author": "grok",
+  "state": "committed",
+  "id": "proposal-88090d51ae7867108f10e749",
+  "approval": {
+    "identity": "gellsmore-svg"
+  },
+  "committed_revision": "a8d6be4668ca81fc954dbc842fd316b9dd64a4eee03261898af9d854b9da85ee"
+}

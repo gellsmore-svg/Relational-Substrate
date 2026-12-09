@@ -1,0 +1,1183 @@
+{
+  "source_commit": "d2084057006cc8cea61c244f848b9e74996c8a9a",
+  "source_path": "books/v2/manuscript/21-appendix-e-ontology.md",
+  "source_sha256": "e57ce91d18e0a7e5f039b92d5a85924dab144c8308f3a2c7b8e23eb3354de6a5",
+  "rows": [
+    {
+      "id": "cbo-e-001",
+      "statement": "God created a real world, distinct from himself, and upholds it",
+      "source_status": "Scriptural/theological constraint",
+      "source_line": 65,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-002",
+      "statement": "Creation contains distinct categories: material, living, personal, spiritual",
+      "source_status": "Scriptural/theological constraint",
+      "source_line": 66,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-003",
+      "statement": "Persons are deeper than embodiment; dust, breath and living soul are one creature",
+      "source_status": "Scriptural/theological constraint",
+      "source_line": 67,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-004",
+      "statement": "Human death is not humanity's intended end; resurrection is God's act",
+      "source_status": "Scriptural/theological constraint",
+      "source_line": 68,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-005",
+      "statement": "Moral freedom did not require actualised evil (Genesis 2–3)",
+      "source_status": "Scriptural/theological constraint (inference from the text)",
+      "source_line": 69,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-006",
+      "statement": "Physical description is exact and predictive in its domains",
+      "source_status": "Empirical observation and mathematical/physical constraint",
+      "source_line": 70,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-007",
+      "statement": "Quantum predictions are probabilistic",
+      "source_status": "Mathematical/physical constraint",
+      "source_line": 71,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-008",
+      "statement": "Physical description underdetermines ontology",
+      "source_status": "Ontological inference",
+      "source_line": 72,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-009",
+      "statement": "The metaphysics that commonly travels with physics is a proposal, tested like any other",
+      "source_status": "Ontological inference (the bidirectional coherence standard)",
+      "source_line": 73,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-010",
+      "statement": "Independently located things share one interaction grammar (universal interoperability)",
+      "source_status": "Empirical observation",
+      "source_line": 74,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-011",
+      "statement": "Universal interoperability requires an ontological explanation",
+      "source_status": "Ontological inference",
+      "source_line": 75,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-012",
+      "statement": "Created physical order is relational at its foundation",
+      "source_status": "RS working hypothesis (the central thesis)",
+      "source_line": 76,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-013",
+      "statement": "Something conditions actualisation (T0, minimal commitment)",
+      "source_status": "Ontological inference",
+      "source_line": 77,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-014",
+      "statement": "What kind of thing T0 is",
+      "source_status": "Open question",
+      "source_line": 78,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-015",
+      "statement": "Admissibility (forbidding) is distinct from tendency (favouring)",
+      "source_status": "Mathematical result in models; RS working hypothesis for created order",
+      "source_line": 79,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-016",
+      "statement": "Actualisation is fundamentally stochastic",
+      "source_status": "RS working hypothesis",
+      "source_line": 80,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-017",
+      "statement": "Actual history shapes what is currently reachable",
+      "source_status": "RS working hypothesis, with model support",
+      "source_line": 81,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-018",
+      "statement": "Sameness of kind is the relevant equivalence class, judged by reachable futures",
+      "source_status": "Ontological inference",
+      "source_line": 82,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-019",
+      "statement": "Individual continuity requires lineage beyond equivalence",
+      "source_status": "Ontological inference",
+      "source_line": 83,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-020",
+      "statement": "What carries individual continuity physically",
+      "source_status": "Open question",
+      "source_line": 84,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-021",
+      "statement": "Memory is past distinction embodied in present relation",
+      "source_status": "RS working hypothesis",
+      "source_line": 85,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-022",
+      "statement": "Material individuals are stable relational forms",
+      "source_status": "RS working hypothesis (ontological interpretation of physics)",
+      "source_line": 86,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-023",
+      "statement": "**Material**: persistent, spatially individuated identity that can in principle be mechanically manipulated or relocated while preserving its continuity as an identifiable entity",
+      "source_status": "Working definition (stipulated in revision 2.6; E.9)",
+      "source_line": 87,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-024",
+      "statement": "Material organisation (an organised pattern or process of material carriers, such as a sound wave) is real without being an additional material entity",
+      "source_status": "Ontological inference (E.9)",
+      "source_line": 88,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-025",
+      "statement": "Handling (relocating an identified entity) differs from perturbation (changing a condition or configuration)",
+      "source_status": "Ontological inference; a useful distinction, not a universal classification (E.9)",
+      "source_line": 89,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-026",
+      "statement": "Emergence within matter: higher-order identities arise from organised matter",
+      "source_status": "Empirical observation",
+      "source_line": 90,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-027",
+      "statement": "*That* material existence derives from a non-material foundation",
+      "source_status": "Scriptural/theological constraint (the author's theological premise, revision 2.7; cf. Hebrews 11:3; E.10)",
+      "source_line": 91,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-028",
+      "statement": "*How* material individuality is constituted within a created relational order that is not itself material (Proposition B)",
+      "source_status": "RS working hypothesis (the central thesis, stated for matter; E.9)",
+      "source_line": 92,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-029",
+      "statement": "Material fundamentality (A); co-fundamental material and relational orders (C)",
+      "source_status": "Excluded at the level of the theological premise (E.10). Not refuted by the comparative argument of E.9, which stands as independent support",
+      "source_line": 93,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-030",
+      "statement": "Every ontology is charged for the common structure that explains interoperability; composite interoperability follows from base compatibility in any compositional ontology",
+      "source_status": "Ontological inference (E.9)",
+      "source_line": 94,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-031",
+      "statement": "A successful description of observable consequences does not by itself establish the ontological nature of their cause",
+      "source_status": "Ontological inference",
+      "source_line": 95,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-032",
+      "statement": "Metaphysical elasticity: assigning unpriced properties to an explanatory entity whenever an interpretation needs them",
+      "source_status": "Rejected reification or category error (E.9)",
+      "source_line": 96,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-033",
+      "statement": "A justified qualitative ordering of plausibility does not require a numerical probability",
+      "source_status": "Ontological inference, supported by the mathematics of comparative probability (E.9)",
+      "source_line": 97,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-034",
+      "statement": "Consequential reception requires compatibility between the preserved organisation and the receiving organisation",
+      "source_status": "Ontological inference",
+      "source_line": 98,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-035",
+      "statement": "Identity organiser; identity coherer",
+      "source_status": "RS working hypothesis (developing research concepts; functional roles, not substances; E.4)",
+      "source_line": 99,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-036",
+      "statement": "A compatible receiver can take part in constituting an identity *as consequentially manifested*",
+      "source_status": "RS working hypothesis (candidate; scope open)",
+      "source_line": 100,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-037",
+      "statement": "Relational identity compatibility",
+      "source_status": "RS working hypothesis (E.6)",
+      "source_line": 101,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-038",
+      "statement": "Distinction → relationship → organisation → higher-order identity, recursively",
+      "source_status": "RS working hypothesis (working formulation; E.9)",
+      "source_line": 102,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-039",
+      "statement": "How a higher-order identity enters the next order",
+      "source_status": "Open question (E.9)",
+      "source_line": 103,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-040",
+      "statement": "A higher-order organisation can constrain the components that sustain it",
+      "source_status": "Mathematical/physical constraint in established physics (the laser); RS working hypothesis across orders",
+      "source_line": 104,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-041",
+      "statement": "Coupled oscillation, mode relations and localised patterns as what constitutes material individuality",
+      "source_status": "Mechanism candidate (E.9)",
+      "source_line": 105,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-042",
+      "statement": "Quantum theory as an indivisible stochastic process",
+      "source_status": "Open question; a mathematical connection, not adopted (E.9)",
+      "source_line": 106,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-043",
+      "statement": "T-C-R is the grammar of consequential manifestation",
+      "source_status": "RS working hypothesis",
+      "source_line": 107,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-044",
+      "statement": "T-C-R is the form of consequential relation itself, and recursive",
+      "source_status": "RS working hypothesis (stronger)",
+      "source_line": 108,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-045",
+      "statement": "Cause is a distinction modifying another state's admissible actualisation through a preserved dependency",
+      "source_status": "RS working hypothesis",
+      "source_line": 109,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-046",
+      "statement": "Whether carriers and lineages arise endogenously from minimal relations",
+      "source_status": "Open question",
+      "source_line": 110,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-047",
+      "statement": "Aggregation stabilises means; coordination shapes fluctuations and exact conservation",
+      "source_status": "Mathematical/physical constraint",
+      "source_line": 111,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-048",
+      "statement": "Dependence structure is constitutive of the physical whole",
+      "source_status": "RS working hypothesis",
+      "source_line": 112,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-049",
+      "statement": "Mathematics describes regularity without being the reality described",
+      "source_status": "Ontological inference",
+      "source_line": 113,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-050",
+      "statement": "Substrate spatiality",
+      "source_status": "Open question",
+      "source_line": 114,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-051",
+      "statement": "A present state can carry its history: the same visible configuration can face different futures because of history carried in a richer present",
+      "source_status": "Mathematical result in models; RS working hypothesis for created order (E.6)",
+      "source_line": 115,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-052",
+      "statement": "Forbidding and favouring differ in the structure of possible histories, though their aggregate statistics can grade into each other",
+      "source_status": "Mathematical result in models (E.8)",
+      "source_line": 116,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-053",
+      "statement": "A persisting absence is either rate-limited or gate-limited",
+      "source_status": "Mathematical result in models (E.8)",
+      "source_line": 117,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-054",
+      "statement": "Hard admissibility can arrest all change",
+      "source_status": "Open question for created order (E.8)",
+      "source_line": 118,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-055",
+      "statement": "A direction of succession needs a non-gradient tendency or a one-way rule",
+      "source_status": "Mechanism candidate, model-scoped (E.8)",
+      "source_line": 119,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-056",
+      "statement": "Succession (ordered change) and gathering (preference for a reference) are distinct",
+      "source_status": "Mathematical result in models (E.8)",
+      "source_line": 120,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-057",
+      "statement": "\"Attraction\" as participation in a relational pattern",
+      "source_status": "Mechanism candidate, model-scoped (E.8)",
+      "source_line": 121,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-058",
+      "statement": "What ties clock rates to relational structure",
+      "source_status": "Open question; the models' rules do not supply it (E.8)",
+      "source_line": 122,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-059",
+      "statement": "The vorton (a stable knotted field structure), closure knots, five operations, torsional light",
+      "source_status": "Mechanism candidate (technical volume and modelling programme; not relied on)",
+      "source_line": 123,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-060",
+      "statement": "A coherent account is thereby true",
+      "source_status": "Rejected (coherence is not truth)",
+      "source_line": 124,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-061",
+      "statement": "The spiritual and moral order is prior in being and purpose; the created runtime order depends on it and, by design, represents it",
+      "source_status": "Scriptural/theological constraint (the author's premise)",
+      "source_line": 126,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-062",
+      "statement": "The created runtime order is designed as a medium of moral actualisation, provenance, consequence and restoration",
+      "source_status": "Scriptural/theological constraint (the author's premise about design)",
+      "source_line": 127,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-063",
+      "statement": "**Created runtime order**: the operating, non-conscious created relational order that expresses itself materially; not all that exists",
+      "source_status": "Working definition",
+      "source_line": 128,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-064",
+      "statement": "**True logic**: ultimate global coherence, perfectly comprehended and perfectly applicable, inseparable in the personal nature of God",
+      "source_status": "Scriptural/theological constraint (the author's premise)",
+      "source_line": 129,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-065",
+      "statement": "**Inferential logic**: \"the recursive refinement of partial understanding towards true logic through the discovery and application of relational coherence within the boundaries of created runtime order\"",
+      "source_status": "Working definition (the author's wording)",
+      "source_line": 130,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-066",
+      "statement": "**Logic** (necessary relational structure); **reasoning** (its application); **relational inference** (reasoning at higher orders)",
+      "source_status": "Working definitions",
+      "source_line": 131,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-067",
+      "statement": "**Proof**: sufficient warrant, under declared premises, scope and constraints, for an inferred relation to serve as a coherence factor",
+      "source_status": "Working definition",
+      "source_line": 132,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-068",
+      "statement": "**Coherence factor**: a relation admitted for reuse with its scope, provenance, uncertainties and revision triggers kept visible",
+      "source_status": "Working definition",
+      "source_line": 133,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-069",
+      "statement": "Formal proof is conclusive relative to its axioms and rules; empirical, philosophical and theological warrant differ in kind",
+      "source_status": "Ontological inference",
+      "source_line": 134,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-070",
+      "statement": "Inquiry aims at inferential precision, not possession of exhaustive true logic",
+      "source_status": "Methodological principle",
+      "source_line": 135,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-071",
+      "statement": "Disciplined confidence: confidence must not outrun warrant, and justified insight must not be discounted for want of exhaustive knowledge",
+      "source_status": "Methodological principle",
+      "source_line": 136,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-072",
+      "statement": "Independent relational convergence strengthens warrant only as far as the independence is real; separate AI systems are not independent by default",
+      "source_status": "Methodological principle",
+      "source_line": 137,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-073",
+      "statement": "Intelligible error depends on genuine coherence; an error is a misassigned relation within a structure whose other elements may be sound",
+      "source_status": "Ontological inference",
+      "source_line": 138,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-074",
+      "statement": "Four respects of accessibility: mechanistically explainable; relationally understandable without a complete mechanism; beyond present means; possibly beyond exhaustive creaturely comprehension",
+      "source_status": "Ontological inference (refines the epistemic boundary, E.9)",
+      "source_line": 139,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-075",
+      "statement": "An indefinitely deferred chain of dependent grounds cannot constitute ultimate grounding",
+      "source_status": "Ontological inference (the author holds it internally contradictory under the foundational-grounding requirement; not a claim about mathematical infinities)",
+      "source_line": 140,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-076",
+      "statement": "The primitive created order is fixed for creaturely operation and not immutable to its Creator",
+      "source_status": "Scriptural/theological constraint (inference)",
+      "source_line": 141,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-077",
+      "statement": "**Explicitly intrinsic** constraints (of the primitive order); **implicitly intrinsic** constraints (following necessarily from an actual configuration)",
+      "source_status": "Working definitions",
+      "source_line": 142,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-078",
+      "statement": "A stochastically actualised configuration can carry necessary constraints",
+      "source_status": "Ontological inference",
+      "source_line": 143,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-079",
+      "statement": "Necessary constraint is not determination of the next state",
+      "source_status": "Ontological inference",
+      "source_line": 144,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-080",
+      "statement": "**Determinism**: given a complete preceding configuration and the applicable governing relations, exactly one subsequent configuration follows",
+      "source_status": "Working definition",
+      "source_line": 145,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-081",
+      "statement": "**True randomness** (occurrence with no governing admissibility relation or pattern)",
+      "source_status": "Rejected (incompatible with a globally coherent created order)",
+      "source_line": 146,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-082",
+      "statement": "**Opportunity**: a distinguishable occasion at which present conditions make one or more admissible actualisations available; possibility, opportunity, admissibility and actualisation are distinct",
+      "source_status": "Working definition",
+      "source_line": 147,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-083",
+      "statement": "How an opportunity that passes without actualisation is individuated",
+      "source_status": "Open question",
+      "source_line": 148,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-084",
+      "statement": "**Succession**: the directed relational order of actual consequence, fundamental and prior to its measurement",
+      "source_status": "Scriptural/theological constraint and ontological inference (the author's premise)",
+      "source_line": 149,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-085",
+      "statement": "**Opportunity cadence**, **actualisation cadence** (which can differ), **rhythm** (recurrence with a cadence)",
+      "source_status": "Working definitions",
+      "source_line": 150,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-086",
+      "statement": "Measured time is a relative quantification of cadence against a reference cadence",
+      "source_status": "Ontological inference",
+      "source_line": 151,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-087",
+      "statement": "**Time as moral opportunity**: time's significance for persons, relative to capacity, conditions and history",
+      "source_status": "Scriptural/theological constraint (the author's interpretation)",
+      "source_line": 152,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-088",
+      "statement": "Oscillation as an intrinsic reference cadence",
+      "source_status": "Mechanism candidate (favoured by the author; it would measure succession, not produce it)",
+      "source_line": 153,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-089",
+      "statement": "Four relations across categories: structural analogy; designed representation; causal connection within embodied personhood; ontological identity (rejected)",
+      "source_status": "Ontological inference",
+      "source_line": 154,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-090",
+      "statement": "An embodied human act and its moral reality are causally connected, not identical",
+      "source_status": "Scriptural/theological constraint (the author's interpretation); the mechanism is open",
+      "source_line": 155,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-091",
+      "statement": "Knowing and choosing are actualisations in persons",
+      "source_status": "Ontological inference",
+      "source_line": 156,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-092",
+      "statement": "History is carried in present relations; there is no separate ledger, and consequence can persist where provenance is unrecoverable",
+      "source_status": "RS working hypothesis (extends memory, E.6)",
+      "source_line": 157,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-093",
+      "statement": "God knows the whole moral provenance of every act; judgment does not depend on recoverable created traces",
+      "source_status": "Scriptural/theological constraint",
+      "source_line": 158,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-094",
+      "statement": "God subjected creation after the Fall (Genesis 3:17-19; Romans 8:20)",
+      "source_status": "Scriptural/theological constraint",
+      "source_line": 159,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-095",
+      "statement": "The subjection is a deliberate divine realignment of the primitive conditions of created runtime order, so that creation remains a truthful instructor",
+      "source_status": "Scriptural/theological constraint (the author's interpretation)",
+      "source_line": 160,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-096",
+      "statement": "Whether the realignment altered the primitive, changed parameters within it, or actualised a new state under it",
+      "source_status": "Open question (research fork)",
+      "source_line": 161,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-097",
+      "statement": "Animal mortality was introduced by the post-Fall realignment",
+      "source_status": "Scriptural/theological constraint (the author's interpretation, 31 October 2026; the reading of Genesis 3:21 is interpretive)",
+      "source_line": 162,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-098",
+      "statement": "How a post-Fall origin of animal mortality relates to the fossil record and its conventional chronology",
+      "source_status": "Open question (cross-domain interface; E.10)",
+      "source_line": 163,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-099",
+      "statement": "**Beauty**: the apprehensible expression of the relational patterns of goodness, spiritual in origin, within created organisation",
+      "source_status": "Working definition (the author's)",
+      "source_line": 164,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-100",
+      "statement": "**Wonder**: a creaturely response to coherence that is intelligible and yet exceeds present comprehension",
+      "source_status": "Working definition",
+      "source_line": 165,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-101",
+      "statement": "Restoration does not erase history",
+      "source_status": "Scriptural/theological constraint",
+      "source_line": 166,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-102",
+      "statement": "**Anticipatory coherence**: the intentional constitution of present capabilities, constraints and relationships in view of an intended future whole",
+      "source_status": "Working definition (the author's)",
+      "source_line": 168,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-103",
+      "statement": "Creation exhibits anticipatory coherence: earlier domains were constituted from their inception in view of later ones, not adapted to them afterwards",
+      "source_status": "Scriptural/theological constraint (the author's premise)",
+      "source_line": 169,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-104",
+      "statement": "Coherence is a property of creative intention, not only of created reality",
+      "source_status": "Scriptural/theological constraint (the author's premise; joined to true logic, E.10)",
+      "source_line": 170,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-105",
+      "statement": "The order of creative intention (B3 → B2 → B1) and the order of creative realisation (B0 → B1 → B2 → B3) are distinct, and neither is retrocausal",
+      "source_status": "Ontological inference",
+      "source_line": 171,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-106",
+      "statement": "In Genesis 1, *bara* occurs five times at three places (1:1; 1:21; 1:27); it overlaps with *asah* and *yatsar* and is used elsewhere of ongoing and renewing acts",
+      "source_status": "Empirical observation (of the text)",
+      "source_line": 172,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-107",
+      "statement": "The three places mark three creative introductions of capability (B1, B2, B3)",
+      "source_status": "Scriptural/theological constraint (the author's interpretation; the lexicon is consistent with it and does not entail it)",
+      "source_line": 173,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-108",
+      "statement": "**B0**: the absence of the created material and perceptual order; not the absence of God, spiritual reality or divine intention; not T0",
+      "source_status": "Working definition",
+      "source_line": 174,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-109",
+      "statement": "B1 introduces physical existence and its foundational relational capabilities",
+      "source_status": "Scriptural/theological constraint (the author's interpretation)",
+      "source_line": 175,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-110",
+      "statement": "B2 introduces an integrated repertoire of animate capability (**macroscale integrated agency**)",
+      "source_status": "Scriptural/theological constraint (the author's interpretation)",
+      "source_line": 176,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-111",
+      "statement": "B3 introduces human personal, relational, spiritual and morally accountable agency; personhood as such is deeper than B3",
+      "source_status": "Scriptural/theological constraint (the author's interpretation)",
+      "source_line": 177,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-112",
+      "statement": "Categories (kinds of reality) and capability domains (what creative acts introduce) are distinct and cut across each other",
+      "source_status": "Ontological inference",
+      "source_line": 178,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-113",
+      "statement": "Life as sustained organisation is formed within B1 (Genesis 1:11-12; 1:30)",
+      "source_status": "Ontological inference (from the author's reading; recorded for confirmation)",
+      "source_line": 179,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-114",
+      "statement": "**Non-emergence**: emergence is permitted within each domain; the defining capabilities of a later domain do not emerge from the earlier ones",
+      "source_status": "Scriptural/theological constraint (the author's theological and metaphysical premise; not an RS mechanism)",
+      "source_line": 180,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-115",
+      "statement": "**Capability**, **repertoire**, **configuration closure**, **capability closure**, **creative introduction**",
+      "source_status": "Working definitions (formal; clarify the premise, do not prove it)",
+      "source_line": 181,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-116",
+      "statement": "Ontological discontinuity within teleological unity; distinct in origin, irreducible in capability, inseparable in intended function",
+      "source_status": "Ontological inference (from the author's premises)",
+      "source_line": 182,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-117",
+      "statement": "Sufficient to support, not sufficient to originate: B1 supports B2 and B3 without originating their defining capabilities",
+      "source_status": "Ontological inference",
+      "source_line": 183,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-118",
+      "statement": "Holistic mutual coherence under asymmetric ontological dependence",
+      "source_status": "Ontological inference",
+      "source_line": 184,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-119",
+      "statement": "Six kinds of relation among domains: ontological origin, capability dependency, operational enablement, relational interoperability, teleological orientation, consequential interaction",
+      "source_status": "Ontological inference (no new primitive)",
+      "source_line": 185,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-120",
+      "statement": "T-C-R runs through all three domains; the novelty at each boundary shows as what a receiver can receive, integrate and make consequential",
+      "source_status": "RS working hypothesis (interpretive development)",
+      "source_line": 186,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-121",
+      "statement": "A shared grammar gives interoperability between domains its common form; the compatibility of receivers is explained by anticipatory coherence; neither explains novel capability",
+      "source_status": "Ontological inference",
+      "source_line": 187,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-122",
+      "statement": "Creation is \"a deterministically created theatre of stochasticity\": capabilities and constraints determined, outcomes not all fixed",
+      "source_status": "Scriptural/theological constraint (the author's interpretation)",
+      "source_line": 188,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-123",
+      "statement": "Ontological stochasticity is not moral freedom",
+      "source_status": "Ontological inference",
+      "source_line": 189,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-124",
+      "statement": "The ultimate purpose of creation is the possibility of free and meaningful personal response to God through Christ",
+      "source_status": "Scriptural/theological constraint (the author's interpretation)",
+      "source_line": 190,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-125",
+      "statement": "General revelation through creation is distinct from, and ordered toward, particular revelation in Christ",
+      "source_status": "Scriptural/theological constraint",
+      "source_line": 191,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-126",
+      "statement": "Reflective, morally accountable anticipatory coherence is distinctive of B3 and a finite expression of the image of God",
+      "source_status": "Scriptural/theological constraint (the author's interpretation)",
+      "source_line": 192,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-127",
+      "statement": "Animals anticipate, plan and solve problems",
+      "source_status": "Empirical observation",
+      "source_line": 193,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-128",
+      "statement": "Ontological, epistemological and moral coherence are connected and not identical; consistency is not goodness",
+      "source_status": "Ontological inference",
+      "source_line": 194,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-129",
+      "statement": "The Fall corrupts the orientation of B3 capabilities without removing them",
+      "source_status": "Scriptural/theological constraint (inference)",
+      "source_line": 195,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-130",
+      "statement": "Creative introduction and post-Fall realignment rest on one principle: the primitive order is fixed for creatures, not for the Creator",
+      "source_status": "Ontological inference (from E.10)",
+      "source_line": 196,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-131",
+      "statement": "Redemption fulfils the original intention without erasing history; resurrection inaugurates the fulfilment",
+      "source_status": "Scriptural/theological constraint (inference)",
+      "source_line": 197,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-132",
+      "statement": "How the non-emergence premise is set beside evolutionary accounts of the origin of animal and human capacities",
+      "source_status": "Open question (at the levels of sufficiency and ultimate interpretation; E.11)",
+      "source_line": 198,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-133",
+      "statement": "Which organisms express which parts of the B2 repertoire",
+      "source_status": "Open question (subordinate, biological)",
+      "source_line": 199,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-134",
+      "statement": "Three creative acts and the Triune Creator",
+      "source_status": "Outside the status vocabulary: a theological reflection, not relied on",
+      "source_line": 200,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-135",
+      "statement": "Creaturely empirical access is mediated by consequential relations compatible with creaturely reception",
+      "source_status": "RS working hypothesis (the epistemic consequence of T-C-R)",
+      "source_line": 202,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-136",
+      "statement": "Instruments extend reception; they do not give access to intrinsic constitution",
+      "source_status": "Ontological inference",
+      "source_line": 203,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-137",
+      "statement": "Empirical access, inference and revelation are distinct routes to knowledge",
+      "source_status": "Ontological inference",
+      "source_line": 204,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-138",
+      "statement": "\"Ontological inquiry is the recursive refinement of our understanding towards greater global coherence, under conditions of incomplete and potentially irreducible epistemic access. Its objective is not possession of exhaustive proof, but increasingly warranted understanding.\"",
+      "source_status": "Working definition (the author's foundational principle)",
+      "source_line": 205,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-139",
+      "statement": "Four senses of proof: formal proof, empirical demonstration, ontological inference, exhaustive ontological proof",
+      "source_status": "Working definition",
+      "source_line": 206,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-140",
+      "statement": "No ontology possesses exhaustive ontological proof, and it is not a threshold for legitimate ontological inquiry",
+      "source_status": "Ontological inference",
+      "source_line": 207,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-141",
+      "statement": "The **ontological proof fallacy**: from an increasingly accurate description of observable behaviour to an established ultimate ontology",
+      "source_status": "Rejected (the inference)",
+      "source_line": 208,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-142",
+      "statement": "One epistemic standard for every ontology: no proof threshold imposed on one account alone, and no immunity for theological premises",
+      "source_status": "Methodological principle",
+      "source_line": 209,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-143",
+      "statement": "Experimental reproducibility is required of empirical claims, not of every metaphysical proposition",
+      "source_status": "Methodological principle",
+      "source_line": 210,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-144",
+      "statement": "Coherence is not certainty; it is a logical rationale contributing to inferential precision",
+      "source_status": "Ontological inference",
+      "source_line": 211,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-145",
+      "statement": "The central question: what account most coherently explains why this entire arrangement exists as the particular, mutually enabling whole that it is",
+      "source_status": "Methodological principle",
+      "source_line": 212,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-146",
+      "statement": "Animals interpret their environment operationally; B3 interpretation is reflective, conceptual and accountable",
+      "source_status": "Ontological inference (the author's distinction)",
+      "source_line": 213,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-147",
+      "statement": "Deductive proof (within axioms and rules) and empirical warrant (observationally constrained, possibly very strong, not exhaustive) are distinct achievements",
+      "source_status": "Methodological principle",
+      "source_line": 215,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-148",
+      "statement": "A successful mathematical description of behaviour does not by itself establish the intrinsic ontology of what it describes",
+      "source_status": "Ontological inference",
+      "source_line": 216,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-149",
+      "statement": "**Evidential symmetry**: neither emergence nor non-emergence is privileged by the familiarity of its framework; equal scrutiny is not equal weight",
+      "source_status": "Methodological principle",
+      "source_line": 217,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-150",
+      "statement": "Seven propositions kept apart: organisational emergence, development and adaptation, historical continuity, expression, mechanism, origination, sufficiency",
+      "source_status": "Methodological principle",
+      "source_line": 218,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-151",
+      "statement": "That a later domain operates through an earlier one does not establish that the earlier originates it; failure to find an origination mechanism does not establish impossibility",
+      "source_status": "Ontological inference",
+      "source_line": 219,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-152",
+      "statement": "**Capability**, **conditions of expression**, **origination**; operation and formation explain conditions of expression, origin is origination",
+      "source_status": "Working definitions",
+      "source_line": 220,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-153",
+      "statement": "**Suitability** (able to support) and **sufficiency** (able to originate) are distinct; earlier domains are suitable for later ones without being sufficient to originate them",
+      "source_status": "Working definitions; the denial of sufficiency is the author's premise (E.11)",
+      "source_line": 221,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-154",
+      "statement": "Three descriptive tiers: component mechanisms, higher-order organisation, whole-agent capability; levels of investigation, not domains",
+      "source_status": "Methodological principle",
+      "source_line": 222,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-155",
+      "statement": "The comparative evidential audit: observed, inferred and assumed columns, rows by tier, the same observed column for every account",
+      "source_status": "Methodological principle",
+      "source_line": 223,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-156",
+      "statement": "Organisational novelty, including macroscopic multicellularity, can originate under laboratory selection",
+      "source_status": "Empirical observation (`analysis/v2.8.2-research-record.md`)",
+      "source_line": 224,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-157",
+      "statement": "Gradient-following, route-finding and self-propulsion occur in non-living chemical systems",
+      "source_status": "Empirical observation",
+      "source_line": 225,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-158",
+      "statement": "No established demonstration of the origination of an integrated animal repertoire from non-animal life was found in a bounded search",
+      "source_status": "Empirical observation (scope-limited; not a survey)",
+      "source_line": 226,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-159",
+      "statement": "Four kinds of absence: not yet made; sought but not obtained; reasonably expected; inaccessible to present methods",
+      "source_status": "Methodological principle",
+      "source_line": 227,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-160",
+      "statement": "The correspondence between Scripture's distinct creative acts and the persistence of major capability discontinuities in observational knowledge",
+      "source_status": "Candidate coherence factor (weight conditional on the expectation question; E.12)",
+      "source_line": 228,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-161",
+      "statement": "**Fully costed ontology**: every account declares commitments, support, dependencies, achievements, unresolved questions, added assumptions, and what would weaken it",
+      "source_status": "Methodological principle",
+      "source_line": 229,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-162",
+      "statement": "Accepting evolutionary mechanisms is not metaphysical naturalism",
+      "source_status": "Ontological inference",
+      "source_line": 230,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-163",
+      "statement": "Three functional modes of carry: **propagation**, **retention**, **transduction**; complementary, composable, not stages",
+      "source_status": "Working definitions (within the RS working hypothesis)",
+      "source_line": 231,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-164",
+      "statement": "Light's amplitude and phase relations can be mapped into atomic coherence, retained, moved as a matter wave and written back into light",
+      "source_status": "Empirical observation (Liu et al. 2001; Phillips et al. 2001; Ginsberg et al. 2007)",
+      "source_line": 232,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-165",
+      "statement": "What survives such changes of embodiment is a relational invariant: a relevant equivalence class, not a continuing material individual",
+      "source_status": "RS working hypothesis (agrees with the established polariton account at the level of mechanism)",
+      "source_line": 233,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-166",
+      "statement": "The functional modes recur across B1, B2 and B3 as structural analogy, without ontological identity, and explain no origination",
+      "source_status": "RS working hypothesis (interpretive development)",
+      "source_line": 234,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-167",
+      "statement": "How expected-observation arguments apply to cross-domain origination, given timescales and population sizes",
+      "source_status": "Open question (E.12)",
+      "source_line": 235,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    },
+    {
+      "id": "cbo-e-168",
+      "statement": "Whether laboratory organisational novelty alters the estimate of B1's reach toward the B2 repertoire",
+      "source_status": "Open question (E.12)",
+      "source_line": 236,
+      "attribution": "CBO main Appendix E (manuscript attribution, not independent warrant)"
+    }
+  ]
+}
