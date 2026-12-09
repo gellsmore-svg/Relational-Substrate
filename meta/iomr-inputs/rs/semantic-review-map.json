@@ -1,0 +1,438 @@
+{
+  "status": "candidate semantic review mapping; no SCL validation or adoption",
+  "source_commit": "d2084057006cc8cea61c244f848b9e74996c8a9a",
+  "source": "Appendix E intake register",
+  "coverage": {
+    "count": 168,
+    "primary_domain_assignment": "exactly one per register row; editorial review grouping, not assertion of ontological category"
+  },
+  "domains": {
+    "creator-creation-authority": [
+      "proposition-cbo-e-001",
+      "proposition-cbo-e-002",
+      "proposition-cbo-e-027",
+      "proposition-cbo-e-029",
+      "proposition-cbo-e-061",
+      "proposition-cbo-e-062",
+      "proposition-cbo-e-063",
+      "proposition-cbo-e-064",
+      "proposition-cbo-e-075",
+      "proposition-cbo-e-076",
+      "proposition-cbo-e-125"
+    ],
+    "inquiry-epistemology": [
+      "proposition-cbo-e-008",
+      "proposition-cbo-e-009",
+      "proposition-cbo-e-031",
+      "proposition-cbo-e-032",
+      "proposition-cbo-e-033",
+      "proposition-cbo-e-049",
+      "proposition-cbo-e-060",
+      "proposition-cbo-e-065",
+      "proposition-cbo-e-066",
+      "proposition-cbo-e-067",
+      "proposition-cbo-e-068",
+      "proposition-cbo-e-069",
+      "proposition-cbo-e-070",
+      "proposition-cbo-e-071",
+      "proposition-cbo-e-072",
+      "proposition-cbo-e-073",
+      "proposition-cbo-e-074",
+      "proposition-cbo-e-128",
+      "proposition-cbo-e-135",
+      "proposition-cbo-e-136",
+      "proposition-cbo-e-137",
+      "proposition-cbo-e-138",
+      "proposition-cbo-e-139",
+      "proposition-cbo-e-140",
+      "proposition-cbo-e-141",
+      "proposition-cbo-e-142",
+      "proposition-cbo-e-143",
+      "proposition-cbo-e-144",
+      "proposition-cbo-e-145",
+      "proposition-cbo-e-147",
+      "proposition-cbo-e-148",
+      "proposition-cbo-e-149",
+      "proposition-cbo-e-150",
+      "proposition-cbo-e-151",
+      "proposition-cbo-e-152",
+      "proposition-cbo-e-153",
+      "proposition-cbo-e-154",
+      "proposition-cbo-e-155",
+      "proposition-cbo-e-159",
+      "proposition-cbo-e-160",
+      "proposition-cbo-e-161",
+      "proposition-cbo-e-162",
+      "proposition-cbo-e-167",
+      "proposition-cbo-e-168"
+    ],
+    "physical-ontology": [
+      "proposition-cbo-e-006",
+      "proposition-cbo-e-007",
+      "proposition-cbo-e-010",
+      "proposition-cbo-e-011",
+      "proposition-cbo-e-012",
+      "proposition-cbo-e-013",
+      "proposition-cbo-e-014",
+      "proposition-cbo-e-015",
+      "proposition-cbo-e-016",
+      "proposition-cbo-e-017",
+      "proposition-cbo-e-028",
+      "proposition-cbo-e-030",
+      "proposition-cbo-e-042",
+      "proposition-cbo-e-047",
+      "proposition-cbo-e-048",
+      "proposition-cbo-e-050",
+      "proposition-cbo-e-051",
+      "proposition-cbo-e-052",
+      "proposition-cbo-e-053",
+      "proposition-cbo-e-054",
+      "proposition-cbo-e-055",
+      "proposition-cbo-e-056",
+      "proposition-cbo-e-057",
+      "proposition-cbo-e-058",
+      "proposition-cbo-e-059",
+      "proposition-cbo-e-077",
+      "proposition-cbo-e-078",
+      "proposition-cbo-e-079",
+      "proposition-cbo-e-080",
+      "proposition-cbo-e-081",
+      "proposition-cbo-e-082",
+      "proposition-cbo-e-083",
+      "proposition-cbo-e-084",
+      "proposition-cbo-e-085",
+      "proposition-cbo-e-086",
+      "proposition-cbo-e-088",
+      "proposition-cbo-e-122"
+    ],
+    "identity-tcr": [
+      "proposition-cbo-e-018",
+      "proposition-cbo-e-019",
+      "proposition-cbo-e-020",
+      "proposition-cbo-e-021",
+      "proposition-cbo-e-022",
+      "proposition-cbo-e-023",
+      "proposition-cbo-e-024",
+      "proposition-cbo-e-025",
+      "proposition-cbo-e-026",
+      "proposition-cbo-e-034",
+      "proposition-cbo-e-035",
+      "proposition-cbo-e-036",
+      "proposition-cbo-e-037",
+      "proposition-cbo-e-038",
+      "proposition-cbo-e-039",
+      "proposition-cbo-e-040",
+      "proposition-cbo-e-041",
+      "proposition-cbo-e-043",
+      "proposition-cbo-e-044",
+      "proposition-cbo-e-045",
+      "proposition-cbo-e-046",
+      "proposition-cbo-e-089",
+      "proposition-cbo-e-092",
+      "proposition-cbo-e-120",
+      "proposition-cbo-e-121",
+      "proposition-cbo-e-163",
+      "proposition-cbo-e-164",
+      "proposition-cbo-e-165",
+      "proposition-cbo-e-166"
+    ],
+    "creative-domains": [
+      "proposition-cbo-e-102",
+      "proposition-cbo-e-103",
+      "proposition-cbo-e-104",
+      "proposition-cbo-e-105",
+      "proposition-cbo-e-106",
+      "proposition-cbo-e-107",
+      "proposition-cbo-e-108",
+      "proposition-cbo-e-109",
+      "proposition-cbo-e-110",
+      "proposition-cbo-e-111",
+      "proposition-cbo-e-112",
+      "proposition-cbo-e-113",
+      "proposition-cbo-e-114",
+      "proposition-cbo-e-115",
+      "proposition-cbo-e-116",
+      "proposition-cbo-e-117",
+      "proposition-cbo-e-118",
+      "proposition-cbo-e-119",
+      "proposition-cbo-e-127",
+      "proposition-cbo-e-132",
+      "proposition-cbo-e-133",
+      "proposition-cbo-e-134",
+      "proposition-cbo-e-146",
+      "proposition-cbo-e-156",
+      "proposition-cbo-e-157",
+      "proposition-cbo-e-158"
+    ],
+    "personhood-moral-restoration": [
+      "proposition-cbo-e-003",
+      "proposition-cbo-e-004",
+      "proposition-cbo-e-005",
+      "proposition-cbo-e-087",
+      "proposition-cbo-e-090",
+      "proposition-cbo-e-091",
+      "proposition-cbo-e-093",
+      "proposition-cbo-e-094",
+      "proposition-cbo-e-095",
+      "proposition-cbo-e-096",
+      "proposition-cbo-e-097",
+      "proposition-cbo-e-098",
+      "proposition-cbo-e-099",
+      "proposition-cbo-e-100",
+      "proposition-cbo-e-101",
+      "proposition-cbo-e-123",
+      "proposition-cbo-e-124",
+      "proposition-cbo-e-126",
+      "proposition-cbo-e-129",
+      "proposition-cbo-e-130",
+      "proposition-cbo-e-131"
+    ]
+  },
+  "candidate_relations": [
+    {
+      "from": "proposition-cbo-e-106",
+      "to": "proposition-cbo-e-107",
+      "kind": "lexical-consistency-not-entailment",
+      "rationale": "Textual occurrence is compatible with, but does not prove, the three-introduction interpretation.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-107",
+      "to": "proposition-cbo-e-109",
+      "kind": "interpretive-specialisation",
+      "rationale": "B1 specifies one of the three interpreted introductions.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-107",
+      "to": "proposition-cbo-e-110",
+      "kind": "interpretive-specialisation",
+      "rationale": "B2 specifies one of the three interpreted introductions.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-107",
+      "to": "proposition-cbo-e-111",
+      "kind": "interpretive-specialisation",
+      "rationale": "B3 specifies one of the three interpreted introductions.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-103",
+      "to": "proposition-cbo-e-116",
+      "kind": "supports-inference",
+      "rationale": "Anticipatory coherence connects distinctive origin with unity of purpose.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-114",
+      "to": "proposition-cbo-e-117",
+      "kind": "premise-for-inference",
+      "rationale": "Non-emergence supplies denial of origination, not evidence of operational inability.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-127",
+      "to": "proposition-cbo-e-110",
+      "kind": "observational-relevance",
+      "rationale": "Animal behaviour is relevant to expression, not sufficient evidence of origination.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-156",
+      "to": "proposition-cbo-e-168",
+      "kind": "motivates-open-question",
+      "rationale": "Laboratory novelty prompts examination of reach; no closure.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-157",
+      "to": "proposition-cbo-e-168",
+      "kind": "motivates-open-question",
+      "rationale": "Nonliving component behaviours prompt examination of reach; no closure.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-158",
+      "to": "proposition-cbo-e-160",
+      "kind": "conditional-warrant",
+      "rationale": "The bounded search is relevant only under a justified expected-observation argument.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-167",
+      "to": "proposition-cbo-e-160",
+      "kind": "limits-warrant",
+      "rationale": "Weight of candidate coherence depends on justified expectations.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-151",
+      "to": "proposition-cbo-e-114",
+      "kind": "limits-inference",
+      "rationale": "Absence of an origination mechanism cannot establish non-emergence.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-152",
+      "to": "proposition-cbo-e-153",
+      "kind": "definition-dependency",
+      "rationale": "Origination must be distinguished from conditions of expression for suitability/sufficiency.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-153",
+      "to": "proposition-cbo-e-117",
+      "kind": "definition-dependency",
+      "rationale": "Suitability and sufficiency clarify this inferential consequence.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-076",
+      "to": "proposition-cbo-e-130",
+      "kind": "premise-for-inference",
+      "rationale": "Creaturely fixity supports distinction between ordinary operation and divine realignment.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-094",
+      "to": "proposition-cbo-e-095",
+      "kind": "interpretive-development",
+      "rationale": "Divine subjection is stated; mechanism of realignment is interpretation.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-095",
+      "to": "proposition-cbo-e-096",
+      "kind": "leaves-open",
+      "rationale": "No particular mechanism of realignment is established.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-097",
+      "to": "proposition-cbo-e-098",
+      "kind": "leaves-open",
+      "rationale": "Post-Fall mortality requires a cross-domain interface to fossil chronology.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-027",
+      "to": "proposition-cbo-e-028",
+      "kind": "theological-boundary-not-proof",
+      "rationale": "The nonmaterial premise constrains hypotheses; it does not demonstrate the RS constitution mechanism.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-010",
+      "to": "proposition-cbo-e-011",
+      "kind": "motivates-inference",
+      "rationale": "Observed interoperability motivates explanatory inquiry.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-019",
+      "to": "proposition-cbo-e-165",
+      "kind": "conceptual-dependency",
+      "rationale": "Equivalence does not establish individual lineage.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-164",
+      "to": "proposition-cbo-e-165",
+      "kind": "observation-to-hypothesis",
+      "rationale": "Recoverable amplitude and phase support invariant interpretation, not material identity.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-163",
+      "to": "proposition-cbo-e-166",
+      "kind": "analogy-not-identity",
+      "rationale": "The functional modes are a structural analogy across domains.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-120",
+      "to": "proposition-cbo-e-121",
+      "kind": "limits-inference",
+      "rationale": "Shared grammar and interoperability do not establish origination.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-031",
+      "to": "proposition-cbo-e-148",
+      "kind": "overlapping-principle",
+      "rationale": "Potential consolidation; preserve both attributions.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-060",
+      "to": "proposition-cbo-e-144",
+      "kind": "overlapping-principle",
+      "rationale": "Coherence is not truth or certainty; related, not necessarily exact duplicates.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-069",
+      "to": "proposition-cbo-e-147",
+      "kind": "overlapping-principle",
+      "rationale": "Different warrants; preserve source scopes.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-068",
+      "to": "proposition-cbo-e-138",
+      "kind": "methodological-dependency",
+      "rationale": "Reusable scoped constraints serve recursive inquiry.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-015",
+      "to": "proposition-cbo-e-052",
+      "kind": "model-result-vs-hypothesis",
+      "rationale": "The model distinction does not establish its created-order applicability.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-013",
+      "to": "proposition-cbo-e-014",
+      "kind": "leaves-open",
+      "rationale": "Minimal conditioning commitment does not settle T0 ontology.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-017",
+      "to": "proposition-cbo-e-051",
+      "kind": "model-result-vs-hypothesis",
+      "rationale": "History-sensitive model demonstrates possibility, not physical actuality.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-108",
+      "to": "proposition-cbo-e-013",
+      "kind": "category-distinction",
+      "rationale": "B0 does not name T0.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-123",
+      "to": "proposition-cbo-e-124",
+      "kind": "category-distinction",
+      "rationale": "Stochastic opportunity is not itself moral freedom.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-005",
+      "to": "proposition-cbo-e-129",
+      "kind": "category-distinction",
+      "rationale": "Fall corrupts moral orientation; actual evil was not necessary for freedom.",
+      "basis": "assistant inferred from register; review required"
+    },
+    {
+      "from": "proposition-cbo-e-101",
+      "to": "proposition-cbo-e-131",
+      "kind": "supports-inference",
+      "rationale": "Restoration retains history; redemption fulfils original intent.",
+      "basis": "assistant inferred from register; review required"
+    }
+  ]
+}
