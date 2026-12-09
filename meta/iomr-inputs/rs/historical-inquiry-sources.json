@@ -1,0 +1,66 @@
+[
+  {
+    "id": "owner-account",
+    "repository": "Abigail",
+    "commit": "d1aeb9240a2f8af1746c3ce22d0dc32fac74c490",
+    "path": "design-work/initial-product-iomr/COMMITMENT-AND-INQUIRY-20261209.md",
+    "sha256": "ec888a7a9d72a234d9c1950037485901b067da4e013348cfcc6dbb55f1466cc0",
+    "anchor": "## Owner clarification"
+  },
+  {
+    "id": "topology-proposal",
+    "repository": "Relational-Substrate",
+    "commit": "e78486532a79bb1f520e3ed372dcf3b3025d0898",
+    "path": "docs/vorton-topological-substrate-proposal-2026-07-11.md",
+    "sha256": "27b96770b5fb3911f20443fcf55403b2bfd4c5437e01c6ff0dc3d01592aae7fa",
+    "anchor": "## 5. First pre-registered could-fail test"
+  },
+  {
+    "id": "ams-scope",
+    "repository": "Relational-Substrate",
+    "commit": "93355ff5506f9c3d221290c8c38e0cf099bf3a8d",
+    "path": "research/ams-vorton-experimental-modelling-programme-v1.md",
+    "sha256": "19454fc5c5c56dc38d90c2f29d7ded9b6200d5f8c2427c931d0d6ea92ebc2e71",
+    "anchor": "## Governing Commitment"
+  },
+  {
+    "id": "ams-failure-cases",
+    "repository": "Relational-Substrate",
+    "commit": "93355ff5506f9c3d221290c8c38e0cf099bf3a8d",
+    "path": "research/ams-vorton-failure-first-worked-cases-v1.md",
+    "sha256": "a21d4a5199d806d1fd7be38b67b6a3211597396dc57902da6e3ba96efa8044d9",
+    "anchor": "## Case 4: Diffuse Candidate Closure"
+  },
+  {
+    "id": "atlas-018",
+    "repository": "Relational-Substrate",
+    "commit": "93355ff5506f9c3d221290c8c38e0cf099bf3a8d",
+    "path": "relational-complexity/reports/atlas-018-observations.md",
+    "sha256": "d9eeb17e9ad2b8985aa919316cebcef7f1a5dc716288944f6a67360bf5980748",
+    "anchor": "## Observations from the frozen records"
+  },
+  {
+    "id": "atlas-018-receipts",
+    "repository": "Relational-Substrate",
+    "commit": "93355ff5506f9c3d221290c8c38e0cf099bf3a8d",
+    "path": "relational-complexity/provenance/atlas-018-independent-verification.json",
+    "sha256": "48b00080b5b9df931d2522c68b1b5b25a3d24b9f9523e5e7cfcf47f13cb1b80f",
+    "anchor": "  \"status\": \"verified\","
+  },
+  {
+    "id": "book-standing",
+    "repository": "Relational-Substrate",
+    "commit": "93355ff5506f9c3d221290c8c38e0cf099bf3a8d",
+    "path": "meta/iomr-inputs/rs/author-authority-decision-2026-12-09.md",
+    "sha256": "174ae2bf84f539f4c6beb7b03b5a51cce7cc73ae27250d82be407f706a41075d",
+    "anchor": "# Author decision \u2014 9 December 2026"
+  },
+  {
+    "id": "book-limit",
+    "repository": "Relational-Substrate",
+    "commit": "d2084057006cc8cea61c244f848b9e74996c8a9a",
+    "path": "books/v2/manuscript/02-how-we-know.md",
+    "sha256": "20e320457ad406812b15013528eb962bc704790c517d4bc2591f043f85877c54",
+    "anchor": "## Coherence in the making"
+  }
+]
