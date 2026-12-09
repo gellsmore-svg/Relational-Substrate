@@ -1,3 +1,13 @@
+# AUTHOR FOUNDATION REVIEW — 9 December 2026 — governing P1
+
+Author explicitly directed that the primary intent and shared foundational constraints be reframed around commitment without entrenchment, bounded proof and coherence factors as first-class revisable constraints. See `meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md` and `meta/iomr-inputs/rs/unified-foundation-review-input.json` (408 proposed operations, including the earlier intake, not a validated or approved service proposal). Use this updated input in place of the earlier unified rehearsal for the NEXT author-facing preview; retain the historical rehearsal unchanged.
+
+1. Reconcile the primary intent `intent-rs-coherence-inquiry` with the existing placeholder `intent-shared`, the transitional Project scope and the actual Foundation. Preserve a single semantic primary intent, not competing roots. Ensure book and research subordinate intents and other applicable realisations inherit its scoped constraints; do not automatically rewrite existing pins.
+2. Reconcile overlapping new foundational and older book-specific requirements by stable identity, traceable refinement or dependency, not duplicate canonical constraints. Map adopted coherence factors to actual Requirement records and their proposition/grounds/scope/adoption and effect; distinguish adopted global, local trial and open claims. Do not promote all 168 claims indiscriminately. Treat historical reception as a coherence factor, not independent authority; no confidence scoring or imported corpus metaphysics. The new Creator/creation worked requirement is a candidate; map actual Scripture and interpretive grounds before claiming them.
+3. Run actual SCL service validation and preview on the exact reviewed/migrated base; record real revision hashes, unresolved semantic/schema gaps, source coverage and validation/approval status. Demonstrate bounded proof, constructive immersion, explicit dissonance, no-change, and traceable refinement with paired AI failure cases. Keep the manuscript and historical receipts/pins untouched pending governed approval. If first-class constraint semantics need generic SCL support, propose a separate SCL change only for the generic capability; keep RS epistemology in the RS foundation.
+
+---
+
 # CURRENT NEXT TRANCHE — 9 December 2026 — M1
 
 ## P1 — author-facing research/book coherence model
