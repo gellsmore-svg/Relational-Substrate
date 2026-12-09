@@ -9099,6 +9099,184 @@
         "to": "proposition-cbo-e-001",
         "rationale": "Constraint derives from the proposition currently stated in Appendix E; direct Scriptural grounds remain to be mapped."
       }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "author-b1-light-20261209",
+        "path": "meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md",
+        "ref": "a4f35fc4761cb0ade95b2c1c6a4d76b9cfe3cb53"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-b1-light-capability",
+        "type": "Proposition",
+        "name": "Physical light capability belongs to B1",
+        "description": "The physical capability for light is intrinsic to B1 as introduced in Genesis 1:1; Genesis 1:3 describes its subsequent manifestation, not a further distinct introduction of physical capability. This is the author's interpretation within the three-bara framework, not a lexical entailment.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "author-b1-light-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#B1 light: capability and manifestation — later voice review, 9 December"
+          ],
+          "epistemic": {
+            "statement_type": "inference",
+            "adoption": "adopted",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Authorial interpretation or explicit open matter recorded; direct textual grounds and inference bridge need mapped and reviewed through SCL."
+              }
+            ],
+            "roles": [
+              "rs:b1-light"
+            ],
+            "attribution": [
+              "author-b1-light-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#B1 light: capability and manifestation — later voice review, 9 December"
+            ],
+            "applicability": "Author-adopted ontological interpretation within RS; formal integration pending."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-b1-light-mechanism-open",
+        "type": "Proposition",
+        "name": "Mechanism of first light manifestation remains open",
+        "description": "How God brought physical light into manifestation in Genesis 1:3 is unresolved. No energy injection, light source, energy budget or specific physical process is adopted; the lightbulb analogy is not a proposed explanation.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "author-b1-light-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#B1 light: capability and manifestation — later voice review, 9 December"
+          ],
+          "epistemic": {
+            "statement_type": "unknown",
+            "adoption": "undetermined",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Authorial interpretation or explicit open matter recorded; direct textual grounds and inference bridge need mapped and reviewed through SCL."
+              }
+            ],
+            "roles": [
+              "rs:b1-light"
+            ],
+            "attribution": [
+              "author-b1-light-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#B1 light: capability and manifestation — later voice review, 9 December"
+            ],
+            "applicability": "Physical mechanism; do not infer from illustrative analogy."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-rs-b1-light-distinction",
+        "type": "Requirement",
+        "name": "Preserve B1 light capability versus manifestation",
+        "description": "RS research and book SHALL distinguish the intrinsic capability for physical light introduced in B1 from its subsequent actualisation in Genesis 1:3. Preserve the authorial interpretation and leave the physical mechanism open; do not infer energy injection or additional ontological creation from the illustration.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant formulation of explicit author direction; candidate pending SCL validation.",
+          "authority": {
+            "context": "foundation-relational-substrate",
+            "kind": "foundation"
+          },
+          "evidence": [
+            "author-b1-light-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#B1 light: capability and manifestation — later voice review, 9 December"
+          ],
+          "acceptance": "A book or research statement identifies Genesis 1:1 and 1:3 as capability introduction and manifestation respectively within the adopted interpretation. It does not assert a physical mechanism, conflate spiritual and physical light, or treat absence of bara as lexical proof independently of the framework."
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-b1-light-capability-depends_on-proposition-cbo-e-109",
+        "type": "depends_on",
+        "from": "proposition-rs-b1-light-capability",
+        "to": "proposition-cbo-e-109",
+        "rationale": "Refines the B1 physical capability account."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-b1-light-capability-depends_on-proposition-cbo-e-106",
+        "type": "depends_on",
+        "from": "proposition-rs-b1-light-capability",
+        "to": "proposition-cbo-e-106",
+        "rationale": "Textual distribution of bara informs the adopted interpretation without entailing it."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-b1-light-mechanism-open-depends_on-proposition-rs-b1-light-capability",
+        "type": "depends_on",
+        "from": "proposition-rs-b1-light-mechanism-open",
+        "to": "proposition-rs-b1-light-capability",
+        "rationale": "The capability account leaves the actualisation mechanism open."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-rs-b1-light-distinction-depends_on-proposition-rs-b1-light-capability",
+        "type": "depends_on",
+        "from": "requirement-rs-b1-light-distinction",
+        "to": "proposition-rs-b1-light-capability",
+        "rationale": "Constraint derives from the author-adopted interpretation."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-rs-b1-light-distinction-depends_on-proposition-rs-b1-light-mechanism-open",
+        "type": "depends_on",
+        "from": "requirement-rs-b1-light-distinction",
+        "to": "proposition-rs-b1-light-mechanism-open",
+        "rationale": "Preserve unresolved mechanism."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-rs-b1-light-distinction-specifies-model-rs-coherence-inquiry",
+        "type": "specifies",
+        "from": "requirement-rs-b1-light-distinction",
+        "to": "model-rs-coherence-inquiry",
+        "rationale": "Governs inquiry into the first manifestation of physical light."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-rs-b1-light-distinction-constrains-model-book",
+        "type": "constrains",
+        "from": "requirement-rs-b1-light-distinction",
+        "to": "model-book",
+        "rationale": "Applies to book treatment of B1."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-rs-b1-light-distinction-constrains-model-research",
+        "type": "constrains",
+        "from": "requirement-rs-b1-light-distinction",
+        "to": "model-research",
+        "rationale": "Applies to relevant research."
+      }
     }
   ]
 }
