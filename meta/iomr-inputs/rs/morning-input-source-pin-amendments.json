@@ -1,0 +1,111 @@
+{
+  "status": "review overlay, not applied; use only against matching input blob",
+  "input_blob": "51b85f85661d6fc1bd4c0f8985fac42ce6e56126",
+  "input_commit": "08119f31a68536b4005acbf2c11734808bc5308a",
+  "apply": "For each alias where ref differs from original_ref, replace only declare_source.source.ref in the proposal input. Retain evidence strings, paths, and historical originals below. Then revalidate the assembled proposal on the governed base or a clearly labelled rehearsal copy.",
+  "locator_check": "Verified all distinct citation fragments at the indicated path and commit. L-number spans were checked for present, nonblank lines; named fragments matched text. This is not an independent warrant assessment.",
+  "aliases": [
+    {
+      "alias": "author-foundation-20261209",
+      "path": "meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md",
+      "ref": "57e9c8a1b1bb0c30ee0314550535e6c9c30d2479",
+      "blob": "f6c90676ca3064ded20bedf9d9df349ef669e50b",
+      "original_ref": "57e9c8a1b1bb0c30ee0314550535e6c9c30d2479",
+      "locators_checked": 6,
+      "unresolved_locators": []
+    },
+    {
+      "alias": "cbo-main-e",
+      "path": "meta/iomr-inputs/rs/appendix-e-main-source.md",
+      "ref": "08119f31a68536b4005acbf2c11734808bc5308a",
+      "blob": "4df4a4fa567f5ec19646a396ca6ba59e6b54aed1",
+      "original_ref": "d2084057006cc8cea61c244f848b9e74996c8a9a",
+      "locators_checked": 168,
+      "unresolved_locators": []
+    },
+    {
+      "alias": "cbo",
+      "path": "meta/iomr-inputs/cbo/evidence.md",
+      "ref": "08119f31a68536b4005acbf2c11734808bc5308a",
+      "blob": "0ba7998fd7cdf16a7ffd3af28aa6b816a263dc1f",
+      "original_ref": "https://github.com/gellsmore-svg/Relational-Substrate/blob/3b6b384ec2e9e38b81ed2ef75781f9efd8e0bc1a/books/v2/iomr/evidence.md",
+      "locators_checked": 7,
+      "unresolved_locators": []
+    },
+    {
+      "alias": "author-20261206",
+      "path": "meta/iomr-inputs/cbo/author-direction-2026-12-06.md",
+      "ref": "08119f31a68536b4005acbf2c11734808bc5308a",
+      "blob": "8a407fa66945c69bd963712db026036532488a21",
+      "original_ref": "https://github.com/gellsmore-svg/Relational-Substrate/blob/3b6b384ec2e9e38b81ed2ef75781f9efd8e0bc1a/books/v2/iomr/author-direction-2026-12-06.md",
+      "locators_checked": 9,
+      "unresolved_locators": []
+    },
+    {
+      "alias": "rs-scope-20261206",
+      "path": "meta/iomr-inputs/cbo/root-scope-direction-2026-12-06.md",
+      "ref": "08119f31a68536b4005acbf2c11734808bc5308a",
+      "blob": "b9732cbad06f57aa89af30cfd817ec50ad75d672",
+      "original_ref": "Author scope discussion 2026-12-06; versioned review synthesis",
+      "locators_checked": 1,
+      "unresolved_locators": []
+    },
+    {
+      "alias": "history-rs",
+      "path": "meta/iomr-inputs/rs/historical-constraints.md",
+      "ref": "08119f31a68536b4005acbf2c11734808bc5308a",
+      "blob": "f5173f895dd9dbe073eb85178827b8919f4e8110",
+      "original_ref": "Research conversation synthesis, November–December 2026; review pending",
+      "locators_checked": 4,
+      "unresolved_locators": []
+    },
+    {
+      "alias": "author-b1-light-20261209",
+      "path": "meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md",
+      "ref": "a4f35fc4761cb0ade95b2c1c6a4d76b9cfe3cb53",
+      "blob": "b735e0024dd9240e2645a68480df0d7aa179d9b8",
+      "original_ref": "a4f35fc4761cb0ade95b2c1c6a4d76b9cfe3cb53",
+      "locators_checked": 1,
+      "unresolved_locators": []
+    },
+    {
+      "alias": "author-temporal-order-20261209",
+      "path": "meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md",
+      "ref": "e175517b1238e84d7fd63327443197057b4d8543",
+      "blob": "1c7a1fab6c90ab3c66833a947c8b86fdb847fb85",
+      "original_ref": "e175517b1238e84d7fd63327443197057b4d8543",
+      "locators_checked": 2,
+      "unresolved_locators": []
+    },
+    {
+      "alias": "author-temporal-provision-20261209",
+      "path": "meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md",
+      "ref": "08a90ca2182d4df5ee58726088fbb1f15de8a03f",
+      "blob": "b9056a4adf72af845b519568fefd2a3ce5821f6a",
+      "original_ref": "08a90ca2182d4df5ee58726088fbb1f15de8a03f",
+      "locators_checked": 1,
+      "unresolved_locators": []
+    }
+  ],
+  "verified_upstream_origins": [
+    {
+      "alias": "cbo-main-e",
+      "commit": "d2084057006cc8cea61c244f848b9e74996c8a9a",
+      "path": "books/v2/manuscript/21-appendix-e-ontology.md",
+      "blob": "4df4a4fa567f5ec19646a396ca6ba59e6b54aed1",
+      "note": "Byte-identical to the pinned local copy, which is required here because PR #24 uses an earlier version at the original path."
+    },
+    {
+      "alias": "cbo",
+      "commit": "3b6b384ec2e9e38b81ed2ef75781f9efd8e0bc1a",
+      "path": "books/v2/iomr/evidence.md",
+      "blob": "0ba7998fd7cdf16a7ffd3af28aa6b816a263dc1f"
+    },
+    {
+      "alias": "author-20261206",
+      "commit": "3b6b384ec2e9e38b81ed2ef75781f9efd8e0bc1a",
+      "path": "books/v2/iomr/author-direction-2026-12-06.md",
+      "blob": "8a407fa66945c69bd963712db026036532488a21"
+    }
+  ]
+}
