@@ -1,0 +1,27 @@
+{
+  "status": "isolated structural rehearsal only; not a canonical change or approval",
+  "assembly": [
+    "Applied the five declare_source ref replacements from morning-input-source-pin-amendments.json to the exact listed input blob.",
+    "Replaced five staged add_record operations with six update_record operations appending only metadata.evidence, and retargeted the one Creator requirement edge as specified in morning-input-identity-amendments.json.",
+    "Preserved both admissibility propositions, ownership, prior evidence, epistemic status and warrant. Added the minimum required foundation_change markers in the rehearsal.",
+    "Copied only semantic_projection from the shipped metamodel into the scratch archive. No changes to live metamodel, canonical arrays, review input or manuscript."
+  ],
+  "diagnostic": "Adding epistemic.attribution alongside legacy singular warrant fails the legacy shape check for these six records. Use evidence-only attribution in the current rehearsal; a migration to the modern epistemic shape needs separate review. The appended citation is source attribution, not support for the existing warrant.",
+  "result": {
+    "input_blob": "51b85f85661d6fc1bd4c0f8985fac42ce6e56126",
+    "scl": "a84347d",
+    "base": "5d8a41839e6cca4c962cc59e362ca0153542209e",
+    "operations": 436,
+    "foundation_flags": 77,
+    "status": "ok",
+    "findings": [],
+    "validation_findings": [],
+    "proposal_id": "proposal-52c324041687c3fa35fbd8cc",
+    "proposal_revision": "66fe4b3b96d75697add90c7c30f2d71efe15b490924ce26878098d95abeb7e57",
+    "approval_verified": false,
+    "validation_status": "valid"
+  },
+  "not_in_scope": [
+    "Explicit open-question queue, broader historical input, requirement/policy reconciliation, full semantic review or governed metamodel migration."
+  ]
+}
