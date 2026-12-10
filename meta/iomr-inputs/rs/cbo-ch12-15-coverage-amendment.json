@@ -1,0 +1,218 @@
+{
+  "status": "Unapproved proposal input. Four chapter checks add one evidence-backed editorial refinement and three distinct manuscript claims outside the Appendix E status table. No manuscript change, validation of truth or author approval.",
+  "base_ref": "95eb02149f39709e2079d79d9ea2791a0e15ab97",
+  "assembly": "Start with slice-01-e10-assembled-review-input.json and apply absence calibration and personhood/Fall/restoration overlays before this delta.",
+  "record_field_replacements": {
+    "requirement-cbo-boundaries": {
+      "metadata.evidence": [
+        "cbo:meta/iomr-inputs/cbo/evidence.md#Capability boundaries",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L156-L160"
+      ],
+      "metadata.acceptance": "An assessment considers sparse repertoires, plants or machines as appropriate and distinguishes functional cognition from subjective experience without using either as a personhood test. For a human already in view, the absence or loss of a capability’s expression (including in infancy, dementia or profound disability) never downgrades personhood or dignity. Capability-origin evidence and the standing of the individual must remain separate."
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-ch12",
+        "path": "books/v2/manuscript/12-dust-breath-person.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-ch13",
+        "path": "books/v2/manuscript/13-what-is-allowed.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-ch14",
+        "path": "books/v2/manuscript/14-corruption.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-ch15",
+        "path": "books/v2/manuscript/15-restoration.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-cbo-ch13-three-admissibilities",
+        "type": "Proposition",
+        "name": "Physical possibility, agent ability and moral permission are distinct",
+        "description": "Whether an act can happen in created order, whether a particular agent can bring it about, and whether the act is right are distinct questions. Physical possibility and practical ability do not establish moral permission.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "cbo282-ch13:books/v2/manuscript/13-what-is-allowed.md#L7-L40"
+          ],
+          "epistemic": {
+            "statement_type": "definition",
+            "adoption": "adopted",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "This review captures the manuscript position and its scope; it does not independently verify its grounds."
+              }
+            ],
+            "roles": [
+              "cbo:working-definition"
+            ],
+            "attribution": [
+              "cbo282-ch13:books/v2/manuscript/13-what-is-allowed.md#L7-L40"
+            ],
+            "applicability": "The book’s terms for action and responsibility. Operational ability is relative to an agent and conditions; the distinction supplies no new moral ruling for particular actions."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-cbo-ch14-recurring-corruption-patterns",
+        "type": "Proposition",
+        "name": "Misalignment can persist through recurring, overlapping patterns",
+        "description": "Chapter 14 distinguishes degradation, fragmentation, inversion, counterfeit and parasitism. The patterns can co-occur and describe how misalignment persists by distorting an existing order.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "cbo282-ch14:books/v2/manuscript/14-corruption.md#L125-L140"
+          ],
+          "epistemic": {
+            "statement_type": "inference",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "This review captures the manuscript position and its scope; it does not independently verify its grounds."
+              }
+            ],
+            "roles": [
+              "cbo:descriptive-framework"
+            ],
+            "attribution": [
+              "cbo282-ch14:books/v2/manuscript/14-corruption.md#L125-L140"
+            ],
+            "applicability": "A descriptive framework, not an exhaustive partition or a claim that every case of limitation, decay or suffering is a person’s sin."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-cbo-ch15-resurrection-of-same-person",
+        "type": "Proposition",
+        "name": "Resurrection raises the same person, transformed",
+        "description": "The book holds that God raises the same person, not a replacement reproduced to equivalent bodily specifications. The hope concerns continuity of personal identity; the book does not specify a substrate or physical mechanism of resurrection.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "cbo282-ch15:books/v2/manuscript/15-restoration.md#L60-L81"
+          ],
+          "epistemic": {
+            "statement_type": "premise",
+            "adoption": "adopted",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "This review captures the manuscript position and its scope; it does not independently verify its grounds."
+              }
+            ],
+            "roles": [
+              "cbo:theological-constraint"
+            ],
+            "attribution": [
+              "cbo282-ch15:books/v2/manuscript/15-restoration.md#L60-L81"
+            ],
+            "applicability": "The author’s theological interpretation. Physical equivalence illustrates why sameness of kind does not establish continuity; the analogy is not independent evidence of the theological claim."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-ch13-three-admissibilities-depends_on-proposition-cbo-e-090",
+        "from": "proposition-cbo-ch13-three-admissibilities",
+        "to": "proposition-cbo-e-090",
+        "type": "depends_on",
+        "rationale": "The relation between an embodied action and its moral reality does not make them identical."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-ch14-recurring-corruption-patterns-depends_on-proposition-cbo-e-129",
+        "from": "proposition-cbo-ch14-recurring-corruption-patterns",
+        "to": "proposition-cbo-e-129",
+        "type": "depends_on",
+        "rationale": "Corrupt orientation is distinct from losing the capacity being misdirected; no claim that these five forms exhaust corruption."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-ch15-resurrection-of-same-person-depends_on-proposition-cbo-e-004",
+        "from": "proposition-cbo-ch15-resurrection-of-same-person",
+        "to": "proposition-cbo-e-004",
+        "type": "depends_on",
+        "rationale": "Distinguish who acts in resurrection from what the book claims about personal identity in it."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-ch15-resurrection-of-same-person-depends_on-proposition-cbo-e-019",
+        "from": "proposition-cbo-ch15-resurrection-of-same-person",
+        "to": "proposition-cbo-e-019",
+        "type": "depends_on",
+        "rationale": "Equivalence versus lineage is a limiting analogy, not a mechanism for the theological claim."
+      }
+    }
+  ],
+  "review_boundary": "Do not promote the five patterns into five exclusive ontological kinds, apply capacity measures as humanity tests, or use the disputed optical overstatement as evidence for resurrection.",
+  "rehearsal": {
+    "operations": 486,
+    "unmodified": {
+      "proposal_id": "proposal-87fa46419c3908b90b411f80",
+      "proposal_revision": "70fa62c319b791463a690c826846c6a74505c6c9b477e896b8a63b79bbc03f07",
+      "validation_status": "invalid",
+      "validation_findings": [
+        {
+          "rule": "projection.missing",
+          "message": "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Copy it from the shipped 2.1.0 schema as a reviewed configuration edit.",
+          "record_id": ""
+        }
+      ],
+      "approval_verified": false,
+      "service_findings": []
+    },
+    "scratch_projection_only": {
+      "proposal_id": "proposal-8d3942a28f778131871fcbfb",
+      "proposal_revision": "e53981e8a9745d87a452e94159f2dd6a97837f582f317315def91bef7e282d49",
+      "validation_status": "valid",
+      "validation_findings": [],
+      "approval_verified": false,
+      "service_findings": []
+    },
+    "scl_ref": "b771e31fc4d9da619f1bdb3c08bb36d9865165be",
+    "note": "Disposable test copy with only the shipped semantic projection supplied. No canonical edits."
+  }
+}
