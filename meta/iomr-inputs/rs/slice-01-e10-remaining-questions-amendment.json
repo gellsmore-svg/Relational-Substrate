@@ -1,0 +1,144 @@
+{
+  "status": "Unapproved candidate overlay. Together with the temporal and D01 overlays, it stages all thirteen E.10 review keys; this is not a claim that all manuscript questions have been exhausted.",
+  "source": {
+    "manuscript_revision": "d2084057006cc8cea61c244f848b9e74996c8a9a",
+    "crosswalk_revision": "99c4fee2c24363d898352e71057c2679a769a2b4",
+    "review_base": "18a731b28e6f34fba559acb880169abd818fc448"
+  },
+  "apply_after": "Apply after the temporal question delta. Preserve existing model records and leave SCL question IDs to proposal normalisation.",
+  "changes": [
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "Can all derived constraints be reconstructed from primitives and actual history?",
+        "Context": "RS-E10-Q05: A single successfully derived constraint does not establish universal reconstructibility. Distinguish in-principle derivability from loss of accessible historical provenance.",
+        "Raised by": "RS model review, carried over from CBO 2.8.2",
+        "Date raised": "2026-12-10",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "None",
+        "Resolution": "unresolved",
+        "Evidence": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L474"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "What did the post-Fall realignment change: a primitive, its parameters, or a state under the rules?",
+        "Context": "RS-E10-Q06: E-096 retains the alternatives, with primitive change favoured by the author. These describe the possible effect in creation, not the manner of divine action or the separate fossil chronology dissonance.",
+        "Raised by": "RS model review, carried over from CBO 2.8.2",
+        "Date raised": "2026-12-10",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "None",
+        "Resolution": "unresolved",
+        "Evidence": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L475"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "How should proposed correspondences between spiritual and created realities be classified and tested?",
+        "Context": "RS-E10-Q08: Identify and test the claimed relation at its own level: structural analogy, designed representation, causal or consequential connection, or identity. Similar structure is not identity or shared mechanism.",
+        "Raised by": "RS model review, carried over from CBO 2.8.2",
+        "Date raised": "2026-12-10",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "None",
+        "Resolution": "unresolved",
+        "Evidence": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L477"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "What distinguishes conscious from computational reception?",
+        "Context": "RS-E10-Q09: Do not take successful report or functional performance alone as a criterion of conscious reception or personhood. Distinguish what was observed from what the observation can establish.",
+        "Raised by": "RS model review, carried over from CBO 2.8.2",
+        "Date raised": "2026-12-10",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "None",
+        "Resolution": "unresolved",
+        "Evidence": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L477"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "What change makes intentional choice possible?",
+        "Context": "RS-E10-Q10: Retain the question without presuming a physical, computational or stochastic mechanism. A description of permitted behaviour does not resolve the origination of intentional choice.",
+        "Raised by": "RS model review, carried over from CBO 2.8.2",
+        "Date raised": "2026-12-10",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "None",
+        "Resolution": "unresolved",
+        "Evidence": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L477"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "How should a coherence factor be admitted or retracted in a concrete inquiry?",
+        "Context": "RS-E10-Q11: The qualitative OTR criteria already exist. Test application with explicit warrant, scope, alternatives and review triggers. No universal threshold, confidence score or claim that dependency alone supplies warrant.",
+        "Raised by": "RS model review, carried over from CBO 2.8.2",
+        "Date raised": "2026-12-10",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "None",
+        "Resolution": "unresolved",
+        "Evidence": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L478"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "Is true logic best described as structure, act or both, and does it govern contingent as well as necessary relations?",
+        "Context": "RS-E10-Q12: Preserve both aspects of the open manuscript question. The conceptual limit is not itself a conclusion about divine knowledge.",
+        "Raised by": "RS model review, carried over from CBO 2.8.2",
+        "Date raised": "2026-12-10",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "None",
+        "Resolution": "unresolved",
+        "Evidence": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L479"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "Can the architecture accommodate other kinds of consciousness?",
+        "Context": "RS-E10-Q13: Compatibility would not establish the existence of such kinds; no new kind is affirmed. Keep metaphysical possibility separate from functional evidence.",
+        "Raised by": "RS model review, carried over from CBO 2.8.2",
+        "Date raised": "2026-12-10",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "None",
+        "Resolution": "unresolved",
+        "Evidence": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L480"
+      }
+    }
+  ],
+  "assembled": {
+    "sha256": "5ff13b25dbfbbb70642b40de30024f9aac1bc014be005d994c30fac0cd6c7253",
+    "ref": "83f6cfd7ba5b74da56597df45acb2ee644791525",
+    "path": "meta/iomr-inputs/rs/slice-01-e10-assembled-review-input.json",
+    "operations": 466,
+    "add_question_operations": 22,
+    "verified_e10_keys": 13,
+    "scl_revision": "b771e31fc4d9da619f1bdb3c08bb36d9865165be",
+    "unmodified": "Invalid: projection.missing.",
+    "scratch_only": "Valid, zero findings and approval not verified; only the shipped semantic_projection was supplied in the disposable validation copy.",
+    "scratch_proposal_revision": "31308bcdbc3ad257e72f477492a42ca8dea6ec81021e58492e62682af88492a6",
+    "notes": "Author source was read from its exact PR #27 revision and materialised in the rehearsal; new questions are all non-blocking. No canonical change, author signature or adoption."
+  }
+}
