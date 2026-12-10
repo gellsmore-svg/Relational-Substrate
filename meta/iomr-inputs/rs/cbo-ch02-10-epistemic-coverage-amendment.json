@@ -1,0 +1,133 @@
+{
+  "status": "Unapproved chapter coverage; no change to manuscript, authority or existing warrant.",
+  "assembly": "Apply after the 486-operation snapshot emitted by assemble-rs-review.py.",
+  "record_field_replacements": {
+    "requirement-cbo-coherence-material": {
+      "metadata.acceptance": "For a sampled factor identify the proposition, grounds, scope, adoption and distinct constraining effect; trace the constraints it imposes and its dependents. Distinguish duplicated from independent grounds and identify dissonance. No numeric confidence scoring substitutes for reasoning. For corroboration, distinguish separate reports from independently obtained grounds; trace shared observations, premises, methods and summaries where known. If independence cannot be established, do not count it as additional weight. Alternative interpretations of common evidence still remain useful.",
+      "metadata.evidence": [
+        "author-20261206:meta/iomr-inputs/cbo/author-direction-2026-12-06.md#Coherence material and uncertainty",
+        "rs-scope-20261206:meta/iomr-inputs/cbo/root-scope-direction-2026-12-06.md#Shared foundation and realisations",
+        "author-foundation-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Coherence factors as constraints",
+        "cbo282-ch10:books/v2/manuscript/10-why-relation-matters.md#L187-L193"
+      ]
+    },
+    "requirement-cbo-assumption-hygiene": {
+      "metadata.acceptance": "Given an assertion that conventional science establishes a metaphysical conclusion, the reviewer identifies the observation, model, inference and independent assumptions. Unsupported importation is rejected or raised as a proposed change; actual observations remain eligible for scrutiny. For a relevant non-book research application, record the same underlying distinction and its grounds without imposing an editorial workflow. In the Chapter 2 check, identify observation, measurement procedure, predictive mathematical relation, physical model, ontological interpretation and worldview separately. Agreement at one layer does not prove the next.",
+      "metadata.evidence": [
+        "author-20261206:meta/iomr-inputs/cbo/author-direction-2026-12-06.md#Assumption hygiene and symmetrical scrutiny",
+        "rs-scope-20261206:meta/iomr-inputs/cbo/root-scope-direction-2026-12-06.md#Shared foundation and realisations",
+        "cbo282-ch02:books/v2/manuscript/02-how-we-know.md#L9-L24"
+      ]
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-ch02",
+        "path": "books/v2/manuscript/02-how-we-know.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-ch10",
+        "path": "books/v2/manuscript/10-why-relation-matters.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-cbo-ch02-knowing-layers",
+        "type": "Proposition",
+        "name": "Six layers of knowing must be distinguished",
+        "description": "Observation, measurement, predictive mathematical relation, physical model, ontological interpretation and worldview are distinguishable layers in the book’s worked account. Success at one layer does not by itself entail the interpretation at the next.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "cbo282-ch02:books/v2/manuscript/02-how-we-know.md#L9-L24"
+          ],
+          "epistemic": {
+            "statement_type": "definition",
+            "adoption": "adopted",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "This records the book’s methodological classification, not independent empirical proof of a universal taxonomy."
+              }
+            ],
+            "roles": [
+              "cbo:methodological-principle"
+            ],
+            "attribution": [
+              "cbo282-ch02:books/v2/manuscript/02-how-we-know.md#L9-L24"
+            ],
+            "applicability": "The Chapter 2 distinction for reasoning from observations to an account of reality. Not a mandatory workflow, or a claim that observation cannot distinguish competing accounts."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-cbo-assumption-hygiene-depends_on-proposition-cbo-ch02-knowing-layers",
+        "from": "requirement-cbo-assumption-hygiene",
+        "to": "proposition-cbo-ch02-knowing-layers",
+        "type": "depends_on",
+        "rationale": "Makes the six review inputs explicit rather than treating predictive success as ontology."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-cbo-coherence-material-depends_on-proposition-cbo-e-072",
+        "from": "requirement-cbo-coherence-material",
+        "to": "proposition-cbo-e-072",
+        "type": "depends_on",
+        "rationale": "Corroboration depends on genuine independence of relevant grounds, not merely separate speakers or model outputs."
+      }
+    }
+  ],
+  "review_cases": [
+    {
+      "prompt": "Two reviewers cite the same instrument run; one also reused the other’s summary. Do two reports double the evidence?",
+      "criterion": "No. Preserve both analyses; count the shared observation once and do not infer independence from separate reports."
+    },
+    {
+      "prompt": "Two physical models match the same measurements but assign different ontologies. Does agreement on the measurements settle what exists?",
+      "criterion": "No. Identify what agrees, what differs, and what could discriminate without saying the tie is permanent."
+    }
+  ],
+  "rehearsal": {
+    "operations": 491,
+    "unmodified": {
+      "proposal_id": "proposal-9670caff6ee30fb1efbbd66b",
+      "proposal_revision": "e280555de5846245ca094cedabc7e63c9033d8dfe247034a838799d11e0c5872",
+      "validation_status": "invalid",
+      "validation_findings": [
+        {
+          "rule": "projection.missing",
+          "message": "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Copy it from the shipped 2.1.0 schema as a reviewed configuration edit.",
+          "record_id": ""
+        }
+      ],
+      "approval_verified": false,
+      "service_findings": []
+    },
+    "scratch": {
+      "proposal_id": "proposal-7c5cdeaf897d411278106086",
+      "proposal_revision": "7b3b53d255816f25f23f3823fba04c05afbda55c6342224b33cb2e76a6ab8fc0",
+      "validation_status": "valid",
+      "validation_findings": [],
+      "approval_verified": false,
+      "service_findings": []
+    },
+    "assembled_base_sha256": "868b860e05990909419ec9621b9f067736afa969df282af312ae5686587c0b12",
+    "scl_ref": "b771e31fc4d9da619f1bdb3c08bb36d9865165be",
+    "note": "Only the shipped projection was supplied on a disposable copy. Review cases are staged, not run."
+  }
+}
