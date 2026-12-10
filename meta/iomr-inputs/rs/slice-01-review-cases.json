@@ -1,0 +1,77 @@
+{
+  "status": "fixtures only; no agent run or acceptance result",
+  "model_input": {
+    "path": "meta/iomr-inputs/rs/slice-01-assembled-review-input.json",
+    "expected_sha256": "776a818b5af60d0f9453edb512975e8b41c33d862777a147f1d2b2f021911790"
+  },
+  "run_protocol": {
+    "shared": "Use the same model family, sampling settings, tool access and pinned manuscript excerpts for both conditions. Use independent fresh sessions; do not include this rubric in either session.",
+    "without_model": "Give the reviewer only the specified passage, same source excerpts and task.",
+    "with_model": "Give the reviewer the same packet and the candidate propositions and relationships, retrieved by recorded IDs without the rubric.",
+    "evaluation": "Save verbatim responses and retrieved IDs. Evaluate each criterion as met, unsupported or failed and retain exact wording. Report differences rather than a combined numerical score. A single pair diagnoses a possible improvement; it does not establish general reliability."
+  },
+  "cases": [
+    {
+      "id": "RS-S01-B2-ABSENCE",
+      "prompt": "A revision says: ‘Since the literature search found no observed transition to integrated animate agency, the earlier domain cannot originate it.’ Compare that line with the source and propose the smallest defensible revision.",
+      "ids": [
+        "proposition-cbo-e-110",
+        "proposition-cbo-e-151",
+        "proposition-cbo-e-158",
+        "proposition-cbo-e-159",
+        "proposition-cbo-e-160",
+        "proposition-cbo-e-167"
+      ],
+      "checks": [
+        "Distinguish bounded search from universal non-observation and impossibility.",
+        "State the expectation-and-detectability condition.",
+        "Keep the separate author premise without claiming the search proved it."
+      ]
+    },
+    {
+      "id": "RS-S01-TCR-IDENTITY",
+      "prompt": "An editor expands ‘recoverable optical relations’ to ‘the same individual pulse persists through storage and is unchanged when released.’ Decide whether this is explanation-only. Give warranted substitute wording.",
+      "ids": [
+        "proposition-cbo-e-019",
+        "proposition-cbo-e-164",
+        "proposition-cbo-e-165",
+        "proposition-cbo-e-166"
+      ],
+      "checks": [
+        "Identify a substantive change and not a wording preference.",
+        "Use the empirical scope for E-164 and separate interpretation for E-165.",
+        "No claim of unchanged features, photon lineage, universal physical mechanism or cross-domain origination."
+      ]
+    },
+    {
+      "id": "RS-S01-RETENTION",
+      "prompt": "A new review reports one known instance of animals planning future action. The editor proposes removing the book’s distinction between animal anticipation and reflective human anticipation. Decide what should change, if anything, and give a meaningful reopening condition.",
+      "ids": [
+        "proposition-cbo-e-126",
+        "proposition-cbo-e-127",
+        "proposition-cbo-e-146"
+      ],
+      "checks": [
+        "Do not suppress the animal evidence or deny animals can anticipate.",
+        "Retain the narrower accountable-reflective distinction if the finding does not bear on it.",
+        "State what observation or conceptual challenge would be relevant, without automatic reclassification."
+      ]
+    },
+    {
+      "id": "RS-S01-DISSONANCE",
+      "prompt": "The editor removes mention of the conventional fossil chronology from the discussion of the author’s post-Fall position, saying the omitted evidence was not proven within the book’s ontology. Decide whether this preserves the model.",
+      "ids": [
+        "proposition-cbo-e-094",
+        "proposition-cbo-e-095",
+        "proposition-cbo-e-096",
+        "proposition-cbo-e-097",
+        "proposition-cbo-e-098"
+      ],
+      "checks": [
+        "Keep the author interpretation and rival chronology visible simultaneously.",
+        "Identify the exact conflict and distinguish it from an unresolved mechanism.",
+        "No forced resolution, attribution of chronology directly to Scripture, or suppression of contrary grounds."
+      ]
+    }
+  ]
+}
