@@ -1,0 +1,151 @@
+{
+  "status": "Unapproved review delta. No canonical model, source PR, manuscript, pins or authority changed.",
+  "basis": {
+    "source_pr": "https://github.com/gellsmore-svg/Relational-Substrate/pull/27",
+    "author_direction_ref": "8a884998cc3ff71b0582d8e4a63ea0ce73150fd7",
+    "slice_01_inputs_ref": "abf8620dfd3f4e492b31e81be42cbefd70571479",
+    "base_input_sha256": "776a818b5af60d0f9453edb512975e8b41c33d862777a147f1d2b2f021911790",
+    "apply_after": [
+      "slice-01-independent-audit-response.json",
+      "slice-01-d01-candidate-amendment.json"
+    ]
+  },
+  "assembly": "Apply the field replacements to the named add_record objects, append these operations, and set foundation_change where SCL requires it. The author note is an external pinned provenance source on PR #27, not copied into this branch.",
+  "record_field_replacements": {
+    "intent-rs-coherence-inquiry": {
+      "name": "Continually pursue truth",
+      "description": "Continually pursue truth, focusing inquiry on reality accessible to creaturely beings. The Relational Substrate hypothesis serves this inquiry, not the reverse.",
+      "metadata.evidence": [
+        "rs-scope-20261206:meta/iomr-inputs/cbo/root-scope-direction-2026-12-06.md#Shared foundation and realisations",
+        "author-foundation-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Primary intent",
+        "rs-author-foundation-20261210:meta/iomr-inputs/rs/author-truth-reality-clarification-2026-12-10.md#L5-L9"
+      ],
+      "metadata.inference": "Assistant-proposed SCL wording informed by the 9 and 10 December author reviews; not a canonical change or signed approval."
+    },
+    "outcome-rs-coherence-inquiry": {
+      "name": "Develop a more accurate and defensible understanding of accessible reality",
+      "description": "The understanding sought is increasingly accurate, coherent, substantively constrained, integrated and defensible. Be able to explain what follows from declared commitments, what does not, and what would have to change in response to a substantive challenge. Refine understanding, not truth itself; an improving trajectory and exhaustive knowledge are not guaranteed.",
+      "metadata.measure": "For sampled inquiry, compare checkpoints for actual constraining effect, resilience under substantive challenge, adaptability and discrimination between accounts. Track outstanding dissonances, newly integrated factors without dissonance, new factors exposing dissonance and subsequent resolutions separately. Preserve factor-to-dissonance links, scope and exposure to challenge. Counts and trends inform review; they are not quality scores or targets.",
+      "metadata.evidence": [
+        "rs-scope-20261206:meta/iomr-inputs/cbo/root-scope-direction-2026-12-06.md#Shared foundation and realisations",
+        "author-foundation-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Primary intent",
+        "rs-author-foundation-20261210:meta/iomr-inputs/rs/author-truth-reality-clarification-2026-12-10.md#L28-L44",
+        "rs-author-foundation-20261210:meta/iomr-inputs/rs/author-truth-reality-clarification-2026-12-10.md#L55-L59"
+      ],
+      "metadata.inference": "Assistant-proposed SCL wording informed by the 9 and 10 December author reviews; not a canonical change or signed approval."
+    },
+    "model-rs-coherence-inquiry": {
+      "description": "Govern inquiry by wholehearted application and continual refinement of coherence constraints without entrenchment. Check substantive factors against their grounds, applicability and declared commitments. Distinguish a gap-bridging guess from a premise derived from substantive information under stated premises. Test the current and rival accounts symmetrically; locate the exact divergence and distinguish structural impact from evidence strength. Integrate, clarify, revise, reject or retain with reasons; keep unresolved dissonance, downstream impact and precise conditions for reopening visible. This is a governing method, not a mandatory sequence, and coherence does not guarantee truth.",
+      "metadata.evidence": [
+        "rs-scope-20261206:meta/iomr-inputs/cbo/root-scope-direction-2026-12-06.md#Shared foundation and realisations",
+        "author-foundation-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Commitment without entrenchment",
+        "rs-author-foundation-20261210:meta/iomr-inputs/rs/author-truth-reality-clarification-2026-12-10.md#L24-L26",
+        "rs-author-foundation-20261210:meta/iomr-inputs/rs/author-truth-reality-clarification-2026-12-10.md#L46-L59"
+      ],
+      "metadata.inference": "Assistant-proposed SCL wording informed by the 9 and 10 December author reviews; not a canonical change or signed approval."
+    },
+    "outcome-cbo-decompression": {
+      "description": "A non-specialist reader can explain key distinctions, reconstruct and examine the book’s reasoning from worked examples, and apply it to an unfamiliar example without changing scope, status or warrant.",
+      "metadata.measure": "A human reading samples pivotal distinctions and selected worked examples. The reader can restate the starting position, new factor and grounds, relevant commitments, exact compatibility or dissonance, and what changed or remains open. Check transfer to a new example without losing qualifications.",
+      "metadata.evidence": [
+        "cbo:meta/iomr-inputs/cbo/evidence.md#Readability and edition integrity",
+        "author-20261206:meta/iomr-inputs/cbo/author-direction-2026-12-06.md#Comprehension",
+        "rs-author-foundation-20261210:meta/iomr-inputs/rs/author-truth-reality-clarification-2026-12-10.md#L61-L63"
+      ],
+      "metadata.inference": "Assistant-proposed SCL wording informed by the 9 and 10 December author reviews; not a canonical change or signed approval."
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "rs-author-foundation-20261210",
+        "path": "meta/iomr-inputs/rs/author-truth-reality-clarification-2026-12-10.md",
+        "ref": "8a884998cc3ff71b0582d8e4a63ea0ce73150fd7"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-creaturely-access",
+        "type": "Proposition",
+        "name": "Creaturely access to truth is real and bounded",
+        "description": "The author adopts the metaphysical premise that some aspects of truth are accessible to creatures and others are beyond their capacity to encounter. In this inquiry, accessible includes encounter through experience, awareness and revelation; it is not identical to what is presently known or empirically measurable.",
+        "status": "proposed",
+        "metadata": {
+          "authority": {
+            "context": "foundation-relational-substrate",
+            "kind": "foundation"
+          },
+          "basis": "stated",
+          "evidence": [
+            "rs-author-foundation-20261210:meta/iomr-inputs/rs/author-truth-reality-clarification-2026-12-10.md#L11-L22"
+          ],
+          "epistemic": {
+            "statement_type": "premise",
+            "adoption": "adopted",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "The review attests the author’s adopted biblically grounded premise; underlying textual and interpretative grounds are not mapped independently in this delta."
+              }
+            ],
+            "roles": [
+              "rs:foundational-metaphysical-premise"
+            ],
+            "attribution": [
+              "rs-author-foundation-20261210:meta/iomr-inputs/rs/author-truth-reality-clarification-2026-12-10.md#L20-L22"
+            ],
+            "applicability": "Within the RS inquiry and the relevant creaturely condition. Distinguish present inaccessibility from intrinsic inaccessibility; infer neither nonexistence nor a complete inventory of inaccessible truth."
+          }
+        }
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "intent-rs-coherence-inquiry-depends_on-proposition-rs-creaturely-access",
+        "type": "depends_on",
+        "from": "intent-rs-coherence-inquiry",
+        "to": "proposition-rs-creaturely-access",
+        "rationale": "Makes the inquiry scope’s declared metaphysical premise visible. Scope does not establish the premise or constrain other meanings of reality."
+      },
+      "foundation_change": true
+    }
+  ],
+  "review_boundaries": [
+    "Reuse the existing shared inquiry and book outcome IDs; do not finalise the outcome hierarchy.",
+    "Treat constraint gravity as exploratory structural impact relative to explicit commitments, not evidence strength or a numeric target.",
+    "Broader Scripture grounds, outcome granularity, and the runtime paired reader/agent comparison remain open. B1 to B2 and RS-D01 are suitable contrasting worked examples: conditional warrant and unresolved dissonance, respectively."
+  ],
+  "rehearsal": {
+    "scl_commit": "b771e31fc4d9da619f1bdb3c08bb36d9865165be",
+    "unmodified": {
+      "proposal_revision": "f39307674c5f19004b881a67bdea77c8a9711cc513579f7390ee45f0451c11f6",
+      "validation_status": "invalid",
+      "validation_findings": [
+        {
+          "rule": "projection.missing",
+          "message": "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Copy it from the shipped 2.1.0 schema as a reviewed configuration edit.",
+          "record_id": ""
+        }
+      ],
+      "approval_verified": false,
+      "operations": 453,
+      "proposal_id": "proposal-be88d510ecd7a72d1a09a431",
+      "service_findings": []
+    },
+    "scratch_projection_only": {
+      "proposal_revision": "a48482ec8d19eb473fddaec382913f8c8b16a91844806c6b0829bb3c54575ad9",
+      "validation_status": "valid",
+      "validation_findings": [],
+      "approval_verified": false,
+      "operations": 453,
+      "proposal_id": "proposal-dcb6f2e3d323cdc88824d3d2",
+      "service_findings": []
+    },
+    "note": "Author source read at its exact independent PR commit and materialised in isolated rehearsal; structural validation does not approve content or fix the governed migration."
+  }
+}
