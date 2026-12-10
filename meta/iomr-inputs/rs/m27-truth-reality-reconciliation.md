@@ -63,3 +63,7 @@ and not adoption.
 3. Whether and how the maturation characteristics are represented, and
    whether as review indicators or as records.
 4. The SCL #103 option D decision, which unblocks live validation.
+
+## Combined rehearsal
+
+The follow-up combines the 447-operation historical and epistemic input with the author clarification for 453 operations. It checks for conflicting overlays and keeps the historical links, applicability corrections, the vorton context and the explicit mortality question. A detached scratch checkout with the exact author source used SCL #103’s narrower legacy repair. Trusted replay accepted the scratch repair and the combined proposal validated with zero findings. The distinct candidate remains pending author review. [Exact rehearsal](m27-combined-rehearsal.json)
