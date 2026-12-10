@@ -1,0 +1,69 @@
+{
+  "status": "candidate proposal assembly delta; not validated or approved",
+  "applies_to_input_blob": "51b85f85661d6fc1bd4c0f8985fac42ce6e56126",
+  "note_blob": "c6a8fff43c7e155662fa01b391142c31fdd5aad8",
+  "additional_operations": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "rs-optical-warrant-pilot",
+        "path": "meta/iomr-inputs/rs/tcr-optical-warrant-pilot.md",
+        "ref": "ce12974493e4f081ea887f13c73805872933b430"
+      }
+    }
+  ],
+  "existing_add_record_metadata_amendments": {
+    "proposition-cbo-e-164": {
+      "append_evidence": [
+        "rs-optical-warrant-pilot:meta/iomr-inputs/rs/tcr-optical-warrant-pilot.md#L6",
+        "rs-optical-warrant-pilot:meta/iomr-inputs/rs/tcr-optical-warrant-pilot.md#L7"
+      ],
+      "replace_epistemic_warrants": [
+        {
+          "kind": "empirical",
+          "grounds": [
+            "rs-optical-warrant-pilot:meta/iomr-inputs/rs/tcr-optical-warrant-pilot.md#L6",
+            "rs-optical-warrant-pilot:meta/iomr-inputs/rs/tcr-optical-warrant-pilot.md#L7"
+          ],
+          "applicability": "Controlled optical/atomic preparations in the two cited experiments only.",
+          "rationale": "Primary papers report recoverable optical relations through prepared storage and read-out; the 2007 apparatus demonstrates inter-condensate transfer. This does not show recovery of every feature or persistence of the original photons."
+        }
+      ]
+    },
+    "proposition-cbo-e-165": {
+      "append_evidence": [
+        "rs-optical-warrant-pilot:meta/iomr-inputs/rs/tcr-optical-warrant-pilot.md#L12",
+        "rs-optical-warrant-pilot:meta/iomr-inputs/rs/tcr-optical-warrant-pilot.md#L13"
+      ],
+      "replace_epistemic_warrants": [
+        {
+          "kind": "compatibility",
+          "grounds": [
+            "rs-optical-warrant-pilot:meta/iomr-inputs/rs/tcr-optical-warrant-pilot.md#L12"
+          ],
+          "applicability": "Recovered optical relationships in the stated B1 example.",
+          "rationale": "The distinction between recovered relations and regenerated field is compatible with an equivalence-class interpretation. It does not choose a unique identity criterion or establish the ontology."
+        },
+        {
+          "kind": "unresolved",
+          "grounds": [],
+          "rationale": "The admissible equivalence relation for broader uses, and its relation to individual lineage, are not established."
+        }
+      ]
+    },
+    "proposition-cbo-e-166": {
+      "append_evidence": [
+        "rs-optical-warrant-pilot:meta/iomr-inputs/rs/tcr-optical-warrant-pilot.md#L17",
+        "rs-optical-warrant-pilot:meta/iomr-inputs/rs/tcr-optical-warrant-pilot.md#L18"
+      ],
+      "replace_epistemic_warrants": [
+        {
+          "kind": "unresolved",
+          "grounds": [],
+          "rationale": "The optical result illustrates the form in B1 but does not provide empirical cross-domain support. Work out common structure and differing mechanisms at each boundary before strengthening the claim."
+        }
+      ]
+    }
+  },
+  "assembly_note": "Prepend the source operation before cited records. Append evidence without removing Appendix E attribution; replace only the warrants arrays. Leave the statements, status, adoption, authority and scope unchanged. A scoped empirical warrant in E-164 must not propagate to E-165/E-166. Validate the assembled SCL proposal without committing."
+}
