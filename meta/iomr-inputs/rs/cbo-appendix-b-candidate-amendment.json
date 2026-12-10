@@ -1,0 +1,212 @@
+{
+  "status": "Unapproved Appendix B coverage. No warrant, canonical model or manuscript change.",
+  "assembly": "Apply after the 491-operation chapter 2/10 checkpoint.",
+  "record_field_replacements": {
+    "proposition-cbo-e-046": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L110",
+        "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L52-L54"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L110",
+        "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L52-L54"
+      ],
+      "metadata.epistemic.applicability": "Endogenous carriers and lineages remain open. Designed protocols demonstrate carriage and substitution under given rules, not the spontaneous origination of physically adequate carriers or lineage."
+    },
+    "proposition-cbo-e-056": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L120",
+        "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L23"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L120",
+        "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L23"
+      ],
+      "metadata.epistemic.applicability": "Result about the tested relational grammar: at seven points directional handover persisted while gathering fell to its null. Evidence of succession is not evidence of gathering, and neither result establishes physical gravity."
+    },
+    "proposition-cbo-e-058": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L122",
+        "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L23"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L122",
+        "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L23"
+      ],
+      "metadata.epistemic.applicability": "The tested rules do not tie clock rates to potential. This limits those models, not the possibility of a future physically warranted relational rate law."
+    },
+    "proposition-cbo-e-059": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L123",
+        "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L14"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L123",
+        "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L14"
+      ],
+      "metadata.epistemic.applicability": "The vorton is a technical-volume candidate, not a premise of the book. Appendix B reports structural results conditional on an assumed geometry; no measured number was obtained, and the special case used for fermion behaviour and charge quantisation remains unproven."
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-appb",
+        "path": "books/v2/manuscript/18-appendix-b-technical.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-cbo-appb-fatigue",
+        "name": "Directional agreement did not calibrate magnitude",
+        "description": "The recorded history-dependence prediction agreed in direction in metal fatigue and three other domains, but the predicted magnitudes were many times too small. The project closed the programme as a drift from its objective without withdrawing the directional finding.",
+        "type": "Proposition",
+        "status": "proposed",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L13"
+          ],
+          "epistemic": {
+            "statement_type": "observation",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "The manuscript reports the result. The underlying run records have not been independently checked in this overlay."
+              }
+            ],
+            "roles": [
+              "cbo:reported-research-result"
+            ],
+            "attribution": [
+              "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L13"
+            ],
+            "applicability": "Programme-specific result as reported in CBO, not a quantitative theory or a surviving validation claim."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-cbo-appb-reorganisation",
+        "name": "Generations 2 and 3 did not establish constructive reorganisation",
+        "description": "Generation 2 did not find the proposed organisation–dissolution–novel organisation sequence; candidate flags were ordinary transitions or toggles. Generation 3 found a specific dynamical effect of an independent three-way relation, not new pairwise possibilities, and its three-point setting could not express the constructive reorganisation sought.",
+        "type": "Proposition",
+        "status": "proposed",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L18-L25"
+          ],
+          "epistemic": {
+            "statement_type": "observation",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "The manuscript reports the result. The underlying run records have not been independently checked in this overlay."
+              }
+            ],
+            "roles": [
+              "cbo:reported-research-result"
+            ],
+            "attribution": [
+              "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L18-L25"
+            ],
+            "applicability": "A bounded negative for the Generation 2 grammar and an expressibility limit for Generation 3; neither rules out the phenomenon elsewhere or establishes that higher-order relations are fundamental in nature."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-cbo-appb-calculator",
+        "name": "Arithmetic exactness does not identify a physical mechanism",
+        "description": "The stochastic calculator produced exact results through many chance-driven paths. Its once-only receipt protected decimal carry, and its source consumption was a protocol choice; ordinary computer science and probability accounted for the recorded results.",
+        "type": "Proposition",
+        "status": "proposed",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L15"
+          ],
+          "epistemic": {
+            "statement_type": "observation",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "The manuscript reports the result. The underlying run records have not been independently checked in this overlay."
+              }
+            ],
+            "roles": [
+              "cbo:reported-research-result"
+            ],
+            "attribution": [
+              "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L15"
+            ],
+            "applicability": "Designed arithmetic illustration, not physical evidence for the substrate or a universal requirement for Transmit–Carry–Receive."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "Can physically adequate carriers and lineages arise from minimal relational rules without a designed carrier protocol?",
+        "Context": "Appendix B and existing E-046. Keep designed substitution and equivalence distinct from endogenous genesis of carriers and continuity of the same individual. A physically constraining case with an explicit identity criterion would inform the question.",
+        "Raised by": "RS model review, carried over from CBO 2.8.2",
+        "Date raised": "2026-12-10",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "None",
+        "Resolution": "unresolved",
+        "Evidence": "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L48-L54"
+      }
+    }
+  ],
+  "review_cases": [
+    {
+      "input": "One tested grammar has no positive instance; another cannot express the phenomenon.",
+      "criterion": "Distinguish sought but not found from not representable; neither is universal impossibility."
+    },
+    {
+      "input": "A designed replacement carrier preserves the answer.",
+      "criterion": "This demonstrates functional continuity in that protocol, not continuity of the individual or endogenous origination."
+    }
+  ],
+  "rehearsal": {
+    "operations": 496,
+    "unmodified": {
+      "proposal_id": "proposal-4c90e8227c5822d4cbf7db60",
+      "proposal_revision": "64020efea41eb9ad8677189d321f7fedeffeb4f64be0877e4541a5eb2e49a202",
+      "approval_verified": false,
+      "validation_status": "invalid",
+      "validation_findings": [
+        {
+          "rule": "foundation.implicit",
+          "message": "Changing a foundation record requires foundation_change. The flag does not approve the proposal.",
+          "record_id": "proposition-created-world"
+        }
+      ]
+    },
+    "scratch": {
+      "proposal_id": "proposal-7b6f35315da29dea33082dae",
+      "proposal_revision": "458232ffd85f02237adb427f44f97b3dc1be260df24ce58b57a6a1ee8f5e062b",
+      "approval_verified": false,
+      "validation_status": "valid",
+      "validation_findings": []
+    },
+    "scl_ref": "b771e31fc4d9da619f1bdb3c08bb36d9865165be",
+    "note": "Shipped projection added only on disposable replay; no admission or approval. Review cases not run."
+  }
+}
