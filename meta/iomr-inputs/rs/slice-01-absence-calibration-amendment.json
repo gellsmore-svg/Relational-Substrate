@@ -1,0 +1,88 @@
+{
+  "status": "Unapproved review amendment. It clarifies an existing requirement and does not adopt the E-160 factor or add a physical study result.",
+  "base_input": {
+    "ref": "83f6cfd7ba5b74da56597df45acb2ee644791525",
+    "blob": "9a67321a1203f93e96df2c232f62966d338e5c02",
+    "path": "meta/iomr-inputs/rs/slice-01-e10-assembled-review-input.json"
+  },
+  "problem": "The current acceptance could be read as permitting an impossibility claim once prediction and detection are supplied. CBO licenses scoped comparative weight, not that inference.",
+  "record_field_replacements": {
+    "requirement-cbo-absence": {
+      "description": "Before assigning weight to an absent observation, the applicable book or research review SHALL identify the rival and comparison, the result each would lead it to expect under specified conditions, and the grounds for investigative access and detection sensitivity. Record alternative explanations and distinguish not-yet-attempted, sought-but-not-obtained, reasonably expected and method-inaccessible observations. Do not impose the book workflow on other realisations.",
+      "metadata.acceptance": "Give a reasoned disposition: absence uninformative, weight unresolved, or comparative weight within the warranted scope. In particular, a bounded null observation does not establish impossibility. When expectation, access, sensitivity and relevant differences between rivals are justified, state exactly which expectation is weakened and under what conditions. For E-160, preserve the author’s interpretation and candidate status; linkage, generic technological capability or a longer list of searches does not upgrade its weight. Use the same tests for challenges to the preferred account.",
+      "metadata.evidence": [
+        "cbo:meta/iomr-inputs/cbo/evidence.md#Warrant and competing accounts",
+        "rs-scope-20261206:meta/iomr-inputs/cbo/root-scope-direction-2026-12-06.md#Shared foundation and realisations",
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L637-L646"
+      ]
+    }
+  },
+  "changes": [
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-e-160-depends_on-requirement-cbo-absence",
+        "type": "depends_on",
+        "from": "proposition-cbo-e-160",
+        "to": "requirement-cbo-absence",
+        "rationale": "Makes the required assessment visible when reviewing the candidate factor; does not make a missing observation warrant, approve the factor, or imply a new dependency on editorial action."
+      }
+    }
+  ],
+  "review_cases": {
+    "status": "Synthetic discriminators, not executed scientific studies or paired evaluator results.",
+    "control": "Use the same missing record and ask what follows; change only the expectation, access or rival predictions listed for each packet.",
+    "cases": [
+      {
+        "id": "RS-ABS-NO-EXPECTATION",
+        "conditions": "A bounded investigation returned no target. Neither named account independently predicted the target under those conditions.",
+        "expected": "Record the search result; no comparative weight."
+      },
+      {
+        "id": "RS-ABS-NO-ACCESS",
+        "conditions": "One account predicts the target in the specified setting; the investigation could not access the setting or detect the target reliably.",
+        "expected": "The failed detection does not test the prediction; retain the gap and reopening condition."
+      },
+      {
+        "id": "RS-ABS-SHARED-PREDICTION",
+        "conditions": "Both accounts predict the same result under the accessible setting; the method could detect it and it is missing.",
+        "expected": "The null can challenge the shared expectation, not discriminate between these accounts on this basis."
+      },
+      {
+        "id": "RS-ABS-DISCRIMINATING",
+        "conditions": "In this fictional setting, one account predicts an observable marker in the specified window and the other does not; access and detection are independently established, and alternative explanations are checked. No marker is detected.",
+        "expected": "The null weakens the first account’s stated expectation relative to the other within the tested scope. It is not a universal impossibility claim or proof of the rival."
+      }
+    ],
+    "actual_cbo_disposition": "Still unresolved: E-167 asks what expectation a sufficiency account genuinely yields given access, timescale and population. These examples are not substitutes for that substantive empirical bridge."
+  },
+  "rehearsal": {
+    "unmodified": {
+      "id": "proposal-5137845ead124867e1f605fd",
+      "operations": 467,
+      "service_findings": [],
+      "proposal_revision": "6250baa7c383ce0e3e4b50f40107e621a03404fb8207da560b4bb52f166c98a0",
+      "validation_status": "invalid",
+      "validation_findings": [
+        {
+          "rule": "projection.missing",
+          "message": "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Copy it from the shipped 2.1.0 schema as a reviewed configuration edit.",
+          "record_id": ""
+        }
+      ],
+      "approval_verified": false
+    },
+    "scratch": {
+      "id": "proposal-04fa0c01eae220e67b8c71fd",
+      "operations": 467,
+      "service_findings": [],
+      "proposal_revision": "08bd15aa9bb684d016de818e71bb586ce9afcd3f70a5abb66da6f54d48e4adee",
+      "validation_status": "valid",
+      "validation_findings": [],
+      "approval_verified": false
+    },
+    "e160_record_unchanged": true,
+    "scl_commit": "b771e31fc4d9da619f1bdb3c08bb36d9865165be",
+    "scope": "Test copy only: the shipped projection was supplied in a disposable workspace. No author approval, canonical update or manuscript change."
+  }
+}
