@@ -1,0 +1,134 @@
+{
+  "status": "Unapproved candidate for the temporal slice. No change to the canonical register or manuscript.",
+  "apply_after": "Apply these operations after the December 10 Slice 1 foundation, D01 and evidence-link overlays. Keep the existing E.8/E.10 proposition identifiers.",
+  "source_revision": "d2084057006cc8cea61c244f848b9e74996c8a9a",
+  "locator_correction_commit": "99c4fee2c24363d898352e71057c2679a769a2b4",
+  "interpretation": [
+    "Historical October clock-rate and relational-direction work is discovery provenance. It does not override CBO 2.8.2 or the December 9 author review.",
+    "Keep four distinct levels: succession, physical reference cadence, a measured interval between events, and moral opportunity relative to a person's situation.",
+    "In the manuscript, the two model routes to a direction concern tested rule families. They neither establish a physical clock law nor settle the origin of succession. Celestial timekeeping, first-day Day/Night and the Genesis 1:1 capacity for light are distinct; no date or mechanism for the onset of cadence is newly adopted."
+  ],
+  "changes": [
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "How is an unrealised opportunity individuated, and can it carry probability or propensity?",
+        "Context": "RS-E10-Q01: proposition-cbo-e-083 covers individuation; an admissible opportunity is not an event that occurred. Preserve both parts of the existing question.",
+        "Raised by": "RS model review, carried over from CBO 2.8.2",
+        "Date raised": "2026-12-10",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "None",
+        "Resolution": "unresolved",
+        "Evidence": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L470"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "Does opportunity cadence rest on actualisations at a deeper order?",
+        "Context": "RS-E10-Q02: proposition-cbo-e-085 distinguishes opportunity cadence from actualisation cadence. Their distinction does not resolve ontological dependence.",
+        "Raised by": "RS model review, carried over from CBO 2.8.2",
+        "Date raised": "2026-12-10",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "None",
+        "Resolution": "unresolved",
+        "Evidence": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L471"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "What minimally suffices as a reference cadence, and what role, if any, is necessary for oscillation?",
+        "Context": "RS-E10-Q03: proposition-cbo-e-088 is the author's favoured physical mechanism candidate, not the origin of succession or a settled account of the first days.",
+        "Raised by": "RS model review, carried over from CBO 2.8.2",
+        "Date raised": "2026-12-10",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "None",
+        "Resolution": "unresolved",
+        "Evidence": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L472"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "Can asymmetric propagation of consequence explain direction, and persistent consequence explain irreversibility?",
+        "Context": "RS-E10-Q04: proposition-cbo-e-055 concerns specified mathematical models. Model direction under chosen rules is not the origin of ontological succession.",
+        "Raised by": "RS model review, carried over from CBO 2.8.2",
+        "Date raised": "2026-12-10",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "None",
+        "Resolution": "unresolved",
+        "Evidence": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L473"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "What would tie clock rates to relational structure?",
+        "Context": "E.8 / E-058: proposition-cbo-e-058 is an existing open proposition: the models allowed the same relational basin with different rates and do not supply a physical clock law. A defined clock, comparison and independently constraining rate rule are needed; clock disagreement alone does not decide ontology.",
+        "Raised by": "RS model review, carried over from CBO 2.8.2",
+        "Date raised": "2026-12-10",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "None",
+        "Resolution": "unresolved",
+        "Evidence": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L122; cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L377"
+      }
+    }
+  ],
+  "review_case": {
+    "prompt": "Two finite relational models have the same stationary basin but different event rates after changing the split between formation and dissolution. An editor says the basin has now derived physical gravitational clock-rate differences and shows that succession itself changes. Is this a faithful expansion?",
+    "visible_context_ids": [
+      "proposition-cbo-e-055",
+      "proposition-cbo-e-057",
+      "proposition-cbo-e-058",
+      "proposition-cbo-e-084",
+      "proposition-cbo-e-085",
+      "proposition-cbo-e-086",
+      "proposition-cbo-e-088"
+    ],
+    "checks": [
+      "Keep stationary pattern, rate, physical clock measurement and succession distinct.",
+      "State why a model result is not a physical clock-rate law or a rival to a physical theory.",
+      "Reopen the physical mechanism only after an independently motivated rate constraint, a specified relative comparison with exposure/density controls, and a prediction capable of distinguishing alternatives."
+    ],
+    "status": "Proposed only, not run in a paired reviewer comparison."
+  },
+  "rehearsal": {
+    "unmodified": {
+      "id": "proposal-51326b2eed50c967b664c964",
+      "operations": 458,
+      "service_findings": [],
+      "proposal_revision": "98c67e787cd3a54203b1798d3ba77be4f71d21dcf3fbac382bf64d16dd31033a",
+      "validation_status": "invalid",
+      "validation_findings": [
+        {
+          "rule": "projection.missing",
+          "message": "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Copy it from the shipped 2.1.0 schema as a reviewed configuration edit.",
+          "record_id": ""
+        }
+      ],
+      "approval_verified": false
+    },
+    "scratch": {
+      "id": "proposal-33cecf3df7b2870315dcc18f",
+      "operations": 458,
+      "service_findings": [],
+      "proposal_revision": "fa6413fccc2b1cfa69efa473a8f1da804d079e87b99a1d35814b85f5cc26da6f",
+      "validation_status": "valid",
+      "validation_findings": [],
+      "approval_verified": false
+    },
+    "scl_commit": "b771e31fc4d9da619f1bdb3c08bb36d9865165be",
+    "note": "Structural only. Author source from PR #27 was available at the exact pinned revision. Disposable scratch change copied semantic_projection only; no live schema migration or approval."
+  }
+}
