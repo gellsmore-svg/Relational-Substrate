@@ -1,0 +1,84 @@
+{
+  "status": "candidate assembly delta, unvalidated and unapproved",
+  "applies_to_blob": "51b85f85661d6fc1bd4c0f8985fac42ce6e56126",
+  "apply": "Replace only the indicated fields in the existing add_record operations, retaining IDs and authority. Append relationship operations after all records exist. Preserve all other content. Recompute explicit foundation scope on assembled proposal and validate on a proper base; scratch-only semantic_projection is not an upgrade.",
+  "record_field_replacements": {
+    "intent-rs-coherence-inquiry": {
+      "name": "Continuously pursue truth through coherence",
+      "description": "Continuously pursue an increasingly coherent understanding of reality through wholehearted commitment to, and continual refinement of, an evolving system of coherence constraints. Truth is the ultimate orientation, continuous pursuit is the achievable intent, and coherence is the means. Commitment without entrenchment is primary. The Relational Substrate hypothesis serves the inquiry; the book and research are realisations of it."
+    },
+    "outcome-rs-coherence-inquiry": {
+      "description": "Understanding deepens when inquiry explains or discriminates more while keeping grounds, premises, scope, dissonance and any decision to retain or revise reconstructable. The model and its evolving interpretation are not truth itself. Conclusions remain within their warrant; rival and adopted accounts disclose their metaphysical assumptions."
+    },
+    "model-rs-coherence-inquiry": {
+      "description": "Human or AI inquiry works within the applicable adopted constraints, explores consequences, identifies its assumptions and tests dissonance before proposing a reasoned refinement. Examine rival accounts symmetrically. If a challenge does not justify revision, record what was learned and why the position is retained. For a live challenge, identify the observation, inference, interpretation or scope change that would warrant reopening, without making reopening itself a decision to revise."
+    }
+  },
+  "additional_operations": [
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-cbo-absence-depends_on-proposition-cbo-e-159",
+        "type": "depends_on",
+        "from": "requirement-cbo-absence",
+        "to": "proposition-cbo-e-159",
+        "rationale": "Calibrating non-observation requires distinguishing an unmade, unsuccessful, expected and method-inaccessible observation."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-cbo-absence-depends_on-proposition-cbo-e-167",
+        "type": "depends_on",
+        "from": "requirement-cbo-absence",
+        "to": "proposition-cbo-e-167",
+        "rationale": "For the cross-domain case, evaluate whether time, population size and present methods make the predicted observation practicably detectable."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-cbo-symmetry-depends_on-proposition-cbo-e-149",
+        "type": "depends_on",
+        "from": "requirement-cbo-symmetry",
+        "to": "proposition-cbo-e-149",
+        "rationale": "The requirement makes the shared standard executable without assigning every account equal evidential weight."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-e-160-depends_on-proposition-cbo-e-167",
+        "type": "depends_on",
+        "from": "proposition-cbo-e-160",
+        "to": "proposition-cbo-e-167",
+        "rationale": "The candidate factor draws force from an independently justified expectation; the warrant remains conditional."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-e-158-depends_on-proposition-cbo-e-110",
+        "type": "depends_on",
+        "from": "proposition-cbo-e-158",
+        "to": "proposition-cbo-e-110",
+        "rationale": "The bounded non-observation concerns origination of the specific integrated repertoire, not all organisational novelty."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-e-168-depends_on-proposition-cbo-e-154",
+        "type": "depends_on",
+        "from": "proposition-cbo-e-168",
+        "to": "proposition-cbo-e-154",
+        "rationale": "The open boundary question must distinguish organisational novelty from whole-agent capability."
+      }
+    }
+  ],
+  "not_in_scope": [
+    "No claim is promoted or reclassified. These are dependency and implementation relations, not warrant.",
+    "Do not add a new universal requirement that every realisation use OTR. Evaluate OTR as a research process in the scoped B1–B2 fixture.",
+    "No claim of validation of authorial phrasing. Preserve the exact book authority and historical traces."
+  ]
+}
