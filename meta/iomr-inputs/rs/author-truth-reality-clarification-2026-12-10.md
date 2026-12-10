@@ -4,7 +4,9 @@ Author-confirmed semantic direction; assistant-prepared synthesis, not a verbati
 
 ## Primary intent (proposed refined wording)
 
-The continual and coherent pursuit of truth, focused on reality as accessible to creaturely beings, through wholehearted commitment to and continual refinement of an evolving system of coherence constraints. The RS hypothesis serves inquiry, not the reverse.
+The continual pursuit of truth, focused on reality as accessible to creaturely beings. The RS hypothesis serves inquiry, not the reverse.
+
+The author confirmed during the subsequent voice review that coherence constraints belong in the Process Model as a governing methodology, rather than in the primary intent. Truth governs purpose; coherence governs the pursuit.
 
 ## Contextual semantic distinctions
 
@@ -19,9 +21,13 @@ These are meanings within the RS inquiry, not universal definitions imposed on o
 
 The author adopts the biblically grounded metaphysical premise that there are aspects of truth accessible to creaturely beings and aspects beyond their capacity to encounter. Distinguish what is currently inaccessible from what is intrinsically inaccessible to creatures in the relevant condition or domain. Do not infer a complete inventory of either domain, or claim that all aspects of divine reality are inaccessible. Scripture extends the scope of awareness by revelation; retain the prior distinctions between revelation, interpretation and spiritual experience. The premise is a metaphysical commitment, not a consequence of a stipulated definition or a premise-free proof.
 
+## Process Model — governing methodology
+
+Wholehearted commitment to, application of, and continual refinement of an evolving system of coherence constraints, without entrenchment. This is an overarching method, not an individual process step or an assertion that coherence guarantees truth. Requirements govern provenance, explicit assumptions, dissonance, and openness to correction.
+
 ## Epistemological consequence and proposed outcome refinements
 
-Inquiry is bounded by creaturely access. The attainable aim is the ongoing pursuit of truth and increasing understanding of accessible reality, not possession of exhaustive truth. Version and refine understanding, not truth itself. Retain the existing outcomes of coherent inquiry, traceable revision and explicit dissonance; clarify that they serve this continuing purpose.
+Inquiry is bounded by creaturely access. The attainable aim is the ongoing pursuit of truth and increasing understanding of accessible reality, not possession of exhaustive truth. Version and refine understanding, not truth itself. The proposed primary outcome is increasingly accurate and coherent understanding of accessible reality. Retain coherent inquiry, traceable revision and explicit dissonance as supporting commitments pending review of their exact classification. Distinguish the enduring inquiry outcome from tangible outputs and purpose-specific realisations, such as the book and scientific research. The outcome hierarchy remains for author review.
 
 Do not infer nonexistence from inaccessibility alone, or existence from mere possibility. Coherence alone does not establish truth. Retain the existing commitment-without-entrenchment, Scripture authority and provenance requirements.
 
