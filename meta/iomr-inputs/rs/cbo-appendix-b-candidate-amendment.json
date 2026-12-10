@@ -187,15 +187,15 @@
   "rehearsal": {
     "operations": 496,
     "unmodified": {
-      "proposal_id": "proposal-4c90e8227c5822d4cbf7db60",
-      "proposal_revision": "64020efea41eb9ad8677189d321f7fedeffeb4f64be0877e4541a5eb2e49a202",
+      "proposal_id": "proposal-b448297775f1e78f1b5f1f2e",
+      "proposal_revision": "58383ae4b790f9a8e126810f2aa60e19ce66e89b0f78c6a542deb17202eead99",
       "approval_verified": false,
       "validation_status": "invalid",
       "validation_findings": [
         {
-          "rule": "foundation.implicit",
-          "message": "Changing a foundation record requires foundation_change. The flag does not approve the proposal.",
-          "record_id": "proposition-created-world"
+          "rule": "projection.missing",
+          "message": "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Copy it from the shipped 2.1.0 schema as a reviewed configuration edit.",
+          "record_id": ""
         }
       ]
     },
