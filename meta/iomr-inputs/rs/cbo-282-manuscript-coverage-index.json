@@ -1037,8 +1037,8 @@
         }
       ],
       "review_focus": "Personhood, consciousness and creaturely making",
-      "existing_model_route": "E-002–003, E-089–093, E-111–112, E-126–128, E-146; personhood overlay",
-      "priority_gap_or_guardrail": "Make the no-test-of-personhood boundary explicit in editorial acceptance: loss or absence of a function does not withdraw dignity."
+      "existing_model_route": "E-002–003, E-089–093, E-111–112, E-126–128, E-146; personhood overlay; requirement-cbo-domains and requirement-cbo-boundaries already prohibit a performance test of personhood.",
+      "priority_gap_or_guardrail": "Existing requirements cover the no-test boundary in general. Check that revision or evaluation preserves the source’s explicit distinction between a capability’s expression or loss and a human’s standing as a person."
     },
     {
       "path": "books/v2/manuscript/13-what-is-allowed.md",
@@ -1582,7 +1582,8 @@
         156,
         170
       ],
-      "focus": "A capability test is not a test of whether a particular human is a person."
+      "focus": "A capability test is not a test of whether a particular human is a person.",
+      "disposition": "Strengthen source trace and a reader check on existing requirements, not a new independent requirement."
     },
     {
       "path": "books/v2/manuscript/13-what-is-allowed.md",
