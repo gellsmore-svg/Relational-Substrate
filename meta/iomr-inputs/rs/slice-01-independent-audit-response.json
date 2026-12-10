@@ -1,0 +1,46 @@
+{
+  "status": "candidate review delta, unvalidated and unapproved",
+  "base_input_blob": "395c9ec26af42ebfc11561303fa064e01704099f",
+  "review_source": "https://github.com/gellsmore-svg/Relational-Substrate/pull/26",
+  "changes": [
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-e-160-depends_on-proposition-cbo-e-158",
+        "from": "proposition-cbo-e-160",
+        "to": "proposition-cbo-e-158",
+        "type": "depends_on",
+        "rationale": "The concordance invokes a bounded-search observation; this dependency informs the claim but does not confer positive weight without expectation and detection grounds."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-e-160-depends_on-proposition-cbo-e-159",
+        "from": "proposition-cbo-e-160",
+        "to": "proposition-cbo-e-159",
+        "type": "depends_on",
+        "rationale": "Apply the distinction between an unsuccessful search and a hypothesis-predicted observation that a capable method should have detected."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-e-165-depends_on-proposition-cbo-e-164",
+        "from": "proposition-cbo-e-165",
+        "to": "proposition-cbo-e-164",
+        "type": "depends_on",
+        "rationale": "The controlled optical result is compatible with the relevant-equivalence interpretation but does not uniquely entail it or individual persistence."
+      }
+    }
+  ],
+  "epistemic_applicability_replacements": {
+    "proposition-cbo-e-158": "A finding about the sources and methods of the bounded CBO 2.8.2 search; no claim about all studies or impossibility in nature.",
+    "proposition-cbo-e-160": "Conditional concordance between the author's distinct-acts reading and observed gaps in demonstrated origination; no inferential force without a warranted account of what a capable search would be expected to observe."
+  },
+  "notes": [
+    "Keep exact manuscript status in the intake register; independent evidence and applicability are not status labels.",
+    "Do not adopt concordance or alter its warrant merely because these dependencies are present.",
+    "This review branch does not modify the ongoing Codex or Opus PRs or the canonical RS model. The transition blocker now has a specific tested case in SCL #101."
+  ]
+}
