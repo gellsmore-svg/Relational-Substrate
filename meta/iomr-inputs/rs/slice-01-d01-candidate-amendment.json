@@ -1,0 +1,102 @@
+{
+  "status": "unapproved candidate overlay; references add_record IDs in the assembled Slice 1 input",
+  "base_input_sha256": "776a818b5af60d0f9453edb512975e8b41c33d862777a147f1d2b2f021911790",
+  "record_field_replacements": {
+    "proposition-cbo-e-097": {
+      "metadata.epistemic.applicability": "The onset of animal mortality in relation to the Fall in the author’s interpretation. Genesis 3:21 is associated with this reading; it does not date a first animal death."
+    },
+    "proposition-cbo-e-098": {
+      "description": "RS-D01, open cross-domain dissonance: the author places the onset of animal mortality after the Fall, whereas the conventional chronology places fossil animal deaths before humans. These cannot both order the same deaths as stated on one history if the Fall involves humans. No alignment of the histories or change to either position is adopted.",
+      "metadata.epistemic.applicability": "The chronology of animal deaths relative to human history and the Fall, not whether fossils exist or rapid fossilisation is possible.",
+      "metadata.epistemic.roles": [
+        "cbo:open-question",
+        "rs:explicit-dissonance"
+      ]
+    }
+  },
+  "changes": [
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-d01-conventional-chronology",
+        "type": "Proposition",
+        "name": "RS-D01: conventionally dated fossil animal deaths precede humans",
+        "description": "In the conventional chronology, some fossil-bearing strata record animal deaths dated before humans. This is the rival account reported in CBO 2.8.2; it is not newly validated through this proposal.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L476"
+          ],
+          "epistemic": {
+            "statement_type": "inference",
+            "adoption": "undetermined",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "The manuscript attests the attribution of the chronology, not its independent geological warrant. Source-level fossil and dating evidence remains to be mapped."
+              }
+            ],
+            "roles": [
+              "rs:attributed-rival-account"
+            ],
+            "attribution": [
+              "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L476"
+            ],
+            "applicability": "The conventional temporal interpretation of animal-bearing fossil strata relative to human presence; not a claim about every fossil, the Fall mechanism or stratigraphic dating methods in general."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-e-098-depends_on-proposition-cbo-e-097",
+        "from": "proposition-cbo-e-098",
+        "to": "proposition-cbo-e-097",
+        "type": "depends_on",
+        "rationale": "Loads the author’s interpretive commitment that creates one side of the named dissonance. The context edge does not encode logical contradiction."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-e-098-depends_on-proposition-rs-d01-conventional-chronology",
+        "from": "proposition-cbo-e-098",
+        "to": "proposition-rs-d01-conventional-chronology",
+        "type": "depends_on",
+        "rationale": "Loads the rival temporal ordering that creates the other side. The context edge does not settle, support or refute it."
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "What would change the assessment of the RS-D01 chronology dissonance?",
+        "Context": "proposition-cbo-e-098: distinguish a change to interpretation, a change to chronological inference, or an independently testable mapping between the accounts. Rapid fossilisation alone does not answer any of these.",
+        "Raised by": "RS model review, transcribed from CBO 2.8.2",
+        "Date raised": "2026-12-10",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "None",
+        "Resolution": "unresolved",
+        "Evidence": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L476"
+      }
+    }
+  ],
+  "rehearsal": {
+    "scl_commit": "b771e31fc4d9da619f1bdb3c08bb36d9865165be",
+    "assembled_operations": 450,
+    "inputs": [
+      "slice-01-assembled-review-input.json",
+      "slice-01-independent-audit-response.json",
+      "this overlay"
+    ],
+    "application": "Apply both sets of field replacements to the assembled add_record objects, append the independent audit relationships, then append these operations; supply explicit foundation_change flags where SCL classifies an operation as foundation-governed.",
+    "unmodified": "Invalid: projection.missing",
+    "projection_only_scratch": "Valid, zero findings, approval not verified",
+    "proposal_revision": "742fb4366f669459d10079a55cb1d4ed7052e740cfce878dee807b98101ff307",
+    "notes": "Question Blocks is None; the model can carry a genuine unresolved interface without blocking publication. No new ontology determination, independent geological warrant, model adoption or manuscript change."
+  }
+}
