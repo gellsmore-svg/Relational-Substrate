@@ -1,0 +1,1612 @@
+{
+  "status": "Coverage index and gap triage only. All section boundaries are indexed from the pinned source. Routing does not mean every proposition was read, modeled or warranted.",
+  "source_commit": "d2084057006cc8cea61c244f848b9e74996c8a9a",
+  "source_edition": "CBO 2.8.2 starting authority for the book’s stated positions; not evidence that those positions are true.",
+  "review_branch_context": "Includes the 475-operation scratch-validated review candidate, not an approved or canonically applied model.",
+  "counts": {
+    "front_chapter_appendix_files": 22,
+    "headings": 224,
+    "status_rows_in_appendix_e2": 168,
+    "e10_explicit_question_keys": 13
+  },
+  "manuscript": [
+    {
+      "path": "books/v2/manuscript/00-front.md",
+      "sha256": "64fd4a5ebd278d4408d77247262f2a5617ac3e5f802f259d78b382be8125ca97",
+      "line_count": 42,
+      "sections": [
+        {
+          "title": "Coherent Biblical Ontology",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 2
+        },
+        {
+          "title": "Second Edition",
+          "level": 2,
+          "first_line": 3,
+          "last_line": 10
+        },
+        {
+          "title": "Preface",
+          "level": 1,
+          "first_line": 11,
+          "last_line": 27
+        },
+        {
+          "title": "How the argument is judged",
+          "level": 2,
+          "first_line": 28,
+          "last_line": 35
+        },
+        {
+          "title": "About this edition",
+          "level": 2,
+          "first_line": 36,
+          "last_line": 42
+        }
+      ],
+      "review_focus": "Edition identity, audience and authority",
+      "existing_model_route": "Preface: book intent, scope and source authority",
+      "priority_gap_or_guardrail": "Check the trade edition and companion-volume boundaries separately; a title or edition notice is not an ontology claim."
+    },
+    {
+      "path": "books/v2/manuscript/01-scripture-and-the-world.md",
+      "sha256": "fd5a700405bd93d50ca5a00c0893ea5b72b0b27a4b8913c86cdbfd9be5e0f5ac",
+      "line_count": 187,
+      "sections": [
+        {
+          "title": "Chapter 1: Scripture and the World That Is There",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 8
+        },
+        {
+          "title": "Scripture speaks first",
+          "level": 2,
+          "first_line": 9,
+          "last_line": 28
+        },
+        {
+          "title": "A world that is really there",
+          "level": 2,
+          "first_line": 29,
+          "last_line": 51
+        },
+        {
+          "title": "The Creator and the creature",
+          "level": 2,
+          "first_line": 52,
+          "last_line": 70
+        },
+        {
+          "title": "Three creative acts",
+          "level": 2,
+          "first_line": 71,
+          "last_line": 116
+        },
+        {
+          "title": "The same word is not the same thing",
+          "level": 2,
+          "first_line": 117,
+          "last_line": 141
+        },
+        {
+          "title": "What Scripture leaves open, and what it rules out",
+          "level": 2,
+          "first_line": 142,
+          "last_line": 159
+        },
+        {
+          "title": "One intention, progressively realised",
+          "level": 2,
+          "first_line": 160,
+          "last_line": 182
+        },
+        {
+          "title": "The questions the book will answer",
+          "level": 2,
+          "first_line": 183,
+          "last_line": 187
+        }
+      ],
+      "review_focus": "Scripture, domains and creative timing",
+      "existing_model_route": "E-001–003, E-102–112; December 9 author direction",
+      "priority_gap_or_guardrail": "Keep Genesis textual occurrence, distinct-introduction interpretation and chronology separate."
+    },
+    {
+      "path": "books/v2/manuscript/02-how-we-know.md",
+      "sha256": "20e320457ad406812b15013528eb962bc704790c517d4bc2591f043f85877c54",
+      "line_count": 243,
+      "sections": [
+        {
+          "title": "Chapter 2: How We Come to Know What Is There",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 8
+        },
+        {
+          "title": "Six layers of knowing",
+          "level": 2,
+          "first_line": 9,
+          "last_line": 25
+        },
+        {
+          "title": "What the outside of a thing can tell you",
+          "level": 2,
+          "first_line": 26,
+          "last_line": 40
+        },
+        {
+          "title": "Knowing from inside creation",
+          "level": 2,
+          "first_line": 41,
+          "last_line": 50
+        },
+        {
+          "title": "Every account starts somewhere",
+          "level": 2,
+          "first_line": 51,
+          "last_line": 58
+        },
+        {
+          "title": "Explanations that bend to fit",
+          "level": 2,
+          "first_line": 59,
+          "last_line": 66
+        },
+        {
+          "title": "The status of each claim",
+          "level": 2,
+          "first_line": 67,
+          "last_line": 83
+        },
+        {
+          "title": "Local, regional and global coherence",
+          "level": 2,
+          "first_line": 84,
+          "last_line": 110
+        },
+        {
+          "title": "One standard for every account",
+          "level": 2,
+          "first_line": 111,
+          "last_line": 128
+        },
+        {
+          "title": "The same scrutiny on both sides",
+          "level": 2,
+          "first_line": 129,
+          "last_line": 154
+        },
+        {
+          "title": "Comparing without numbers",
+          "level": 2,
+          "first_line": 155,
+          "last_line": 168
+        },
+        {
+          "title": "When something keeps not turning up",
+          "level": 2,
+          "first_line": 169,
+          "last_line": 185
+        },
+        {
+          "title": "Human knowing is already like this",
+          "level": 2,
+          "first_line": 186,
+          "last_line": 199
+        },
+        {
+          "title": "Coherence in the making",
+          "level": 2,
+          "first_line": 200,
+          "last_line": 209
+        },
+        {
+          "title": "What observation decides, and what it cannot",
+          "level": 2,
+          "first_line": 210,
+          "last_line": 243
+        }
+      ],
+      "review_focus": "Method, warrants and fair comparison",
+      "existing_model_route": "E-008–009, E-031–033, E-060, E-064–074, E-135–149, E-159, E-161",
+      "priority_gap_or_guardrail": "Represent all six layers of knowing in the review criteria/definitions, not just the description-to-ontology gap."
+    },
+    {
+      "path": "books/v2/manuscript/03-relation-before-things.md",
+      "sha256": "48ffc5ae4c4b80160f55c11d77ffa51807971189294d869831222bc3368abc3c",
+      "line_count": 161,
+      "sections": [
+        {
+          "title": "Chapter 3: Relation Before Things",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 10
+        },
+        {
+          "title": "Two pictures of the world",
+          "level": 2,
+          "first_line": 11,
+          "last_line": 20
+        },
+        {
+          "title": "What \"material\" means",
+          "level": 2,
+          "first_line": 21,
+          "last_line": 28
+        },
+        {
+          "title": "Why the object picture strains",
+          "level": 2,
+          "first_line": 29,
+          "last_line": 38
+        },
+        {
+          "title": "One grammar everywhere",
+          "level": 2,
+          "first_line": 39,
+          "last_line": 56
+        },
+        {
+          "title": "Three propositions",
+          "level": 2,
+          "first_line": 57,
+          "last_line": 76
+        },
+        {
+          "title": "Counting the cost",
+          "level": 2,
+          "first_line": 77,
+          "last_line": 104
+        },
+        {
+          "title": "The claim: relation is foundational",
+          "level": 2,
+          "first_line": 105,
+          "last_line": 118
+        },
+        {
+          "title": "The relational substrate",
+          "level": 2,
+          "first_line": 119,
+          "last_line": 132
+        },
+        {
+          "title": "Influence through continuity",
+          "level": 2,
+          "first_line": 133,
+          "last_line": 138
+        },
+        {
+          "title": "Created order as operating",
+          "level": 2,
+          "first_line": 139,
+          "last_line": 144
+        },
+        {
+          "title": "What Scripture requires here",
+          "level": 2,
+          "first_line": 145,
+          "last_line": 158
+        },
+        {
+          "title": "From relation to possibility",
+          "level": 2,
+          "first_line": 159,
+          "last_line": 161
+        }
+      ],
+      "review_focus": "Competing ontologies and common grammar",
+      "existing_model_route": "E-010–012, E-023, E-027–032, E-063; stochastic-flow crosswalk",
+      "priority_gap_or_guardrail": "Trace A/B/C boundary assumptions and the mechanism debt; neither theological exclusion nor comparative preference establishes a physical mechanism."
+    },
+    {
+      "path": "books/v2/manuscript/04-what-can-be.md",
+      "sha256": "42d59590f0dc3f6c1a5b9e30a21c55ecaa7810feee5c9578ab7bcaad5a034d28",
+      "line_count": 128,
+      "sections": [
+        {
+          "title": "Chapter 4: What Can Be and What Comes to Be",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 6
+        },
+        {
+          "title": "Possibility is not a blank cheque",
+          "level": 2,
+          "first_line": 7,
+          "last_line": 16
+        },
+        {
+          "title": "Forbidding and favouring",
+          "level": 2,
+          "first_line": 17,
+          "last_line": 37
+        },
+        {
+          "title": "Constraint makes things possible",
+          "level": 2,
+          "first_line": 38,
+          "last_line": 54
+        },
+        {
+          "title": "From the possible to the actual",
+          "level": 2,
+          "first_line": 55,
+          "last_line": 74
+        },
+        {
+          "title": "Purpose shapes what is possible",
+          "level": 2,
+          "first_line": 75,
+          "last_line": 101
+        },
+        {
+          "title": "Possibility shaped in view of the whole",
+          "level": 2,
+          "first_line": 102,
+          "last_line": 125
+        },
+        {
+          "title": "The stone, again",
+          "level": 2,
+          "first_line": 126,
+          "last_line": 128
+        }
+      ],
+      "review_focus": "Admissibility, tendency and decision scope",
+      "existing_model_route": "E-013–017, E-052–054, E-076–083, E-102–105",
+      "priority_gap_or_guardrail": "Preserve alternatives for what changes at creative introduction; check examples against opportunity versus actualisation."
+    },
+    {
+      "path": "books/v2/manuscript/05-constrained-chance.md",
+      "sha256": "caf5330c85ee87df48d074bd8c5d42809a0ce5b9b46723b03dd23469af582661",
+      "line_count": 79,
+      "sections": [
+        {
+          "title": "Chapter 5: Constrained Chance",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 6
+        },
+        {
+          "title": "Three meanings of \"random\"",
+          "level": 2,
+          "first_line": 7,
+          "last_line": 18
+        },
+        {
+          "title": "Chance in physics",
+          "level": 2,
+          "first_line": 19,
+          "last_line": 30
+        },
+        {
+          "title": "The proposal: constrained stochastic actualisation",
+          "level": 2,
+          "first_line": 31,
+          "last_line": 42
+        },
+        {
+          "title": "An illustration: exact answers from chance",
+          "level": 2,
+          "first_line": 43,
+          "last_line": 50
+        },
+        {
+          "title": "Chance and providence",
+          "level": 2,
+          "first_line": 51,
+          "last_line": 70
+        },
+        {
+          "title": "A theatre for chance",
+          "level": 2,
+          "first_line": 71,
+          "last_line": 76
+        },
+        {
+          "title": "What chance leaves unexplained",
+          "level": 2,
+          "first_line": 77,
+          "last_line": 79
+        }
+      ],
+      "review_focus": "Chance, provision and stochastic models",
+      "existing_model_route": "E-007, E-016, E-081–082, E-122–123; Appendix B calculator",
+      "priority_gap_or_guardrail": "Distinguish three uses of random, toy illustration, author's providence interpretation and physical working hypothesis."
+    },
+    {
+      "path": "books/v2/manuscript/06-identity-through-change.md",
+      "sha256": "fd3ce1563b4c67d4e7e88dc66c2e704544d71452b430b825340cdab71ded7900",
+      "line_count": 169,
+      "sections": [
+        {
+          "title": "Chapter 6: Identity Through Change",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 6
+        },
+        {
+          "title": "What every allowed change preserves",
+          "level": 2,
+          "first_line": 7,
+          "last_line": 16
+        },
+        {
+          "title": "The same in what respect?",
+          "level": 2,
+          "first_line": 17,
+          "last_line": 32
+        },
+        {
+          "title": "Identity as relational equivalence",
+          "level": 2,
+          "first_line": 33,
+          "last_line": 46
+        },
+        {
+          "title": "Two questions about sameness",
+          "level": 2,
+          "first_line": 47,
+          "last_line": 61
+        },
+        {
+          "title": "Provenance: history in the present",
+          "level": 2,
+          "first_line": 62,
+          "last_line": 69
+        },
+        {
+          "title": "Persistence",
+          "level": 2,
+          "first_line": 70,
+          "last_line": 77
+        },
+        {
+          "title": "Preserving is not repairing",
+          "level": 2,
+          "first_line": 78,
+          "last_line": 83
+        },
+        {
+          "title": "Memory without a memory substance",
+          "level": 2,
+          "first_line": 84,
+          "last_line": 91
+        },
+        {
+          "title": "Handling and perturbation",
+          "level": 2,
+          "first_line": 92,
+          "last_line": 117
+        },
+        {
+          "title": "Matter as stable form",
+          "level": 2,
+          "first_line": 118,
+          "last_line": 141
+        },
+        {
+          "title": "Two kinds of sameness",
+          "level": 2,
+          "first_line": 142,
+          "last_line": 152
+        },
+        {
+          "title": "Succession, cadence and time",
+          "level": 2,
+          "first_line": 153,
+          "last_line": 166
+        },
+        {
+          "title": "The stone, made manifest",
+          "level": 2,
+          "first_line": 167,
+          "last_line": 169
+        }
+      ],
+      "review_focus": "Sameness, lineage and succession",
+      "existing_model_route": "E-018–025, E-051, E-084–088; temporal review",
+      "priority_gap_or_guardrail": "Separate recoverability from a continuing individual, and measured duration from ontological succession."
+    },
+    {
+      "path": "books/v2/manuscript/07-transmit-carry-receive.md",
+      "sha256": "b6bf32bd1a8f1cc1c20b207463f3de93d83db6f70b070477c4cc6da80e810bc0",
+      "line_count": 228,
+      "sections": [
+        {
+          "title": "Chapter 7: Transmit, Carry, Receive",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 8
+        },
+        {
+          "title": "The grammar in its minimal form",
+          "level": 2,
+          "first_line": 9,
+          "last_line": 26
+        },
+        {
+          "title": "Steps one and two: a distinction, and its capacity to constrain",
+          "level": 2,
+          "first_line": 27,
+          "last_line": 32
+        },
+        {
+          "title": "Step three: carriage",
+          "level": 2,
+          "first_line": 33,
+          "last_line": 54
+        },
+        {
+          "title": "Three ways a distinction is kept",
+          "level": 2,
+          "first_line": 55,
+          "last_line": 66
+        },
+        {
+          "title": "Light held in waiting",
+          "level": 2,
+          "first_line": 67,
+          "last_line": 88
+        },
+        {
+          "title": "Step four: reception",
+          "level": 2,
+          "first_line": 89,
+          "last_line": 114
+        },
+        {
+          "title": "When what is carried is an identity",
+          "level": 2,
+          "first_line": 115,
+          "last_line": 126
+        },
+        {
+          "title": "The whole grammar",
+          "level": 2,
+          "first_line": 127,
+          "last_line": 134
+        },
+        {
+          "title": "A grammar that recurs",
+          "level": 2,
+          "first_line": 135,
+          "last_line": 144
+        },
+        {
+          "title": "Cause as consequential relation",
+          "level": 2,
+          "first_line": 145,
+          "last_line": 165
+        },
+        {
+          "title": "Manifestation",
+          "level": 2,
+          "first_line": 166,
+          "last_line": 171
+        },
+        {
+          "title": "What T-C-R means for knowing",
+          "level": 2,
+          "first_line": 172,
+          "last_line": 179
+        },
+        {
+          "title": "How T-C-R gathers what came before",
+          "level": 2,
+          "first_line": 180,
+          "last_line": 187
+        },
+        {
+          "title": "One grammar, three domains",
+          "level": 2,
+          "first_line": 188,
+          "last_line": 211
+        },
+        {
+          "title": "T-C-R across categories",
+          "level": 2,
+          "first_line": 212,
+          "last_line": 225
+        },
+        {
+          "title": "The question that remains",
+          "level": 2,
+          "first_line": 226,
+          "last_line": 228
+        }
+      ],
+      "review_focus": "T-C-R and causal scope",
+      "existing_model_route": "E-034–046, E-089–090, E-120–121, E-135–136, E-163–166",
+      "priority_gap_or_guardrail": "Check each optical retelling against the primary measurement; function analogy is not an account of domain origination."
+    },
+    {
+      "path": "books/v2/manuscript/08-organised-identity.md",
+      "sha256": "a268ade9f6388b2257db538587ca318597b3acd7340b392e9674b9fb8907a082",
+      "line_count": 122,
+      "sections": [
+        {
+          "title": "Chapter 8: Organised Identity",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 6
+        },
+        {
+          "title": "One phrase, many carriers",
+          "level": 2,
+          "first_line": 7,
+          "last_line": 14
+        },
+        {
+          "title": "How much can change",
+          "level": 2,
+          "first_line": 15,
+          "last_line": 26
+        },
+        {
+          "title": "Does the receiver help make the identity?",
+          "level": 2,
+          "first_line": 27,
+          "last_line": 45
+        },
+        {
+          "title": "Identity without its first carrier",
+          "level": 2,
+          "first_line": 46,
+          "last_line": 63
+        },
+        {
+          "title": "History as received distinction",
+          "level": 2,
+          "first_line": 64,
+          "last_line": 76
+        },
+        {
+          "title": "From distinction to higher-order identity",
+          "level": 2,
+          "first_line": 77,
+          "last_line": 95
+        },
+        {
+          "title": "Between orders",
+          "level": 2,
+          "first_line": 96,
+          "last_line": 109
+        },
+        {
+          "title": "One pier at a time",
+          "level": 2,
+          "first_line": 110,
+          "last_line": 119
+        },
+        {
+          "title": "The question that remains",
+          "level": 2,
+          "first_line": 120,
+          "last_line": 122
+        }
+      ],
+      "review_focus": "Organised identity and receiving roles",
+      "existing_model_route": "E-018–021, E-024–026, E-034–042, E-164–166; stochastic-flow crosswalk",
+      "priority_gap_or_guardrail": "Check recognition across versions against lineage and keep the next-order interface open."
+    },
+    {
+      "path": "books/v2/manuscript/09-regularity-and-mathematics.md",
+      "sha256": "221880017b63797ea3a88f577ba42e7792a72d6e11b375f06234443e7d377fa1",
+      "line_count": 144,
+      "sections": [
+        {
+          "title": "Chapter 9: Regularity, Coordination, and the Place of Mathematics",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 15
+        },
+        {
+          "title": "Regularity from many chances",
+          "level": 2,
+          "first_line": 16,
+          "last_line": 25
+        },
+        {
+          "title": "Same odds, different behaviour",
+          "level": 2,
+          "first_line": 26,
+          "last_line": 40
+        },
+        {
+          "title": "Coordination that matters",
+          "level": 2,
+          "first_line": 41,
+          "last_line": 62
+        },
+        {
+          "title": "What mathematics is doing",
+          "level": 2,
+          "first_line": 63,
+          "last_line": 72
+        },
+        {
+          "title": "Hidden structure beneath a description",
+          "level": 2,
+          "first_line": 73,
+          "last_line": 95
+        },
+        {
+          "title": "Measurement, model and interpretation",
+          "level": 2,
+          "first_line": 96,
+          "last_line": 111
+        },
+        {
+          "title": "Gravity and time in the simplest models",
+          "level": 2,
+          "first_line": 112,
+          "last_line": 123
+        },
+        {
+          "title": "What would count against these proposals",
+          "level": 2,
+          "first_line": 124,
+          "last_line": 137
+        },
+        {
+          "title": "From the stone to everything else",
+          "level": 2,
+          "first_line": 138,
+          "last_line": 144
+        }
+      ],
+      "review_focus": "Coordination, maths, gravity and clock rates",
+      "existing_model_route": "E-047–058, E-148; E.8 and temporal questions",
+      "priority_gap_or_guardrail": "Distinguish measured description, model definitions, genuine finite-model nulls and absent physical clock law."
+    },
+    {
+      "path": "books/v2/manuscript/10-why-relation-matters.md",
+      "sha256": "6689ae1ac88ffaeea4b54ee8082861c5206590f6c03bc2af229019a80969e3d4",
+      "line_count": 216,
+      "sections": [
+        {
+          "title": "Chapter 10: Why Relation Matters Beyond Physics",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 8
+        },
+        {
+          "title": "The tests the answer must pass",
+          "level": 2,
+          "first_line": 9,
+          "last_line": 14
+        },
+        {
+          "title": "The serious alternatives",
+          "level": 2,
+          "first_line": 15,
+          "last_line": 28
+        },
+        {
+          "title": "Where relation enters",
+          "level": 2,
+          "first_line": 29,
+          "last_line": 45
+        },
+        {
+          "title": "The argument, stated plainly",
+          "level": 2,
+          "first_line": 46,
+          "last_line": 59
+        },
+        {
+          "title": "Continuity, not reduction",
+          "level": 2,
+          "first_line": 60,
+          "last_line": 72
+        },
+        {
+          "title": "The strongest objection: emergence",
+          "level": 2,
+          "first_line": 73,
+          "last_line": 88
+        },
+        {
+          "title": "Ontological discontinuity within teleological unity",
+          "level": 2,
+          "first_line": 89,
+          "last_line": 122
+        },
+        {
+          "title": "Weighing the evidence fairly",
+          "level": 2,
+          "first_line": 123,
+          "last_line": 152
+        },
+        {
+          "title": "Continuity of form, explained",
+          "level": 2,
+          "first_line": 153,
+          "last_line": 162
+        },
+        {
+          "title": "A second case: the poisoned river",
+          "level": 2,
+          "first_line": 163,
+          "last_line": 180
+        },
+        {
+          "title": "Why this is a Christian question",
+          "level": 2,
+          "first_line": 181,
+          "last_line": 186
+        },
+        {
+          "title": "Coherence, error and convergence",
+          "level": 2,
+          "first_line": 187,
+          "last_line": 200
+        },
+        {
+          "title": "Relation across categories",
+          "level": 2,
+          "first_line": 201,
+          "last_line": 216
+        }
+      ],
+      "review_focus": "Global argument and strongest rivals",
+      "existing_model_route": "E-030–033, E-072–073, E-102–105, E-114–121, E-149–162",
+      "priority_gap_or_guardrail": "Check convergence independence and turn paired observations into discriminators only where expectations differ."
+    },
+    {
+      "path": "books/v2/manuscript/11-life.md",
+      "sha256": "bd12fa3a2963ccf7774756c3f3f5168335b749310117a00ade763b6d0c63272d",
+      "line_count": 181,
+      "sections": [
+        {
+          "title": "Chapter 11: Life",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 6
+        },
+        {
+          "title": "Two kinds of life in Genesis 1",
+          "level": 2,
+          "first_line": 7,
+          "last_line": 22
+        },
+        {
+          "title": "Life is given",
+          "level": 2,
+          "first_line": 23,
+          "last_line": 37
+        },
+        {
+          "title": "Life as sustained organisation",
+          "level": 2,
+          "first_line": 38,
+          "last_line": 47
+        },
+        {
+          "title": "Signals within signals",
+          "level": 2,
+          "first_line": 48,
+          "last_line": 53
+        },
+        {
+          "title": "Templates and repair",
+          "level": 2,
+          "first_line": 54,
+          "last_line": 63
+        },
+        {
+          "title": "Chance within life",
+          "level": 2,
+          "first_line": 64,
+          "last_line": 71
+        },
+        {
+          "title": "Wholes that are more than their parts",
+          "level": 2,
+          "first_line": 72,
+          "last_line": 79
+        },
+        {
+          "title": "Direction and purpose",
+          "level": 2,
+          "first_line": 80,
+          "last_line": 90
+        },
+        {
+          "title": "A second threshold: the repertoire of animate life",
+          "level": 2,
+          "first_line": 91,
+          "last_line": 123
+        },
+        {
+          "title": "What \"macroscale\" means",
+          "level": 2,
+          "first_line": 124,
+          "last_line": 146
+        },
+        {
+          "title": "Hard cases",
+          "level": 2,
+          "first_line": 147,
+          "last_line": 162
+        },
+        {
+          "title": "The evidence at the second threshold",
+          "level": 2,
+          "first_line": 163,
+          "last_line": 172
+        },
+        {
+          "title": "What life is not",
+          "level": 2,
+          "first_line": 173,
+          "last_line": 181
+        }
+      ],
+      "review_focus": "Living organisation and integrated animal capability",
+      "existing_model_route": "E-109–110, E-113–114, E-132–133, E-146, E-150–157, E-167–168",
+      "priority_gap_or_guardrail": "Trace component observations individually, including any corrected plant example, without treating a repertoire label as a taxonomy."
+    },
+    {
+      "path": "books/v2/manuscript/12-dust-breath-person.md",
+      "sha256": "45864597c43da69a18b6884c228b8be56d11e0b39c861bb20aeede4d15d54f3f",
+      "line_count": 182,
+      "sections": [
+        {
+          "title": "Chapter 12: Dust, Breath, and Person",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 6
+        },
+        {
+          "title": "Formed from the dust",
+          "level": 2,
+          "first_line": 7,
+          "last_line": 26
+        },
+        {
+          "title": "Embodiment is good",
+          "level": 2,
+          "first_line": 27,
+          "last_line": 34
+        },
+        {
+          "title": "Personhood is deeper than embodiment",
+          "level": 2,
+          "first_line": 35,
+          "last_line": 47
+        },
+        {
+          "title": "The inner person",
+          "level": 2,
+          "first_line": 48,
+          "last_line": 76
+        },
+        {
+          "title": "Consciousness",
+          "level": 2,
+          "first_line": 77,
+          "last_line": 90
+        },
+        {
+          "title": "Knowing and choosing as events",
+          "level": 2,
+          "first_line": 91,
+          "last_line": 96
+        },
+        {
+          "title": "Image, calling and relation",
+          "level": 2,
+          "first_line": 97,
+          "last_line": 107
+        },
+        {
+          "title": "The image and the making of futures",
+          "level": 2,
+          "first_line": 108,
+          "last_line": 141
+        },
+        {
+          "title": "Three coherences",
+          "level": 2,
+          "first_line": 142,
+          "last_line": 149
+        },
+        {
+          "title": "The identity of a person",
+          "level": 2,
+          "first_line": 150,
+          "last_line": 155
+        },
+        {
+          "title": "The evidence at the third threshold",
+          "level": 2,
+          "first_line": 156,
+          "last_line": 177
+        },
+        {
+          "title": "Persons in a relational creation",
+          "level": 2,
+          "first_line": 178,
+          "last_line": 182
+        }
+      ],
+      "review_focus": "Personhood, consciousness and creaturely making",
+      "existing_model_route": "E-002–003, E-089–093, E-111–112, E-126–128, E-146; personhood overlay",
+      "priority_gap_or_guardrail": "Make the no-test-of-personhood boundary explicit in editorial acceptance: loss or absence of a function does not withdraw dignity."
+    },
+    {
+      "path": "books/v2/manuscript/13-what-is-allowed.md",
+      "sha256": "b9ffd62eb8b1b1c07db77f8475d8a3e562f01c658210429691c466f341f1aa96",
+      "line_count": 135,
+      "sections": [
+        {
+          "title": "Chapter 13: What Is Allowed",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 6
+        },
+        {
+          "title": "Three kinds of \"allowed\"",
+          "level": 2,
+          "first_line": 7,
+          "last_line": 33
+        },
+        {
+          "title": "Why the physical cannot settle the moral",
+          "level": 2,
+          "first_line": 34,
+          "last_line": 49
+        },
+        {
+          "title": "Alignment",
+          "level": 2,
+          "first_line": 50,
+          "last_line": 57
+        },
+        {
+          "title": "Agency and responsibility",
+          "level": 2,
+          "first_line": 58,
+          "last_line": 68
+        },
+        {
+          "title": "A theatre made for response",
+          "level": 2,
+          "first_line": 69,
+          "last_line": 97
+        },
+        {
+          "title": "Time as moral opportunity",
+          "level": 2,
+          "first_line": 98,
+          "last_line": 115
+        },
+        {
+          "title": "Boundaries that free",
+          "level": 2,
+          "first_line": 116,
+          "last_line": 132
+        },
+        {
+          "title": "The question that follows",
+          "level": 2,
+          "first_line": 133,
+          "last_line": 135
+        }
+      ],
+      "review_focus": "Physical, operational and moral admissibility",
+      "existing_model_route": "E-005, E-015, E-087, E-090, E-122–124, E-128",
+      "priority_gap_or_guardrail": "Stage the three kinds of admissibility as a distinct scope check; do not infer permission from possibility or technological ability."
+    },
+    {
+      "path": "books/v2/manuscript/14-corruption.md",
+      "sha256": "c624fd1d0f791aa88a33bef878721f6bd40c05e8a8920c2d08b5a7327736a520",
+      "line_count": 190,
+      "sections": [
+        {
+          "title": "Chapter 14: Corruption",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 4
+        },
+        {
+          "title": "Real, but not ultimate",
+          "level": 2,
+          "first_line": 5,
+          "last_line": 18
+        },
+        {
+          "title": "The subjection of creation",
+          "level": 2,
+          "first_line": 19,
+          "last_line": 59
+        },
+        {
+          "title": "A capability turned",
+          "level": 2,
+          "first_line": 60,
+          "last_line": 79
+        },
+        {
+          "title": "Corruption as persisting misalignment",
+          "level": 2,
+          "first_line": 80,
+          "last_line": 104
+        },
+        {
+          "title": "Corruption in transmission",
+          "level": 2,
+          "first_line": 105,
+          "last_line": 124
+        },
+        {
+          "title": "Five patterns of corruption",
+          "level": 2,
+          "first_line": 125,
+          "last_line": 140
+        },
+        {
+          "title": "Suffering and sin",
+          "level": 2,
+          "first_line": 141,
+          "last_line": 165
+        },
+        {
+          "title": "Limitation is not corruption",
+          "level": 2,
+          "first_line": 166,
+          "last_line": 171
+        },
+        {
+          "title": "Darkness, again",
+          "level": 2,
+          "first_line": 172,
+          "last_line": 175
+        },
+        {
+          "title": "Remembrance",
+          "level": 2,
+          "first_line": 176,
+          "last_line": 187
+        },
+        {
+          "title": "Corruption is not the last word",
+          "level": 2,
+          "first_line": 188,
+          "last_line": 190
+        }
+      ],
+      "review_focus": "Fall, subjection and continuing consequences",
+      "existing_model_route": "E-092–098, E-129–130; RS-D01 and personhood overlay",
+      "priority_gap_or_guardrail": "Check the five corruption patterns as descriptive distinctions, not exclusive categories or necessary mechanisms."
+    },
+    {
+      "path": "books/v2/manuscript/15-restoration.md",
+      "sha256": "70798b7420e2cec1596ff9b5dbee2a4061df56e9a067ff7d34d2f7bf183da248",
+      "line_count": 195,
+      "sections": [
+        {
+          "title": "Chapter 15: Restoration",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 6
+        },
+        {
+          "title": "Restoration is God's act",
+          "level": 2,
+          "first_line": 7,
+          "last_line": 21
+        },
+        {
+          "title": "Hope must be real",
+          "level": 2,
+          "first_line": 22,
+          "last_line": 39
+        },
+        {
+          "title": "Why a relational creation matters for hope",
+          "level": 2,
+          "first_line": 40,
+          "last_line": 47
+        },
+        {
+          "title": "Restoring reception",
+          "level": 2,
+          "first_line": 48,
+          "last_line": 59
+        },
+        {
+          "title": "The same person, raised",
+          "level": 2,
+          "first_line": 60,
+          "last_line": 82
+        },
+        {
+          "title": "Human death and the Cross",
+          "level": 2,
+          "first_line": 83,
+          "last_line": 101
+        },
+        {
+          "title": "Restored alignment can be higher than before",
+          "level": 2,
+          "first_line": 102,
+          "last_line": 149
+        },
+        {
+          "title": "The intention fulfilled",
+          "level": 2,
+          "first_line": 150,
+          "last_line": 169
+        },
+        {
+          "title": "Consummation, not return",
+          "level": 2,
+          "first_line": 170,
+          "last_line": 180
+        },
+        {
+          "title": "A foretaste in the gathered people of God",
+          "level": 2,
+          "first_line": 181,
+          "last_line": 184
+        },
+        {
+          "title": "The ground of hope",
+          "level": 2,
+          "first_line": 185,
+          "last_line": 195
+        }
+      ],
+      "review_focus": "Renewal, resurrection and personal identity",
+      "existing_model_route": "E-003–004, E-019–021, E-093, E-101, E-124, E-131; personhood overlay",
+      "priority_gap_or_guardrail": "Separate the same-person claim from physical equivalence and independent evidence for optics. The optical overstatement is a flagged manuscript issue, not an approved change."
+    },
+    {
+      "path": "books/v2/manuscript/16-one-world-many-kinds.md",
+      "sha256": "c0fccd863ed46edc0dc1c0f7adc165701b6a6baa17b345d17c255217379771aa",
+      "line_count": 114,
+      "sections": [
+        {
+          "title": "Chapter 16: One World, Many Kinds",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 8
+        },
+        {
+          "title": "The shape of the whole",
+          "level": 2,
+          "first_line": 9,
+          "last_line": 20
+        },
+        {
+          "title": "Three acts, one world",
+          "level": 2,
+          "first_line": 21,
+          "last_line": 42
+        },
+        {
+          "title": "What kind of confidence this deserves",
+          "level": 2,
+          "first_line": 43,
+          "last_line": 64
+        },
+        {
+          "title": "The limits of creaturely knowing",
+          "level": 2,
+          "first_line": 65,
+          "last_line": 87
+        },
+        {
+          "title": "Living in a relational world",
+          "level": 2,
+          "first_line": 88,
+          "last_line": 106
+        },
+        {
+          "title": "The end of the matter",
+          "level": 2,
+          "first_line": 107,
+          "last_line": 114
+        }
+      ],
+      "review_focus": "Synthesis, confidence and practice",
+      "existing_model_route": "E-001–005, E-070–074, E-116–128, E-135–149; book reader-transfer outcome",
+      "priority_gap_or_guardrail": "Keep practical and moral applications distinct from deductions from physical models. Test whether a reader can transfer the reasoning."
+    },
+    {
+      "path": "books/v2/manuscript/17-appendix-a-divergence.md",
+      "sha256": "e46ca08c5cf1602cc5e0aa3935502bae55491096043c56b9af5385ae93b1525f",
+      "line_count": 43,
+      "sections": [
+        {
+          "title": "Appendix A: Points of Divergence",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 4
+        },
+        {
+          "title": "Origin and ground",
+          "level": 2,
+          "first_line": 5,
+          "last_line": 14
+        },
+        {
+          "title": "Matter and the physical world",
+          "level": 2,
+          "first_line": 15,
+          "last_line": 26
+        },
+        {
+          "title": "Persons",
+          "level": 2,
+          "first_line": 27,
+          "last_line": 36
+        },
+        {
+          "title": "Knowledge",
+          "level": 2,
+          "first_line": 37,
+          "last_line": 43
+        }
+      ],
+      "review_focus": "Declared points of divergence",
+      "existing_model_route": "A/B/C comparison, E-027–033, E-089, E-112, E-124, E-137, E-142, E-149",
+      "priority_gap_or_guardrail": "Trace each rival-specific claim back to the source and evidential standard; no position treated as monolithic."
+    },
+    {
+      "path": "books/v2/manuscript/18-appendix-b-technical.md",
+      "sha256": "84bace37debf6c1710403915e51c7a7179b71fcf80bb7da19ccdb8f13f2f6b24",
+      "line_count": 94,
+      "sections": [
+        {
+          "title": "Appendix B: Technical Notes and Research Status",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 4
+        },
+        {
+          "title": "The research process",
+          "level": 2,
+          "first_line": 5,
+          "last_line": 8
+        },
+        {
+          "title": "Recorded research behind this edition",
+          "level": 2,
+          "first_line": 9,
+          "last_line": 26
+        },
+        {
+          "title": "Exploratory research not yet published as formal records",
+          "level": 2,
+          "first_line": 27,
+          "last_line": 35
+        },
+        {
+          "title": "The calculator as an illustration",
+          "level": 2,
+          "first_line": 36,
+          "last_line": 47
+        },
+        {
+          "title": "Equivalence is not the same individual",
+          "level": 2,
+          "first_line": 48,
+          "last_line": 51
+        },
+        {
+          "title": "An open problem: where carriers come from",
+          "level": 2,
+          "first_line": 52,
+          "last_line": 55
+        },
+        {
+          "title": "Revisions of this edition",
+          "level": 2,
+          "first_line": 56,
+          "last_line": 61
+        },
+        {
+          "title": "First-edition material now held here",
+          "level": 2,
+          "first_line": 62,
+          "last_line": 77
+        },
+        {
+          "title": "Mathematical connections",
+          "level": 2,
+          "first_line": 78,
+          "last_line": 91
+        },
+        {
+          "title": "A note on the label T0",
+          "level": 2,
+          "first_line": 92,
+          "last_line": 94
+        }
+      ],
+      "review_focus": "Technical results, nulls and history",
+      "existing_model_route": "E-037–058, E-059 excluded; historical crosswalks and finite-model temporal work",
+      "priority_gap_or_guardrail": "Route documented experiments row by row with their negative bounds; exploratory conversations and first-edition constructions are not formal results."
+    },
+    {
+      "path": "books/v2/manuscript/19-appendix-c-glossary.md",
+      "sha256": "9b1925f931e1e78bffda514d55b072a57dfbd6b0a80e975b43924e24d9cfe118",
+      "line_count": 205,
+      "sections": [
+        {
+          "title": "Appendix C: Glossary",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 205
+        }
+      ],
+      "review_focus": "Definitions and contextual usage",
+      "existing_model_route": "E-013, E-023, E-034–039, E-063–068, E-077–082, E-084–088, E-102, E-108, E-115, E-152",
+      "priority_gap_or_guardrail": "Cross-check definitions in Chapter prose and Appendix E before changing names. The glossary does not replace the claim-status register."
+    },
+    {
+      "path": "books/v2/manuscript/20-appendix-d-sources.md",
+      "sha256": "0d6f52a4e754d1098f330e341d3ef141a7bbbe4fad7cf59690ba9c26fc31fdbb",
+      "line_count": 142,
+      "sections": [
+        {
+          "title": "Appendix D: Notes and Sources",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 4
+        },
+        {
+          "title": "Chapter notes",
+          "level": 2,
+          "first_line": 5,
+          "last_line": 117
+        },
+        {
+          "title": "Intellectual debts",
+          "level": 2,
+          "first_line": 118,
+          "last_line": 137
+        },
+        {
+          "title": "A note on method",
+          "level": 2,
+          "first_line": 138,
+          "last_line": 142
+        }
+      ],
+      "review_focus": "Scripture and research source inventory",
+      "existing_model_route": "Evidence and provenance requirements; primary optical warrant example",
+      "priority_gap_or_guardrail": "Separate cited locator from independent warrant. Audit unresolved chapter citations and source revisions before claiming evidential completeness."
+    },
+    {
+      "path": "books/v2/manuscript/21-appendix-e-ontology.md",
+      "sha256": "e57ce91d18e0a7e5f039b92d5a85924dab144c8308f3a2c7b8e23eb3354de6a5",
+      "line_count": 657,
+      "sections": [
+        {
+          "title": "Appendix E: Current Ontological Reference",
+          "level": 1,
+          "first_line": 1,
+          "last_line": 4
+        },
+        {
+          "title": "E.1 The map",
+          "level": 2,
+          "first_line": 5,
+          "last_line": 47
+        },
+        {
+          "title": "E.2 Status register",
+          "level": 2,
+          "first_line": 48,
+          "last_line": 237
+        },
+        {
+          "title": "E.3 T0",
+          "level": 2,
+          "first_line": 238,
+          "last_line": 254
+        },
+        {
+          "title": "E.4 T-C-R",
+          "level": 2,
+          "first_line": 255,
+          "last_line": 289
+        },
+        {
+          "title": "E.5 Spatiality",
+          "level": 2,
+          "first_line": 290,
+          "last_line": 299
+        },
+        {
+          "title": "E.6 Identity and provenance",
+          "level": 2,
+          "first_line": 300,
+          "last_line": 311
+        },
+        {
+          "title": "E.7 What the ontology does not currently claim",
+          "level": 2,
+          "first_line": 312,
+          "last_line": 366
+        },
+        {
+          "title": "E.8 Gravity, time and persistence in the simplest models (adopted in revision 2.5)",
+          "level": 2,
+          "first_line": 367,
+          "last_line": 384
+        },
+        {
+          "title": "E.9 Materiality, comparative ontology and the grammar of emergence (adopted in revision 2.6)",
+          "level": 2,
+          "first_line": 385,
+          "last_line": 435
+        },
+        {
+          "title": "E.10 Knowing, succession and the subjection of creation (adopted in revision 2.7)",
+          "level": 2,
+          "first_line": 436,
+          "last_line": 483
+        },
+        {
+          "title": "E.11 Anticipatory coherence and the three creative acts (adopted in revision 2.8)",
+          "level": 2,
+          "first_line": 484,
+          "last_line": 596
+        },
+        {
+          "title": "E.12 Evidential symmetry, capability and the comparative audit (adopted in revision 2.8.2)",
+          "level": 2,
+          "first_line": 597,
+          "last_line": 657
+        }
+      ],
+      "review_focus": "Claim status, exclusions and research questions",
+      "existing_model_route": "All 168 E.2 statuses; 13 E.10 questions now explicit in candidate; E.12 and other prose remain separately reviewable",
+      "priority_gap_or_guardrail": "Preserve original row/status and non-claims. Staged capture is not semantic approval; chapter assertions outside E.2 still need routing."
+    }
+  ],
+  "next_claim_level_checks": [
+    {
+      "path": "books/v2/manuscript/12-dust-breath-person.md",
+      "source_lines": [
+        156,
+        170
+      ],
+      "focus": "A capability test is not a test of whether a particular human is a person."
+    },
+    {
+      "path": "books/v2/manuscript/13-what-is-allowed.md",
+      "source_lines": [
+        7,
+        49
+      ],
+      "focus": "Physical admissibility, practical ability, and moral permission are distinct."
+    },
+    {
+      "path": "books/v2/manuscript/14-corruption.md",
+      "source_lines": [
+        125,
+        140
+      ],
+      "focus": "Five overlapping patterns of corruption, not five exhaustive or exclusive ontological kinds."
+    },
+    {
+      "path": "books/v2/manuscript/15-restoration.md",
+      "source_lines": [
+        60,
+        82
+      ],
+      "focus": "Resurrection concerns the same person transformed, not the mere reconstitution of an equivalent configuration."
+    }
+  ]
+}
