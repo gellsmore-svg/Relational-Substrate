@@ -81,7 +81,11 @@ def main():
     )
     preview = None
     if primary["status"] == "ok":
-        preview = service.execute("preview_change", proposal_id=primary["data"]["proposal_id"], limit=1)
+        response = service.execute("preview_change", proposal_id=primary["data"]["proposal_id"], limit=1)
+        data = response.get("data") or {}
+        preview = {key: data.get(key) for key in (
+            "state", "validation_status", "validation_findings", "approval_verified", "proposal_revision",
+        )}
     if before != file_digest(schema) or revision != service.execute("get_model_revision")["model_revision"]:
         raise RuntimeError("Canonical state changed during a read-only migration rehearsal.")
     output = {
