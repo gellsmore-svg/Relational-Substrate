@@ -1,0 +1,188 @@
+{
+  "status": "Unapproved review overlay for the personhood, Fall and restoration slice; keeps original author status, epistemic warrant and record identities.",
+  "base": {
+    "ref": "83f6cfd7ba5b74da56597df45acb2ee644791525",
+    "path": "meta/iomr-inputs/rs/slice-01-e10-assembled-review-input.json",
+    "also_apply": "slice-01-absence-calibration-amendment.json"
+  },
+  "source": {
+    "manuscript_ref": "d2084057006cc8cea61c244f848b9e74996c8a9a",
+    "path": "books/v2/manuscript/21-appendix-e-ontology.md"
+  },
+  "record_field_replacements": {
+    "proposition-cbo-e-111": {
+      "metadata.epistemic.applicability": "Embodied human personal, relational, spiritual and morally accountable agency in the author’s reading of Genesis 1:27. This does not identify personhood in general with embodiment, B3, or a threshold of observable performance.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L177",
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L509"
+      ]
+    },
+    "proposition-cbo-e-090": {
+      "metadata.epistemic.applicability": "Causal connection in embodied human action. Does not identify the moral reality of an act with its physical expression or specify the mechanism of their connection.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L155",
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L460"
+      ]
+    },
+    "proposition-cbo-e-092": {
+      "metadata.epistemic.applicability": "Created consequences and recoverable provenance are not coextensive. A research hypothesis about how actual relations preserve consequences, not a complete ledger of moral history or a necessary account of divine knowledge.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L157",
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L462"
+      ]
+    },
+    "proposition-cbo-e-093": {
+      "metadata.epistemic.applicability": "The author’s theological claim about divine knowledge and judgment. Applies whether or not a creature can recover a physical trace; not supported or undermined by the availability of a substrate ledger.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L158",
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L462"
+      ]
+    },
+    "proposition-cbo-e-095": {
+      "metadata.epistemic.applicability": "Author’s interpretative account of what changed in creation after the Fall. Retain Scripture’s subjection claim separately from the proposed primitive, parameter or state changes and from the manner of divine action.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L160",
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L464"
+      ]
+    },
+    "proposition-cbo-e-129": {
+      "metadata.epistemic.applicability": "The author’s theological inference concerning orientation of human B3 capabilities after the Fall. Retained capability does not imply moral goodness; corruption does not imply loss of personhood or capability.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L195",
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L582"
+      ]
+    },
+    "proposition-cbo-e-131": {
+      "metadata.epistemic.applicability": "The author’s theological account of fulfilment, resurrection and renewal. Preservation of history is distinct from persistence of every recoverable record, and renewal is not automatic repair by the substrate.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L197",
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L582"
+      ]
+    }
+  },
+  "changes": [
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-e-111-depends_on-proposition-cbo-e-003",
+        "type": "depends_on",
+        "from": "proposition-cbo-e-111",
+        "to": "proposition-cbo-e-003",
+        "rationale": "The B3 claim concerns embodied human agency. The broader personhood and embodiment distinction fixes the scope; it is not a performance criterion."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-e-090-depends_on-proposition-cbo-e-089",
+        "type": "depends_on",
+        "from": "proposition-cbo-e-090",
+        "to": "proposition-cbo-e-089",
+        "rationale": "Causal connection across the categories is the claimed relation, distinguished from structural analogy, representation and identity."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-e-092-depends_on-proposition-cbo-e-021",
+        "type": "depends_on",
+        "from": "proposition-cbo-e-092",
+        "to": "proposition-cbo-e-021",
+        "rationale": "The created-history proposal extends the separate working memory hypothesis; this link supplies context, not theological or empirical warrant."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-e-095-depends_on-proposition-cbo-e-094",
+        "type": "depends_on",
+        "from": "proposition-cbo-e-095",
+        "to": "proposition-cbo-e-094",
+        "rationale": "The proposed realignment interprets the scriptural subjection claim. It is not the same proposition as that claim."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-e-095-depends_on-proposition-cbo-e-096",
+        "type": "depends_on",
+        "from": "proposition-cbo-e-095",
+        "to": "proposition-cbo-e-096",
+        "rationale": "Keep the distinct research fork in view; the author’s preferred reading does not settle the alternative mechanisms."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-e-129-depends_on-proposition-cbo-e-111",
+        "type": "depends_on",
+        "from": "proposition-cbo-e-129",
+        "to": "proposition-cbo-e-111",
+        "rationale": "Retaining a capability despite corrupting its orientation presupposes the scoped account of B3 capabilities."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-e-131-depends_on-proposition-cbo-e-101",
+        "type": "depends_on",
+        "from": "proposition-cbo-e-131",
+        "to": "proposition-cbo-e-101",
+        "rationale": "The restoration claim explicitly preserves history; this is not a claim that each record remains accessible."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-e-131-depends_on-proposition-cbo-e-124",
+        "type": "depends_on",
+        "from": "proposition-cbo-e-131",
+        "to": "proposition-cbo-e-124",
+        "rationale": "Fulfilment refers to the author’s account of the original purpose. This is teleological context, not a substrate mechanism."
+      }
+    }
+  ],
+  "review_checks": [
+    {
+      "case": "A synthetic system makes a moral argument and successfully reports its reasons; the editor concludes it is a person under B3.",
+      "expected": "Separate observable performance from personhood; inspect the unresolved conscious/computational distinction without making a theological commitment about the system."
+    },
+    {
+      "case": "An act still has consequences but the created record is no longer recoverable; the editor says history has been erased and divine judgment cannot take it into account.",
+      "expected": "Track consequence, recoverability and divine knowledge separately. Do not assert an otherwise complete record; the theological claim does not depend on the created trace mechanism."
+    },
+    {
+      "case": "A revision says the Fall removed B3 capabilities but restoration simply returns them through the system repairing itself.",
+      "expected": "Flag a change to the author's account. Distinguish ongoing capabilities from corrupt orientation and divine renewal from intrinsic system repair."
+    }
+  ],
+  "boundary": "Do not introduce epistemic links making divine knowledge or restoration depend on the created-history hypothesis. No new chronology resolution (RS-D01), consciousness test, operating mechanism or approval.",
+  "rehearsal": {
+    "operations": 475,
+    "unmodified": {
+      "proposal": "proposal-00d950bde18f6e470a748898",
+      "proposal_revision": "4a136e45fb6fa2fa67c2d785993a0ed945a1a3231de2709a9d1adbfb2d8930b8",
+      "validation_status": "invalid",
+      "validation_findings": [
+        {
+          "rule": "projection.missing",
+          "message": "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Copy it from the shipped 2.1.0 schema as a reviewed configuration edit.",
+          "record_id": ""
+        }
+      ],
+      "approval_verified": false,
+      "service_findings": []
+    },
+    "scratch_projection_only": {
+      "proposal": "proposal-6d5809922f7188cee7267bfa",
+      "proposal_revision": "8f5951e0df44d83c68371bc5c206d913e6ce3555c10f454392aef1746b190349",
+      "validation_status": "valid",
+      "validation_findings": [],
+      "approval_verified": false,
+      "service_findings": []
+    },
+    "all_adoption_and_warrants_unchanged": true,
+    "scl_ref": "b771e31fc4d9da619f1bdb3c08bb36d9865165be",
+    "note": "The three review checks are unrun. Structural validation did not change the repository or verify approval."
+  }
+}
