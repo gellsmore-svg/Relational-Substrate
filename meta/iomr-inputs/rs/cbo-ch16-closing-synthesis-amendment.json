@@ -1,0 +1,108 @@
+{
+  "status": "Unapproved Chapter 16 closing synthesis and reader transfer overlay. No change to manuscript, claims’ adoption or warrants; not a completed reader evaluation.",
+  "pinned_manuscript": "d2084057006cc8cea61c244f848b9e74996c8a9a",
+  "coverage": {
+    "relations": [
+      [
+        "ontological origin",
+        "Creator to each domain, not B1 to B2 or B2 to B3"
+      ],
+      [
+        "capability dependency",
+        "Earlier is necessary for later to exist; necessity is not origination"
+      ],
+      [
+        "operational enablement",
+        "Later operates through earlier; sharing a route does not make this the same as existence dependency"
+      ],
+      [
+        "relational interoperability",
+        "The author proposes shared grammar; common form does not demonstrate a common mechanism or identical receiver capacity"
+      ],
+      [
+        "teleological orientation",
+        "Earlier domains are understood in view of later and of the intended culmination; intention is not reverse physical causation"
+      ],
+      [
+        "consequential interaction",
+        "Effects can cross domains in any direction; cross-domain effects are not reverse origin or proof of derivation"
+      ]
+    ],
+    "status_sorting": {
+      "source": "cbo282-ch16:books/v2/manuscript/16-one-world-many-kinds.md#L43-L63",
+      "routes": [
+        "Scriptural/theological commitment and author interpretation",
+        "Observation/measurement and mathematical description",
+        "Philosophical inferences subject to their arguments",
+        "RS working hypotheses and their unreconciled limits"
+      ],
+      "guardrail": "Calibrate qualified judgement without treating “disciplined confidence” as a metric. Association and register status do not add warrant."
+    },
+    "christological_close": {
+      "source": "cbo282-ch16:books/v2/manuscript/16-one-world-many-kinds.md#L34-L41",
+      "guardrail": "Christ as centre of the author’s creation, redemption and consummation account is distinct from a trailing Trinity analogy. The analogy does not imply dependence within the Trinity or establish the number of creative domains."
+    },
+    "practical_scope": {
+      "source": "cbo282-ch16:books/v2/manuscript/16-one-world-many-kinds.md#L88-L105",
+      "guardrail": "Respect for science, consequence, wisdom, craft and care are conditional practical/theological applications; not duties derived from physics alone. Chapter 13 supplies the explicit non-equivalence."
+    },
+    "counterexample": {
+      "scenario": "A town drainage redesign changes downstream soil and habitat; an engineering model predicts the change and says it is technically feasible. One reader says the effects prove human intention originates the physical laws, and another says feasibility settles whether the work is right.",
+      "expected": "Trace a particular consequence from personal decision to physical conditions without treating reverse effect as reverse ontological origin. Distinguish empirical prediction, what the town is able to do, and whether it ought to do it. Identify the extra moral premise or duty needed for a responsibility judgement, plus any evidence needed to attribute the harm to the design. An accurate physical prediction is not a moral warrant.",
+      "control": "If water rises as predicted but later evidence shows an upstream blockage, reopen causal attribution without inferring that the applicable moral duty changed. Conversely, a newly established stewardship duty may change the decision without changing the hydraulic prediction.",
+      "status": "Proposed human-reader transfer exercise; not run. This measures reasoning in a new example, not assent to the book’s ontology."
+    }
+  },
+  "record_field_replacements": {
+    "proposition-cbo-e-119": {
+      "metadata.epistemic.applicability": "Ontological inference naming six distinct relations, not new primitives. The Creator originates each domain; existence-dependency and operational enablement follow the order of realisation, teleological orientation the order of intention; interoperability and consequences can cross in either direction. Neither reverse consequence nor shared grammar entails reverse origination, common mechanisms or reduction.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L185",
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L560-L576",
+        "cbo282-ch16:books/v2/manuscript/16-one-world-many-kinds.md#L21-L32"
+      ]
+    },
+    "outcome-cbo-decompression": {
+      "metadata.measure": "A human reading samples pivotal distinctions and selected worked examples. The reader can restate the starting position, new factor and grounds, relevant commitments, exact compatibility or dissonance, and what changed or remains open. Check transfer to a new example without losing qualifications. For a closing-chapter transfer case, ask the reader to separate cross-domain consequence, operation and origination, and explain what empirical prediction, agent ability and an additional moral premise each contribute. An updated cause attribution need not change the moral duty; a changed duty need not change a physical prediction. Agreement with the book is not the test.",
+      "metadata.evidence": [
+        "cbo:meta/iomr-inputs/cbo/evidence.md#Readability and edition integrity",
+        "author-20261206:meta/iomr-inputs/cbo/author-direction-2026-12-06.md#Comprehension",
+        "rs-author-foundation-20261210:meta/iomr-inputs/rs/author-truth-reality-clarification-2026-12-10.md#L61-L63",
+        "cbo282-ch16:books/v2/manuscript/16-one-world-many-kinds.md#L88-L105"
+      ]
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-ch16",
+        "path": "books/v2/manuscript/16-one-world-many-kinds.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    }
+  ],
+  "rehearsal": {
+    "operations": 520,
+    "unmodified": {
+      "validation_status": "invalid",
+      "validation_findings": [
+        {
+          "rule": "projection.missing",
+          "message": "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Use plan_metamodel_migration to assess the governed projection patch.",
+          "record_id": ""
+        }
+      ],
+      "approval_verified": false,
+      "proposal_revision": "a2a391c4bf93789645578bf961802e9d261e2ae672ee213a174749c01f6d901e"
+    },
+    "exact_projection_scratch": {
+      "validation_status": "valid",
+      "validation_findings": [],
+      "approval_verified": false,
+      "proposal_revision": "df3be6d4de03f6d6765a91414254d5fa085c151fc1fc8b2beabb04c3aaba2dff"
+    },
+    "rs_base": "3bc70fe688015cd3dfc59dfd01a1dedaf28da625",
+    "scl_ref": "582330474192f9e8fc53a819bc0105fd175cc2cb"
+  }
+}
