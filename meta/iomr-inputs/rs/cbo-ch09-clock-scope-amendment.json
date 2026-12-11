@@ -1,0 +1,123 @@
+{
+  "status": "Proposed Chapter 9 scope and evidence routing. No empirical or theological claim, warrant, adoption or manuscript change.",
+  "checkpoint_520_sha256": "cc754df8a6d8ac7297813ac9a353c4396ccf5cb5f9538e444a233fe6809fcc8f",
+  "worked_check": {
+    "status": "Independent algebraic illustration, verified exactly with rational arithmetic; not a rerun of Gravity/Time or evidence for a physical clock law.",
+    "setup": "Three abstract states N, M, F; continuous stationary occupancy fixed at 1/4, 1/2, 1/4. Only N–M and M–F connect. Set q(i,j) to symmetric link conductance divided by occupancy at i. Detailed balance gives the same occupancy in each case. The embedded jump chain visits states in proportion to occupancy times total exit rate.",
+    "cases": [
+      {
+        "conductances": [
+          2,
+          1
+        ],
+        "rates": [
+          "8",
+          "6",
+          "4"
+        ],
+        "near_far_rate_ratio": "2",
+        "per_jump_law": [
+          "1/3",
+          "1/2",
+          "1/6"
+        ]
+      },
+      {
+        "conductances": [
+          1,
+          2
+        ],
+        "rates": [
+          "4",
+          "6",
+          "8"
+        ],
+        "near_far_rate_ratio": "1/2",
+        "per_jump_law": [
+          "1/6",
+          "1/2",
+          "1/3"
+        ]
+      }
+    ],
+    "lesson": "With the same continuous occupancy, N can have twice or half the activity rate of F. Occupancy sampled at each jump reflects the difference and is not elapsed-time occupancy. This rules out determining these rate ratios from the common occupancy alone in this reversible example. It does not decide a law for irreversible models, or for physical clocks."
+  },
+  "record_field_replacements": {
+    "proposition-cbo-e-056": {
+      "metadata.epistemic.applicability": "In tested finite systems of at most seven points, at seven points the directed handover persisted while gathering fell to its comparison level. Direction of succession and gathering are separate observables; this does not show that all possible grammars separate them or that either is physical gravity.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L120",
+        "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L23",
+        "cbo282-ch09:books/v2/manuscript/09-regularity-and-mathematics.md#L114-L120",
+        "cbo282-gt-ontology:gravity-time/docs/ontology-proposals.md#L49-L58"
+      ]
+    },
+    "proposition-cbo-e-057": {
+      "metadata.epistemic.applicability": "Model-scoped candidate: participation in a weighted motif under the tested rules, not a physical force or unique account of attraction. State whether the clock counts events or elapsed model time, whether the measure is density-standardised, and the density regime. A relational reference can itself evolve.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L121",
+        "cbo282-ch09:books/v2/manuscript/09-regularity-and-mathematics.md#L114-L122",
+        "cbo282-gt-ontology:gravity-time/docs/ontology-proposals.md#L5-L10",
+        "cbo282-gt-ontology:gravity-time/docs/ontology-proposals.md#L60-L65"
+      ]
+    },
+    "proposition-cbo-e-058": {
+      "metadata.epistemic.applicability": "The open bridge is a physical clock-rate law. In reversible finite models the same stationary occupancy need not fix activity rates; under the tested irreversible rules, formation and dissolution channels can change occupancy itself. The bounded null rules out attributing a clock law to those rules alone, not all future relational laws.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L122",
+        "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L23",
+        "cbo282-ch09:books/v2/manuscript/09-regularity-and-mathematics.md#L120-L122",
+        "cbo282-gt-ontology:gravity-time/docs/ontology-proposals.md#L12-L22",
+        "cbo282-gt-ontology:gravity-time/docs/ontology-proposals.md#L37-L41",
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L377"
+      ]
+    }
+  },
+  "question_field_replacements": {
+    "What would tie clock rates to relational structure?": {
+      "Context": "E.8 / E-058 remains open. The reversible finite models can share a stationary occupancy while their near/far activity rates differ; under the tested irreversible rules the channel can also change occupancy. Preserve per-event vs elapsed-model-time distinctions. A candidate physical clock account needs a defined clock, an independently constrained rate principle and a comparable physical prediction, not a reinterpretation of occupancy as time dilation.",
+      "Evidence": "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L122; cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L377; cbo282-ch09:books/v2/manuscript/09-regularity-and-mathematics.md#L120-L122; cbo282-gt-ontology:gravity-time/docs/ontology-proposals.md#L12-L22; cbo282-gt-ontology:gravity-time/docs/ontology-proposals.md#L37-L41"
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-ch09",
+        "path": "books/v2/manuscript/09-regularity-and-mathematics.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-gt-ontology",
+        "path": "gravity-time/docs/ontology-proposals.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    }
+  ],
+  "rehearsal": {
+    "operations": 522,
+    "unmodified": {
+      "validation_status": "invalid",
+      "validation_findings": [
+        {
+          "rule": "projection.missing",
+          "message": "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Use plan_metamodel_migration to assess the governed projection patch.",
+          "record_id": ""
+        }
+      ],
+      "approval_verified": false,
+      "proposal_revision": "dfce247150528cc622cd9f230746d8738c473e6ed87f4c9dfa6d86b188fcab80"
+    },
+    "exact_projection_scratch": {
+      "validation_status": "valid",
+      "validation_findings": [],
+      "approval_verified": false,
+      "proposal_revision": "c0716a8db44f8f931d3a41c9b1326586470fd8ff0a01ec8df901447ec814758f"
+    },
+    "rs_base": "3bc70fe688015cd3dfc59dfd01a1dedaf28da625",
+    "scl_ref": "582330474192f9e8fc53a819bc0105fd175cc2cb"
+  }
+}
