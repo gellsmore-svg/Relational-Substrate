@@ -3,11 +3,15 @@
 Run from the RS review checkout with the reviewed SCL libraries:
   PYTHONPATH=/path/to/SCL/src/tooling python meta/iomr-inputs/rs/assemble-cbo-current-review.py > /tmp/cbo-review.json
 
+Pass --checkpoint 508 to include the B2→B3 and factor-use overlays.
+Without that option this emits the original 499-operation checkpoint.
+
 SCL replay ref: b771e31fc4d9da619f1bdb3c08bb36d9865165be.
 This assembles a review input. It does not validate, apply or approve it.
 The CBO 2.8.2 source pin and the earlier 486-operation checkpoint stay intact.
 """
 import argparse
+import copy
 from collections import Counter
 import hashlib
 import json
@@ -52,7 +56,7 @@ def replace_fields(lookup, replacements):
                 raise ValueError(f'Unexpected replacement of absent field: {key}.{field}')
             node[leaf] = value
 
-def assemble(root):
+def assemble(root, checkpoint=499):
     from scl.foundations import foundation_violation
     from scl.service import ModelService
 
@@ -82,6 +86,29 @@ def assemble(root):
     if len(questions) != 25 or e12 != Counter({'652': 1, '653': 1, '654': 1, '655': 1}):
         raise ValueError('Unexpected question count or missing/duplicate open E.12 source')
 
+    # The 508 checkpoint extends rather than replaces the earlier replay.
+    title = 'CBO and RS model review: 11 December checkpoint'
+    if checkpoint == 508:
+        extension = (
+            ('b2-b3-warrant-candidate-amendment.json', 'd2755445a24a5399b5454526f98d1fd06c23a597', 505),
+            ('coherence-factor-admission-candidate-amendment.json', '99fa207ec33c00f15bce16c64351ccc8026ee367', 508),
+        )
+        for filename, oid, count in extension:
+            delta = json.loads(pinned_bytes(root / DIRECTORY / filename, oid))
+            records = index(ops, 'add_record', 'record', 'id')
+            protected = (delta.get('checks', {}).get('unchanged', []) if count == 505 else
+                         [key for key in records if key.startswith('proposition-')])
+            before = {key: copy.deepcopy(records[key]) for key in protected}
+            replace_fields(records, delta['record_field_replacements'])
+            ops.extend(delta['changes'])
+            after = index(ops, 'add_record', 'record', 'id')
+            if len(ops) != count or any(after[key] != value for key, value in before.items()):
+                raise ValueError(f'Count or protected proposition mismatch after {filename}')
+        index(ops, 'declare_source', 'source', 'alias')
+        index(ops, 'add_relationship', 'relationship', 'id')
+        index(ops, 'add_question', 'question', 'Question')
+        title += ' (508 operations)'
+
     # Keep existing classifications even when the live projection is missing.
     # Validation, not this script, determines whether the target supports them.
     snapshot = ModelService(root).storage.load()
@@ -94,14 +121,15 @@ def assemble(root):
             nodes[op['record']['id']] = op['record']
         if op['op'] == 'add_relationship':
             links[op['relationship']['id']] = op['relationship']
-    return {'title': 'CBO and RS model review: 11 December checkpoint', 'changes': ops}
+    return {'title': title, 'changes': ops}
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
+    parser.add_argument('--checkpoint', type=int, choices=(499, 508), default=499)
     args = parser.parse_args()
     try:
-        rendered = json.dumps(assemble(args.root.resolve()), ensure_ascii=False, indent=2) + '\n'
+        rendered = json.dumps(assemble(args.root.resolve(), args.checkpoint), ensure_ascii=False, indent=2) + '\n'
     except (OSError, ValueError, KeyError) as exc:
         parser.exit(2, f'{exc}\n')
     sys.stdout.buffer.write(rendered.encode())
