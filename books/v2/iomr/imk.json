@@ -1,0 +1,13 @@
+{
+  "metamodel": "iomr-evolved",
+  "metamodelVersion": "2.0.0",
+  "model": "meta/iomr-model",
+  "sources": [
+    {
+      "alias": "cbo",
+      "path": "evidence.md",
+      "ref": "https://github.com/gellsmore-svg/Relational-Substrate/pull/22/commits/b90d88ca6df47b6715f2c8ddf0d75eb996c410f4"
+    }
+  ],
+  "expect": []
+}
