@@ -1,0 +1,80 @@
+{
+  "status": "Unapproved Chapter 3 comparison overlay. Existing author status and all warrants retained; no publication gate or manuscript change.",
+  "checkpoint_516_sha256": "406d60a26236b5d8095d79176381fbfaaecfc6d39ef0319e484048c33f3ceaf6",
+  "record_field_replacements": {
+    "proposition-cbo-e-029": {
+      "metadata.epistemic.applicability": "A and C are excluded under the author’s declared theological premise, not refuted by the comparison alone. The comparison leaves C open, compares the strongest stated form of A, and at most ranks the B family conditionally on the grounds used. Its independence and scope of conclusion are review questions. Neither route supplies an independently demonstrated RS mechanism.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L93",
+        "cbo282-ch03:books/v2/manuscript/03-relation-before-things.md#L61-L75"
+      ]
+    },
+    "requirement-cbo-symmetry": {
+      "metadata.acceptance": "For a material B1→B2 or B2→B3 comparison, record shared observations, distinct premises and metaphysical inferences, and what discriminates between the accounts. Retain significant contrary empirical evidence; do not require the author to satisfy an undeclared rival metaphysics. For a relevant non-book research application, record the same underlying distinction and its grounds without imposing an editorial workflow. For Chapter 3 compare the strongest stated A, the relational and other B-family accounts, and C with and without the author’s theological premise made explicit. Use the same costing fields, identify which evidence actually differentiates accounts, and leave the unresolved mechanism visible. Keep the origin of physical order separate from the origination of later capabilities.",
+      "metadata.evidence": [
+        "cbo:meta/iomr-inputs/cbo/evidence.md#Warrant and competing accounts",
+        "author-20261206:meta/iomr-inputs/cbo/author-direction-2026-12-06.md#Assumption hygiene and symmetrical scrutiny",
+        "rs-scope-20261206:meta/iomr-inputs/cbo/root-scope-direction-2026-12-06.md#Shared foundation and realisations",
+        "cbo282-ch03:books/v2/manuscript/03-relation-before-things.md#L77-L103"
+      ]
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-ch03",
+        "path": "books/v2/manuscript/03-relation-before-things.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-cbo-symmetry-depends_on-proposition-cbo-e-161",
+        "from": "requirement-cbo-symmetry",
+        "to": "proposition-cbo-e-161",
+        "type": "depends_on",
+        "rationale": "The same costing fields must be used for the author’s physical foundation account and each relevant alternative."
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "Is Chapter 3’s second route intended as a conditional comparative preference for B, or a stronger conclusion?",
+        "Context": "Keep E-027’s author-adopted premise independent of the narrower comparative treatment in E-029 and the unresolved mechanism in E-028. Chapter 3 leaves C open on comparative grounds and says the family B is not identical to relational B. What exactly was meant to follow without the theological premise? Treat this as a wording and warrant question, not a finding that the work contradicts itself.",
+        "Raised by": "RS model review",
+        "Date raised": "2026-12-11",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "None",
+        "Resolution": "unresolved",
+        "Evidence": "cbo282-ch03:books/v2/manuscript/03-relation-before-things.md#L65; cbo282-ch03:books/v2/manuscript/03-relation-before-things.md#L73-L75"
+      }
+    }
+  ],
+  "rehearsal": {
+    "operations": 519,
+    "unmodified": {
+      "proposal_revision": "5eb834c2ea8909bb9e274eac1ebcf4abd2c3afdb83df8df2711055898ce4f01f",
+      "validation_status": "invalid",
+      "validation_findings": [
+        {
+          "rule": "projection.missing",
+          "message": "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Use plan_metamodel_migration to assess the governed projection patch.",
+          "record_id": ""
+        }
+      ],
+      "approval_verified": false
+    },
+    "exact_projection_scratch": {
+      "proposal_revision": "96f57e6658077e9631b4631409efceedc6dad8275d3e36e5e1b2f2b9b49f48a9",
+      "validation_status": "valid",
+      "validation_findings": [],
+      "approval_verified": false
+    },
+    "rs_base": "3bc70fe688015cd3dfc59dfd01a1dedaf28da625",
+    "scl_ref": "582330474192f9e8fc53a819bc0105fd175cc2cb"
+  }
+}
