@@ -1,0 +1,124 @@
+{
+  "status": "Unapproved model warrant and boundary check. No author adoption, empirical gravity claim or manuscript edit.",
+  "checkpoint_529_inputs": {
+    "assembled_525_sha256": "654a395b13d13d8b0e370da76c381036b928429296c3a434dd4711d02631816f",
+    "e056_overlay_sha256": "be406a45df8e6267403ab07976e0798b8c7e24e4edff9d3516d0ca52aa32d881"
+  },
+  "exact_model_check": {
+    "setup": "Five labelled vertices, fixed triangle, 7 switchable edges, motif weight m=2. For each adjacent pair, CLOSE multiplies formation by 2^delta_triangles and HOLD divides dissolution by that factor. Both satisfy exact balance for weights 2^triangle_count. This independent enumeration uses the mathematical motif rule; it is not a full replay of the archived solver.",
+    "states": 128,
+    "reverse_pairs_checked": 448,
+    "normaliser": 3038,
+    "stationary_event_rates_per_time": {
+      "CLOSE": "17282/1519",
+      "HOLD": "3984/1519"
+    }
+  },
+  "archived_G1": {
+    "published_payload_sha256": "c1b18236a1ab5305eccf10073c5095f693379cb2779a247ea182d10ed3b758d8",
+    "stationary_law_numeric_gaps": {
+      "P1-N5-strong_favour": 6.661338147750939e-16,
+      "P1-N5-weak_favour": 4.475586568020162e-16,
+      "P1-N6-strong_favour": 4.440892098500626e-15,
+      "P1-N6-weak_favour": 7.806255641895632e-16
+    },
+    "near_far_activity_ratios": {
+      "P2-N5-strong_favour": {
+        "close_ratio": 0.6365471904354607,
+        "hold_ratio": 0.03944386081657616
+      },
+      "P2-N5-weak_favour": {
+        "close_ratio": 1.0341565782922963,
+        "hold_ratio": 0.3661496965610247
+      },
+      "P2-N6-strong_favour": {
+        "close_ratio": 0.26236483072488564,
+        "hold_ratio": 0.010590501269654799
+      },
+      "P2-N6-weak_favour": {
+        "close_ratio": 0.8912525499020152,
+        "hold_ratio": 0.2122868593499502
+      }
+    },
+    "scope": "Four original paired comparisons. Near/far activity is not the mean event rate in the separate enumeration and is not a physical clock."
+  },
+  "record_field_replacements": {
+    "proposition-cbo-e-057": {
+      "metadata.epistemic.applicability": "For reversible soft G0 templates using elapsed model time, motif-weighted occupancy bears on relative participation. DENS is a control for global density, an attachment margin is not displacement or approach, and inhibited dissolution can produce retention. Neither LOCK arrest, non-gradient directed circulation, jump-clock statistics nor physical gravity is established by this reversible construction.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L121",
+        "cbo282-ch09:books/v2/manuscript/09-regularity-and-mathematics.md#L114-L122",
+        "cbo282-gt-ontology:gravity-time/docs/ontology-proposals.md#L5-L10",
+        "cbo282-gt-ontology:gravity-time/docs/ontology-proposals.md#L60-L65",
+        "gt-g0-g1-original:gravity-time/reports/gt-g0-g1-report.md#L35-L54",
+        "gt-g0-g1-original:gravity-time/reports/gt-g0-g1-report.md#L69-L82"
+      ],
+      "metadata.epistemic.warrants": [
+        {
+          "kind": "demonstration",
+          "grounds": [
+            "gt-g0-g1-original:gravity-time/reports/gt-g0-g1-report.md#L35-L54",
+            "gt-g0-g1-original:gravity-time/reports/gt-g0-g1-report.md#L69-L82"
+          ],
+          "rationale": "The reversible rule ratio is the motif weight difference. Exact enumeration of 448 undirected transition pairs in the held-five-vertex illustration checks balance for both rate assignments. The source separates selectivity from density and retention from approach.",
+          "applicability": "Reversible soft finite graph templates in continuous model time; no unique kinetic law follows and no physical effect is inferred."
+        }
+      ]
+    },
+    "proposition-cbo-e-058": {
+      "metadata.epistemic.applicability": "Open physical bridge. G1 CLOSE and HOLD share continuous occupancy under the correctly paired rates, yet near/far recurrence differs across all four comparisons. The numerical agreement has a finite tolerance; the equal-law statement is the detailed-balance result. This model result does not supply a physical clock rule or settle whether a future relational account can.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L122",
+        "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L23",
+        "cbo282-ch09:books/v2/manuscript/09-regularity-and-mathematics.md#L120-L122",
+        "cbo282-gt-ontology:gravity-time/docs/ontology-proposals.md#L12-L22",
+        "cbo282-gt-ontology:gravity-time/docs/ontology-proposals.md#L37-L41",
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L377",
+        "gt-g0-g1-original:gravity-time/reports/gt-g0-g1-report.md#L58-L65",
+        "gt-g0-g1-original:gravity-time/reports/gt-g0-g1-report.md#L80-L96",
+        "gt-g1-original-data:gravity-time/reports/round-g1-tables.json#L6-L37"
+      ]
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "gt-g0-g1-original",
+        "path": "gravity-time/reports/gt-g0-g1-report.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "gt-g1-original-data",
+        "path": "gravity-time/reports/round-g1-tables.json",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    }
+  ],
+  "rehearsal": {
+    "operations": 531,
+    "unmodified": {
+      "validation_status": "invalid",
+      "validation_findings": [
+        {
+          "rule": "projection.missing",
+          "message": "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Use plan_metamodel_migration to assess the governed projection patch.",
+          "record_id": ""
+        }
+      ],
+      "approval_verified": false,
+      "proposal_revision": "9f08426e478e4d03b2f405e7b99ab83d7ab04f6b7a8ed026cce3205b2ab05697"
+    },
+    "exact_projection_scratch": {
+      "validation_status": "valid",
+      "validation_findings": [],
+      "approval_verified": false,
+      "proposal_revision": "622c6223c6a32bc992cd45e78f83f64cd85f35559ae2e88adc4997bc26005797"
+    },
+    "rs_base": "3bc70fe688015cd3dfc59dfd01a1dedaf28da625",
+    "scl_ref": "582330474192f9e8fc53a819bc0105fd175cc2cb"
+  }
+}
