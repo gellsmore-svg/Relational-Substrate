@@ -3,7 +3,8 @@
 Run from the RS review checkout with the reviewed SCL libraries:
   PYTHONPATH=/path/to/SCL/src/tooling python meta/iomr-inputs/rs/assemble-cbo-current-review.py > /tmp/cbo-review.json
 
-Pass --checkpoint 508 to include the B2→B3 and factor-use overlays.
+Pass --checkpoint 508 to include the B2→B3 and factor-use overlays,
+or --checkpoint 516 to include the M2.7 reconciliation as well.
 Without that option this emits the original 499-operation checkpoint.
 
 SCL replay ref: b771e31fc4d9da619f1bdb3c08bb36d9865165be.
@@ -88,7 +89,7 @@ def assemble(root, checkpoint=499):
 
     # The 508 checkpoint extends rather than replaces the earlier replay.
     title = 'CBO and RS model review: 11 December checkpoint'
-    if checkpoint == 508:
+    if checkpoint in (508, 516):
         extension = (
             ('b2-b3-warrant-candidate-amendment.json', 'd2755445a24a5399b5454526f98d1fd06c23a597', 505),
             ('coherence-factor-admission-candidate-amendment.json', '99fa207ec33c00f15bce16c64351ccc8026ee367', 508),
@@ -107,7 +108,19 @@ def assemble(root, checkpoint=499):
         index(ops, 'declare_source', 'source', 'alias')
         index(ops, 'add_relationship', 'relationship', 'id')
         index(ops, 'add_question', 'question', 'Question')
-        title += ' (508 operations)'
+        if checkpoint == 516:
+            delta = json.loads(pinned_bytes(
+                root / DIRECTORY / 'cbo-m27-reconciled-candidate-amendment.json',
+                '430bf24f33391dd690ddab001fc1969a01a29717'))
+            replace_fields(index(ops, 'add_record', 'record', 'id'), delta['record_field_replacements'])
+            replace_fields(index(ops, 'add_question', 'question', 'Question'), delta['question_field_replacements'])
+            ops.extend(delta['changes'])
+            if len(ops) != 516:
+                raise ValueError('Unexpected operation count after M2.7 reconciliation')
+            index(ops, 'add_record', 'record', 'id')
+            index(ops, 'add_relationship', 'relationship', 'id')
+            index(ops, 'add_question', 'question', 'Question')
+        title += f' ({checkpoint} operations)'
 
     # Keep existing classifications even when the live projection is missing.
     # Validation, not this script, determines whether the target supports them.
@@ -126,7 +139,7 @@ def assemble(root, checkpoint=499):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
-    parser.add_argument('--checkpoint', type=int, choices=(499, 508), default=499)
+    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516), default=499)
     args = parser.parse_args()
     try:
         rendered = json.dumps(assemble(args.root.resolve(), args.checkpoint), ensure_ascii=False, indent=2) + '\n'
