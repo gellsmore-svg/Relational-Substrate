@@ -1,0 +1,104 @@
+{
+  "status": "Proposed warrant for E-056, not an adoption or manuscript edit. Carrier files are archived primary project results.",
+  "checkpoint_525_sha256": "654a395b13d13d8b0e370da76c381036b928429296c3a434dd4711d02631816f",
+  "verification": {
+    "e1_payload_sha256_reported_by_archive": "f1727f9d3c3f2cd288f2756ef4f548994f1767dcac5cda4c5c2999a8924a2fc8",
+    "new_non_gradient_cells": 30,
+    "all_four_steps_oriented": 30,
+    "n7_csph_attachment_margins": {
+      "margin_normalised_ct": -0.199593549506856,
+      "margin_normalised_jump": 0.005055458384243704,
+      "margin_raw_ct": -0.06653118316895201,
+      "margin_raw_jump": 0.0016851527947479017,
+      "margin_standardised_ct": -0.11182863100976059,
+      "margin_standardised_jump": -0.09549628088134066
+    },
+    "scope": "Rechecked reported numbers against frozen results, not a fresh run of the finite solver."
+  },
+  "wording_for_author_review": "In the held-triangle comparison at seven points, the handover kept its direction, although some magnitudes fell. The only accompanying attachment preference no longer clearly exceeded the comparison case: the tiny positive per-event margins did not survive density standardisation. Later results with different reference structures show that the two behaviours can coexist.",
+  "record_field_replacements": {
+    "proposition-cbo-e-056": {
+      "metadata.epistemic.applicability": "Tested finite relational models only: handover orientation remained at N=7, although magnitude was not invariant. With the held triangle, the raw and ceiling-normalised per-event CSPH margins retained tiny positive residuals; the continuous and both density-standardised margins were negative. Later changed reference structures show that direction and gathering can coexist. No result here establishes physical attraction, a physical clock law, or a universal incompatibility.",
+      "metadata.epistemic.warrants": [
+        {
+          "kind": "demonstration",
+          "grounds": [
+            "gt-e1-data:gravity-time/reports/round-e1-tables.json#L2530-L2574",
+            "gt-e1-analysis:gravity-time/reports/gt-e1-report.md#L22-L60",
+            "gt-e3-interpretation:gravity-time/reports/gt-e3-synthesis.md#L48-L52",
+            "gt-e4-interpretation:gravity-time/reports/gt-e4-synthesis.md#L29-L39"
+          ],
+          "rationale": "Cross-checked the archived behaviour profiles. All 30 new non-gradient E1 cells retained the four directed steps; the held-triangle N=7 margins distinguish direction from a robust attachment preference. Later native reference comparisons report coexistence with clear density and structure limits.",
+          "applicability": "Finite tested graphs and their defined observables only. The independent check reads the published result payload; it does not rerun the solver. No transfer to physical gravity."
+        }
+      ],
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L120",
+        "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L23",
+        "cbo282-ch09:books/v2/manuscript/09-regularity-and-mathematics.md#L114-L120",
+        "cbo282-gt-ontology:gravity-time/docs/ontology-proposals.md#L49-L58",
+        "gt-e1-data:gravity-time/reports/round-e1-tables.json#L2530-L2574",
+        "gt-e1-analysis:gravity-time/reports/gt-e1-report.md#L22-L60",
+        "gt-e3-interpretation:gravity-time/reports/gt-e3-synthesis.md#L48-L52",
+        "gt-e4-interpretation:gravity-time/reports/gt-e4-synthesis.md#L29-L39"
+      ]
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "gt-e1-data",
+        "path": "gravity-time/reports/round-e1-tables.json",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "gt-e1-analysis",
+        "path": "gravity-time/reports/gt-e1-report.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "gt-e3-interpretation",
+        "path": "gravity-time/reports/gt-e3-synthesis.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "gt-e4-interpretation",
+        "path": "gravity-time/reports/gt-e4-synthesis.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    }
+  ],
+  "rehearsal": {
+    "operations": 529,
+    "unmodified": {
+      "validation_status": "invalid",
+      "validation_findings": [
+        {
+          "rule": "projection.missing",
+          "message": "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Use plan_metamodel_migration to assess the governed projection patch.",
+          "record_id": ""
+        }
+      ],
+      "approval_verified": false,
+      "proposal_revision": "70a2a1b94af81868ee3ea4dd42f0b0e66fdd93a43adc2fdeef0b75f44d77bb36"
+    },
+    "exact_projection_scratch": {
+      "validation_status": "valid",
+      "validation_findings": [],
+      "approval_verified": false,
+      "proposal_revision": "afdb5dd35a05b6a6e0d19b7b567443a76996bb0e9cbd1dd6402e0821962aae35"
+    },
+    "rs_base": "3bc70fe688015cd3dfc59dfd01a1dedaf28da625",
+    "scl_ref": "582330474192f9e8fc53a819bc0105fd175cc2cb"
+  }
+}
