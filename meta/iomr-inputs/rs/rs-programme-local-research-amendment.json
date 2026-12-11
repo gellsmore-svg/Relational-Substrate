@@ -1,0 +1,201 @@
+{
+  "status": "Unapproved research-realisation planning overlay. Three local requirements reflect existing bounded research practices; no new research run, book constraint or ontology.",
+  "inputs": {
+    "assembled_525_sha256": "654a395b13d13d8b0e370da76c381036b928429296c3a434dd4711d02631816f",
+    "cbo-gt-e056-warrant-amendment.json": "be406a45df8e6267403ab07976e0798b8c7e24e4edff9d3516d0ca52aa32d881",
+    "cbo-gt-e057-g1-warrant-amendment.json": "0e3cdde6ab65ae71afd4c01a24ba5eb30a60e0508745409c95e2e12d999db33d"
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "rs-cl-charter",
+        "path": "constraint-lab/docs/research-charter.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "rs-cl-readme",
+        "path": "constraint-lab/README.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "rs-rrc-charter",
+        "path": "relational-complexity/charter.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "rs-gt-roadmap",
+        "path": "gravity-time/docs/roadmap.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-rs-research-constraint-lab-coverage",
+        "type": "Requirement",
+        "name": "Constraint Lab: bound a claim of exhaustive coverage",
+        "description": "For Constraint Lab work, declare the grammar, semantics and configuration envelope searched; preserve unsearched regions, exact versus sampled status and the engine revision. Treat results as results of that formal system, not proof of its ultimate premises.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "authority": {
+            "context": "realisation-research",
+            "kind": "realisation"
+          },
+          "inference": "Proposed local research requirement distilled from the cited programme charter or frozen design practice. It does not change that source or promote a finding to a requirement.",
+          "acceptance": "Given an old Generation 1 manifest and a run with engine 0.2, retain both identities and label the change of composition semantics. A coverage claim names canonical counts, syntax and symmetry exclusions, and unsearched regions. A trajectory, however interesting, cannot count as an exhaustive census. Record null and absorbing cases as such.",
+          "evidence": [
+            "rs-cl-charter:constraint-lab/docs/research-charter.md#L3-L27",
+            "rs-cl-charter:constraint-lab/docs/research-charter.md#L57-L75",
+            "rs-cl-readme:constraint-lab/README.md#L50-L54"
+          ]
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-rs-research-constraint-lab-coverage-specifies-model-research",
+        "type": "specifies",
+        "from": "requirement-rs-research-constraint-lab-coverage",
+        "to": "model-research",
+        "rationale": "Applies in the existing research realisation and not to the book or shared foundation."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-rs-research-constraint-lab-coverage-depends_on-requirement-cbo-source",
+        "type": "depends_on",
+        "from": "requirement-rs-research-constraint-lab-coverage",
+        "to": "requirement-cbo-source",
+        "rationale": "Uses the shared inquiry constraint without restating or overriding it."
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-rs-research-rrc-round-provenance",
+        "type": "Requirement",
+        "name": "RRC: preserve independent frozen rounds and scope",
+        "description": "For Recursive Relational Complexity, separate the declared round from its execution and later inference. Preserve failed and timed-out results and programme ownership. Distinguish node count, path length, composition depth and consequential context before reasoning about any common number.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "authority": {
+            "context": "realisation-research",
+            "kind": "realisation"
+          },
+          "inference": "Proposed local research requirement distilled from the cited programme charter or frozen design practice. It does not change that source or promote a finding to a requirement.",
+          "acceptance": "A resumed run uses its frozen plan, verifies completed items and leaves failed identities intact. A changed parameter or lowered budget that changes an experiment receives a distinct identity. A six-edge path or a six-unit interface supplies no claim of six nodes or six composition levels. Verify that no edit to another programme or the book is required to run RRC.",
+          "evidence": [
+            "rs-rrc-charter:relational-complexity/charter.md#L17-L38",
+            "rs-rrc-charter:relational-complexity/charter.md#L40-L69"
+          ]
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-rs-research-rrc-round-provenance-specifies-model-research",
+        "type": "specifies",
+        "from": "requirement-rs-research-rrc-round-provenance",
+        "to": "model-research",
+        "rationale": "Applies in the existing research realisation and not to the book or shared foundation."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-rs-research-rrc-round-provenance-depends_on-requirement-rs-historical-continuity",
+        "type": "depends_on",
+        "from": "requirement-rs-research-rrc-round-provenance",
+        "to": "requirement-rs-historical-continuity",
+        "rationale": "Uses the shared inquiry constraint without restating or overriding it."
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-rs-research-gt-observable-controls",
+        "type": "Requirement",
+        "name": "Gravity/Time: preserve comparators, clocks and negative scope",
+        "description": "For Gravity/Time rounds, pin the design and declare the held or free scaffold, density and null comparison, clock and observable. Do not upgrade attachment, retention, recurrence or an arrow of succession to a physical law or an account of displacement.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "authority": {
+            "context": "realisation-research",
+            "kind": "realisation"
+          },
+          "inference": "Proposed local research requirement distilled from the cited programme charter or frozen design practice. It does not change that source or promote a finding to a requirement.",
+          "acceptance": "A DENS control can pass inward drift through densification alone; do not report that channel as discriminating. Name both per-event and elapsed model-time readings, or justify the selected clock and retain discrepant results. Separate stationary concentration from capture and mark when attachment vanishes under density standardisation or a changed scaffold.",
+          "evidence": [
+            "rs-gt-roadmap:gravity-time/docs/roadmap.md#L1-L40",
+            "rs-gt-roadmap:gravity-time/docs/roadmap.md#L42-L54",
+            "gt-g0-g1-original:gravity-time/reports/gt-g0-g1-report.md#L35-L45"
+          ]
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-rs-research-gt-observable-controls-specifies-model-research",
+        "type": "specifies",
+        "from": "requirement-rs-research-gt-observable-controls",
+        "to": "model-research",
+        "rationale": "Applies in the existing research realisation and not to the book or shared foundation."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-rs-research-gt-observable-controls-depends_on-requirement-rs-bounded-proof",
+        "type": "depends_on",
+        "from": "requirement-rs-research-gt-observable-controls",
+        "to": "requirement-rs-bounded-proof",
+        "rationale": "Uses the shared inquiry constraint without restating or overriding it."
+      }
+    }
+  ],
+  "not_covered": [
+    "Does not ingest every frozen result or give findings survey-level warrant.",
+    "Does not determine adoption of historical constraints or restore partial legacy pins.",
+    "Separate work remains to map the shared research synthesis and exact acceptance provenance of each programme result."
+  ],
+  "rehearsal": {
+    "operations": 544,
+    "unmodified": {
+      "validation_status": "invalid",
+      "validation_findings": [
+        {
+          "rule": "projection.missing",
+          "message": "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Use plan_metamodel_migration to assess the governed projection patch.",
+          "record_id": ""
+        }
+      ],
+      "approval_verified": false,
+      "proposal_revision": "f686ec84f0c6cba56c927141a386da4b56c10939191591b6f32d6ca9b9449558"
+    },
+    "exact_projection_scratch": {
+      "validation_status": "valid",
+      "validation_findings": [],
+      "approval_verified": false,
+      "proposal_revision": "c005805c6232873124b4081d926505ee9adf154253a8307725a5d279e4092c49"
+    },
+    "rs_base": "3bc70fe688015cd3dfc59dfd01a1dedaf28da625",
+    "scl_ref": "582330474192f9e8fc53a819bc0105fd175cc2cb"
+  }
+}
