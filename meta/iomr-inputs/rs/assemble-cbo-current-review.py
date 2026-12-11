@@ -7,7 +7,8 @@ Pass --checkpoint 508 to include the B2→B3 and factor-use overlays,
 or --checkpoint 516 to include the M2.7 reconciliation as well.
 Pass --checkpoint 519 or 520 for the Chapter 3 and Chapter 16 overlays.
 Pass --checkpoint 522 for the Chapter 9 clock review, or 525 to add the
-Chapter 4, 5 and 8 source-scope review.
+Chapter 4, 5 and 8 source-scope review. Use 529 or 531 for finite-model
+warrants, and 544 to include the three programme-local requirements.
 Without that option this emits the original 499-operation checkpoint.
 
 SCL replay ref: b771e31fc4d9da619f1bdb3c08bb36d9865165be.
@@ -154,6 +155,41 @@ def assemble(root, checkpoint=499):
             index(ops, 'add_relationship', 'relationship', 'id')
             if len(index(ops, 'add_question', 'question', 'Question')) != expected_questions:
                 raise ValueError(f'Unexpected question count after {filename}')
+        research = (
+            ('cbo-gt-e056-warrant-amendment.json', '2e2138e7f6400d96ff5cc8f71a7e22410669da20', 529, {'proposition-cbo-e-056'}),
+            ('cbo-gt-e057-g1-warrant-amendment.json', '0b5028a2ca08bb2fc74a5eb6400bc2898b4ac364', 531, {'proposition-cbo-e-057'}),
+            ('rs-programme-local-research-amendment.json', '7a3b2a24dc0309c3313b332fd39a8ddfab4362b2', 544, set()),
+        )
+        for filename, oid, count, expected_warrant_changes in research:
+            if checkpoint < count:
+                break
+            delta = json.loads(pinned_bytes(root / DIRECTORY / filename, oid))
+            records = index(ops, 'add_record', 'record', 'id')
+            before = {key: copy.deepcopy(record['metadata']['epistemic']) for key, record in records.items()
+                      if 'epistemic' in record['metadata']}
+            replace_fields(records, delta.get('record_field_replacements', {}))
+            amended = {key for key, e in before.items()
+                       if records[key]['metadata']['epistemic']['warrants'] != e['warrants']}
+            if amended != expected_warrant_changes or any(
+                records[key]['metadata']['epistemic']['adoption'] != e['adoption'] for key, e in before.items()
+            ):
+                raise ValueError(f'Unexpected warrant or adoption changes after {filename}')
+            if count == 544:
+                requirements = [op['record'] for op in delta['changes'] if op['op'] == 'add_record']
+                if len(requirements) != 3 or any(
+                    item['type'] != 'Requirement' or item['status'] != 'proposed' or
+                    item['metadata']['authority'] != {'context': 'realisation-research', 'kind': 'realisation'}
+                    for item in requirements
+                ):
+                    raise ValueError('Expected exactly three proposed research-local requirements')
+            ops.extend(delta['changes'])
+            if len(ops) != count or delta['rehearsal']['operations'] != count:
+                raise ValueError(f'Unexpected operation count after {filename}')
+            index(ops, 'add_record', 'record', 'id')
+            index(ops, 'declare_source', 'source', 'alias')
+            index(ops, 'add_relationship', 'relationship', 'id')
+            if len(index(ops, 'add_question', 'question', 'Question')) != 26:
+                raise ValueError(f'Unexpected question count after {filename}')
         title += f' ({checkpoint} operations)'
 
     # Keep existing classifications even when the live projection is missing.
@@ -173,7 +209,7 @@ def assemble(root, checkpoint=499):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
-    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525), default=499)
+    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544), default=499)
     args = parser.parse_args()
     try:
         rendered = json.dumps(assemble(args.root.resolve(), args.checkpoint), ensure_ascii=False, indent=2) + '\n'
