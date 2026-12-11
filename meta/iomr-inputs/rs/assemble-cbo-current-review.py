@@ -9,7 +9,9 @@ Pass --checkpoint 519 or 520 for the Chapter 3 and Chapter 16 overlays.
 Pass --checkpoint 522 for the Chapter 9 clock review, or 525 to add the
 Chapter 4, 5 and 8 source-scope review. Use 529 or 531 for finite-model
 warrants, and 544 to include the three programme-local requirements.
-Without that option this emits the original 499-operation checkpoint.
+Add --correct-optical-anchors to --checkpoint 544 to use the corrected
+optical citation ranges. Earlier and uncorrected replays remain unchanged.
+Without a checkpoint option this emits the original 499-operation checkpoint.
 
 SCL replay ref: b771e31fc4d9da619f1bdb3c08bb36d9865165be.
 This assembles a review input. It does not validate, apply or approve it.
@@ -206,13 +208,63 @@ def assemble(root, checkpoint=499):
             links[op['relationship']['id']] = op['relationship']
     return {'title': title, 'changes': ops}
 
+
+def correct_optical_anchors(root, proposal):
+    """Apply the reviewed locator-only delta to the exact pinned 544 replay."""
+    delta = json.loads(pinned_bytes(
+        root / DIRECTORY / 'cbo-optical-exact-anchor-correction.json',
+        '9927e0ee80923812b9aeaa66289fc6f8d6aa8c85'))
+    digest = hashlib.sha256(render(proposal).encode()).hexdigest()
+    if digest != delta['input_544_sha256'] or delta['changes']:
+        raise ValueError('Optical anchor correction requires the exact 544-operation replay')
+    ops = proposal['changes']
+    records = index(ops, 'add_record', 'record', 'id')
+    expected = {
+        'proposition-cbo-e-164': (('#L6', '#L7'), '#L7-L8'),
+        'proposition-cbo-e-165': (('#L12', '#L13'), '#L13-L14'),
+        'proposition-cbo-e-166': (('#L17', '#L18'), '#L18-L19'),
+    }
+    prefix = 'rs-optical-warrant-pilot:meta/iomr-inputs/rs/tcr-optical-warrant-pilot.md'
+    fields = delta['record_field_replacements']
+    if set(fields) != set(expected):
+        raise ValueError('Unexpected optical correction record')
+    def correct_tree(value, old, new):
+        if isinstance(value, str):
+            return prefix + new if value in {prefix + locator for locator in old} else value
+        if isinstance(value, list):
+            items = [correct_tree(item, old, new) for item in value]
+            return [item for i, item in enumerate(items)
+                    if item != prefix + new or item not in items[:i]]
+        if isinstance(value, dict):
+            return {key: correct_tree(item, old, new) for key, item in value.items()}
+        return value
+    before = {key: copy.deepcopy(records[key]) for key in expected}
+    replace_fields(records, fields)
+    for key, (old, new) in expected.items():
+        want = correct_tree(before[key], old, new)
+        if records[key] != want or records[key] == before[key]:
+            raise ValueError(f'Optical edit is not locator-only for {key}')
+    return proposal
+
+def render(proposal):
+    return json.dumps(proposal, ensure_ascii=False, indent=2) + '\n'
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
     parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544), default=499)
+    parser.add_argument('--correct-optical-anchors', action='store_true',
+                        help='Apply the pinned locator-only correction to checkpoint 544')
     args = parser.parse_args()
+    if args.correct_optical_anchors and args.checkpoint != 544:
+        parser.error('--correct-optical-anchors requires --checkpoint 544')
     try:
-        rendered = json.dumps(assemble(args.root.resolve(), args.checkpoint), ensure_ascii=False, indent=2) + '\n'
+        root = args.root.resolve()
+        proposal = assemble(root, args.checkpoint)
+        if args.correct_optical_anchors:
+            proposal = correct_optical_anchors(root, proposal)
+        rendered = render(proposal)
     except (OSError, ValueError, KeyError) as exc:
         parser.exit(2, f'{exc}\n')
     sys.stdout.buffer.write(rendered.encode())
