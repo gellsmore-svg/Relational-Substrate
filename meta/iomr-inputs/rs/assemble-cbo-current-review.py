@@ -6,6 +6,8 @@ Run from the RS review checkout with the reviewed SCL libraries:
 Pass --checkpoint 508 to include the B2→B3 and factor-use overlays,
 or --checkpoint 516 to include the M2.7 reconciliation as well.
 Pass --checkpoint 519 or 520 for the Chapter 3 and Chapter 16 overlays.
+Pass --checkpoint 522 for the Chapter 9 clock review, or 525 to add the
+Chapter 4, 5 and 8 source-scope review.
 Without that option this emits the original 499-operation checkpoint.
 
 SCL replay ref: b771e31fc4d9da619f1bdb3c08bb36d9865165be.
@@ -124,6 +126,8 @@ def assemble(root, checkpoint=499):
         follow_up = (
             ('cbo-physical-foundation-candidate-amendment.json', 'ed71b903358ecb9bf714681e4f29df80c227a64f', 519, 26),
             ('cbo-ch16-closing-synthesis-amendment.json', '12946824b612bfadd9802ccf28a23bdd3cb98ffc', 520, 26),
+            ('cbo-ch09-clock-scope-amendment.json', 'c2bffb44bfa477375468c83d67d0a16afcd72b51', 522, 26),
+            ('cbo-ch04-05-08-scope-amendment.json', '1b80917dd65b54beac914e2f0562c0185bd0ce7f', 525, 26),
         )
         for filename, oid, count, expected_questions in follow_up:
             if checkpoint < count:
@@ -138,6 +142,8 @@ def assemble(root, checkpoint=499):
                 for key, item in records.items() if 'epistemic' in item['metadata']
             }
             replace_fields(records, delta['record_field_replacements'])
+            question_lookup = index(ops, 'add_question', 'question', 'Question')
+            replace_fields(question_lookup, delta.get('question_field_replacements', {}))
             ops.extend(delta['changes'])
             if len(ops) != count or any(value != (
                 records[key]['metadata']['epistemic']['warrants'],
@@ -167,7 +173,7 @@ def assemble(root, checkpoint=499):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
-    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520), default=499)
+    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525), default=499)
     args = parser.parse_args()
     try:
         rendered = json.dumps(assemble(args.root.resolve(), args.checkpoint), ensure_ascii=False, indent=2) + '\n'
