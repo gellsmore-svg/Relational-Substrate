@@ -1,0 +1,270 @@
+{
+  "status": "Reconciled candidate, unapproved. Retains separate author premise and proposed contextual definitions; no manuscript changes.",
+  "checkpoint_508_sha256": "f5f9505e4f2db1e2a89d14d5033e78f93febf92314dc540b82eedbe114ce6b78",
+  "rs_main": "3bc70fe688015cd3dfc59dfd01a1dedaf28da625",
+  "scl_main": "582330474192f9e8fc53a819bc0105fd175cc2cb",
+  "m27_candidate_anchor": "68cadb8690b7deb6557908e807f71e6ab5a37ef2",
+  "m28_history_check_ref": "ac5b8589ae27d77bdd247f12d7339a5d5c5e80e6",
+  "record_field_replacements": {
+    "proposition-cbo-e-059": {
+      "metadata.epistemic.warrants": [
+        {
+          "kind": "unresolved",
+          "grounds": [],
+          "rationale": "Separate the historical mechanism from model-scoped learning about invariant organisation and from an empirical reopening condition. The July reconstruction does not settle the original check; conditional structural results in Appendix B neither show physical origination nor supply a measured prediction."
+        }
+      ]
+    }
+  },
+  "question_field_replacements": {
+    "What would change the assessment of the RS-D01 chronology dissonance?": {
+      "Context": "proposition-cbo-e-098: distinguish a change to interpretation, a change to chronological inference, or an independently testable mapping between the accounts. Rapid fossilisation alone does not answer any of these. Keep both accounts with explicit attribution, without promoting either to a resolution."
+    }
+  },
+  "changes": [
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-truth-totality",
+        "type": "Proposition",
+        "name": "RS truth totality",
+        "description": "Truth is the totality of what is true, including what is inaccessible to creaturely beings.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Provisional contextual definition from the M2.7 candidate, grounded in the merged author clarification. No model adoption or independent proof is claimed.",
+          "evidence": [
+            "rs-author-foundation-20261210:meta/iomr-inputs/rs/author-truth-reality-clarification-2026-12-10.md#L15"
+          ],
+          "authority": {
+            "kind": "foundation",
+            "context": "foundation-relational-substrate"
+          },
+          "epistemic": {
+            "statement_type": "definition",
+            "adoption": "provisional",
+            "applicability": "Within the RS inquiry; contextual meaning, not a universal definition.",
+            "attribution": [
+              "rs-author-foundation-20261210:meta/iomr-inputs/rs/author-truth-reality-clarification-2026-12-10.md#L15"
+            ],
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Author-confirmed draft direction; independent grounds not mapped."
+              }
+            ]
+          }
+        }
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-reality-accessible",
+        "type": "Proposition",
+        "name": "RS reality accessible",
+        "description": "Reality, in this inquiry, is that domain of truth creaturely beings can encounter in some way, including experience, awareness and revelation; not merely what is currently known or measurable.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Provisional contextual definition from the M2.7 candidate, grounded in the merged author clarification. No model adoption or independent proof is claimed.",
+          "evidence": [
+            "rs-author-foundation-20261210:meta/iomr-inputs/rs/author-truth-reality-clarification-2026-12-10.md#L16"
+          ],
+          "authority": {
+            "kind": "foundation",
+            "context": "foundation-relational-substrate"
+          },
+          "epistemic": {
+            "statement_type": "definition",
+            "adoption": "provisional",
+            "applicability": "Within the RS inquiry; contextual meaning, not a universal definition.",
+            "attribution": [
+              "rs-author-foundation-20261210:meta/iomr-inputs/rs/author-truth-reality-clarification-2026-12-10.md#L16"
+            ],
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Author-confirmed draft direction; independent grounds not mapped."
+              }
+            ]
+          }
+        }
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-understanding-incomplete",
+        "type": "Proposition",
+        "name": "RS understanding incomplete",
+        "description": "Understanding is our evolving and incomplete grasp of accessible reality.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Provisional contextual definition from the M2.7 candidate, grounded in the merged author clarification. No model adoption or independent proof is claimed.",
+          "evidence": [
+            "rs-author-foundation-20261210:meta/iomr-inputs/rs/author-truth-reality-clarification-2026-12-10.md#L17"
+          ],
+          "authority": {
+            "kind": "foundation",
+            "context": "foundation-relational-substrate"
+          },
+          "epistemic": {
+            "statement_type": "definition",
+            "adoption": "provisional",
+            "applicability": "Within the RS inquiry; contextual meaning, not a universal definition.",
+            "attribution": [
+              "rs-author-foundation-20261210:meta/iomr-inputs/rs/author-truth-reality-clarification-2026-12-10.md#L17"
+            ],
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Author-confirmed draft direction; independent grounds not mapped."
+              }
+            ]
+          }
+        }
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-coherence-discipline",
+        "type": "Proposition",
+        "name": "RS coherence discipline",
+        "description": "Coherence is the governing discipline by which understanding is pursued and refined, not an independent guarantee of truth.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Provisional contextual definition from the M2.7 candidate, grounded in the merged author clarification. No model adoption or independent proof is claimed.",
+          "evidence": [
+            "rs-author-foundation-20261210:meta/iomr-inputs/rs/author-truth-reality-clarification-2026-12-10.md#L18"
+          ],
+          "authority": {
+            "kind": "foundation",
+            "context": "foundation-relational-substrate"
+          },
+          "epistemic": {
+            "statement_type": "definition",
+            "adoption": "provisional",
+            "applicability": "Within the RS inquiry; contextual meaning, not a universal definition.",
+            "attribution": [
+              "rs-author-foundation-20261210:meta/iomr-inputs/rs/author-truth-reality-clarification-2026-12-10.md#L18"
+            ],
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Author-confirmed draft direction; independent grounds not mapped."
+              }
+            ]
+          }
+        }
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "intent-rs-coherence-inquiry-depends_on-proposition-rs-truth-totality",
+        "type": "depends_on",
+        "from": "intent-rs-coherence-inquiry",
+        "to": "proposition-rs-truth-totality",
+        "rationale": "Qualifies truth as the orientation, not a completed output."
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "intent-rs-coherence-inquiry-depends_on-proposition-rs-reality-accessible",
+        "type": "depends_on",
+        "from": "intent-rs-coherence-inquiry",
+        "to": "proposition-rs-reality-accessible",
+        "rationale": "Specifies accessible reality as the focus of this inquiry, not an empirical-only restriction."
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "outcome-rs-coherence-inquiry-depends_on-proposition-rs-understanding-incomplete",
+        "type": "depends_on",
+        "from": "outcome-rs-coherence-inquiry",
+        "to": "proposition-rs-understanding-incomplete",
+        "rationale": "Distinguishes changing understanding from changing truth itself."
+      },
+      "foundation_change": true
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "model-rs-coherence-inquiry-depends_on-proposition-rs-coherence-discipline",
+        "type": "depends_on",
+        "from": "model-rs-coherence-inquiry",
+        "to": "proposition-rs-coherence-discipline",
+        "rationale": "Coherence is the discipline governing pursuit, not its object or a guarantee."
+      },
+      "foundation_change": true
+    }
+  ],
+  "tranche_only_disposition": {
+    "four contextual definitions": "Carry forward as provisional, with the existing exact author-source alias, and link to the specific inquiry use.",
+    "proposition-rs-accessible-inaccessible-premise": "Same premise as proposition-rs-creaturely-access. Keep one identity (the 508 one), the author attribution and the independent warrant unresolved.",
+    "author-truth-reality-20261210": "Same author file, so use the existing alias with the full pinned ref.",
+    "fossil chronology question": "Reconcile with the already-open RS-D01 question; use L476 (interface) rather than L475 (Fall mechanism). Keep explicit attribution; no new blocker.",
+    "engineering and laboratory novelty question": "Preserve the same author decision via two published E.12 source lines. Keep engineering criteria separate from evidence of within-domain novelty."
+  },
+  "shared_disposition": {
+    "foundation": "Keep current intent, outcome and process wording: it already preserves the M2.7 author direction and the worked-example outcome. Its indicators are candidate review dimensions, not thresholds or model acceptance.",
+    "vorton": "Preserve Appendix B attribution, existing provisional technical-candidate status and unresolved historical warrant; the book does not rely on the mechanism.",
+    "remaining shared changes": "Keep the 508 scoped evidence, applicability, dissonance and acceptance amendments. No distinct M2.7 historical relationship is dropped; shared operations are not re-applied."
+  },
+  "rehearsal": {
+    "operations": 516,
+    "materialised_on_scratch": [
+      {
+        "alias": "rs-optical-warrant-pilot",
+        "path": "meta/iomr-inputs/rs/tcr-optical-warrant-pilot.md",
+        "ref": "ce12974493e4f081ea887f13c73805872933b430"
+      },
+      {
+        "alias": "rs-b2-b3-warrant",
+        "path": "meta/iomr-inputs/rs/b2-b3-comparative-warrant-review.md",
+        "ref": "c78c19b05ce8b4e5c00cc6c48e489ac7707fe4ee"
+      },
+      {
+        "alias": "rs-factor-admission-case",
+        "path": "meta/iomr-inputs/rs/coherence-factor-admission-worked-review.md",
+        "ref": "3fff6b291ebdbcb38132869c4053ff3ceae8cff6"
+      }
+    ],
+    "unmodified": {
+      "proposal_revision": "9a4ca1e737848174b79383b60381cd45e4f0a7a68c9c7164f27c918fb59731e1",
+      "validation_status": "invalid",
+      "findings": [
+        {
+          "rule": "projection.missing",
+          "message": "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Use plan_metamodel_migration to assess the governed projection patch.",
+          "record_id": ""
+        }
+      ],
+      "approval_verified": false,
+      "candidate_revision": null
+    },
+    "exact_projection_scratch": {
+      "proposal_revision": "488b3dacdef3155d6f9f5e0b1a00f1b454d30be97583d36c4f32367f1e23cfc6",
+      "validation_status": "valid",
+      "findings": [],
+      "approval_verified": false,
+      "candidate_revision": "f31962a0bcefccd4d920077f9f41f512248313e61ab4c816a16fc33a1770e029"
+    }
+  }
+}
