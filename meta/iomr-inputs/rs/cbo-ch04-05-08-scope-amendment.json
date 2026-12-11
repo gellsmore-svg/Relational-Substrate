@@ -1,0 +1,128 @@
+{
+  "status": "Unapproved source-scope overlay. All existing adoption, attribution, warrants and question statuses retained; not a manuscript edit or new empirical result.",
+  "checkpoint_522_inputs": {
+    "assembled_520_sha256": "cc754df8a6d8ac7297813ac9a353c4396ccf5cb5f9538e444a233fe6809fcc8f",
+    "chapter_9_overlay_sha256": "bdb4f2bd8e29298442efee6acb097e658a1a143d504e43ad69e5cc793714ed54"
+  },
+  "reader_checks": [
+    {
+      "name": "Possible is not probable",
+      "check": "For 100 model steps, compare a barred transition with one reachable on each step at 1/1000, conditional on not having happened yet. A trace with no observed transition is consistent with both; a positive probability does not become zero from non-observation. The rare case has exact no-transition probability (999/1000)^100, about 90.48%. This illustrates the distinction; it does not validate a physical transition rule."
+    },
+    {
+      "name": "An invariant is not a chooser",
+      "check": "If every permitted path conserves a total, a fixed path and many differently selected paths can end with the same total. An invariant accounting for that outcome neither establishes ontic stochasticity nor explains divine action."
+    },
+    {
+      "name": "Recognition does not authenticate identity",
+      "check": "A listener identifies the same melody on two recordings. A sound analyst can still distinguish timbre and recover different detail. Recognition relative to a listener is not interchangeability for all receivers, and matching melody is not continuous identity of the air, instrument, recording or performer. The example requires no claim about materiality arising."
+    }
+  ],
+  "record_field_replacements": {
+    "proposition-cbo-e-013": {
+      "metadata.epistemic.applicability": "Minimal ontological commitment: some condition bounds actualisation inside B1, not a commitment to the intrinsic nature of T0 or to an agent that selects outcomes. B0 is not a state of it.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L77",
+        "cbo282-ch04:books/v2/manuscript/04-what-can-be.md#L13-L15",
+        "cbo282-ch04:books/v2/manuscript/04-what-can-be.md#L90-L100",
+        "cbo282-ch04:books/v2/manuscript/04-what-can-be.md#L122-L124"
+      ]
+    },
+    "proposition-cbo-e-016": {
+      "metadata.epistemic.applicability": "Working hypothesis about deep created actualisation: predecessor plus governing created relations do not fix every outcome. Probabilistic predictions and their compatibility with this hypothesis do not identify ontic indeterminacy. Effective deterministic laws can coexist with the proposed underlying openness. Scope excludes claims that God lacks knowledge or that his operation is specified.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L80",
+        "cbo282-ch05:books/v2/manuscript/05-constrained-chance.md#L9-L29",
+        "cbo282-ch05:books/v2/manuscript/05-constrained-chance.md#L33-L41",
+        "cbo282-ch05:books/v2/manuscript/05-constrained-chance.md#L58-L69"
+      ]
+    },
+    "proposition-cbo-e-034": {
+      "metadata.epistemic.applicability": "Recognition and operation depend on what a compatible receiver can use. A distinction discarded for one receiver can matter to a different receiver or future use. Trace retained relations, receiver conditions, and provenance separately from individual continuity; neither equivalence nor transmission is by itself lineage.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L98",
+        "cbo282-ch08:books/v2/manuscript/08-organised-identity.md#L15-L42",
+        "cbo282-ch08:books/v2/manuscript/08-organised-identity.md#L46-L66"
+      ]
+    },
+    "proposition-cbo-e-038": {
+      "metadata.epistemic.applicability": "The four-stage grammar is a working articulation, not a time ordering of foundational facts or a ladder of substances. Higher-order identity is tested against matched persistence, whole-level consequence and multiple realisability. These criteria concern organisation within a domain; no inference to origination of B2 or B3.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L102",
+        "cbo282-ch08:books/v2/manuscript/08-organised-identity.md#L81-L104",
+        "cbo282-ch08:books/v2/manuscript/08-organised-identity.md#L110-L118"
+      ]
+    },
+    "proposition-cbo-e-039": {
+      "metadata.epistemic.applicability": "The next-order interface remains open: fifth stage, between-order interface, starting distinction for the next order, and recursive boundary are distinct candidate descriptions. Upward participation and downward constraint may both hold; neither resolves the classification or proves a universal mechanism.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L103",
+        "cbo282-ch08:books/v2/manuscript/08-organised-identity.md#L96-L108"
+      ]
+    },
+    "proposition-cbo-e-077": {
+      "metadata.epistemic.applicability": "Explicitly intrinsic constraints bound total admissibility; implicitly intrinsic constraints follow from an actual configuration. A history can change present reachability or tendency without changing the primitive order. Do not conflate this distinction with the unresolved question of what a creative act changes.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L142",
+        "cbo282-ch04:books/v2/manuscript/04-what-can-be.md#L55-L65"
+      ]
+    },
+    "proposition-cbo-e-122": {
+      "metadata.epistemic.applicability": "The author’s theological interpretation distinguishes definite constitution of capabilities, constraints and weighting from determinism of every created event. The substrate is not an agent and stochasticity is not moral choice. The work affirms divine government without settling the relation of knowledge and action to stochastic actualisation or prescribing a providential mechanism.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L188",
+        "cbo282-ch04:books/v2/manuscript/04-what-can-be.md#L88-L100",
+        "cbo282-ch05:books/v2/manuscript/05-constrained-chance.md#L51-L75"
+      ]
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-ch04",
+        "path": "books/v2/manuscript/04-what-can-be.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-ch05",
+        "path": "books/v2/manuscript/05-constrained-chance.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-ch08",
+        "path": "books/v2/manuscript/08-organised-identity.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    }
+  ],
+  "rehearsal": {
+    "operations": 525,
+    "unmodified": {
+      "validation_status": "invalid",
+      "validation_findings": [
+        {
+          "rule": "projection.missing",
+          "message": "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Use plan_metamodel_migration to assess the governed projection patch.",
+          "record_id": ""
+        }
+      ],
+      "approval_verified": false,
+      "proposal_revision": "51076094d98f6f31e25afe7c2b52fe9121483c6c907fde0c107f460f9d332be2"
+    },
+    "exact_projection_scratch": {
+      "validation_status": "valid",
+      "validation_findings": [],
+      "approval_verified": false,
+      "proposal_revision": "f03b56816a47638d82de2ddd98f03947f75b4044220bee4b514c08e5d6cafe1c"
+    },
+    "rs_base": "3bc70fe688015cd3dfc59dfd01a1dedaf28da625",
+    "scl_ref": "582330474192f9e8fc53a819bc0105fd175cc2cb"
+  }
+}
