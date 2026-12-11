@@ -1,0 +1,53 @@
+{
+  "status": "Unsigned preflight evidence, not a reviewer approval or a live proposal. Do not sign the pending-review placeholder or commit from this artifact.",
+  "rs_base_git": "3bc70fe688015cd3dfc59dfd01a1dedaf28da625",
+  "scl_git": "582330474192f9e8fc53a819bc0105fd175cc2cb",
+  "scope": "Only the add-only semantic projection. No canonical records, relationships, questions, archives, manuscript or historical pin repair; the 516-operation book proposal is separate.",
+  "replay": {
+    "request": {
+      "title": "Relational Substrate projection-only repair",
+      "origin": "ai-inferred",
+      "author": "Dot review draft",
+      "expected_revision": "d87884ca725bfaa345dd0376e09ef373e3beb95a7c692e2b1d24a81f005e6bcf",
+      "changes": [
+        {
+          "op": "amend_metamodel",
+          "patch": "add_shipped_semantic_projection",
+          "base_sha256": "49664fe1bcedb5760a908da4e293c3bed2f4b98ff22552dbb8ce6c3cebe8c0b5",
+          "candidate_sha256": "15944da87a365ca4689f3d2f08c9d57564fe61445ece98406e403806f64fed5d",
+          "foundations": [
+            "foundation-relational-substrate"
+          ]
+        }
+      ]
+    },
+    "expected_validation": {
+      "validation_status": "valid",
+      "validation_findings": [],
+      "approval_verified": false,
+      "required_approvals": [
+        "reviewer"
+      ]
+    },
+    "proposal_revision_in_rehearsal": "b0e9ba7da0e97f0d66c2e0d388e167d1c419486288fc118a331ce2c50767ee5f",
+    "candidate_model_revision": "ec45a60e73f1ca622b330fe9b6046d97712ecdba4ebc86e851aa2d96540e735e",
+    "actually_changed_paths": [
+      "meta/iomr-model/metamodel.json"
+    ],
+    "legacy_views_still_partial": [
+      "realisation-book",
+      "realisation-delivery",
+      "realisation-research",
+      "realisation-verification"
+    ],
+    "wrong_candidate_digest_result": "metamodel.patch_candidate"
+  },
+  "reviewer_next_step": "On the exact intended main base rerun plan_metamodel_migration and the single-change proposal/preview through SCL. Confirm the previews and partial views match, use the authorised reviewer workflow for that newly created proposal, and verify the governed transition before the book proposal. A GitHub merge or agreement in chat is not an SCL approval.",
+  "model_candidate": {
+    "review_git": "b5da4fc7dff5f23a278b865f7806412a280c2061",
+    "assembler": "meta/iomr-inputs/rs/assemble-cbo-current-review.py --checkpoint 516",
+    "operations": 516,
+    "sha256": "406d60a26236b5d8095d79176381fbfaaecfc6d39ef0319e484048c33f3ceaf6",
+    "structural_validation": "Valid on the disposable main copy with those exact planned schema bytes and the three pinned branch-only source files. No semantic approval."
+  }
+}
