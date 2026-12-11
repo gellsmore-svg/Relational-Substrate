@@ -1,0 +1,20 @@
+{
+  "service": "fe50769a42e4b53f289676919babdcaf906aa79a",
+  "refused_legacy_views": [
+    "realisation-book",
+    "realisation-delivery",
+    "realisation-research",
+    "realisation-verification"
+  ],
+  "review_base": "97fe478627903a1e77ff773db97d14da41f93cf6",
+  "historical_overlay": "752c1ae7ba579d534ac740a8910680d268a1e121",
+  "truth_reality_overlay": "71752a3408284ad556e8efeb18020ab0dcdac978",
+  "operation_count": 453,
+  "repaired_scratch_revision": "ec45a60e73f1ca622b330fe9b6046d97712ecdba4ebc86e851aa2d96540e735e",
+  "trusted_scratch_replay": "valid",
+  "proposal_revision": "d03f9490dd0e2c58b33462a006015bb2e93fa84886225976e1fec1dba3bdead0",
+  "candidate_revision": "784770d140eb6cc1617ac08650e1b1ea7e4eed7851e81e044ccefca5eccaa03c",
+  "validation": "valid",
+  "findings": [],
+  "approval_verified_for_candidate": false
+}
