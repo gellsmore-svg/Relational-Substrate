@@ -1,0 +1,76 @@
+{
+  "status": "Unapproved clarification to the existing coherence-material requirement. No proposition, warrant, adoption, pin or manuscript changes.",
+  "base": {
+    "checkpoint_sha256": "2df1e5b7683768f3633bbfca5dddab3bf64f7fc4216ca944a03a1b0fe7fdb493",
+    "b2_b3_overlay_sha256": "0fcaa6a3d6f72de8dc65e3a969ffc95e3c564802fd49976414ffcd21fcf5bfb2",
+    "operations": 505
+  },
+  "record_field_replacements": {
+    "requirement-cbo-coherence-material": {
+      "metadata.acceptance": "For a sampled factor identify the proposition, grounds, scope, adoption and distinct constraining effect; trace the constraints it imposes and its dependents. Distinguish duplicated from independent grounds and identify dissonance. No numeric confidence scoring substitutes for reasoning. For corroboration, distinguish separate reports from independently obtained grounds; trace shared observations, premises, methods and summaries where known. If independence cannot be established, do not count it as additional weight. Alternative interpretations of common evidence still remain useful. In a concrete reuse decision, distinguish author attribution, warrant and proposed use. Name the affected inference, alternatives and dependencies, where the use stops, and what would narrow, reopen or retract it. Show what changes if the factor is removed: structural reach, comparative discrimination or support may change independently. An agreed observation can constrain all accounts without preferring one; a central but conditional factor is not an established constraint.",
+      "metadata.evidence": [
+        "author-20261206:meta/iomr-inputs/cbo/author-direction-2026-12-06.md#Coherence material and uncertainty",
+        "rs-scope-20261206:meta/iomr-inputs/cbo/root-scope-direction-2026-12-06.md#Shared foundation and realisations",
+        "author-foundation-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Coherence factors as constraints",
+        "cbo282-ch10:books/v2/manuscript/10-why-relation-matters.md#L187-L193",
+        "rs-factor-admission-case:meta/iomr-inputs/rs/coherence-factor-admission-worked-review.md#L5-L10",
+        "rs-otr-factor-admission:research-methods/open-thetical-research.md#L115-L125"
+      ]
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "rs-factor-admission-case",
+        "path": "meta/iomr-inputs/rs/coherence-factor-admission-worked-review.md",
+        "ref": "3fff6b291ebdbcb38132869c4053ff3ceae8cff6"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "rs-otr-factor-admission",
+        "path": "research-methods/open-thetical-research.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-cbo-coherence-material-depends_on-proposition-cbo-e-068",
+        "from": "requirement-cbo-coherence-material",
+        "to": "proposition-cbo-e-068",
+        "type": "depends_on",
+        "rationale": "Use the book’s scoped admission definition to distinguish a retained position from an inference allowed to reuse it. This is a definitional dependency, not evidence for any candidate factor."
+      }
+    }
+  ],
+  "worked_check": {
+    "evidence": "rs-factor-admission-case:meta/iomr-inputs/rs/coherence-factor-admission-worked-review.md#L28-L35",
+    "execution": "Cases staged for semantic review; this amendment does not claim to have run an independent evaluation."
+  },
+  "rehearsal": {
+    "operations": 508,
+    "unmodified": {
+      "proposal_revision": "4735ddace70b038cb6584d3be8b2f55409c22165df8b3ff68c4f390dd097de69",
+      "approval_verified": false,
+      "validation_status": "invalid",
+      "validation_findings": [
+        {
+          "rule": "projection.missing",
+          "message": "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Copy it from the shipped 2.1.0 schema as a reviewed configuration edit.",
+          "record_id": ""
+        }
+      ]
+    },
+    "scratch": {
+      "proposal_revision": "5944ecec3359e94d2c2389c2ffc6d53fb49c3890790b349bb1a0aa210e5aa7a8",
+      "approval_verified": false,
+      "validation_status": "valid",
+      "validation_findings": []
+    },
+    "scl_ref": "b771e31fc4d9da619f1bdb3c08bb36d9865165be",
+    "note": "No proposal applied. The shipped 2.1.0 projection was added only to the test copy."
+  }
+}
