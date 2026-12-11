@@ -1,0 +1,152 @@
+{
+  "status": "Unapproved comparative-warrant overlay. No status change, inheritance of warrants, or new publication gate.",
+  "base_assembly_sha256": "2df1e5b7683768f3633bbfca5dddab3bf64f7fc4216ca944a03a1b0fe7fdb493",
+  "record_field_replacements": {
+    "proposition-cbo-e-127": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L193",
+        "rs-b2-b3-warrant:meta/iomr-inputs/rs/b2-b3-comparative-warrant-review.md#L9"
+      ],
+      "metadata.epistemic.warrants": [
+        {
+          "kind": "empirical",
+          "grounds": [
+            "rs-b2-b3-warrant:meta/iomr-inputs/rs/b2-b3-comparative-warrant-review.md#L9"
+          ],
+          "applicability": "Hampton’s controlled memory-test choice task in the two studied rhesus macaques.",
+          "rationale": "Chosen versus mandatory test performance and declining under probe conditions support a narrow example of memory-sensitive responding, not subjective recollection or personhood."
+        },
+        {
+          "kind": "unresolved",
+          "grounds": [],
+          "rationale": "This source does not ground every anticipation, planning or problem-solving claim in E-127, or generalise beyond the tested task. The broader claim requires separately scoped studies."
+        }
+      ]
+    },
+    "requirement-cbo-boundaries": {
+      "metadata.acceptance": "An assessment considers sparse repertoires, plants or machines as appropriate and distinguishes functional cognition from subjective experience without using either as a personhood test. For a human already in view, the absence or loss of a capability’s expression (including in infancy, dementia or profound disability) never downgrades personhood or dignity. Capability-origin evidence and the standing of the individual must remain separate. For an animal memory-choice task, identify the behavioural result and the limits of any inference to first-person experience, moral accountability or origination."
+    },
+    "requirement-cbo-sufficiency": {
+      "metadata.acceptance": "The multicellularity example is reported as organisational novelty, with explicit limits on what it demonstrates about agency; operation through a substrate is not sufficient evidence of origination by it. For a relevant non-book research application, record the same underlying distinction and its grounds without imposing an editorial workflow. For a preregistered theory test of human visual access, distinguish which predictions were challenged from any further inference about subjective experience, ultimate constitution or B3 origination."
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "rs-b2-b3-warrant",
+        "path": "meta/iomr-inputs/rs/b2-b3-comparative-warrant-review.md",
+        "ref": "c78c19b05ce8b4e5c00cc6c48e489ac7707fe4ee"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-b2-b3-audit",
+        "path": "books/v2/analysis/v2.8.2-comparative-evidential-audit.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-cbo-b3-visual-access-predictions",
+        "name": "Specific neural predictions of human visual access were challenged",
+        "type": "Proposition",
+        "description": "In the preregistered Cogitate visual-perception study, some results matched predictions and others challenged parts of both tested neural theories; for example, the tested prediction of ignition at stimulus offset generally did not hold.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "cbo282-b2-b3-audit:books/v2/analysis/v2.8.2-comparative-evidential-audit.md#L133-L134",
+            "rs-b2-b3-warrant:meta/iomr-inputs/rs/b2-b3-comparative-warrant-review.md#L10"
+          ],
+          "epistemic": {
+            "statement_type": "observation",
+            "adoption": "provisional",
+            "attribution": [
+              "cbo282-b2-b3-audit:books/v2/analysis/v2.8.2-comparative-evidential-audit.md#L133-L134"
+            ],
+            "roles": [
+              "cbo:empirical-observation"
+            ],
+            "applicability": "The reported visual tasks and preregistered predictions, not the ontology or origin of subjective experience.",
+            "warrants": [
+              {
+                "kind": "empirical",
+                "grounds": [
+                  "rs-b2-b3-warrant:meta/iomr-inputs/rs/b2-b3-comparative-warrant-review.md#L10"
+                ],
+                "applicability": "The study’s measurement and contrasts for the reported task.",
+                "rationale": "The observed departure constrains a tested prediction without excluding every version of either theory, or establishing a competing ontology."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-cbo-boundaries-depends_on-proposition-cbo-e-127",
+        "from": "requirement-cbo-boundaries",
+        "to": "proposition-cbo-e-127",
+        "type": "depends_on",
+        "rationale": "The animal memory-choice evidence exercises the distinction between function and subjective experience; no personhood criterion follows."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "requirement-cbo-sufficiency-depends_on-proposition-cbo-b3-visual-access-predictions",
+        "from": "requirement-cbo-sufficiency",
+        "to": "proposition-cbo-b3-visual-access-predictions",
+        "type": "depends_on",
+        "rationale": "The observed theory test exercises the distinction between a result about access and a conclusion about origination."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-b3-visual-access-predictions-depends_on-proposition-cbo-e-155",
+        "from": "proposition-cbo-b3-visual-access-predictions",
+        "to": "proposition-cbo-e-155",
+        "type": "depends_on",
+        "rationale": "Place the bounded result in the shared observed column. This relationship specifies review context, not a transfer of empirical warrant."
+      }
+    }
+  ],
+  "checks": {
+    "unchanged": [
+      "proposition-cbo-e-111",
+      "proposition-cbo-e-114",
+      "proposition-cbo-e-126",
+      "proposition-cbo-e-132",
+      "proposition-cbo-e-158"
+    ],
+    "review_cases": "The paired worked checkpoint in the pinned warrant review remains an unrun semantic evaluation."
+  },
+  "rehearsal": {
+    "operations": 505,
+    "unmodified": {
+      "proposal_revision": "3fe4882cae72972c7333f4cde7a7a2b8eeb2c25f1e2baaec98637378bfd92a45",
+      "validation_status": "invalid",
+      "validation_findings": [
+        {
+          "rule": "projection.missing",
+          "message": "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Copy it from the shipped 2.1.0 schema as a reviewed configuration edit.",
+          "record_id": ""
+        }
+      ],
+      "approval_verified": false
+    },
+    "scratch": {
+      "proposal_revision": "b549b24db60780673d17b543b09d99721acf06dd3e6128f5973f32dd39d334c2",
+      "validation_status": "valid",
+      "validation_findings": [],
+      "approval_verified": false
+    },
+    "scl_ref": "b771e31fc4d9da619f1bdb3c08bb36d9865165be",
+    "note": "Only the shipped projection was supplied on the disposable copy. Neither validation approved or applied anything."
+  }
+}
