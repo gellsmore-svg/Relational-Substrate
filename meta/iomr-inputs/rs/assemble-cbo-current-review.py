@@ -1,0 +1,107 @@
+"""Assemble the unapproved CBO/RS 499-operation checkpoint to stdout.
+
+Run from the RS review checkout with the reviewed SCL libraries:
+  PYTHONPATH=/path/to/SCL/src/tooling python meta/iomr-inputs/rs/assemble-cbo-current-review.py > /tmp/cbo-review.json
+
+SCL replay ref: b771e31fc4d9da619f1bdb3c08bb36d9865165be.
+This assembles a review input. It does not validate, apply or approve it.
+The CBO 2.8.2 source pin and the earlier 486-operation checkpoint stay intact.
+"""
+import argparse
+from collections import Counter
+import hashlib
+import json
+from pathlib import Path
+import sys
+
+DIRECTORY = Path('meta/iomr-inputs/rs')
+BASE = ('assemble-rs-review.py', 'a83024c0763e54eae98215a1e9f4da488270e494')
+OVERLAYS = (
+    ('cbo-ch02-10-epistemic-coverage-amendment.json', '744e22146d2b43079a7cb18ad910443f34413991', 491),
+    ('cbo-appendix-b-candidate-amendment.json', 'b436a3db624252ed7528763155f3d43ea1f260ce', 496),
+    ('cbo-e12-question-amendment.json', 'a66ce4b07565dc6261a97bdde5031bb26de20bbd', 499),
+)
+
+def pinned_bytes(path, expected):
+    data = path.read_bytes()
+    sha = hashlib.sha1(f'blob {len(data)}\0'.encode() + data).hexdigest()
+    if sha != expected:
+        raise ValueError(f'Input drift at {path.name}: expected {expected}, found {sha}')
+    return data
+
+def index(ops, operation, key, id_field):
+    result = {}
+    for op in ops:
+        if op['op'] != operation:
+            continue
+        node = op[key]
+        identifier = node[id_field]
+        if identifier in result:
+            raise ValueError(f'Duplicate {operation}: {identifier}')
+        result[identifier] = node
+    return result
+
+def replace_fields(lookup, replacements):
+    for key, fields in replacements.items():
+        for field, value in fields.items():
+            node = lookup[key]
+            *parents, leaf = field.split('.')
+            for part in parents:
+                node = node[part]
+            if leaf not in node:
+                raise ValueError(f'Unexpected replacement of absent field: {key}.{field}')
+            node[leaf] = value
+
+def assemble(root):
+    from scl.foundations import foundation_violation
+    from scl.service import ModelService
+
+    base_path = root / DIRECTORY / BASE[0]
+    pinned = pinned_bytes(base_path, BASE[1])
+    namespace = {'__file__': str(base_path), '__name__': 'revision_pinned_base'}
+    exec(compile(pinned, str(base_path), 'exec'), namespace)
+    ops = namespace['assemble'](root)['changes']
+    for name, sha, expected_count in OVERLAYS:
+        delta = json.loads(pinned_bytes(root / DIRECTORY / name, sha))
+        replace_fields(index(ops, 'add_record', 'record', 'id'), delta.get('record_field_replacements', {}))
+        replace_fields(index(ops, 'add_question', 'question', 'Question'), delta.get('question_field_replacements', {}))
+        ops.extend(delta['changes'])
+        if len(ops) != expected_count:
+            raise ValueError(f'Expected {expected_count} operations after {name}, found {len(ops)}')
+
+    index(ops, 'add_record', 'record', 'id')
+    index(ops, 'add_relationship', 'relationship', 'id')
+    index(ops, 'declare_source', 'source', 'alias')
+    questions = index(ops, 'add_question', 'question', 'Question')
+    e12 = Counter(
+        anchor.rsplit('#L', 1)[-1]
+        for question in questions.values() if question['Status'] == 'open'
+        for anchor in question['Evidence'].split('; ')
+        if anchor.startswith('cbo282-appendix-e12:')
+    )
+    if len(questions) != 25 or e12 != Counter({'652': 1, '653': 1, '654': 1, '655': 1}):
+        raise ValueError('Unexpected question count or missing/duplicate open E.12 source')
+
+    # Keep existing classifications even when the live projection is missing.
+    # Validation, not this script, determines whether the target supports them.
+    snapshot = ModelService(root).storage.load()
+    nodes = dict(snapshot.by_id)
+    links = {link['id']: link for link in snapshot.relationships}
+    for op in ops:
+        if foundation_violation(snapshot, op, nodes, links):
+            op['foundation_change'] = True
+        if op['op'] == 'add_record':
+            nodes[op['record']['id']] = op['record']
+        if op['op'] == 'add_relationship':
+            links[op['relationship']['id']] = op['relationship']
+    return {'title': 'CBO and RS model review: 11 December checkpoint', 'changes': ops}
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
+    args = parser.parse_args()
+    try:
+        rendered = json.dumps(assemble(args.root.resolve()), ensure_ascii=False, indent=2) + '\n'
+    except (OSError, ValueError, KeyError) as exc:
+        parser.exit(2, f'{exc}\n')
+    sys.stdout.buffer.write(rendered.encode())
