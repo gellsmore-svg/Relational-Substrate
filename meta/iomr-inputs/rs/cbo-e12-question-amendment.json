@@ -1,0 +1,102 @@
+{
+  "status": "Unapproved explicit question coverage. No conclusion, claim promotion or new gate. Existing requirement references for author decisions 11 and 13 are preserved.",
+  "assembly": "Apply after the 496-operation Appendix B checkpoint. Preserve the original decision-register evidence; replace only the named question fields, then append the changes.",
+  "question_field_replacements": {
+    "What may engineered systems and laboratory organisational novelty establish about B1 reach?": {
+      "Evidence": "cbo:meta/iomr-inputs/cbo/evidence.md#Capability boundaries; cbo282-appendix-e12:books/v2/manuscript/21-appendix-e-ontology.md#L654",
+      "Context": "Author decision 13 and E.12. Assess whether a defined system exercises the positive B2 repertoire, and distinguish designed configuration, external control and autonomous operation. A machine built by persons may inform conditions of expression; its existence does not establish spontaneous B1 origination. Tier 2 laboratory findings are tracked separately under E-168.",
+      "Question": "How do engineered autonomous systems bear on the positive B2 criteria?"
+    },
+    "Does a creative act change admissibility, reachability, or both?": {
+      "Evidence": "cbo:meta/iomr-inputs/cbo/evidence.md#Review and unresolved matters; cbo282-appendix-e12:books/v2/manuscript/21-appendix-e-ontology.md#L655",
+      "Context": "Author decision 11; E.12 explicitly carries forward E.11. Distinguish adding admissible possibilities from changing the paths or reachability among possibilities already allowed; both remain open. A formal representation describes the thesis and does not itself prove what a creative act does."
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-appendix-e12",
+        "path": "books/v2/manuscript/21-appendix-e-ontology.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "How should observed laboratory organisational novelty change the estimate of B1’s reach towards the B2 repertoire?",
+        "Context": "E-168 and author decisions 2/13. Establish the observed kind, scale and persistence of organisational novelty and which positive B2 capabilities it bears on. Evidence can alter comparative estimates without showing origination of an integrated whole-agent repertoire. Individually assess independent evidence and significant adverse examples.",
+        "Raised by": "RS model review, carried over from CBO 2.8.2",
+        "Date raised": "2026-12-11",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "None",
+        "Resolution": "unresolved",
+        "Evidence": "cbo282-appendix-e12:books/v2/manuscript/21-appendix-e-ontology.md#L652"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "What observation of integrated agency would a given sufficiency hypothesis lead us to expect under specified conditions?",
+        "Context": "E-167 and author decision 1. State the candidate hypothesis and independently justify expected observation, access and detection sensitivity under the specified timescales and population sizes. This supplies an input to assessing E-160, not an independent proof of discontinuity.",
+        "Raised by": "RS model review, carried over from CBO 2.8.2",
+        "Date raised": "2026-12-11",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "None",
+        "Resolution": "unresolved",
+        "Evidence": "cbo282-appendix-e12:books/v2/manuscript/21-appendix-e-ontology.md#L653"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "source": "cbo282-appendix-e12:books/v2/manuscript/21-appendix-e-ontology.md#L652",
+      "route": "New focused register entry; retains E-168 and supporting audit."
+    },
+    {
+      "source": "cbo282-appendix-e12:books/v2/manuscript/21-appendix-e-ontology.md#L653",
+      "route": "New focused register entry; retains E-167 and separate higher-level question on the comparative weight of E-160."
+    },
+    {
+      "source": "cbo282-appendix-e12:books/v2/manuscript/21-appendix-e-ontology.md#L654",
+      "route": "Narrow the existing decision 13 register entry to engineering; no duplicate."
+    },
+    {
+      "source": "cbo282-appendix-e12:books/v2/manuscript/21-appendix-e-ontology.md#L655",
+      "route": "Reuse the existing E.11 / author decision 11 question; no duplicate."
+    }
+  ],
+  "checks_not_performed": [
+    "No scientific finding independently re-evaluated; no fresh-session semantic evaluation."
+  ],
+  "rehearsal": {
+    "operations": 499,
+    "unique_questions": 25,
+    "unmodified": {
+      "proposal_id": "proposal-fc37c2b937939f7b2c462e22",
+      "proposal_revision": "28d9f4d8a3c8ad012cf22b25fc592244c7941b80b663f180e7120b7e154d2d5c",
+      "validation_status": "invalid",
+      "validation_findings": [
+        {
+          "rule": "projection.missing",
+          "message": "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Copy it from the shipped 2.1.0 schema as a reviewed configuration edit.",
+          "record_id": ""
+        }
+      ],
+      "approval_verified": false
+    },
+    "scratch": {
+      "proposal_id": "proposal-8ef7f2d70b04d5fb96854819",
+      "proposal_revision": "15e4b65086de9f94d6c12533be1a85928f11d57d6b7c875a03d12eaed80a5b98",
+      "validation_status": "valid",
+      "validation_findings": [],
+      "approval_verified": false
+    },
+    "scl_ref": "b771e31fc4d9da619f1bdb3c08bb36d9865165be",
+    "note": "Projection supplied only on the disposable copy. No canonical changes."
+  }
+}
