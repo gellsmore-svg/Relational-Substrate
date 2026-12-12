@@ -1,0 +1,33 @@
+{
+  "status": "Unapproved repair to carry forward an existing M2.6/M2.7 review decision about E-059’s standing in the book.",
+  "input_547_sha256": "41c1ea041315e1836cb50711e6852b4c12744657ed9ac059466b5a6b6cf5b70b",
+  "provenance": {
+    "m27_combined_ref": "3bc70fe688015cd3dfc59dfd01a1dedaf28da625",
+    "m27_runner": "meta/iomr-inputs/rs/rehearse_m27_combined.py",
+    "historical_runner_ref": "752c1ae7ba579d534ac740a8910680d268a1e121",
+    "historical_runner": "scripts/rehearse-m26-slice.py"
+  },
+  "record_field_replacements": {
+    "proposition-cbo-e-059": {
+      "metadata.epistemic.adoption": "undetermined",
+      "metadata.epistemic.applicability": "Historical first-edition mechanism family; the vorton remains a technical-volume candidate, not a premise of CBO 2.8.2. Appendix B reports structural results conditional on an assumed geometry; no measured number was obtained, and the special case used for fermion behaviour and charge quantisation remains unproven."
+    }
+  },
+  "changes": [],
+  "guard": "Keep existing status, evidence, warrant, and historical roles. Undetermined is neither disproved nor a current book commitment.",
+  "rehearsal": {
+    "surface": "SCL preview_change records, disposable repaired checkout. No language-model consumer evaluated.",
+    "scl_ref": "582330474192f9e8fc53a819bc0105fd175cc2cb",
+    "operations": 547,
+    "before": {
+      "proposal_revision": "2775c64f275d0309afb701338d48163c80095dfe0cbeb0f0b8b46354452aa4b4",
+      "adoption": "provisional"
+    },
+    "after": {
+      "proposal_revision": "f942dfe0a1af23110d3282816625b923c6442d8f5d221d457e4a91598f9345b7",
+      "adoption": "undetermined"
+    },
+    "validation_status": "valid",
+    "approval_verified": false
+  }
+}
