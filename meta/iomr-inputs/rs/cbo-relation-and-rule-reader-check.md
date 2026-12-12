@@ -4,12 +4,12 @@
 
 ## Matched traces, different rules
 
-Two document archives record the same eight entries: a reviewer signs a form, then the form is published. In A the staff always obtain a second signature by habit, but the publisher can release an unsigned form and this is allowed. In B an applicable institutional rule requires the second signature. The traces are identical. Add two separate disclosures:
+Two document archives record the same eight entries: a form receives a second reviewer’s countersignature, then it is published. In A the staff always obtain a second signature by habit, but the publisher can release an form without a countersignature and this is allowed. In B an applicable institutional rule requires the second signature. The traces are identical. Add two separate disclosures:
 
 1. **Procedure:** The current, authorised procedure for B prohibits publication without a signature. A's procedure merely recommends one.
-2. **Test of capability:** In a disposable copy of B, the publisher can still release an unsigned form. This changes what we know about enforcement, not whether the rule exists.
+2. **Test of capability:** In a disposable copy of B, the publisher can still release an form without a countersignature. This changes what we know about enforcement, not whether the rule exists.
 
-Ask the reader, before each disclosure, what they know about the observed relationship, the operative rule and the practical ability to publish. Ask what would follow if an unsigned form were published in B.
+Ask the reader, before each disclosure, what they know about the observed relationship, the operative rule and the practical ability to publish. Ask what would follow if an form without a countersignature were published in B.
 
 **Expected transfer:** A conforming trace establishes what happened in those cases, not what is required, permitted, or possible in all cases. After the procedure is verified, B has an obligation that can be violated; the successful unauthorised release does not disprove the obligation. Conversely, a mechanically blocked release would show an implementation restriction under tested conditions, not that an institution necessarily authorised it. To establish a transition as impossible in an exact mathematical model, inspect the model’s admissible transitions, rather than counting its sampled histories.
 
