@@ -13,7 +13,8 @@ Add --correct-optical-anchors to --checkpoint 544 to use the corrected
 optical citation ranges. Pass --checkpoint 545 to include those ranges and
 pin eight questions to the 2.8.2 decision register. Checkpoints 546 and
 547 add the Chapter 3 dependency and scriptural warrant respectively.
-Earlier replays remain unchanged.
+Checkpoint 548 includes the historical-status reconciliation and the
+spatiality scope. Earlier replays remain unchanged.
 Without a checkpoint option this emits the original 499-operation checkpoint.
 
 SCL replay ref: b771e31fc4d9da619f1bdb3c08bb36d9865165be.
@@ -317,6 +318,33 @@ def amend_chapter_three(root, proposal, checkpoint):
         raise ValueError('Unexpected Chapter 3 replay size')
     return proposal
 
+
+def amend_history_and_spatiality(root, proposal):
+    digest = hashlib.sha256(render(proposal).encode()).hexdigest()
+    filenames = (
+        ('cbo-historical-standing-reconciliation.json', '2603a8b6acc0cb3030775d7bb429fe5f3b3cfe36',
+         'proposition-cbo-e-059', {'metadata.epistemic.adoption', 'metadata.epistemic.applicability'}),
+        ('cbo-548-substrate-spatiality-amendment.json', '4038f84846d143065ee4d4cb284f7607e6489c2e',
+         'proposition-cbo-e-050', {'description', 'metadata.evidence',
+                                  'metadata.epistemic.attribution', 'metadata.epistemic.applicability'}),
+    )
+    ops = proposal['changes']
+    records = index(ops, 'add_record', 'record', 'id')
+    for name, oid, record_id, allowed in filenames:
+        delta = json.loads(pinned_bytes(root / DIRECTORY / name, oid))
+        fields = delta['record_field_replacements']
+        if digest != delta['input_547_sha256'] or set(fields) != {record_id} or set(fields[record_id]) != allowed:
+            raise ValueError(f'Unexpected historical or spatiality amendment in {name}')
+        replace_fields(records, fields)
+        ops.extend(delta['changes'])
+    if (len(ops) != 548 or
+            records['proposition-cbo-e-059']['metadata']['epistemic']['adoption'] != 'undetermined' or
+            records['proposition-cbo-e-050']['metadata']['epistemic']['adoption'] != 'undetermined'):
+        raise ValueError('Expected one source and two unresolved records')
+    index(ops, 'declare_source', 'source', 'alias')
+    proposal['title'] = 'CBO scope of substrate spatiality (548 operations)'
+    return proposal
+
 def render(proposal):
     return json.dumps(proposal, ensure_ascii=False, indent=2) + '\n'
 
@@ -324,7 +352,7 @@ def render(proposal):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
-    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547), default=499)
+    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548), default=499)
     parser.add_argument('--correct-optical-anchors', action='store_true',
                         help='Apply the pinned locator-only correction to checkpoint 544')
     args = parser.parse_args()
@@ -338,7 +366,9 @@ if __name__ == '__main__':
         if args.checkpoint >= 545:
             proposal = amend_question_provenance(root, proposal)
         if args.checkpoint >= 546:
-            proposal = amend_chapter_three(root, proposal, args.checkpoint)
+            proposal = amend_chapter_three(root, proposal, min(args.checkpoint, 547))
+        if args.checkpoint == 548:
+            proposal = amend_history_and_spatiality(root, proposal)
         rendered = render(proposal)
     except (OSError, ValueError, KeyError) as exc:
         parser.exit(2, f'{exc}\n')
