@@ -1,0 +1,47 @@
+{
+  "title": "Candidate: limits of creaturely inquiry (12 Dec 2026)",
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "author-epistemic-boundary-20261212",
+        "path": "meta/iomr-inputs/rs/author-epistemic-boundary-direction-2026-12-12.md",
+        "ref": "444a0c761e4cc0a6f3f1676c550a4a72a59ca776"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-creaturely-inquiry-boundary",
+        "type": "Proposition",
+        "name": "Limits of creaturely inquiry",
+        "description": "Scripture affirms limits to creaturely knowledge; inquiry may help identify those limits. Explore without assuming universal knowability or prematurely declaring particular subjects unknowable. B1 is a candidate region of inquiry, not an established cutoff; the distinction between mathematical description, mediated intervention and ontological access must be retained.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "author-epistemic-boundary-20261212:meta/iomr-inputs/rs/author-epistemic-boundary-direction-2026-12-12.md#candidate-principle"
+          ],
+          "epistemic": {
+            "statement_type": "inference",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Author accepted the principle as a candidate. The existence of limits is an adopted metaphysical premise; particular limits and scriptural applicability require separate examination."
+              }
+            ],
+            "roles": [
+              "cbo:ontological-inference"
+            ],
+            "attribution": [
+              "author-epistemic-boundary-20261212:meta/iomr-inputs/rs/author-epistemic-boundary-direction-2026-12-12.md"
+            ],
+            "applicability": "Research methodology and limits of creaturely access; no assertion that any particular physical threshold is established."
+          }
+        }
+      }
+    }
+  ]
+}
