@@ -1,0 +1,14 @@
+# CBO 2.8.2: identity, carriage and agency source review
+
+This unapproved overlay adds 33 direct manuscript spans to 23 existing Appendix E propositions. It introduces three source declarations and reuses the existing Chapter 12 alias. It changes no proposition wording, warrant, adoption or decision. Manuscript authority remains `d2084057006cc8cea61c244f848b9e74996c8a9a`. The Chapter 3 review remains the proposed starting point for author discussion.
+
+| Source | What the direct anchors make visible | What they do not establish |
+| --- | --- | --- |
+| Chapter 6, E-018–021 and E-092 | Equivalence relative to a reachable consequence, individual lineage, and retention in present relations are different claims. Restoring function, form or equivalence need not restore the individual. | What physically carries individual continuity; that a history which still has consequences is necessarily recoverable. |
+| Chapter 7, E-043–046, E-089 and E-165–166 | Carriage preserves dependency; reception requires a consequence, not mere arrival. Propagation, retention and transduction are complementary modes, not mandatory stages. A compatible receiver can reconstruct a distinction without recovering the original individual. | A common mechanism across domains or an account of origination. The stronger recursive T-C-R claim is a hypothesis, not a result of the optics. |
+| Chapter 11, E-110, E-113, E-117, E-132–133, E-158 and E-168 | Shared life and the animal repertoire are separate explanatory targets on the author's reading. The chapter treats lab novelty as adverse evidence to weigh, not dismiss, and limits its negative search finding to the search performed. | Impossibility of whole-agent origination, or that taxonomic rank, size or a single performance identifies the boundary. |
+| Chapter 12, E-019, E-091, E-111, E-127, E-132 and E-146 | Physical lineage is a structural analogy for continuing personhood, not its definition. Observed capacities and the author's account of accountability are distinct. | That a performance test determines personhood, or that observed behaviour alone decides moral answerability. |
+
+The 551-operation replay directly anchors 18 of 22 manuscript files overall and 17 of 22 through a proposition, using the same counting rule as the 548 audit. These are file-level locator counts, not complete claim coverage or a judgement that the claims are warranted. Chapter 7's distinct organiser/coherer roles and its several senses of “enables” are not separately formalised by this attribution pass. The optical overstatement is not used as an attribution for E-164.
+
+Replay with `assemble-cbo-current-review.py --checkpoint 551`. Candidate SHA-256: `473963ce5e5739244f7cb7c33c3ea6c1fadfd407944c9e18dc5e773e2dd4940b`. SCL preview on a disposable projection-repaired copy of `3bc70fe`: valid, zero findings, approval not verified. Live validation still requires the governed projection repair. Nothing was applied.

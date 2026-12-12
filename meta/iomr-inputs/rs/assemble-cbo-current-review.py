@@ -345,6 +345,31 @@ def amend_history_and_spatiality(root, proposal):
     proposal['title'] = 'CBO scope of substrate spatiality (548 operations)'
     return proposal
 
+def amend_direct_chapter_sources(root, proposal):
+    digest = hashlib.sha256(render(proposal).encode()).hexdigest()
+    name = 'cbo-551-identity-carriage-agency-source-amendment.json'
+    delta = json.loads(pinned_bytes(root / DIRECTORY / name, '480da32cb93942c4cf641e795e42b637635507f1'))
+    changes = delta['changes']
+    fields = delta['record_field_replacements']
+    if (digest != delta['input_548_sha256'] or len(fields) != 23
+            or len(changes) != 3 or {op['op'] for op in changes} != {'declare_source'}):
+        raise ValueError('Unexpected 551 chapter-source scope')
+    ops = proposal['changes']
+    records = index(ops, 'add_record', 'record', 'id')
+    for record_id, patch in fields.items():
+        if (set(patch) != {'metadata.evidence', 'metadata.epistemic.attribution'}
+                or set(records[record_id]['metadata']['evidence']) - set(patch['metadata.evidence'])
+                or set(records[record_id]['metadata']['epistemic']['attribution']) - set(patch['metadata.epistemic.attribution'])):
+            raise ValueError('Chapter attribution may not remove an existing citation or change warrant')
+    replace_fields(records, fields)
+    ops.extend(changes)
+    index(ops, 'declare_source', 'source', 'alias')
+    if len(ops) != 551:
+        raise ValueError('Expected three new direct manuscript sources')
+    proposal['title'] = 'CBO identity, carriage and agency source review (551 operations)'
+    return proposal
+
+
 def render(proposal):
     return json.dumps(proposal, ensure_ascii=False, indent=2) + '\n'
 
@@ -352,7 +377,7 @@ def render(proposal):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
-    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548), default=499)
+    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551), default=499)
     parser.add_argument('--correct-optical-anchors', action='store_true',
                         help='Apply the pinned locator-only correction to checkpoint 544')
     args = parser.parse_args()
@@ -367,8 +392,10 @@ if __name__ == '__main__':
             proposal = amend_question_provenance(root, proposal)
         if args.checkpoint >= 546:
             proposal = amend_chapter_three(root, proposal, min(args.checkpoint, 547))
-        if args.checkpoint == 548:
+        if args.checkpoint >= 548:
             proposal = amend_history_and_spatiality(root, proposal)
+        if args.checkpoint == 551:
+            proposal = amend_direct_chapter_sources(root, proposal)
         rendered = render(proposal)
     except (OSError, ValueError, KeyError) as exc:
         parser.exit(2, f'{exc}\n')

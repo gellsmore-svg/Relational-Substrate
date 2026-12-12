@@ -1,0 +1,289 @@
+{
+  "input_548_sha256": "25debb834c95265b743e905f442a4731d906a87dc36b92a3d971c9989059baa7",
+  "purpose": "Direct chapter attribution only for 23 existing propositions. No change in warrants, wording, adoption, claim direction or author decision. Section coverage is not complete claim coverage.",
+  "record_field_replacements": {
+    "proposition-cbo-e-018": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L82",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L23-L45"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L82",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L23-L45"
+      ]
+    },
+    "proposition-cbo-e-019": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L83",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L49-L60",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L150-L154"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L83",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L49-L60",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L150-L154"
+      ]
+    },
+    "proposition-cbo-e-020": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L84",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L53-L60"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L84",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L53-L60"
+      ]
+    },
+    "proposition-cbo-e-021": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L85",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L84-L90",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L55-L65"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L85",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L84-L90",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L55-L65"
+      ]
+    },
+    "proposition-cbo-e-043": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L107",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L11-L25",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L93-L101"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L107",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L11-L25",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L93-L101"
+      ]
+    },
+    "proposition-cbo-e-044": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L108",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L133-L143"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L108",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L133-L143"
+      ]
+    },
+    "proposition-cbo-e-045": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L109",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L145-L164"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L109",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L145-L164"
+      ]
+    },
+    "proposition-cbo-e-046": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L110",
+        "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L52-L54",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L45-L53",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L135-L143"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L110",
+        "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L52-L54",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L45-L53",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L135-L143"
+      ]
+    },
+    "proposition-cbo-e-089": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L154",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L198-L210",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L212-L224"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L154",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L198-L210",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L212-L224"
+      ]
+    },
+    "proposition-cbo-e-091": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L156",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L91-L95"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L156",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L91-L95"
+      ]
+    },
+    "proposition-cbo-e-092": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L157",
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L462",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L62-L68"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L157",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L62-L68"
+      ]
+    },
+    "proposition-cbo-e-110": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L176",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L19-L21",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L91-L95"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L176",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L19-L21",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L91-L95"
+      ]
+    },
+    "proposition-cbo-e-111": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L177",
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L509",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L77-L101",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L150-L160"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L177",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L77-L101",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L150-L160"
+      ]
+    },
+    "proposition-cbo-e-113": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L179",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L9-L21"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L179",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L9-L21"
+      ]
+    },
+    "proposition-cbo-e-117": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L183",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L165-L171"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L183",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L165-L171"
+      ]
+    },
+    "proposition-cbo-e-127": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L193",
+        "rs-b2-b3-warrant:meta/iomr-inputs/rs/b2-b3-comparative-warrant-review.md#L9",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L133-L138"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L193",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L133-L138"
+      ]
+    },
+    "proposition-cbo-e-132": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L198",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L165-L171",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L168-L176"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L198",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L165-L171",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L168-L176"
+      ]
+    },
+    "proposition-cbo-e-133": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L199",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L147-L161"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L199",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L147-L161"
+      ]
+    },
+    "proposition-cbo-e-146": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L213",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L190-L200",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L168-L170"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L213",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L190-L200",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L168-L170"
+      ]
+    },
+    "proposition-cbo-e-158": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L226",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L163-L167"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L226",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L163-L167"
+      ]
+    },
+    "proposition-cbo-e-165": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L233",
+        "rs-optical-warrant-pilot:meta/iomr-inputs/rs/tcr-optical-warrant-pilot.md#L13-L14",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L49-L60",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L45-L53"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L233",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L49-L60",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L45-L53"
+      ]
+    },
+    "proposition-cbo-e-166": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L234",
+        "rs-optical-warrant-pilot:meta/iomr-inputs/rs/tcr-optical-warrant-pilot.md#L18-L19",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L188-L210"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L234",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L188-L210"
+      ]
+    },
+    "proposition-cbo-e-168": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L236",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L163-L171"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L236",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L163-L171"
+      ]
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-ch06",
+        "path": "books/v2/manuscript/06-identity-through-change.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-ch07",
+        "path": "books/v2/manuscript/07-transmit-carry-receive.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-ch11",
+        "path": "books/v2/manuscript/11-life.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    }
+  ]
+}
