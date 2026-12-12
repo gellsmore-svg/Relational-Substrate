@@ -10,7 +10,8 @@ Pass --checkpoint 522 for the Chapter 9 clock review, or 525 to add the
 Chapter 4, 5 and 8 source-scope review. Use 529 or 531 for finite-model
 warrants, and 544 to include the three programme-local requirements.
 Add --correct-optical-anchors to --checkpoint 544 to use the corrected
-optical citation ranges. Earlier and uncorrected replays remain unchanged.
+optical citation ranges. Pass --checkpoint 545 to include those ranges and
+pin eight questions to the 2.8.2 decision register. Earlier replays remain unchanged.
 Without a checkpoint option this emits the original 499-operation checkpoint.
 
 SCL replay ref: b771e31fc4d9da619f1bdb3c08bb36d9865165be.
@@ -246,6 +247,33 @@ def correct_optical_anchors(root, proposal):
             raise ValueError(f'Optical edit is not locator-only for {key}')
     return proposal
 
+
+def amend_question_provenance(root, proposal):
+    """Use exact 2.8.2 decision-register anchors without resolving any questions."""
+    delta = json.loads(pinned_bytes(
+        root / DIRECTORY / 'cbo-545-question-provenance-amendment.json',
+        'eee0cadf03ac9ef51123a22c3054d7f51b6d0b14'))
+    if hashlib.sha256(render(proposal).encode()).hexdigest() != delta['input_544_corrected_sha256']:
+        raise ValueError('Question provenance requires the exact corrected 544 replay')
+    ops = proposal['changes']
+    questions = index(ops, 'add_question', 'question', 'Question')
+    fields = delta['question_field_replacements']
+    if len(fields) != 8 or any(
+        'Evidence' not in edits or set(edits) - {'Evidence', 'Context'}
+        for edits in fields.values()
+    ):
+        raise ValueError('Unexpected question-provenance replacement')
+    if (len(delta['changes']) != 1 or delta['changes'][0]['op'] != 'declare_source'
+            or delta['changes'][0]['source']['alias'] != 'cbo282-author-decisions'):
+        raise ValueError('Expected only the author-decision source declaration')
+    replace_fields(questions, fields)
+    ops.extend(delta['changes'])
+    index(ops, 'declare_source', 'source', 'alias')
+    if len(ops) != 545 or len(questions) != 26:
+        raise ValueError('Unexpected question-provenance replay size')
+    proposal['title'] = 'CBO question-provenance review (545 operations)'
+    return proposal
+
 def render(proposal):
     return json.dumps(proposal, ensure_ascii=False, indent=2) + '\n'
 
@@ -253,7 +281,7 @@ def render(proposal):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
-    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544), default=499)
+    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545), default=499)
     parser.add_argument('--correct-optical-anchors', action='store_true',
                         help='Apply the pinned locator-only correction to checkpoint 544')
     args = parser.parse_args()
@@ -261,9 +289,11 @@ if __name__ == '__main__':
         parser.error('--correct-optical-anchors requires --checkpoint 544')
     try:
         root = args.root.resolve()
-        proposal = assemble(root, args.checkpoint)
-        if args.correct_optical_anchors:
+        proposal = assemble(root, min(args.checkpoint, 544))
+        if args.correct_optical_anchors or args.checkpoint == 545:
             proposal = correct_optical_anchors(root, proposal)
+        if args.checkpoint == 545:
+            proposal = amend_question_provenance(root, proposal)
         rendered = render(proposal)
     except (OSError, ValueError, KeyError) as exc:
         parser.exit(2, f'{exc}\n')
