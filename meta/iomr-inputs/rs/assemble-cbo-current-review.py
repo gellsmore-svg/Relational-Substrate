@@ -438,6 +438,27 @@ def amend_fossil_chronology(root, proposal):
     return proposal
 
 
+def amend_b2_organisational_novelty(root, proposal):
+    path = root / DIRECTORY / 'cbo-560-b2-organisational-novelty-amendment.json'
+    delta = json.loads(pinned_bytes(path, '2338bfb1ae8b877d2d8cac4b45f5c56399d5072f'))
+    if hashlib.sha256(render(proposal).encode()).hexdigest() != delta['input_559_sha256']:
+        raise ValueError('Organisational novelty requires the exact 559 replay')
+    ops = proposal['changes']
+    fields = delta['record_field_replacements']
+    if ({key: set(patch) for key, patch in fields.items()} != {
+            'proposition-cbo-e-156': {'metadata.evidence', 'metadata.epistemic.warrants'},
+            'proposition-cbo-e-168': {'metadata.evidence', 'metadata.epistemic.applicability'},
+        } or [o['op'] for o in delta['changes']] != ['declare_source']):
+        raise ValueError('Expected scoped positive evidence without deciding B2 origination')
+    replace_fields(index(ops, 'add_record', 'record', 'id'), fields)
+    ops.extend(delta['changes'])
+    index(ops, 'declare_source', 'source', 'alias')
+    if len(ops) != 560:
+        raise ValueError('Expected one additional source')
+    proposal['title'] = 'CBO Chapter 11 organisational novelty warrant (560 operations)'
+    return proposal
+
+
 def render(proposal):
     return json.dumps(proposal, ensure_ascii=False, indent=2) + '\n'
 
@@ -445,7 +466,7 @@ def render(proposal):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
-    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555, 557, 559), default=499)
+    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555, 557, 559, 560), default=499)
     parser.add_argument('--correct-optical-anchors', action='store_true',
                         help='Apply the pinned locator-only correction to checkpoint 544')
     args = parser.parse_args()
@@ -468,8 +489,10 @@ if __name__ == '__main__':
             proposal = amend_front_and_appendix_sources(root, proposal)
         if args.checkpoint >= 557:
             proposal = amend_chapter_ten_comparison(root, proposal)
-        if args.checkpoint == 559:
+        if args.checkpoint >= 559:
             proposal = amend_fossil_chronology(root, proposal)
+        if args.checkpoint == 560:
+            proposal = amend_b2_organisational_novelty(root, proposal)
         rendered = render(proposal)
     except (OSError, ValueError, KeyError) as exc:
         parser.exit(2, f'{exc}\n')

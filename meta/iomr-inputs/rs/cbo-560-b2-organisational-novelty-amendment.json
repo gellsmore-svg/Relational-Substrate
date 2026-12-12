@@ -1,0 +1,45 @@
+{
+  "input_559_sha256": "e4260debdda3912ba844161f92ac37a6c6a7cb78bf9946db43e163599d0e7eaf",
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo-b2-organisational-novelty-source",
+        "path": "meta/iomr-inputs/rs/cbo-ch11-organisational-novelty-source-check.md",
+        "ref": "61eb016442173bd2895a37c1f7e2f1c27242d964"
+      }
+    }
+  ],
+  "record_field_replacements": {
+    "proposition-cbo-e-156": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L224",
+        "cbo-b2-organisational-novelty-source:meta/iomr-inputs/rs/cbo-ch11-organisational-novelty-source-check.md#L7",
+        "cbo-b2-organisational-novelty-source:meta/iomr-inputs/rs/cbo-ch11-organisational-novelty-source-check.md#L9"
+      ],
+      "metadata.epistemic.warrants": [
+        {
+          "kind": "empirical",
+          "grounds": [
+            "cbo-b2-organisational-novelty-source:meta/iomr-inputs/rs/cbo-ch11-organisational-novelty-source-check.md#L7"
+          ],
+          "applicability": "Millimetre-scale cluster growth and increased mechanical toughness in the studied already-clonal multicellular yeast populations compared with their ancestor.",
+          "rationale": "The reported size and toughness changes support substantial higher-order organisational novelty under selection in the tested system. They do not test whether the integrated animal repertoire can originate from non-animal life."
+        },
+        {
+          "kind": "unresolved",
+          "grounds": [],
+          "rationale": "This warrant covers the named yeast results; other organisms, environments and kinds of organisational novelty require separate assessment."
+        }
+      ]
+    },
+    "proposition-cbo-e-168": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L236",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L163-L171",
+        "cbo-b2-organisational-novelty-source:meta/iomr-inputs/rs/cbo-ch11-organisational-novelty-source-check.md#L9"
+      ],
+      "metadata.epistemic.applicability": "Open question about how evidence of substantial lab organisational novelty changes estimates of B1 reach. The demonstrated transition in already-multicellular yeast bears directly on organisation. Extension to integrated animal agency requires a further bridge; the study does not furnish a negative test of agency origination."
+    }
+  }
+}
