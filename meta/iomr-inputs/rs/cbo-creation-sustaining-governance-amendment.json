@@ -1,0 +1,26 @@
+{
+  "status": "Unapproved current-manuscript anchors for creation, sustaining and governance. Does not propose new Scripture translation, textual authority or physical mechanism.",
+  "input_548_sha256": "25debb834c95265b743e905f442a4731d906a87dc36b92a3d971c9989059baa7",
+  "update_record_evidence_append": {
+    "proposition-created-world": [
+      "cbo282-ch16:books/v2/manuscript/16-one-world-many-kinds.md#L11-L15",
+      "cbo282-ch16:books/v2/manuscript/16-one-world-many-kinds.md#L34-L39"
+    ]
+  },
+  "record_field_replacements": {
+    "proposition-cbo-e-122": {
+      "metadata.epistemic.applicability": "The author’s theological interpretation distinguishes the creation and constitution of capabilities from the continuing sustaining of created existence and the governing of admissible or favoured behaviour. None is the same as determining every created event. The substrate is not an agent and stochasticity is not moral choice. The manuscript affirms divine government but does not fix its mechanism or the relation of divine knowledge and action to stochastic actualisation."
+    }
+  },
+  "changes": [],
+  "review_limit": "E-119’s capability dependency and operational enablement are relations among created domains, not synonyms for the Creator’s sustaining activity. The threefold reading is a scope distinction across existing records, not a new list of primitives.",
+  "rehearsal": {
+    "operations": 548,
+    "validation_target": "Disposable checkout of 3bc70fe with exact projection repair",
+    "scl_ref": "582330474192f9e8fc53a819bc0105fd175cc2cb",
+    "validation_status": "valid",
+    "validation_findings": [],
+    "approval_verified": false,
+    "proposal_revision": "5f867d5a440485ed5fdc075d9a3a9e8c22653d696acbd70ee7e073b03537a2ea"
+  }
+}
