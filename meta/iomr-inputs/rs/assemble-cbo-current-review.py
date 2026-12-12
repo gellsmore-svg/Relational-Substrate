@@ -11,7 +11,9 @@ Chapter 4, 5 and 8 source-scope review. Use 529 or 531 for finite-model
 warrants, and 544 to include the three programme-local requirements.
 Add --correct-optical-anchors to --checkpoint 544 to use the corrected
 optical citation ranges. Pass --checkpoint 545 to include those ranges and
-pin eight questions to the 2.8.2 decision register. Earlier replays remain unchanged.
+pin eight questions to the 2.8.2 decision register. Checkpoints 546 and
+547 add the Chapter 3 dependency and scriptural warrant respectively.
+Earlier replays remain unchanged.
 Without a checkpoint option this emits the original 499-operation checkpoint.
 
 SCL replay ref: b771e31fc4d9da619f1bdb3c08bb36d9865165be.
@@ -274,6 +276,47 @@ def amend_question_provenance(root, proposal):
     proposal['title'] = 'CBO question-provenance review (545 operations)'
     return proposal
 
+
+def amend_chapter_three(root, proposal, checkpoint):
+    """Replay the scoped dependency and optionally the scriptural warrant."""
+    digest = hashlib.sha256(render(proposal).encode()).hexdigest()
+    dep = json.loads(pinned_bytes(root / DIRECTORY / 'cbo-546-ch03-dependency-amendment.json', '381f50e5b599bd27918df884a04177a65f916641'))
+    if digest != dep['input_545_sha256']:
+        raise ValueError('Chapter 3 changes require the exact 545 replay')
+    ops = proposal['changes']
+    ops.extend(dep['changes'])
+    links = index(ops, 'add_relationship', 'relationship', 'id')
+    expectation = dep['review_expectations']
+    dependants = {r['from'] for r in links.values()
+                  if r['type'] == 'depends_on' and r['to'] == expectation['withhold']}
+    if dependants != set(expectation['reconsider_exclusion']) or dependants.intersection(expectation['do_not_retract']):
+        raise ValueError('Unexpected scope of Chapter 3 dependency')
+    proposal['title'] = 'CBO Chapter 3 dependency pilot (546 operations)'
+    if checkpoint == 547:
+        src = json.loads(pinned_bytes(root / DIRECTORY / 'cbo-547-ch03-theological-source-amendment.json', '3a942934444deb40a25cf338c16576715e968e20'))
+        if digest != src['input_545_sha256']:
+            raise ValueError('Chapter 3 warrant requires the exact 545 replay')
+        items = index(ops, 'add_record', 'record', 'id')
+        fields = src['record_field_replacements']
+        target = 'proposition-cbo-e-027'
+        if set(fields) != {target} or set(fields[target]) != {
+            'metadata.evidence', 'metadata.epistemic.attribution', 'metadata.epistemic.warrants'
+        }:
+            raise ValueError('Unexpected Chapter 3 warrant scope')
+        replace_fields(items, fields)
+        e = items[target]['metadata']['epistemic']
+        grounds = {ref for warrant in e['warrants'] for ref in warrant['grounds']}
+        if (e['adoption'] != 'adopted' or e['statement_type'] != 'premise'
+                or {warrant['kind'] for warrant in e['warrants']} != {'revelation', 'unresolved'}
+                or grounds.intersection(e['attribution'])):
+            raise ValueError('Chapter 3 changes conflate attribution, warrant or adoption')
+        ops.extend(src['changes'])
+        index(ops, 'declare_source', 'source', 'alias')
+        proposal['title'] = 'CBO Chapter 3 theological source and dependency (547 operations)'
+    if len(ops) != checkpoint:
+        raise ValueError('Unexpected Chapter 3 replay size')
+    return proposal
+
 def render(proposal):
     return json.dumps(proposal, ensure_ascii=False, indent=2) + '\n'
 
@@ -281,7 +324,7 @@ def render(proposal):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
-    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545), default=499)
+    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547), default=499)
     parser.add_argument('--correct-optical-anchors', action='store_true',
                         help='Apply the pinned locator-only correction to checkpoint 544')
     args = parser.parse_args()
@@ -290,10 +333,12 @@ if __name__ == '__main__':
     try:
         root = args.root.resolve()
         proposal = assemble(root, min(args.checkpoint, 544))
-        if args.correct_optical_anchors or args.checkpoint == 545:
+        if args.correct_optical_anchors or args.checkpoint >= 545:
             proposal = correct_optical_anchors(root, proposal)
-        if args.checkpoint == 545:
+        if args.checkpoint >= 545:
             proposal = amend_question_provenance(root, proposal)
+        if args.checkpoint >= 546:
+            proposal = amend_chapter_three(root, proposal, args.checkpoint)
         rendered = render(proposal)
     except (OSError, ValueError, KeyError) as exc:
         parser.exit(2, f'{exc}\n')
