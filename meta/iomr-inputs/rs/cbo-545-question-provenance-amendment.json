@@ -1,0 +1,56 @@
+{
+  "status": "Unapproved question provenance amendment. Keeps existing owner, status, blocking labels and resolution fields unchanged.",
+  "input_544_corrected_sha256": "6913ed50bec3fb489aaa76a31e8c395a47ed3ab99cdd2ea8a3e05ddbcf03c7ad",
+  "source_note": "The pinned decision register is drafting history and a record of questions, not a substitute for the manuscript or approval. Its implicit-acceptance convention does not authorise applying an IOMR proposal.",
+  "question_field_replacements": {
+    "How much evidential weight may the Genesis/discontinuity correspondence carry?": {
+      "Evidence": "cbo282-author-decisions:books/v2/analysis/v2.8.2-author-decisions.md#L9-L18; cbo282-appendix-e12:books/v2/manuscript/21-appendix-e-ontology.md#L653"
+    },
+    "Which terminology and B2 boundaries are ready for explicit author confirmation?": {
+      "Evidence": "cbo282-author-decisions:books/v2/analysis/v2.8.2-author-decisions.md#L22-L42"
+    },
+    "Should the collaborative correction sit in Chapter 2 or Appendix B only?": {
+      "Evidence": "cbo282-author-decisions:books/v2/analysis/v2.8.2-author-decisions.md#L44"
+    },
+    "Does a creative act change admissibility, reachability, or both?": {
+      "Evidence": "cbo282-author-decisions:books/v2/analysis/v2.8.2-author-decisions.md#L48; cbo282-appendix-e12:books/v2/manuscript/21-appendix-e-ontology.md#L655"
+    },
+    "What is the intended scope of fundamentally stochastic actualisation?": {
+      "Evidence": "cbo282-author-decisions:books/v2/analysis/v2.8.2-author-decisions.md#L50; cbo282-author-decisions:books/v2/analysis/v2.8.2-author-decisions.md#L61"
+    },
+    "How do engineered autonomous systems bear on the positive B2 criteria?": {
+      "Evidence": "cbo282-author-decisions:books/v2/analysis/v2.8.2-author-decisions.md#L42; cbo282-author-decisions:books/v2/analysis/v2.8.2-author-decisions.md#L52; cbo282-appendix-e12:books/v2/manuscript/21-appendix-e-ontology.md#L654"
+    },
+    "Which evidence substitutions or contrary readings need further checking?": {
+      "Evidence": "cbo282-author-decisions:books/v2/analysis/v2.8.2-author-decisions.md#L56-L58; cbo282-author-decisions:books/v2/analysis/v2.8.2-author-decisions.md#L69",
+      "Context": "Decisions 14–15 and item 18: peregrine substitution and the omitted dolphin lead are documented; the optical dissent was located but not assessed. Item 18 separately records three later fact-checks and resulting qualifications. Preserve this difference; do not reopen or close a check merely because it is mentioned."
+    },
+    "What has had a full human readability pass, and which tiers should be refreshed next?": {
+      "Evidence": "cbo282-author-decisions:books/v2/analysis/v2.8.2-author-decisions.md#L60-L67",
+      "Context": "Decisions 16–17 report a full drafting/readability pass on Chapters 1, 5, 9, 13, 14 and 15 and that all three tiers were refreshed to 2.8.2. These are reported work, not independent evidence of a full human line-by-line read or author acceptance. Check any later human review and whether the current decision is to retain or trim the tier lengths, not to assume the 2.8.2 refresh is still undone."
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-author-decisions",
+        "path": "books/v2/analysis/v2.8.2-author-decisions.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    }
+  ],
+  "rehearsal": {
+    "operations": 545,
+    "questions": 26,
+    "revised_questions": 8,
+    "checked_citation_occurrences": 14,
+    "rs_base": "3bc70fe688015cd3dfc59dfd01a1dedaf28da625",
+    "scl_ref": "582330474192f9e8fc53a819bc0105fd175cc2cb",
+    "validation_target": "Disposable checkout with exact projection repair; live unchanged",
+    "validation_status": "valid",
+    "validation_findings": [],
+    "approval_verified": false,
+    "proposal_revision": "a832ac8df94e090d9150cb2de0a5a2eaed3642c0001125d58570b728a4542145"
+  }
+}
