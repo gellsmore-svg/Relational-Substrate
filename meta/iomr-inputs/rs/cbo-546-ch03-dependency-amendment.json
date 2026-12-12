@@ -1,0 +1,41 @@
+{
+  "status": "Unapproved dependency pilot for Chapter 3. This edge is about the author’s reason for rejecting A and C, not a global refutation or a warrant upgrade.",
+  "input_545_sha256": "3e8e110a7a1102ce36534d519ae40640d3b6c1104d9e94d468ab79b019df5ee5",
+  "changes": [
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-e-029-depends_on-proposition-cbo-e-027",
+        "type": "depends_on",
+        "from": "proposition-cbo-e-029",
+        "to": "proposition-cbo-e-027",
+        "rationale": "Only E-029’s recorded exclusion of A and C in the author’s theological route depends on E-027 (cbo282-ch03:books/v2/manuscript/03-relation-before-things.md#L65). Withhold the premise and that exclusion no longer follows by this route. The observations and separate conditional comparison remain examinable; the comparison itself leaves C open (L73–L75). This edge supplies no empirical or mechanistic warrant."
+      }
+    }
+  ],
+  "review_expectations": {
+    "withhold": "proposition-cbo-e-027",
+    "reconsider_exclusion": [
+      "proposition-cbo-e-029"
+    ],
+    "do_not_retract": [
+      "proposition-cbo-e-010",
+      "proposition-cbo-e-011",
+      "proposition-cbo-e-028",
+      "proposition-cbo-e-030",
+      "proposition-cbo-e-031"
+    ],
+    "limit": "Do not treat no direct dependency here as proof of independence across the entire book. E-028 remains a provisional hypothesis, neither established by E-027 nor logically refuted by withholding it."
+  },
+  "rehearsal": {
+    "operations": 546,
+    "rs_base": "3bc70fe688015cd3dfc59dfd01a1dedaf28da625",
+    "scl_ref": "582330474192f9e8fc53a819bc0105fd175cc2cb",
+    "validation_target": "Disposable checkout with exact projection repair; live unchanged",
+    "validation_status": "valid",
+    "validation_findings": [],
+    "approval_verified": false,
+    "proposal_revision": "58463925e73b5ebdd3833357765709fef76d5ee31c5856a27761772aab5ceefd",
+    "checked": "Exact incoming depends_on set for E-027 in this candidate and named non-dependants. Not a test of general logical entailment."
+  }
+}
