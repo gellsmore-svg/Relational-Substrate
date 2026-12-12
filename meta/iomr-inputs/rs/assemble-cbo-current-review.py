@@ -397,6 +397,26 @@ def amend_front_and_appendix_sources(root, proposal):
     return proposal
 
 
+def amend_chapter_ten_comparison(root, proposal):
+    delta = json.loads(pinned_bytes(root / DIRECTORY / 'cbo-557-ch10-comparative-form-amendment.json', '7e6519b2784aed90ef6d1cd4ec30b9c9a7d023e1'))
+    if hashlib.sha256(render(proposal).encode()).hexdigest() != delta['input_555_sha256']:
+        raise ValueError('Chapter 10 comparison requires the exact 555 replay')
+    ops = proposal['changes']
+    fields = delta['record_field_replacements']
+    if (set(fields) != {'proposition-cbo-e-030'}
+            or any(set(patch) != {'metadata.evidence', 'metadata.epistemic.attribution'} for patch in fields.values())
+            or [o['op'] for o in delta['changes']] != ['add_record', 'add_relationship']):
+        raise ValueError('Unexpected Chapter 10 scope')
+    replace_fields(index(ops, 'add_record', 'record', 'id'), fields)
+    ops.extend(delta['changes'])
+    index(ops, 'add_record', 'record', 'id')
+    index(ops, 'add_relationship', 'relationship', 'id')
+    if len(ops) != 557:
+        raise ValueError('Expected one comparative inference and one dependency')
+    proposal['title'] = 'CBO Chapter 10 conditional form comparison (557 operations)'
+    return proposal
+
+
 def render(proposal):
     return json.dumps(proposal, ensure_ascii=False, indent=2) + '\n'
 
@@ -404,7 +424,7 @@ def render(proposal):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
-    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555), default=499)
+    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555, 557), default=499)
     parser.add_argument('--correct-optical-anchors', action='store_true',
                         help='Apply the pinned locator-only correction to checkpoint 544')
     args = parser.parse_args()
@@ -423,8 +443,10 @@ if __name__ == '__main__':
             proposal = amend_history_and_spatiality(root, proposal)
         if args.checkpoint >= 551:
             proposal = amend_direct_chapter_sources(root, proposal)
-        if args.checkpoint == 555:
+        if args.checkpoint >= 555:
             proposal = amend_front_and_appendix_sources(root, proposal)
+        if args.checkpoint == 557:
+            proposal = amend_chapter_ten_comparison(root, proposal)
         rendered = render(proposal)
     except (OSError, ValueError, KeyError) as exc:
         parser.exit(2, f'{exc}\n')

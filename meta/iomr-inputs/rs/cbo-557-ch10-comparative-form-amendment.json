@@ -1,0 +1,67 @@
+{
+  "input_555_sha256": "66eace20847ae1779ee91d1a236107db9b9672a9c6cca3ba8ac8ea456f94547f",
+  "changes": [
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-cbo-ch10-conditional-form-economy",
+        "type": "Proposition",
+        "name": "Chapter 10: conditional continuity-of-form advantage",
+        "description": "Other things being equal, a constitutively relational physical base can avoid a separate bridge of form charged to accounts whose basic entities are individuated independently of constitutive relations. The comparison does not remove the debt of explaining novel capability or choose a specific substrate mechanism.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "cbo282-ch10:books/v2/manuscript/10-why-relation-matters.md#L17-L35",
+            "cbo282-ch10:books/v2/manuscript/10-why-relation-matters.md#L48-L56",
+            "cbo282-ch10:books/v2/manuscript/10-why-relation-matters.md#L137-L151",
+            "cbo282-ch10:books/v2/manuscript/10-why-relation-matters.md#L153-L161"
+          ],
+          "epistemic": {
+            "statement_type": "inference",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "This is the author’s comparative argument, not independent evidence. A comparison must account for the specific rival’s existing powers, fields or form, and for the relation-first account’s own ground of compatibility and capability transitions."
+              }
+            ],
+            "roles": [
+              "cbo:ontological-inference"
+            ],
+            "attribution": [
+              "cbo282-ch10:books/v2/manuscript/10-why-relation-matters.md#L17-L35",
+              "cbo282-ch10:books/v2/manuscript/10-why-relation-matters.md#L48-L56",
+              "cbo282-ch10:books/v2/manuscript/10-why-relation-matters.md#L137-L151",
+              "cbo282-ch10:books/v2/manuscript/10-why-relation-matters.md#L153-L161"
+            ],
+            "applicability": "Other things being equal, under the shared observations and when the rival actually lacks constitutive relations at its base. Other-directed powers or constitutive forms narrow or remove the particular contrast; both accounts retain their own explanatory debts. The formal distinction between support and origination is not an empirical decision about either. This record is Chapter 10 prose, not an Appendix E number or a second route to exclude Chapter 3’s C family."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-ch10-conditional-form-economy-depends_on-proposition-cbo-e-030",
+        "type": "depends_on",
+        "from": "proposition-cbo-ch10-conditional-form-economy",
+        "to": "proposition-cbo-e-030",
+        "rationale": "The fixed-debt comparison requires charging every account for the common structure that explains interoperability. This is a dependence of the fair cost comparison, not evidence of the specific RS mechanism. Withholding common cost accounting undermines the comparison; it does not reverse the ordering."
+      }
+    }
+  ],
+  "record_field_replacements": {
+    "proposition-cbo-e-030": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L94",
+        "cbo282-ch10:books/v2/manuscript/10-why-relation-matters.md#L19-L31"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L94",
+        "cbo282-ch10:books/v2/manuscript/10-why-relation-matters.md#L19-L31"
+      ]
+    }
+  }
+}
