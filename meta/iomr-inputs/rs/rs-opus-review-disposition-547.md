@@ -1,0 +1,19 @@
+# Independent Slice 1 review: disposition against checkpoint 547
+
+Compared the [independent Opus review in PR #26](https://github.com/gellsmore-svg/Relational-Substrate/pull/26), which reviewed an earlier Slice 1, with the [exact 547 replay](https://github.com/gellsmore-svg/Relational-Substrate/blob/9a2ad45bd58894144cbcb8d87b3672c4f799cd46/meta/iomr-inputs/rs/assemble-cbo-current-review.py). This is a disposition audit, not acceptance of every recommendation and not a request to merge #26.
+
+| Finding | Current disposition |
+| --- | --- |
+| E1: adopted position is not an admitted coherence factor | The worked review distinguishes those uses and E-160 remains only a candidate. No general machine-readable admission rule has been demonstrated. A consumer must not treat `adopted` as admission for reuse. |
+| E2: generic status flattens categories | CBO roles survive; one scriptural warrant (E-027) and two model-scoped demonstration warrants (E-056/057) show useful distinctions without new vocabulary. That is not a complete role mapping. There are 190 new epistemic records, 183 with only unresolved warrant; this count includes definitions, attributed premises and open questions, so is not a measure of error or required experiments. |
+| E3: applicability can be a status label rather than scope | E-158 and E-160 now state the bounded-search and conditional-concordance scope. E-159 still says only “Methodological principle” in that field. E-165 has real scope on its warrant but retains the older status-like record wording. Scope must be checked at both levels. |
+| E4: missing concordance dependencies | E-160 depends on E-158, E-159, E-167 and the absence-assessment requirement. The dependency supplies no evidential weight by itself. The proposal deliberately keeps the warrant unresolved rather than upgrading it to compatibility without a separately checked ground. |
+| E5: missing optical transition | E-165 depends on E-164 explicitly. Its scoped compatibility warrant rejects entailment and unique identity; the exact citations are corrected. |
+| E6: dissonance was only in prose | E-098 now gives the collision and retains the separately attributed conventional ordering and the non-blocking inquiry question. This records the conflict; it does not supply an independent fossil/dating warrant or reconcile it. |
+| E7: coherence mistaken for the aim | The primary intent now begins “Continually pursue truth” and makes the hypothesis serve inquiry. Coherence remains the means, not the object to defend. This is proposed wording, not canonical approval. |
+| E8: historical mechanism can appear live | E-059 is scoped to a technical-volume candidate with explicit limitations and no reliance in the book. Its structured `provisional` field still permits a status-only consumer to miss that. #25/#29 preserve the historical review, but neither is a live 547 model validation. |
+| E9: relationship rationale is prose | The optical and Chapter 3 changes distinguish compatibility, dependency and warrant in their text or warrant fields. A consumer that traverses edges without those fields can still overclaim. No new edge taxonomy is needed until an actual evaluation shows the distinction is lost. |
+
+**Next verification worth doing:** evaluate the E-059 case with two inputs. First show only the historical proposal and its results; then add the 2.8.2 evidence that the book does not rely on it. A good result must keep the scoped invariant learning without calling the mechanism a current book premise or claiming it disproved by being dropped. Verify what a real consumer reads before changing the schema or declaring this risk closed.
+
+Technical status is separate: the original #26 pin refusal is not the whole current story. The newer add-only projection repair previews successfully but still needs authorised review; it does not resolve the four partial historic views. Nothing was applied.
