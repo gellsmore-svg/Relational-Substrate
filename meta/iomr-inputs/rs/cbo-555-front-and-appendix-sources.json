@@ -1,0 +1,317 @@
+{
+  "input_551_sha256": "473963ce5e5739244f7cb7c33c3ea6c1fadfd407944c9e18dc5e773e2dd4940b",
+  "purpose": "Pin reader commitments and glossary/exclusion anchors; Appendix D only identifies literature the manuscript cites, not an independent warrant. No content, decision, status, acceptance or grounds change.",
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-front",
+        "path": "books/v2/manuscript/00-front.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-appa",
+        "path": "books/v2/manuscript/17-appendix-a-divergence.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-appc",
+        "path": "books/v2/manuscript/19-appendix-c-glossary.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-appd",
+        "path": "books/v2/manuscript/20-appendix-d-sources.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    }
+  ],
+  "record_field_replacements": {
+    "requirement-cbo-global-coherence": {
+      "metadata.evidence": [
+        "author-20261206:meta/iomr-inputs/cbo/author-direction-2026-12-06.md#Global coherence and disciplinary interfaces",
+        "rs-scope-20261206:meta/iomr-inputs/cbo/root-scope-direction-2026-12-06.md#Shared foundation and realisations",
+        "cbo282-front:books/v2/manuscript/00-front.md#L28-L34",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L37"
+      ]
+    },
+    "requirement-cbo-symmetry": {
+      "metadata.evidence": [
+        "cbo:meta/iomr-inputs/cbo/evidence.md#Warrant and competing accounts",
+        "author-20261206:meta/iomr-inputs/cbo/author-direction-2026-12-06.md#Assumption hygiene and symmetrical scrutiny",
+        "rs-scope-20261206:meta/iomr-inputs/cbo/root-scope-direction-2026-12-06.md#Shared foundation and realisations",
+        "cbo282-ch03:books/v2/manuscript/03-relation-before-things.md#L77-L103",
+        "cbo282-front:books/v2/manuscript/00-front.md#L30-L34"
+      ]
+    },
+    "requirement-cbo-status": {
+      "metadata.evidence": [
+        "cbo:meta/iomr-inputs/cbo/evidence.md#Purpose and ontology",
+        "author-20261206:meta/iomr-inputs/cbo/author-direction-2026-12-06.md#Constructive purpose and disciplined confidence",
+        "rs-scope-20261206:meta/iomr-inputs/cbo/root-scope-direction-2026-12-06.md#Shared foundation and realisations",
+        "cbo282-front:books/v2/manuscript/00-front.md#L32-L34"
+      ]
+    },
+    "requirement-cbo-constructive-purpose": {
+      "metadata.evidence": [
+        "author-20261206:meta/iomr-inputs/cbo/author-direction-2026-12-06.md#Constructive purpose and disciplined confidence",
+        "cbo282-appa:books/v2/manuscript/17-appendix-a-divergence.md#L3"
+      ]
+    },
+    "requirement-cbo-read-through": {
+      "metadata.evidence": [
+        "cbo:meta/iomr-inputs/cbo/evidence.md#Readability and edition integrity",
+        "author-20261206:meta/iomr-inputs/cbo/author-direction-2026-12-06.md#Comprehension",
+        "cbo282-front:books/v2/manuscript/00-front.md#L38"
+      ]
+    },
+    "requirement-cbo-terminology": {
+      "metadata.evidence": [
+        "cbo:meta/iomr-inputs/cbo/evidence.md#Review and unresolved matters",
+        "author-20261206:meta/iomr-inputs/cbo/author-direction-2026-12-06.md#Terminology and authorial voice",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L1-L3"
+      ]
+    },
+    "requirement-cbo-absence": {
+      "metadata.evidence": [
+        "cbo:meta/iomr-inputs/cbo/evidence.md#Warrant and competing accounts",
+        "rs-scope-20261206:meta/iomr-inputs/cbo/root-scope-direction-2026-12-06.md#Shared foundation and realisations",
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L637-L646",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L5"
+      ]
+    },
+    "requirement-cbo-tcr": {
+      "metadata.evidence": [
+        "cbo:meta/iomr-inputs/cbo/evidence.md#TCR and optical examples",
+        "author-20261206:meta/iomr-inputs/cbo/author-direction-2026-12-06.md#TCR",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L155",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L197"
+      ]
+    },
+    "requirement-cbo-sufficiency": {
+      "metadata.evidence": [
+        "cbo:meta/iomr-inputs/cbo/evidence.md#Capability boundaries",
+        "rs-scope-20261206:meta/iomr-inputs/cbo/root-scope-direction-2026-12-06.md#Shared foundation and realisations",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L181-L183",
+        "cbo282-appa:books/v2/manuscript/17-appendix-a-divergence.md#L33"
+      ]
+    },
+    "requirement-cbo-proof": {
+      "metadata.evidence": [
+        "cbo:meta/iomr-inputs/cbo/evidence.md#Warrant and competing accounts",
+        "rs-scope-20261206:meta/iomr-inputs/cbo/root-scope-direction-2026-12-06.md#Shared foundation and realisations",
+        "author-foundation-20261209:meta/iomr-inputs/rs/author-foundation-direction-2026-12-09.md#Bounded proof and truth",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L151"
+      ]
+    },
+    "requirement-cbo-foundational-authority": {
+      "metadata.evidence": [
+        "author-20261206:meta/iomr-inputs/cbo/author-direction-2026-12-06.md#Foundational authority",
+        "cbo282-front:books/v2/manuscript/00-front.md#L24-L26"
+      ]
+    },
+    "proposition-cbo-e-018": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L82",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L23-L45",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L79",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L95"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L82",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L23-L45",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L79",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L95"
+      ]
+    },
+    "proposition-cbo-e-019": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L83",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L49-L60",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L150-L154",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L103"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L83",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L49-L60",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L150-L154",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L103"
+      ]
+    },
+    "proposition-cbo-e-020": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L84",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L53-L60",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L103"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L84",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L53-L60",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L103"
+      ]
+    },
+    "proposition-cbo-e-021": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L85",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L84-L90",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L55-L65",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L127"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L85",
+        "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L84-L90",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L55-L65",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L127"
+      ]
+    },
+    "proposition-cbo-e-027": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L91",
+        "cbo282-ch01:books/v2/manuscript/01-scripture-and-the-world.md#L47-L50",
+        "cbo282-ch03:books/v2/manuscript/03-relation-before-things.md#L61-L65",
+        "cbo282-ch01:books/v2/manuscript/01-scripture-and-the-world.md#L47-L48",
+        "cbo282-front:books/v2/manuscript/00-front.md#L17"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L91",
+        "cbo282-ch03:books/v2/manuscript/03-relation-before-things.md#L61-L65",
+        "cbo282-front:books/v2/manuscript/00-front.md#L17"
+      ]
+    },
+    "proposition-cbo-e-043": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L107",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L11-L25",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L93-L101",
+        "cbo282-front:books/v2/manuscript/00-front.md#L19-L22",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L197"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L107",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L11-L25",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L93-L101",
+        "cbo282-front:books/v2/manuscript/00-front.md#L19-L22",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L197"
+      ]
+    },
+    "proposition-cbo-e-044": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L108",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L133-L143",
+        "cbo282-front:books/v2/manuscript/00-front.md#L19-L22",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L197"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L108",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L133-L143",
+        "cbo282-front:books/v2/manuscript/00-front.md#L19-L22",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L197"
+      ]
+    },
+    "proposition-cbo-e-049": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L113",
+        "cbo282-appa:books/v2/manuscript/17-appendix-a-divergence.md#L21"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L113",
+        "cbo282-appa:books/v2/manuscript/17-appendix-a-divergence.md#L21"
+      ]
+    },
+    "proposition-cbo-e-050": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L114",
+        "cbo282-appendix-e5:books/v2/manuscript/21-appendix-e-ontology.md#L290-L298",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L171"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L114",
+        "cbo282-appendix-e5:books/v2/manuscript/21-appendix-e-ontology.md#L290-L298",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L171"
+      ]
+    },
+    "proposition-cbo-e-077": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L142",
+        "cbo282-ch04:books/v2/manuscript/04-what-can-be.md#L55-L65",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L53"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L142",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L53"
+      ]
+    },
+    "proposition-cbo-e-107": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L173",
+        "cbo282-front:books/v2/manuscript/00-front.md#L24",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L19"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L173",
+        "cbo282-front:books/v2/manuscript/00-front.md#L24",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L19",
+        "cbo282-appd:books/v2/manuscript/20-appendix-d-sources.md#L7-L10"
+      ]
+    },
+    "proposition-cbo-e-117": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L183",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L165-L171",
+        "cbo282-appa:books/v2/manuscript/17-appendix-a-divergence.md#L33",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L181-L183"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L183",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L165-L171",
+        "cbo282-appa:books/v2/manuscript/17-appendix-a-divergence.md#L33",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L181-L183"
+      ]
+    },
+    "proposition-cbo-e-127": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L193",
+        "rs-b2-b3-warrant:meta/iomr-inputs/rs/b2-b3-comparative-warrant-review.md#L9",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L133-L138"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L193",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L133-L138",
+        "cbo282-appd:books/v2/manuscript/20-appendix-d-sources.md#L114-L115"
+      ]
+    },
+    "proposition-cbo-e-132": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L198",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L165-L171",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L168-L176",
+        "cbo282-appa:books/v2/manuscript/17-appendix-a-divergence.md#L33"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L198",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L165-L171",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L168-L176",
+        "cbo282-appa:books/v2/manuscript/17-appendix-a-divergence.md#L33"
+      ]
+    },
+    "proposition-cbo-e-164": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L232",
+        "rs-optical-warrant-pilot:meta/iomr-inputs/rs/tcr-optical-warrant-pilot.md#L7-L8"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L232",
+        "cbo282-appd:books/v2/manuscript/20-appendix-d-sources.md#L68-L70"
+      ]
+    }
+  }
+}

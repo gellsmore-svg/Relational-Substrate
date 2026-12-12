@@ -370,6 +370,33 @@ def amend_direct_chapter_sources(root, proposal):
     return proposal
 
 
+def amend_front_and_appendix_sources(root, proposal):
+    delta = json.loads(pinned_bytes(root / DIRECTORY / 'cbo-555-front-and-appendix-sources.json', 'e2e6f1a0ec7115d57603d249bb7dac633fac4d82'))
+    if hashlib.sha256(render(proposal).encode()).hexdigest() != delta['input_551_sha256']:
+        raise ValueError('Front and appendix anchors require the exact 551 replay')
+    ops = proposal['changes']
+    records = index(ops, 'add_record', 'record', 'id')
+    fields = delta['record_field_replacements']
+    for record_id, patch in fields.items():
+        metadata = records[record_id]['metadata']
+        old = {'metadata.evidence': metadata['evidence']}
+        if records[record_id]['type'] == 'Proposition':
+            old['metadata.epistemic.attribution'] = metadata['epistemic']['attribution']
+        if (set(old) != set(patch)
+                or any(set(values) - set(patch[field]) for field, values in old.items())
+                or any(ref.startswith('cbo282-appd:') for ref in patch['metadata.evidence'])):
+            raise ValueError('Expected append-only attribution; bibliography is not evidence')
+    replace_fields(records, fields)
+    if len(delta['changes']) != 4 or any(o['op'] != 'declare_source' for o in delta['changes']):
+        raise ValueError('Expected four additional source declarations only')
+    ops.extend(delta['changes'])
+    index(ops, 'declare_source', 'source', 'alias')
+    if len(ops) != 555:
+        raise ValueError('Unexpected front and appendix replay size')
+    proposal['title'] = 'CBO preface, divergence, glossary and bibliography review (555 operations)'
+    return proposal
+
+
 def render(proposal):
     return json.dumps(proposal, ensure_ascii=False, indent=2) + '\n'
 
@@ -377,7 +404,7 @@ def render(proposal):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
-    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551), default=499)
+    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555), default=499)
     parser.add_argument('--correct-optical-anchors', action='store_true',
                         help='Apply the pinned locator-only correction to checkpoint 544')
     args = parser.parse_args()
@@ -394,8 +421,10 @@ if __name__ == '__main__':
             proposal = amend_chapter_three(root, proposal, min(args.checkpoint, 547))
         if args.checkpoint >= 548:
             proposal = amend_history_and_spatiality(root, proposal)
-        if args.checkpoint == 551:
+        if args.checkpoint >= 551:
             proposal = amend_direct_chapter_sources(root, proposal)
+        if args.checkpoint == 555:
+            proposal = amend_front_and_appendix_sources(root, proposal)
         rendered = render(proposal)
     except (OSError, ValueError, KeyError) as exc:
         parser.exit(2, f'{exc}\n')
