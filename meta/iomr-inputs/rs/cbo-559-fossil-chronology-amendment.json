@@ -1,0 +1,61 @@
+{
+  "input_557_sha256": "8c7977e1d57fbf343a76e1fcb8265b69fa416b47223529e5ff90030d1f040242",
+  "record_field_replacements": {
+    "proposition-cbo-e-098": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L163",
+        "rs-d01-fossil-source-review:meta/iomr-inputs/rs/cbo-rs-d01-fossil-chronology-source-check.md#L13"
+      ],
+      "metadata.epistemic.applicability": "The chronology of animal deaths relative to human history and the Fall, not whether fossils exist or rapid fossilisation is possible. The separately warranted site-level ordering example illustrates the evidential burden, but does not alone establish the global onset or date the Fall."
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "rs-d01-fossil-source-review",
+        "path": "meta/iomr-inputs/rs/cbo-rs-d01-fossil-chronology-source-check.md",
+        "ref": "7464c0563383eb0b8d13391ed40e83561152152a"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-d01-sampled-fossil-ordering",
+        "type": "Proposition",
+        "name": "RS-D01: sampled fossil-bearing strata and hominin finds",
+        "description": "Under the published geological associations and dating interpretations, the sampled Montana early Paleogene mammal and amphibian assemblages precede the specified Ledi-Geraru and Jebel Irhoud hominin finds by tens of millions of years.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Compare the dated local examples from the primary studies. Do not infer the first human or the onset of animal mortality from the ages of these finds.",
+          "evidence": [
+            "rs-d01-fossil-source-review:meta/iomr-inputs/rs/cbo-rs-d01-fossil-chronology-source-check.md#L7-L8",
+            "rs-d01-fossil-source-review:meta/iomr-inputs/rs/cbo-rs-d01-fossil-chronology-source-check.md#L9"
+          ],
+          "epistemic": {
+            "statement_type": "inference",
+            "adoption": "provisional",
+            "attribution": [
+              "rs-d01-fossil-source-review:meta/iomr-inputs/rs/cbo-rs-d01-fossil-chronology-source-check.md#L9"
+            ],
+            "roles": [
+              "cbo:ontological-inference"
+            ],
+            "applicability": "Ordering of the specified local samples under the published dating and associations. Neither the entire conventional chronology nor a determination of personhood, the Fall or animal mortality onset.",
+            "warrants": [
+              {
+                "kind": "empirical",
+                "grounds": [
+                  "rs-d01-fossil-source-review:meta/iomr-inputs/rs/cbo-rs-d01-fossil-chronology-source-check.md#L7-L8"
+                ],
+                "applicability": "The reported strata and finds only, under the studies’ respective geological associations and dating interpretations.",
+                "rationale": "The independently dated local examples differ by tens of millions of years. Dating mineral horizons or associated artefacts is distinct from directly dating the death of a fossil individual."
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

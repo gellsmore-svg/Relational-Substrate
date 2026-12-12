@@ -417,6 +417,27 @@ def amend_chapter_ten_comparison(root, proposal):
     return proposal
 
 
+def amend_fossil_chronology(root, proposal):
+    path = root / DIRECTORY / 'cbo-559-fossil-chronology-amendment.json'
+    delta = json.loads(pinned_bytes(path, '602e2a66cf06fbb2017752d992464b65d8b9f8f6'))
+    if hashlib.sha256(render(proposal).encode()).hexdigest() != delta['input_557_sha256']:
+        raise ValueError('Fossil chronology amendment requires the exact 557 replay')
+    ops = proposal['changes']
+    fields = delta['record_field_replacements']
+    if (set(fields) != {'proposition-cbo-e-098'}
+            or set(fields['proposition-cbo-e-098']) != {'metadata.evidence', 'metadata.epistemic.applicability'}
+            or [o['op'] for o in delta['changes']] != ['declare_source', 'add_record']):
+        raise ValueError('Expected a separate bounded inference without deciding E-098')
+    replace_fields(index(ops, 'add_record', 'record', 'id'), fields)
+    ops.extend(delta['changes'])
+    index(ops, 'add_record', 'record', 'id')
+    index(ops, 'declare_source', 'source', 'alias')
+    if len(ops) != 559:
+        raise ValueError('Expected one source and one scoped chronology inference')
+    proposal['title'] = 'CBO bounded fossil chronology for open RS-D01 (559 operations)'
+    return proposal
+
+
 def render(proposal):
     return json.dumps(proposal, ensure_ascii=False, indent=2) + '\n'
 
@@ -424,7 +445,7 @@ def render(proposal):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
-    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555, 557), default=499)
+    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555, 557, 559), default=499)
     parser.add_argument('--correct-optical-anchors', action='store_true',
                         help='Apply the pinned locator-only correction to checkpoint 544')
     args = parser.parse_args()
@@ -445,8 +466,10 @@ if __name__ == '__main__':
             proposal = amend_direct_chapter_sources(root, proposal)
         if args.checkpoint >= 555:
             proposal = amend_front_and_appendix_sources(root, proposal)
-        if args.checkpoint == 557:
+        if args.checkpoint >= 557:
             proposal = amend_chapter_ten_comparison(root, proposal)
+        if args.checkpoint == 559:
+            proposal = amend_fossil_chronology(root, proposal)
         rendered = render(proposal)
     except (OSError, ValueError, KeyError) as exc:
         parser.exit(2, f'{exc}\n')
