@@ -1,0 +1,55 @@
+{
+  "status": "Unapproved warrant mapping for the book’s adopted theological premise. Preserve the distinction between revelation, the author’s interpretation, and the open mechanism.",
+  "input_545_sha256": "3e8e110a7a1102ce36534d519ae40640d3b6c1104d9e94d468ab79b019df5ee5",
+  "requires_dependency_overlay": "b4da58c8c12674a9ac16aa266db34e6db291f598",
+  "record_field_replacements": {
+    "proposition-cbo-e-027": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L91",
+        "cbo282-ch01:books/v2/manuscript/01-scripture-and-the-world.md#L47-L50",
+        "cbo282-ch03:books/v2/manuscript/03-relation-before-things.md#L61-L65",
+        "cbo282-ch01:books/v2/manuscript/01-scripture-and-the-world.md#L47-L48"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L91",
+        "cbo282-ch03:books/v2/manuscript/03-relation-before-things.md#L61-L65"
+      ],
+      "metadata.epistemic.warrants": [
+        {
+          "kind": "revelation",
+          "grounds": [
+            "cbo282-ch01:books/v2/manuscript/01-scripture-and-the-world.md#L47-L48"
+          ],
+          "applicability": "The author’s Scripture-first theological case for a non-material foundation, as stated in CBO 2.8.2; not an empirical or deductive demonstration.",
+          "rationale": "Chapter 1 gives the book’s Hebrews 11:3 text and its visible/unseen framing. Chapter 3 explicitly takes the non-material foundation as a theological premise in keeping with that text. The wording of the verse and the author’s ontological interpretation are distinct; the premise does not specify what constitutes material individuality."
+        },
+        {
+          "kind": "unresolved",
+          "grounds": [],
+          "rationale": "This mapping does not establish the author’s reading as the only possible exegesis, an independent observational ordering of A/B/C, or the mechanism proposed in E-028."
+        }
+      ]
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-ch01",
+        "path": "books/v2/manuscript/01-scripture-and-the-world.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    }
+  ],
+  "rehearsal": {
+    "operations": 547,
+    "rs_base": "3bc70fe688015cd3dfc59dfd01a1dedaf28da625",
+    "scl_ref": "582330474192f9e8fc53a819bc0105fd175cc2cb",
+    "validation_target": "Disposable checkout with exact projection repair; live unchanged",
+    "validation_status": "valid",
+    "validation_findings": [],
+    "approval_verified": false,
+    "proposal_revision": "2775c64f275d0309afb701338d48163c80095dfe0cbeb0f0b8b46354452aa4b4",
+    "negative_control": "Putting the Chapter 3 assertion in the warrant’s grounds as well as attribution failed epistemic.attribution. The corrected warrant grounds only the scriptural source and retains Chapter 3 as author attribution."
+  }
+}
