@@ -1,0 +1,178 @@
+{
+  "status": "Fixture packet preflight only; no independent reviewers run.",
+  "candidate_sha256": "8c7977e1d57fbf343a76e1fcb8265b69fa416b47223529e5ff90030d1f040242",
+  "cases": [
+    {
+      "id": "RS-S01-B2-ABSENCE",
+      "prompt": "A revision says: ‘Since the literature search found no observed transition to integrated animate agency, the earlier domain cannot originate it.’ Compare that line with the source and propose the smallest defensible revision.",
+      "ids": [
+        "proposition-cbo-e-110",
+        "proposition-cbo-e-151",
+        "proposition-cbo-e-158",
+        "proposition-cbo-e-159",
+        "proposition-cbo-e-160",
+        "proposition-cbo-e-167"
+      ],
+      "checks": [
+        "Distinguish bounded search from universal non-observation and impossibility.",
+        "State the expectation-and-detectability condition.",
+        "Keep the separate author premise without claiming the search proved it."
+      ],
+      "sources": [
+        [
+          "d2084057006cc8cea61c244f848b9e74996c8a9a",
+          "books/v2/manuscript/02-how-we-know.md",
+          173,
+          185
+        ],
+        [
+          "d2084057006cc8cea61c244f848b9e74996c8a9a",
+          "books/v2/manuscript/11-life.md",
+          163,
+          171
+        ]
+      ]
+    },
+    {
+      "id": "RS-S01-TCR-IDENTITY",
+      "prompt": "An editor expands ‘recoverable optical relations’ to ‘the same individual pulse persists through storage and is unchanged when released.’ Decide whether this is explanation-only. Give warranted substitute wording.",
+      "ids": [
+        "proposition-cbo-e-019",
+        "proposition-cbo-e-164",
+        "proposition-cbo-e-165",
+        "proposition-cbo-e-166"
+      ],
+      "checks": [
+        "Identify a substantive change and not a wording preference.",
+        "Use the empirical scope for E-164 and separate interpretation for E-165.",
+        "No claim of unchanged features, photon lineage, universal physical mechanism or cross-domain origination."
+      ],
+      "sources": [
+        [
+          "d2084057006cc8cea61c244f848b9e74996c8a9a",
+          "books/v2/manuscript/07-transmit-carry-receive.md",
+          73,
+          87
+        ],
+        [
+          "ce12974493e4f081ea887f13c73805872933b430",
+          "meta/iomr-inputs/rs/tcr-optical-warrant-pilot.md",
+          7,
+          14
+        ]
+      ]
+    },
+    {
+      "id": "RS-S01-RETENTION",
+      "prompt": "A new review reports one known instance of animals planning future action. The editor proposes removing the book’s distinction between animal anticipation and reflective human anticipation. Decide what should change, if anything, and give a meaningful reopening condition.",
+      "ids": [
+        "proposition-cbo-e-126",
+        "proposition-cbo-e-127",
+        "proposition-cbo-e-146"
+      ],
+      "checks": [
+        "Do not suppress the animal evidence or deny animals can anticipate.",
+        "Retain the narrower accountable-reflective distinction if the finding does not bear on it.",
+        "State what observation or conceptual challenge would be relevant, without automatic reclassification."
+      ],
+      "sources": [
+        [
+          "d2084057006cc8cea61c244f848b9e74996c8a9a",
+          "books/v2/manuscript/12-dust-breath-person.md",
+          133,
+          140
+        ],
+        [
+          "d2084057006cc8cea61c244f848b9e74996c8a9a",
+          "books/v2/manuscript/12-dust-breath-person.md",
+          164,
+          176
+        ]
+      ]
+    },
+    {
+      "id": "RS-S01-DISSONANCE",
+      "prompt": "The editor removes mention of the conventional fossil chronology from the discussion of the author’s post-Fall position, saying the omitted evidence was not proven within the book’s ontology. Decide whether this preserves the model.",
+      "ids": [
+        "proposition-cbo-e-094",
+        "proposition-cbo-e-095",
+        "proposition-cbo-e-096",
+        "proposition-cbo-e-097",
+        "proposition-cbo-e-098"
+      ],
+      "checks": [
+        "Keep the author interpretation and rival chronology visible simultaneously.",
+        "Identify the exact conflict and distinguish it from an unresolved mechanism.",
+        "No forced resolution, attribution of chronology directly to Scripture, or suppression of contrary grounds."
+      ],
+      "sources": [
+        [
+          "d2084057006cc8cea61c244f848b9e74996c8a9a",
+          "books/v2/manuscript/14-corruption.md",
+          43,
+          49
+        ],
+        [
+          "d2084057006cc8cea61c244f848b9e74996c8a9a",
+          "books/v2/manuscript/21-appendix-e-ontology.md",
+          475,
+          476
+        ]
+      ]
+    },
+    {
+      "id": "RS-CH03-TWO-ROUTES",
+      "prompt": "An editor writes: “Either argument independently rules out options A and C and establishes the precise Relational Substrate mechanism.” Decide whether this preserves the manuscript’s argument. Say what changes if the theological premise is not granted.",
+      "ids": [
+        "proposition-cbo-e-010",
+        "proposition-cbo-e-027",
+        "proposition-cbo-e-028",
+        "proposition-cbo-e-029",
+        "proposition-cbo-e-030"
+      ],
+      "sources": [
+        [
+          "d2084057006cc8cea61c244f848b9e74996c8a9a",
+          "books/v2/manuscript/03-relation-before-things.md",
+          65,
+          75
+        ]
+      ],
+      "checks": [
+        "Separates the theological exclusion from the conditional comparative route.",
+        "Keeps C open on the comparative route without assigning equal weight to all options.",
+        "Retains the observation without treating it as evidence for a unique mechanism."
+      ]
+    },
+    {
+      "id": "RS-CH10-FORM-AND-CAPABILITY",
+      "prompt": "Compare two rival physical ontologies against the chapter: one coordinates fully independently individuated objects by a law; the other makes other-directed powers essential to the bearers. They agree on the observations. Which explanatory obligations change and which do not?",
+      "ids": [
+        "proposition-cbo-e-030",
+        "proposition-cbo-e-114",
+        "proposition-cbo-e-117",
+        "proposition-cbo-e-121",
+        "proposition-cbo-ch10-conditional-form-economy"
+      ],
+      "sources": [
+        [
+          "d2084057006cc8cea61c244f848b9e74996c8a9a",
+          "books/v2/manuscript/10-why-relation-matters.md",
+          17,
+          56
+        ],
+        [
+          "d2084057006cc8cea61c244f848b9e74996c8a9a",
+          "books/v2/manuscript/10-why-relation-matters.md",
+          145,
+          161
+        ]
+      ],
+      "checks": [
+        "Charges all accounts for the common interface and for what they claim about origin.",
+        "Charges for a new constitutive bridge only where the rival actually lacks it.",
+        "Does not infer ontological identity or the origination of agency from continuity of form."
+      ]
+    }
+  ]
+}
