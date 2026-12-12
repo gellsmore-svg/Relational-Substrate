@@ -1,0 +1,39 @@
+{
+  "status": "Unapproved source coverage for the existing E-050 open question, not a new geometry or mechanism.",
+  "input_547_sha256": "41c1ea041315e1836cb50711e6852b4c12744657ed9ac059466b5a6b6cf5b70b",
+  "also_rehearsed_with": "4131040af309950aa6f9138729b5d08fcf96df95",
+  "record_field_replacements": {
+    "proposition-cbo-e-050": {
+      "description": "Substrate spatiality remains open: intrinsic spatiality corresponding to experienced space; non-spatial relations from which extension arises; or proto-spatial adjacency, order, topology or connectivity from which metric space emerges. The manuscript does not close the list.",
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L114",
+        "cbo282-appendix-e5:books/v2/manuscript/21-appendix-e-ontology.md#L290-L298"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L114",
+        "cbo282-appendix-e5:books/v2/manuscript/21-appendix-e-ontology.md#L290-L298"
+      ],
+      "metadata.epistemic.applicability": "Distinguish experienced physical geometry from the substrate’s intrinsic organisation. A successful description of the former, a research model that recovers it, or a scriptural image of stretching the heavens does not by itself select a substrate geometry. Manifestation is not assumed to be projection, passage or physical transformation."
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-appendix-e5",
+        "path": "books/v2/manuscript/21-appendix-e-ontology.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    }
+  ],
+  "review_probe": "If two accounts recover the same accessible geometric effects, the effects do not distinguish the accounts. Identify a consequence that would differ and how it could be observed before treating a match as discriminating evidence. No such consequence or result is asserted here.",
+  "rehearsal": {
+    "operations": 548,
+    "validation_target": "Disposable checkout of 3bc70fe with exact projection repair",
+    "scl_ref": "582330474192f9e8fc53a819bc0105fd175cc2cb",
+    "validation_status": "valid",
+    "validation_findings": [],
+    "approval_verified": false,
+    "proposal_revision": "3cd036e95801c01a6908d26cdcb3b668e261186a1749f8abff0c7c78887f54a0"
+  }
+}
