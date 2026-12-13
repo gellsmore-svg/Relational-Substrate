@@ -648,6 +648,28 @@ def amend_subjection_textual_warrant(root, proposal):
     return proposal
 
 
+def amend_reconfiguration_warrant(root, proposal):
+    path = root / DIRECTORY / 'cbo-573-reconfiguration-warrant-amendment.json'
+    delta = json.loads(pinned_bytes(path, '3a835cd8a0beea52c647fb31d001fcfc588386c2'))
+    if hashlib.sha256(render(proposal).encode()).hexdigest() != delta['input_sha256']:
+        raise ValueError('Reconfiguration check requires the exact 568 replay')
+    fields = delta['record_field_replacements']
+    if ({k: set(v) for k, v in fields.items()} != {
+            'proposition-cbo-appb-reorganisation': {'metadata.evidence', 'metadata.epistemic.warrants'}
+            } or [o['op'] for o in delta['changes']] != ['declare_source'] * 4 + ['add_record']
+            or delta['changes'][-1]['record']['id'] != 'proposition-rs-n4-reconfiguration-probe'):
+        raise ValueError('Expected model-local warrants and one bounded successor result')
+    ops = proposal['changes']
+    replace_fields(index(ops, 'add_record', 'record', 'id'), fields)
+    ops.extend(delta['changes'])
+    index(ops, 'declare_source', 'source', 'alias')
+    index(ops, 'add_record', 'record', 'id')
+    if len(ops) != 573:
+        raise ValueError('Expected three research reports, the frozen table and one successor result')
+    proposal['title'] = 'CBO bounded reconfiguration results (573 operations)'
+    return proposal
+
+
 def render(proposal):
     return json.dumps(proposal, ensure_ascii=False, indent=2) + '\n'
 
@@ -655,7 +677,7 @@ def render(proposal):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
-    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555, 557, 559, 560, 561, 562, 563, 564, 566, 567, 568), default=499)
+    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555, 557, 559, 560, 561, 562, 563, 564, 566, 567, 568, 573), default=499)
     parser.add_argument('--correct-optical-anchors', action='store_true',
                         help='Apply the pinned locator-only correction to checkpoint 544')
     parser.add_argument('--include-governance-scope', action='store_true',
@@ -700,8 +722,10 @@ if __name__ == '__main__':
             proposal = amend_fatigue_replay(root, proposal)
         if args.checkpoint >= 567:
             proposal = amend_bara_textual_warrant(root, proposal)
-        if args.checkpoint == 568:
+        if args.checkpoint >= 568:
             proposal = amend_subjection_textual_warrant(root, proposal)
+        if args.checkpoint == 573:
+            proposal = amend_reconfiguration_warrant(root, proposal)
         rendered = render(proposal)
     except (OSError, ValueError, KeyError) as exc:
         parser.exit(2, f'{exc}\n')

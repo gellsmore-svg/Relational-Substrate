@@ -1,0 +1,103 @@
+{
+  "input_sha256": "9c8546eb02c57949ff1e5fd058862516239c509e73e358fe27b24095d4b903c3",
+  "record_field_replacements": {
+    "proposition-cbo-appb-reorganisation": {
+      "metadata.evidence": [
+        "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L18-L25",
+        "cbo282-ch08:books/v2/manuscript/08-organised-identity.md#L110-L118",
+        "cbo282-lab-g2:constraint-lab/reports/generation-002-occupation-threshold.md#L109-L119",
+        "cbo282-lab-g3:constraint-lab/reports/generation-003-independent-triadic-relation.md#L37-L54"
+      ],
+      "metadata.epistemic.warrants": [
+        {
+          "kind": "demonstration",
+          "grounds": [
+            "cbo282-lab-g2:constraint-lab/reports/generation-002-occupation-threshold.md#L109-L119"
+          ],
+          "rationale": "The project recorded weak new-edge flags but its inspection found ordinary reconnections, baseline regrowth, loss or a toggle rather than the proposed constructive sequence.",
+          "applicability": "Bounded outcome for the named Generation 2 cell, not a universal negative."
+        },
+        {
+          "kind": "demonstration",
+          "grounds": [
+            "cbo282-lab-g3:constraint-lab/reports/generation-003-independent-triadic-relation.md#L37-L54"
+          ],
+          "rationale": "Enumeration gives one pairwise graph class for each of the four edge counts on three vertices, even if an independent triadic slot is added.",
+          "applicability": "Expressibility of same-edge-count non-isomorphic pairwise reconfiguration, not a failure or success of every dynamical test in Generation 3."
+        }
+      ]
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-lab-g2",
+        "path": "constraint-lab/reports/generation-002-occupation-threshold.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-lab-g3",
+        "path": "constraint-lab/reports/generation-003-independent-triadic-relation.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-lab-g4",
+        "path": "constraint-lab/reports/generation-004-n4-higher-order-reconfiguration.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-lab-g4-table",
+        "path": "constraint-lab/reports/tables/generation-004-n4-higher-order-reconfiguration-singles-n4-k2.csv",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-n4-reconfiguration-probe",
+        "type": "Proposition",
+        "name": "Four-point passage depends on the modelled triadic configuration",
+        "description": "The Generation 4 cell can distinguish two non-isomorphic pairwise patterns of equal edge count. At a fixed 16-pair-event horizon the triadic configuration changes the focused passage probability on the triad-conditioned pairwise rules; an unequal probability is not a newly reachable topology or a demonstration of a durable higher-order identity.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "cbo282-lab-g4:constraint-lab/reports/generation-004-n4-higher-order-reconfiguration.md#L263-L303",
+            "cbo282-lab-g4-table:constraint-lab/reports/tables/generation-004-n4-higher-order-reconfiguration-singles-n4-k2.csv#L1-L161"
+          ],
+          "epistemic": {
+            "statement_type": "observation",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "demonstration",
+                "grounds": [
+                  "cbo282-lab-g4-table:constraint-lab/reports/tables/generation-004-n4-higher-order-reconfiguration-singles-n4-k2.csv#L1-L161"
+                ],
+                "rationale": "Counting the frozen 160-row table shows 40 configuration-dependent focused hits, all in the triad-conditioned pairwise class, and zero flagged one-step effect on every row. Fifty pairwise-only rules change the focused odds above the floor without the triadic dependence.",
+                "applicability": "The named four-point singleton cell, focused path/matching pair, fixed horizon and numerical floor. Not a full mechanism, new capability or proof of constructive dissolution."
+              }
+            ],
+            "roles": [
+              "cbo:reported-research-result"
+            ],
+            "attribution": [
+              "cbo282-lab-g4:constraint-lab/reports/generation-004-n4-higher-order-reconfiguration.md#L263-L303"
+            ],
+            "applicability": "Model-local probability result. Transition tendencies, reachability, persistence, whole-level consequence and multiple realisability must not be inferred from one another. The higher-order identity formulation and next-order interface remain provisional and open, respectively."
+          }
+        }
+      }
+    }
+  ]
+}
