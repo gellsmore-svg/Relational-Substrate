@@ -1,0 +1,70 @@
+{
+  "input_sha256": "7a07c9acfda99fd7e1ad3fd55548198114f62cdb60a666495f7171610cbf2810",
+  "record_field_replacements": {
+    "proposition-cbo-e-021": {
+      "metadata.epistemic.applicability": "Working hypothesis about past distinctions embodied in present physical relations. Chapter 6’s hidden-triad example demonstrates memory of a projection conditional on the sampling clock, not an independent empirical warrant for the hypothesis. A dynamical memory measure need not identify a particular historic event."
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-lab-g3c",
+        "path": "constraint-lab/reports/generation-003c-memory-clock-refinement.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-lab-g3c-table",
+        "path": "constraint-lab/reports/tables/generation-003c-memory-clock-refinement-singles-n3-k2.csv",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-lab-g3c-observation-clocks",
+        "type": "Proposition",
+        "name": "Projected memory can depend on the observation clock",
+        "description": "In the Generation 3c reanalysis, 5,250 of 7,385 sets display projected memory when observed after every event, but 2,886 retain it when observed only after a pair changes. The full relational chain remains first-order Markov.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "cbo282-lab-g3c:constraint-lab/reports/generation-003c-memory-clock-refinement.md#L26-L34",
+            "cbo282-lab-g3c:constraint-lab/reports/generation-003c-memory-clock-refinement.md#L88-L106",
+            "cbo282-lab-g3c-table:constraint-lab/reports/tables/generation-003c-memory-clock-refinement-singles-n3-k2.csv#L1-L7386",
+            "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L84-L90",
+            "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L19"
+          ],
+          "epistemic": {
+            "statement_type": "observation",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "demonstration",
+                "grounds": [
+                  "cbo282-lab-g3c-table:constraint-lab/reports/tables/generation-003c-memory-clock-refinement-singles-n3-k2.csv#L1-L7386"
+                ],
+                "rationale": "The hash-verified table reproduces the two counts and their intersection. In 2,364 rows the positive all-event measure drops to zero at pair events; 64 rows have different conditional pair-jump laws but neither stationary memory measure is positive. No epoch result was undefined.",
+                "applicability": "Historical model, primary reanalysis clock and exact classified transitions. The counted table is not a new independent experiment."
+              }
+            ],
+            "roles": [
+              "cbo:reported-research-result"
+            ],
+            "attribution": [
+              "cbo282-lab-g3c:constraint-lab/reports/generation-003c-memory-clock-refinement.md#L26-L34",
+              "cbo282-lab-g3c:constraint-lab/reports/generation-003c-memory-clock-refinement.md#L88-L106",
+              "cbo282-ch06:books/v2/manuscript/06-identity-through-change.md#L84-L90",
+              "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L19"
+            ],
+            "applicability": "Projected dependence on recent observations under specified sampling. Not a physical clock, hidden history register, independent confirmation of the Generation 3 kernels, or empirical warrant for the ontology of physical memory."
+          }
+        }
+      }
+    }
+  ]
+}

@@ -670,6 +670,28 @@ def amend_reconfiguration_warrant(root, proposal):
     return proposal
 
 
+def amend_memory_clock_warrant(root, proposal):
+    path = root / DIRECTORY / 'cbo-576-memory-clock-warrant-amendment.json'
+    delta = json.loads(pinned_bytes(path, 'd37a7281c83e965675f11a74e29f5db33b0175e4'))
+    if hashlib.sha256(render(proposal).encode()).hexdigest() != delta['input_sha256']:
+        raise ValueError('Memory-clock check requires the exact 573 replay')
+    fields = delta['record_field_replacements']
+    if ({k: set(v) for k, v in fields.items()} != {
+            'proposition-cbo-e-021': {'metadata.epistemic.applicability'}
+            } or [o['op'] for o in delta['changes']] != ['declare_source'] * 2 + ['add_record']
+            or delta['changes'][-1]['record']['id'] != 'proposition-rs-lab-g3c-observation-clocks'):
+        raise ValueError('Expected one bounded result without upgrading the physical-memory hypothesis')
+    ops = proposal['changes']
+    replace_fields(index(ops, 'add_record', 'record', 'id'), fields)
+    ops.extend(delta['changes'])
+    index(ops, 'declare_source', 'source', 'alias')
+    index(ops, 'add_record', 'record', 'id')
+    if len(ops) != 576:
+        raise ValueError('Expected two research sources and one model-local finding')
+    proposal['title'] = 'CBO projected memory under two observation clocks (576 operations)'
+    return proposal
+
+
 def render(proposal):
     return json.dumps(proposal, ensure_ascii=False, indent=2) + '\n'
 
@@ -677,7 +699,7 @@ def render(proposal):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
-    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555, 557, 559, 560, 561, 562, 563, 564, 566, 567, 568, 573), default=499)
+    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555, 557, 559, 560, 561, 562, 563, 564, 566, 567, 568, 573, 576), default=499)
     parser.add_argument('--correct-optical-anchors', action='store_true',
                         help='Apply the pinned locator-only correction to checkpoint 544')
     parser.add_argument('--include-governance-scope', action='store_true',
@@ -724,8 +746,10 @@ if __name__ == '__main__':
             proposal = amend_bara_textual_warrant(root, proposal)
         if args.checkpoint >= 568:
             proposal = amend_subjection_textual_warrant(root, proposal)
-        if args.checkpoint == 573:
+        if args.checkpoint >= 573:
             proposal = amend_reconfiguration_warrant(root, proposal)
+        if args.checkpoint == 576:
+            proposal = amend_memory_clock_warrant(root, proposal)
         rendered = render(proposal)
     except (OSError, ValueError, KeyError) as exc:
         parser.exit(2, f'{exc}\n')
