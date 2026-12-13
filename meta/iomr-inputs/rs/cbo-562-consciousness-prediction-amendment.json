@@ -1,0 +1,39 @@
+{
+  "input_561_sha256": "08e2f779e8e867dedffbcd22219b5a646a082e6c390d0843715258b9347f3352",
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "rs-ch12-expected-null",
+        "path": "meta/iomr-inputs/rs/cbo-ch12-consciousness-prediction-source-check.md",
+        "ref": "38d40655b005b3a7786f07a5689046047645da6d"
+      }
+    }
+  ],
+  "record_field_replacements": {
+    "proposition-cbo-b3-visual-access-predictions": {
+      "metadata.evidence": [
+        "cbo282-b2-b3-audit:books/v2/analysis/v2.8.2-comparative-evidential-audit.md#L133-L134",
+        "rs-b2-b3-warrant:meta/iomr-inputs/rs/b2-b3-comparative-warrant-review.md#L10",
+        "rs-ch12-expected-null:meta/iomr-inputs/rs/cbo-ch12-consciousness-prediction-source-check.md#L5-L7",
+        "rs-ch12-expected-null:meta/iomr-inputs/rs/cbo-ch12-consciousness-prediction-source-check.md#L9",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L85-L89"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo282-b2-b3-audit:books/v2/analysis/v2.8.2-comparative-evidential-audit.md#L133-L134",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L85-L89"
+      ],
+      "metadata.epistemic.warrants": [
+        {
+          "kind": "empirical",
+          "grounds": [
+            "rs-b2-b3-warrant:meta/iomr-inputs/rs/b2-b3-comparative-warrant-review.md#L10",
+            "rs-ch12-expected-null:meta/iomr-inputs/rs/cbo-ch12-consciousness-prediction-source-check.md#L5-L7"
+          ],
+          "applicability": "The study’s measurement and contrasts for the reported task.",
+          "rationale": "The preregistered contrast and positive responses elsewhere or at onset make the reported offset null relevant to the tested GNWT prediction. The expected posterior synchronisation result also challenges a tested IIT prediction, with sparse early visual sampling limiting its scope. Both findings are specific to test conditions and do not exclude all versions of either theory or support a competing ontology."
+        }
+      ]
+    }
+  }
+}
