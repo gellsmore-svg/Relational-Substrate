@@ -1,0 +1,65 @@
+{
+  "input_sha256": "0ee2361bdf9b90e90d3e575a94d9e0a6a568c235937c49a2f01f38467aa7c853",
+  "record_field_replacements": {
+    "proposition-cbo-e-074": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L139",
+        "cbo282-ch02:books/v2/manuscript/02-how-we-know.md#L26-L39"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L139",
+        "cbo282-ch02:books/v2/manuscript/02-how-we-know.md#L26-L39"
+      ],
+      "metadata.epistemic.applicability": "Four respects of a question’s accessibility, not four kinds of reality or fixed classifications. Genuine relational understanding need not be a complete mechanism; present limits are not proof of permanent limits; even a limit on exhaustive comprehension does not rule out partial understanding."
+    },
+    "proposition-cbo-e-135": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L202",
+        "cbo282-ch02:books/v2/manuscript/02-how-we-know.md#L41-L49"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L202",
+        "cbo282-ch02:books/v2/manuscript/02-how-we-know.md#L41-L49"
+      ],
+      "metadata.epistemic.applicability": "The empirical-access hypothesis concerns compatibility between manifested consequences and creaturely reception, including instruments. Increased reach does not give unmediated access to constitution. This is not a claim that T-C-R exhausts inference, revelation or all knowing."
+    }
+  },
+  "changes": [
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-cbo-ch02-three-routes-to-knowledge",
+        "type": "Proposition",
+        "name": "Chapter 2: empirical access, inference and revelation",
+        "description": "Empirical access receives observable consequences. Inference reasons beyond what is directly received under declared premises and constraints. In the book’s account revelation is what God makes known; the text, interpretation and further inference must remain distinguishable. None of these routes substitutes for another.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "cbo282-ch02:books/v2/manuscript/02-how-we-know.md#L43-L49",
+            "cbo282-ch02:books/v2/manuscript/02-how-we-know.md#L51-L57"
+          ],
+          "epistemic": {
+            "statement_type": "definition",
+            "adoption": "adopted",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "This records the manuscript’s distinction among routes and warrants. It does not independently establish what a particular passage reveals or what a measurement entails."
+              }
+            ],
+            "roles": [
+              "cbo:methodological-principle"
+            ],
+            "attribution": [
+              "cbo282-ch02:books/v2/manuscript/02-how-we-know.md#L43-L49",
+              "cbo282-ch02:books/v2/manuscript/02-how-we-know.md#L51-L57"
+            ],
+            "applicability": "For the book’s inquiry and claim review. This is not a causal sequence or a claim that all knowledge is empirical; neither using natural causes as a research method nor citing Scripture settles an unstated inference."
+          }
+        }
+      }
+    }
+  ]
+}
