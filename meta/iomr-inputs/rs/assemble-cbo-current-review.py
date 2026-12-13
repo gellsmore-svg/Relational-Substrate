@@ -481,6 +481,31 @@ def amend_bounded_search_provenance(root, proposal):
     return proposal
 
 
+def amend_creation_sustaining_governance(root, proposal):
+    if hashlib.sha256(render(proposal).encode()).hexdigest() != '08e2f779e8e867dedffbcd22219b5a646a082e6c390d0843715258b9347f3352':
+        raise ValueError('Creation/governance scope requires the exact 561 replay')
+    name = 'cbo-creation-sustaining-governance-amendment.json'
+    delta = json.loads(pinned_bytes(root / DIRECTORY / name, 'c3115745d10568efcfeba38e503b11bbd00555be'))
+    affected = 'proposition-created-world'
+    fields = delta['record_field_replacements']
+    if (set(delta['update_record_evidence_append']) != {affected}
+            or set(fields) != {'proposition-cbo-e-122'}
+            or set(fields['proposition-cbo-e-122']) != {'metadata.epistemic.applicability'}
+            or delta['changes']):
+        raise ValueError('Expected scope-only change and new evidence anchors')
+    ops = proposal['changes']
+    matches = [op for op in ops if op['op'] == 'update_record' and op['id'] == affected]
+    if len(matches) != 1:
+        raise ValueError('Expected exactly one created-world update')
+    evidence = matches[0]['patch']['metadata']['evidence']
+    for locator in delta['update_record_evidence_append'][affected]:
+        if locator not in evidence:
+            evidence.append(locator)
+    replace_fields(index(ops, 'add_record', 'record', 'id'), fields)
+    proposal['title'] = 'CBO 561-operation review with creation, sustaining and governance scope'
+    return proposal
+
+
 def render(proposal):
     return json.dumps(proposal, ensure_ascii=False, indent=2) + '\n'
 
@@ -491,9 +516,13 @@ if __name__ == '__main__':
     parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555, 557, 559, 560, 561), default=499)
     parser.add_argument('--correct-optical-anchors', action='store_true',
                         help='Apply the pinned locator-only correction to checkpoint 544')
+    parser.add_argument('--include-governance-scope', action='store_true',
+                        help='Add the optional Chapter 16 scope amendment to checkpoint 561')
     args = parser.parse_args()
     if args.correct_optical_anchors and args.checkpoint != 544:
         parser.error('--correct-optical-anchors requires --checkpoint 544')
+    if args.include_governance_scope and args.checkpoint != 561:
+        parser.error('--include-governance-scope requires --checkpoint 561')
     try:
         root = args.root.resolve()
         proposal = assemble(root, min(args.checkpoint, 544))
@@ -517,6 +546,8 @@ if __name__ == '__main__':
             proposal = amend_b2_organisational_novelty(root, proposal)
         if args.checkpoint == 561:
             proposal = amend_bounded_search_provenance(root, proposal)
+        if args.include_governance_scope:
+            proposal = amend_creation_sustaining_governance(root, proposal)
         rendered = render(proposal)
     except (OSError, ValueError, KeyError) as exc:
         parser.exit(2, f'{exc}\n')
