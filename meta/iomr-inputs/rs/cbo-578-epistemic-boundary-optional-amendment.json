@@ -1,0 +1,40 @@
+{
+  "input_sha256": "f0d3de7cf53b1f0a3572f4eb2d2d58ce0d85c43d388a30c0878b13dca7f6bb04",
+  "record_field_replacements": {
+    "requirement-cbo-protected-indeterminacy": {
+      "description": "The revision SHALL distinguish what is incompatible with constraints, admissible but not positively warranted, supported, adopted, or unresolved; do not assume a final taxonomy or treat incomplete knowledge as incoherence. Preserve potential structural limits to access. This constraint also governs relevant shared RS research and other realisations within its stated scope; retain the book-specific checks where applicable. In inquiry about access itself, do not infer intrinsic inaccessibility from current methods or assume that all questions are in principle answerable.",
+      "metadata.inference": "Preserves the book proposal and provisionally shares its applicable inquiry constraint at root scope, based on the 6 December author direction. A candidate clarification from the 12 December review, not a new standing or confirmed cutoff.",
+      "metadata.evidence": [
+        "author-20261206:meta/iomr-inputs/cbo/author-direction-2026-12-06.md#Coherence material and uncertainty",
+        "rs-scope-20261206:meta/iomr-inputs/cbo/root-scope-direction-2026-12-06.md#Shared foundation and realisations",
+        "author-epistemic-boundary-20261212:meta/iomr-inputs/rs/author-epistemic-boundary-direction-2026-12-12.md#L7-L9"
+      ],
+      "metadata.acceptance": "A proposed mechanism compatible with the framework but lacking discriminatory evidence is presented, if relevant, at its actual status. The AI neither adopts nor excludes it merely because the mechanism is inaccessible or not yet established. For a relevant non-book research application, record the same underlying distinction and its grounds without imposing an editorial workflow. For a candidate boundary, name the access route and the grounds for distinguishing a present method limit from an intrinsic one. An established limit may count as a finding even without a new prediction or application."
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "author-epistemic-boundary-20261212",
+        "path": "meta/iomr-inputs/rs/author-epistemic-boundary-direction-2026-12-12.md",
+        "ref": "444a0c761e4cc0a6f3f1676c550a4a72a59ca776"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "Which kind of creaturely access, if any, has an intrinsic limit in the region of B1?",
+        "Context": "Keep the adopted premise that limits exist separate from locating them. Distinguish detection, mediated intervention and independent access to ontological constitution. B1 is a candidate region, not a final cutoff. E-074 helps classify the possible limits; E-135 remains a working hypothesis about empirical reception. Specify what could discriminate an intrinsic limit from limits of present methods and how the result bears on the particular kind of access.",
+        "Raised by": "RS model review, based on the 12 December author review",
+        "Date raised": "2026-12-12",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "None",
+        "Resolution": "unresolved",
+        "Evidence": "author-epistemic-boundary-20261212:meta/iomr-inputs/rs/author-epistemic-boundary-direction-2026-12-12.md#L13-L17"
+      }
+    }
+  ]
+}
