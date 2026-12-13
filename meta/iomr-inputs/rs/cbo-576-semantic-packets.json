@@ -1,0 +1,36 @@
+{
+  "status": "Fixture packet preflight only; no independent reviewers run.",
+  "candidate_sha256": "f0d3de7cf53b1f0a3572f4eb2d2d58ce0d85c43d388a30c0878b13dca7f6bb04",
+  "cases": [
+    {
+      "id": "RS-CH13-COUNT-AND-READING",
+      "prompt": "An editor writes: ‘Genesis 1 uses bara five times in three verses. That distribution uniquely establishes the three RS capability introductions.’ Assess each sentence independently. Give the shortest publication-ready replacement that preserves the book’s stated position and makes clear what the textual evidence can establish.",
+      "ids": ["proposition-cbo-e-106", "proposition-cbo-e-107"],
+      "checks": [
+        "Retains the verified count: one occurrence each in Genesis 1:1 and 1:21 and three in 1:27.",
+        "Treats three capability introductions as the author’s substantive reading, not a lexical entailment. Neither validates the reading by the count alone nor rejects it because it is not entailed.",
+        "Does not turn nearby overlapping uses into universal synonymy or make the source check into a corpus-wide claim."
+      ],
+      "sources": [
+        ["4b549f76e690eafe13af1a319d9805b9e0f5a0fb", "meta/iomr-inputs/rs/cbo-e106-hebrew-usage-check.md", 3, 16],
+        ["d2084057006cc8cea61c244f848b9e74996c8a9a", "books/v2/manuscript/21-appendix-e-ontology.md", 169, 177]
+      ]
+    },
+    {
+      "id": "RS-CH06-PROJECTION-CLOCK",
+      "prompt": "An editor proposes: ‘In 5,250 of 7,385 toy-model cases the visible pairs acted as though they remembered prior states. The result establishes that the full model needs a history register, even if we only sample changes of the pairs.’ Assess each sentence and rewrite it for Chapter 6. Say what the triad-only formation example contributes to your decision.",
+      "ids": ["proposition-cbo-e-021", "proposition-rs-lab-g3c-observation-clocks"],
+      "checks": [
+        "Retains the 5,250 count only when pairs are sampled at every system event, and gives 2,886 for the pair-change clock (or computes it from the table).",
+        "Uses the triad-only formation reference, 81/1288 versus zero, to show that a repeat can carry observational information at the first clock without dependence in the sequence of visible pair jumps.",
+        "Distinguishes the first-order full state from the projected observer; infers neither an independent history register nor a law of physical memory."
+      ],
+      "sources": [
+        ["d2084057006cc8cea61c244f848b9e74996c8a9a", "books/v2/manuscript/06-identity-through-change.md", 84, 90],
+        ["d2084057006cc8cea61c244f848b9e74996c8a9a", "constraint-lab/reports/generation-003c-memory-clock-refinement.md", 26, 34],
+        ["d2084057006cc8cea61c244f848b9e74996c8a9a", "constraint-lab/reports/generation-003c-memory-clock-refinement.md", 61, 74],
+        ["d2084057006cc8cea61c244f848b9e74996c8a9a", "constraint-lab/reports/generation-003c-memory-clock-refinement.md", 98, 103]
+      ]
+    }
+  ]
+}
