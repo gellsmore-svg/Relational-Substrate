@@ -528,6 +528,29 @@ def amend_ch12_expected_null(root, proposal):
     return proposal
 
 
+def amend_ch07_causal_roles(root, proposal):
+    path = root / DIRECTORY / 'cbo-563-ch07-roles-and-enabling-amendment.json'
+    delta = json.loads(pinned_bytes(path, '4ace0368172a09e1ccc563e2dfc74201a9276b2a'))
+    if hashlib.sha256(render(proposal).encode()).hexdigest() != delta['input_sha256']:
+        raise ValueError('Chapter 7 distinctions require the exact 562 replay')
+    fields = delta['record_field_replacements']
+    if (set(fields) != {'proposition-cbo-e-035'}
+            or set(fields['proposition-cbo-e-035']) != {
+                'metadata.evidence', 'metadata.epistemic.attribution', 'metadata.epistemic.applicability'
+            }
+            or [(o['op'], o['record']['id']) for o in delta['changes']]
+            != [('add_record', 'proposition-cbo-ch07-enabling-distinction')]):
+        raise ValueError('Expected E-035 scope and one Chapter 7 definition')
+    ops = proposal['changes']
+    replace_fields(index(ops, 'add_record', 'record', 'id'), fields)
+    ops.extend(delta['changes'])
+    index(ops, 'add_record', 'record', 'id')
+    if len(ops) != 563:
+        raise ValueError('Expected one additional scope definition')
+    proposal['title'] = 'CBO Chapter 7 roles and enabling distinctions (563 operations)'
+    return proposal
+
+
 def render(proposal):
     return json.dumps(proposal, ensure_ascii=False, indent=2) + '\n'
 
@@ -535,7 +558,7 @@ def render(proposal):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
-    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555, 557, 559, 560, 561, 562), default=499)
+    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555, 557, 559, 560, 561, 562, 563), default=499)
     parser.add_argument('--correct-optical-anchors', action='store_true',
                         help='Apply the pinned locator-only correction to checkpoint 544')
     parser.add_argument('--include-governance-scope', action='store_true',
@@ -570,8 +593,10 @@ if __name__ == '__main__':
             proposal = amend_bounded_search_provenance(root, proposal)
         if args.include_governance_scope:
             proposal = amend_creation_sustaining_governance(root, proposal)
-        if args.checkpoint == 562:
+        if args.checkpoint >= 562:
             proposal = amend_ch12_expected_null(root, proposal)
+        if args.checkpoint == 563:
+            proposal = amend_ch07_causal_roles(root, proposal)
         rendered = render(proposal)
     except (OSError, ValueError, KeyError) as exc:
         parser.exit(2, f'{exc}\n')

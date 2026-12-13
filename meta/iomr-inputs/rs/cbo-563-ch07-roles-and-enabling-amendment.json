@@ -1,0 +1,56 @@
+{
+  "input_sha256": "892dbf7268d3ca8d457ef60e66ec28c472c6d6ed330193e5ca93c32843ead098",
+  "record_field_replacements": {
+    "proposition-cbo-e-035": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L99",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L115-L125",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L97-L99"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L99",
+        "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L115-L125",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L97-L99"
+      ],
+      "metadata.epistemic.applicability": "Developing RS working hypothesis. Organisation chiefly establishes or constrains consequential distinctions at transmission; cohering chiefly preserves or reconstructs them at reception through a compatible interface. Carriage can contribute to cohering; functions can coexist in one process. Neither is a substance, a field or a vibration by definition, and neither is required for the minimal T-C-R of a single distinction. Greater fundamentality is open."
+    }
+  },
+  "changes": [
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-cbo-ch07-enabling-distinction",
+        "type": "Proposition",
+        "name": "Chapter 7: four senses of enabling",
+        "description": "Distinguish mere precedence, competitive clearance (fewer competing events without changing the target’s own rate or possibility), rate change (altering its tendency), and support (making the target possible at all). An increased share of next events does not identify which change occurred.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L157-L164",
+            "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L45"
+          ],
+          "epistemic": {
+            "statement_type": "definition",
+            "adoption": "adopted",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "This records the manuscript’s distinctions, not proof that a particular observed system uses any one of them."
+              }
+            ],
+            "roles": [
+              "cbo:definition"
+            ],
+            "attribution": [
+              "cbo282-ch07:books/v2/manuscript/07-transmit-carry-receive.md#L157-L164",
+              "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L45"
+            ],
+            "applicability": "Vocabulary for comparing causal claims. In historical model reports “opportunity” can mean competitive clearance; that is not the book’s meaning of the occasion at which actualisations become available. Do not use the four-way vocabulary to infer a physical law or the origination of any capability."
+          }
+        }
+      }
+    }
+  ]
+}
