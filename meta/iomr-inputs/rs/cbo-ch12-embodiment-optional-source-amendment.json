@@ -1,0 +1,58 @@
+{
+  "input_sha256": "f0d3de7cf53b1f0a3572f4eb2d2d58ce0d85c43d388a30c0878b13dca7f6bb04",
+  "record_field_replacements": {
+    "proposition-cbo-e-003": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L67",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L14-L17",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L19-L25",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L29-L33",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L39-L40",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L42-L46"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L67",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L19-L25",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L29-L33",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L42-L46"
+      ],
+      "metadata.epistemic.applicability": "The book’s theological premise distinguishes the embodied mode of human personhood from personhood as such. Genesis 2:7 provides formed dust, imparted breath and one living creature; the book reasons from its Trinitarian and Incarnational commitments for the wider distinction. Neither a universal bodily criterion nor a physical account of soul follows.",
+      "metadata.epistemic.warrants": [
+        {
+          "kind": "revelation",
+          "grounds": [
+            "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L14-L17"
+          ],
+          "rationale": "Genesis 2:7 narrates the formed body, divine giving of breath and a single living creature. The book takes embodied unity from that account.",
+          "applicability": "Supports the book’s account of human embodiment. The shared living-creature expression is not a discriminator of personhood."
+        },
+        {
+          "kind": "unresolved",
+          "grounds": [],
+          "rationale": "John 4:24 and the book’s stated Trinitarian and Incarnational premises belong to its wider argument; the single verse does not establish the whole inference.",
+          "applicability": "The wider distinction is recorded at its stated standing; the full doctrinal argument and its independent warrants are not assessed here."
+        }
+      ]
+    },
+    "proposition-cbo-e-111": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L177",
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L509",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L77-L101",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L150-L160",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L9-L12",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L19-L25",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L42-L46"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L177",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L77-L101",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L150-L160",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L19-L25",
+        "cbo282-ch12:books/v2/manuscript/12-dust-breath-person.md#L42-L46"
+      ],
+      "metadata.epistemic.applicability": "The book locates B3 in the creation of human persons in an embodied mode, using Genesis 1:26–27 and 2:7 together. Image, divine address and calling enter the author’s argument; the expression living soul is shared with animals and does not alone mark the B2/B3 boundary. No threshold of observable performance measures an individual’s personhood or dignity."
+    }
+  },
+  "changes": []
+}

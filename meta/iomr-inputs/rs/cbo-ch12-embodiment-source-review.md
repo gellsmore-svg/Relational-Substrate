@@ -1,0 +1,17 @@
+# Chapter 12: embodiment is the human mode, not the definition of personhood
+
+This is a source-scope pass on the existing E-003 and E-111, not a new doctrine or a proposed rewrite of the chapter.
+
+| What the sources support in the book’s argument | Where the inference stops |
+| --- | --- |
+| [Genesis 2:7 as quoted, and the book’s reading](https://github.com/gellsmore-svg/Relational-Substrate/blob/d2084057006cc8cea61c244f848b9e74996c8a9a/books/v2/manuscript/12-dust-breath-person.md#L14-L25): formed dust, God-given breath and one living human creature. | The expression translated “living soul” also applies to animals in the book’s comparison. Its use alone neither marks the B2/B3 boundary nor rules that boundary out. The author’s B3 reading also invokes image, address and calling. |
+| [Chapter 12’s discussion of the body](https://github.com/gellsmore-svg/Relational-Substrate/blob/d2084057006cc8cea61c244f848b9e74996c8a9a/books/v2/manuscript/12-dust-breath-person.md#L27-L33): embodiment is constitutive of how a human person lives and acts within creation; it is not an expendable container. | The wording about being a person “by being embodied” is human-scoped. Extending it to all personhood would conflict with the very next section. |
+| [Chapter 12’s wider distinction](https://github.com/gellsmore-svg/Relational-Substrate/blob/d2084057006cc8cea61c244f848b9e74996c8a9a/books/v2/manuscript/12-dust-breath-person.md#L35-L46): the book reasons from its Trinitarian and Incarnational commitments that personhood as such is deeper than embodiment. | John 4:24 is part of this argument, not the whole argument by itself. This review does not assess the full doctrinal warrant or identify a physical mechanism for the soul. |
+
+**Worked checkpoint.** A draft says, “Since the expression for living creature applies to animals and humans, the chapter can no longer distinguish differently gifted creatures.” Retain the shared creatureliness and reject the inference: the draft treats a shared description as an exhaustive account of both. The reverse mistake would use the same expression as proof of uniquely human personhood. Neither reading is needed to preserve the book’s authorial distinction between embodied human personhood and personhood as such. A functioning brain, a particular behaviour or the expression of an ability cannot serve as a test of an individual human’s dignity; the existing chapter review requirement already protects that distinction.
+
+## Model review
+
+The [optional source delta](cbo-ch12-embodiment-optional-source-amendment.json) pins the exact checkpoint 576 input. It only replaces source, attribution and scope fields for E-003 and E-111 and gives E-003 narrowly scoped scriptural grounds for embodied unity. It leaves E-003’s wider doctrinal warrant and E-111’s separate authorial B3 interpretation unresolved as warrant assessments. Both propositions retain their existing stated standing, wording and links, including the dependence of E-111 on E-003 for scope. No graph operation was added. No independent original-language or doctrinal review was done here.
+
+The 576-operation variant passed SCL preview with zero findings and no approval on the disposable projection-repaired checkout (SCL `582330474192f9e8fc53a819bc0105fd175cc2cb`, RS `3bc70fe688015cd3dfc59dfd01a1dedaf28da625`). All 428 distinct locators resolved. The published replay, independent-review packets, live model, and manuscript remain unchanged.
