@@ -40,3 +40,11 @@ The [coverage and review queue](cbo-566-semantic-coverage-and-review-queue.md) s
 [PR #24](https://github.com/gellsmore-svg/Relational-Substrate/pull/24) is already merged into main at `28696454c1f636b4fa70a135327264370de8a836`. [#20](https://github.com/gellsmore-svg/Relational-Substrate/pull/20) and [#23](https://github.com/gellsmore-svg/Relational-Substrate/pull/23) remain earlier review branches; their lineage has been [reconciled separately](https://github.com/gellsmore-svg/Relational-Substrate/blob/a2f8877bd807252868c02ed06d0723db837a14c2/meta/iomr-inputs/rs/cbo-pr-lineage-and-source-capture-audit.md). [#27](https://github.com/gellsmore-svg/Relational-Substrate/pull/27) and [#28](https://github.com/gellsmore-svg/Relational-Substrate/pull/28) are merged. [#25](https://github.com/gellsmore-svg/Relational-Substrate/pull/25) and [#29](https://github.com/gellsmore-svg/Relational-Substrate/pull/29) cover historical inquiry and the 453-operation rehearsal, not live validation of this overlay. None should be merged or closed merely to move this review along.
 
 From the pinned review checkout, run the [assembler](assemble-cbo-current-review.py) with `--checkpoint 576` and the reviewed SCL libraries. This generates proposal input only; it does not apply it. Exact input SHA-256: `f0d3de7cf53b1f0a3572f4eb2d2d58ce0d85c43d388a30c0878b13dca7f6bb04`. Test-copy proposal revision: `62c5541ac6b6c4a1396b320aade614f3a51d36e280c0795923791bbd137abcec` (zero findings; approval not verified).
+
+To reproduce the combined optional review input after generating the frozen replay:
+
+```sh
+python meta/iomr-inputs/rs/assemble-cbo-optional-review.py --baseline /tmp/cbo-576.json > /tmp/cbo-578-optional.json
+```
+
+Use the exact frozen 576 bytes as `/tmp/cbo-576.json`. The [optional assembler](assemble-cbo-optional-review.py) checks that input, each amendment and the expected output. It produces the same bytes as the tested four-overlay preview: SHA-256 `ab25f518206d6b9c1ea1962135a65087c0c8377a4ea5428bf63b77bbf46f2010`. Two replays matched, deliberate changes to the baseline and an amendment were rejected, and all 451 locators resolved. The optional input is separate from the frozen reader tests and is not an approval or an integration command.
