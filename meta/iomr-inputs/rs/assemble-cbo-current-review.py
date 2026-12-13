@@ -459,6 +459,28 @@ def amend_b2_organisational_novelty(root, proposal):
     return proposal
 
 
+def amend_bounded_search_provenance(root, proposal):
+    path = root / DIRECTORY / 'cbo-561-bounded-search-provenance-amendment.json'
+    delta = json.loads(pinned_bytes(path, '94e963db22c104bc1b3295595bf858e8b60ff2c3'))
+    if hashlib.sha256(render(proposal).encode()).hexdigest() != delta['input_560_sha256']:
+        raise ValueError('Bounded search provenance requires the exact 560 replay')
+    ops = proposal['changes']
+    fields = delta['record_field_replacements']
+    scope = {'metadata.evidence', 'metadata.epistemic.applicability'}
+    if ({key: set(patch) for key, patch in fields.items()} != {
+            'proposition-cbo-e-158': scope | {'metadata.epistemic.warrants'},
+            'proposition-cbo-e-160': scope, 'proposition-cbo-e-167': scope,
+        } or [o['op'] for o in delta['changes']] != ['declare_source']):
+        raise ValueError('Expected documentary warrant only for the result of the reported search')
+    replace_fields(index(ops, 'add_record', 'record', 'id'), fields)
+    ops.extend(delta['changes'])
+    index(ops, 'declare_source', 'source', 'alias')
+    if len(ops) != 561:
+        raise ValueError('Expected one additional research record source')
+    proposal['title'] = 'CBO bounded search and expectation calibration (561 operations)'
+    return proposal
+
+
 def render(proposal):
     return json.dumps(proposal, ensure_ascii=False, indent=2) + '\n'
 
@@ -466,7 +488,7 @@ def render(proposal):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
-    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555, 557, 559, 560), default=499)
+    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555, 557, 559, 560, 561), default=499)
     parser.add_argument('--correct-optical-anchors', action='store_true',
                         help='Apply the pinned locator-only correction to checkpoint 544')
     args = parser.parse_args()
@@ -491,8 +513,10 @@ if __name__ == '__main__':
             proposal = amend_chapter_ten_comparison(root, proposal)
         if args.checkpoint >= 559:
             proposal = amend_fossil_chronology(root, proposal)
-        if args.checkpoint == 560:
+        if args.checkpoint >= 560:
             proposal = amend_b2_organisational_novelty(root, proposal)
+        if args.checkpoint == 561:
+            proposal = amend_bounded_search_provenance(root, proposal)
         rendered = render(proposal)
     except (OSError, ValueError, KeyError) as exc:
         parser.exit(2, f'{exc}\n')

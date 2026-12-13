@@ -1,0 +1,50 @@
+{
+  "input_560_sha256": "a2dfc62d1174f59da9adae0c8edc7e552c845574b3c0b42ccee00ce1a126a136",
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-b2-b3-research-record",
+        "path": "books/v2/analysis/v2.8.2-research-record.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    }
+  ],
+  "record_field_replacements": {
+    "proposition-cbo-e-158": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L226",
+        "cbo282-ch11:books/v2/manuscript/11-life.md#L163-L167",
+        "cbo282-b2-b3-research-record:books/v2/analysis/v2.8.2-research-record.md#L7-L9",
+        "cbo282-b2-b3-research-record:books/v2/analysis/v2.8.2-research-record.md#L146"
+      ],
+      "metadata.epistemic.warrants": [
+        {
+          "kind": "empirical",
+          "grounds": [
+            "cbo282-b2-b3-research-record:books/v2/analysis/v2.8.2-research-record.md#L7-L9",
+            "cbo282-b2-b3-research-record:books/v2/analysis/v2.8.2-research-record.md#L146"
+          ],
+          "applicability": "The author-team’s bounded verification round frozen 6 December 2026, as reported in its research record. Only the documented output of that round, not a negative finding about nature or all published studies.",
+          "rationale": "The contemporaneous search record describes the fixed questions and limits and records the concrete target not found. It warrants a claim about what that round reported, not a reproduction of the search or a systematic coverage estimate."
+        }
+      ],
+      "metadata.epistemic.applicability": "A result of the documented bounded verification round frozen 6 December 2026. No systematic coverage, live search replication, general impossibility or expectation under available conditions is established."
+    },
+    "proposition-cbo-e-160": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L228",
+        "cbo282-b2-b3-audit:books/v2/analysis/v2.8.2-comparative-evidential-audit.md#L207-L215"
+      ],
+      "metadata.epistemic.applicability": "Conditional concordance only. The research record is a source for the bounded search, not proof that the observational gaps are independent of how capability boundaries were defined. Do not treat the chosen classification, an absence not expected by rivals, or a qualitative ranking of gaps as independent discriminatory support."
+    },
+    "proposition-cbo-e-167": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L235",
+        "cbo282-b2-b3-research-record:books/v2/analysis/v2.8.2-research-record.md#L152",
+        "cbo282-b2-b3-audit:books/v2/analysis/v2.8.2-comparative-evidential-audit.md#L205-L208"
+      ],
+      "metadata.epistemic.applicability": "Open methodological question. The audited alternatives did not generate an expectation of laboratory reproduction under available conditions. To change this, name the rival, specify conditions and supported expectations, and show access and sensitivity. A bounded literature result or larger within-tier novelty is not that test."
+    }
+  }
+}
