@@ -1,0 +1,55 @@
+{
+  "input_sha256": "98b439bee4f532b25959becb9e5378e207ba154e5ce0c572e55afb5d8e55ca1d",
+  "record_field_replacements": {
+    "proposition-cbo-e-106": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L172",
+        "cbo282-ch01:books/v2/manuscript/01-scripture-and-the-world.md#L75-L98",
+        "cbo-e106-hebrew-source:meta/iomr-inputs/rs/cbo-e106-hebrew-usage-check.md#L3-L10",
+        "cbo-e106-hebrew-source:meta/iomr-inputs/rs/cbo-e106-hebrew-usage-check.md#L12-L16"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L172",
+        "cbo282-ch01:books/v2/manuscript/01-scripture-and-the-world.md#L75-L98"
+      ],
+      "metadata.epistemic.applicability": "Bounded textual observation: five tokens in Genesis 1:1, 1:21 and 1:27, plus specified cross-passages showing shared application and use beyond Genesis 1. The checks do not exhaust the lexicon, equate the roots, entail E-107, or establish the origins of distinct capabilities.",
+      "metadata.epistemic.warrants": [
+        {
+          "kind": "empirical",
+          "grounds": [
+            "cbo-e106-hebrew-source:meta/iomr-inputs/rs/cbo-e106-hebrew-usage-check.md#L3-L10"
+          ],
+          "rationale": "The source check counts the verbal forms through Genesis 1:31 in the Westminster Leningrad text: one, one and three tokens in verses 1, 21 and 27.",
+          "applicability": "Observable distribution in the consulted Hebrew text; no count of independent creative events follows."
+        },
+        {
+          "kind": "empirical",
+          "grounds": [
+            "cbo-e106-hebrew-source:meta/iomr-inputs/rs/cbo-e106-hebrew-usage-check.md#L12-L16"
+          ],
+          "rationale": "The cited Genesis and Isaiah uses show overlapping applications; the two cited Psalm passages provide renewal contexts without making bara synonymous with renew.",
+          "applicability": "Only the named textual examples, not all uses or an entailment of the theological reading."
+        }
+      ]
+    },
+    "proposition-cbo-e-107": {
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L173",
+        "cbo282-front:books/v2/manuscript/00-front.md#L24",
+        "cbo282-appc:books/v2/manuscript/19-appendix-c-glossary.md#L19",
+        "cbo282-appd:books/v2/manuscript/20-appendix-d-sources.md#L7-L10",
+        "cbo282-ch01:books/v2/manuscript/01-scripture-and-the-world.md#L75-L98"
+      ]
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo-e106-hebrew-source",
+        "path": "meta/iomr-inputs/rs/cbo-e106-hebrew-usage-check.md",
+        "ref": "4b549f76e690eafe13af1a319d9805b9e0f5a0fb"
+      }
+    }
+  ]
+}

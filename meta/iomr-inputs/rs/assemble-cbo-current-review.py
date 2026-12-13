@@ -600,6 +600,30 @@ def amend_fatigue_replay(root, proposal):
     return proposal
 
 
+def amend_bara_textual_warrant(root, proposal):
+    path = root / DIRECTORY / 'cbo-567-e106-hebrew-warrant-amendment.json'
+    delta = json.loads(pinned_bytes(path, '7a1ee494fe3b0b2dd03690a5697a297b311ba58b'))
+    if hashlib.sha256(render(proposal).encode()).hexdigest() != delta['input_sha256']:
+        raise ValueError('Hebrew usage check requires the exact 566 replay')
+    fields = delta['record_field_replacements']
+    if ({k: set(v) for k, v in fields.items()} != {
+            'proposition-cbo-e-106': {
+                'metadata.evidence', 'metadata.epistemic.attribution',
+                'metadata.epistemic.applicability', 'metadata.epistemic.warrants'
+            },
+            'proposition-cbo-e-107': {'metadata.epistemic.attribution'}
+            } or [o['op'] for o in delta['changes']] != ['declare_source']):
+        raise ValueError('Expected textual warrant only, with E-107 attribution preserved separately')
+    ops = proposal['changes']
+    replace_fields(index(ops, 'add_record', 'record', 'id'), fields)
+    ops.extend(delta['changes'])
+    index(ops, 'declare_source', 'source', 'alias')
+    if len(ops) != 567:
+        raise ValueError('Expected one additional Hebrew source check')
+    proposal['title'] = 'CBO Hebrew usage and limits of lexical entailment (567 operations)'
+    return proposal
+
+
 def render(proposal):
     return json.dumps(proposal, ensure_ascii=False, indent=2) + '\n'
 
@@ -607,7 +631,7 @@ def render(proposal):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
-    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555, 557, 559, 560, 561, 562, 563, 564, 566), default=499)
+    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555, 557, 559, 560, 561, 562, 563, 564, 566, 567), default=499)
     parser.add_argument('--correct-optical-anchors', action='store_true',
                         help='Apply the pinned locator-only correction to checkpoint 544')
     parser.add_argument('--include-governance-scope', action='store_true',
@@ -648,8 +672,10 @@ if __name__ == '__main__':
             proposal = amend_ch07_causal_roles(root, proposal)
         if args.checkpoint >= 564:
             proposal = amend_ch02_knowing_boundaries(root, proposal)
-        if args.checkpoint == 566:
+        if args.checkpoint >= 566:
             proposal = amend_fatigue_replay(root, proposal)
+        if args.checkpoint == 567:
+            proposal = amend_bara_textual_warrant(root, proposal)
         rendered = render(proposal)
     except (OSError, ValueError, KeyError) as exc:
         parser.exit(2, f'{exc}\n')
