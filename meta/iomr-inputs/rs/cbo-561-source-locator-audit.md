@@ -1,0 +1,7 @@
+# Source integrity of the 561-operation CBO review draft
+
+**393 distinct locators resolved at their declared immutable source:** 357 non-empty line spans and 36 text anchors. This combines evidence, proposition attribution, warrant grounds and question evidence in the proposal operations. It does not inspect every unchanged record in the inherited model or establish that every citation gives adequate warrant.
+
+The inherited `cbo-second-edition` alias is easy to misread. Its ref `479434c6172133d1c7d301ae18a620a7c5f321cf` is a **blob**, not a commit or a missing source. Git confirms that exact blob at the declared path in commit `edf1519b8d8a66c56873967009aea9eb31e07beb`. It is CBO 2.8.1 and supplies five distinct legacy text anchors carried forward by the proposal. It remains historical provenance; the 2.8.2 modular manuscript at `d2084057006cc8cea61c244f848b9e74996c8a9a` is the starting authority for stated positions. The audit neither silently shifts a legacy locator to a newer manuscript nor lets it override the 2.8.2 source.
+
+Run [the locator checker](check-cbo-review-locators.py) with the Git checkout as `--git-root`, the unmodified model at `3bc70fe` (same declarations on the review checkout) as `--manifest-root`, and the exact 561 replay as `--replay`. Use the reviewed SCL library. All 53 proposal aliases are used, plus one of four inherited aliases. The checker rejected an injected out-of-range reference. No model, approval or manuscript bytes were changed.
