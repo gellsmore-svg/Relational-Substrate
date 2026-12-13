@@ -1,0 +1,76 @@
+{
+  "input_sha256": "f0d3de7cf53b1f0a3572f4eb2d2d58ce0d85c43d388a30c0878b13dca7f6bb04",
+  "record_field_replacements": {
+    "proposition-cbo-e-005": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L69",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L138",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L148",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L140-L141",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L145-L146"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L69",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L138",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L148"
+      ],
+      "metadata.epistemic.applicability": "The author reads the good creation and the pre-Fall command together: responsible human action need not await the first actual disobedience. This does not establish that choice requires alternate possibilities, explain foreknowledge, or date angelic rebellion.",
+      "metadata.epistemic.warrants": [
+        {
+          "kind": "revelation",
+          "grounds": [
+            "cbo282-ch15:books/v2/manuscript/15-restoration.md#L140-L141",
+            "cbo282-ch15:books/v2/manuscript/15-restoration.md#L145-L146"
+          ],
+          "rationale": "Genesis 2:16–17 presents a real command and consequence before the human Fall; Genesis 1:31 gives the judgment on the created order.",
+          "applicability": "Grounds the author’s contrast in the human narrative. Non-necessity of actual evil is the author’s inference, not a lexical or modal claim stated verbatim in either passage."
+        }
+      ]
+    },
+    "proposition-cbo-e-101": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L166",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L159",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L168",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L172"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L166",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L159",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L168",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L172"
+      ],
+      "metadata.epistemic.applicability": "Continuity through the history that occurred does not mean perpetuating the corruption or retaining every material trace. The book draws this as a theological reading of fulfilment, not as a conservation law or a storage requirement."
+    },
+    "proposition-cbo-e-131": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L197",
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L582",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L152",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L157-L159",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L166-L168",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L154-L155",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L163-L164"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L197",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L152",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L157-L159",
+        "cbo282-ch15:books/v2/manuscript/15-restoration.md#L166-L168"
+      ],
+      "metadata.epistemic.applicability": "The author reads resurrection as the inauguration of fulfilment of the original divine purpose through the history that actually occurred. Preserve the distinction between purpose and necessity; no physical recovery mechanism or exhaustive relation between eternal purpose and the Fall is asserted.",
+      "metadata.epistemic.warrants": [
+        {
+          "kind": "revelation",
+          "grounds": [
+            "cbo282-ch15:books/v2/manuscript/15-restoration.md#L154-L155",
+            "cbo282-ch15:books/v2/manuscript/15-restoration.md#L163-L164"
+          ],
+          "rationale": "Ephesians 1:9–10 grounds the gathering together in Christ; 1 Corinthians 15:20–23 grounds the firstfruits relationship of Christ’s resurrection to those raised at his coming.",
+          "applicability": "Supports purposeful gathering and inauguration in the author’s account. Fulfilment without erasing history is a theological synthesis; these passages do not establish that evil was necessary, a physical persistence mechanism, or a theory of providence."
+        }
+      ]
+    }
+  },
+  "changes": []
+}
