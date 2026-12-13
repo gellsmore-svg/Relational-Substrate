@@ -574,6 +574,32 @@ def amend_ch02_knowing_boundaries(root, proposal):
     return proposal
 
 
+def amend_fatigue_replay(root, proposal):
+    path = root / DIRECTORY / 'cbo-566-fatigue-and-elasticity-amendment.json'
+    delta = json.loads(pinned_bytes(path, '22efea07f24c4468e533ffa0b9814f06f9bac790'))
+    if hashlib.sha256(render(proposal).encode()).hexdigest() != delta['input_sha256']:
+        raise ValueError('Fatigue calibration requires the exact 564 replay')
+    fields = delta['record_field_replacements']
+    if (set(fields) != {'proposition-cbo-appb-fatigue', 'proposition-cbo-e-032'}
+            or set(fields['proposition-cbo-appb-fatigue']) != {
+                'description', 'metadata.evidence', 'metadata.epistemic.attribution',
+                'metadata.epistemic.applicability', 'metadata.epistemic.warrants'
+            }
+            or set(fields['proposition-cbo-e-032']) != {
+                'metadata.evidence', 'metadata.epistemic.attribution', 'metadata.epistemic.applicability'
+            }
+            or [o['op'] for o in delta['changes']] != ['declare_source', 'declare_source']):
+        raise ValueError('Expected two scoped edits and two research sources')
+    ops = proposal['changes']
+    replace_fields(index(ops, 'add_record', 'record', 'id'), fields)
+    ops.extend(delta['changes'])
+    index(ops, 'declare_source', 'source', 'alias')
+    if len(ops) != 566:
+        raise ValueError('Expected the two additional research sources')
+    proposal['title'] = 'CBO fatigue calibration and explanatory elasticity (566 operations)'
+    return proposal
+
+
 def render(proposal):
     return json.dumps(proposal, ensure_ascii=False, indent=2) + '\n'
 
@@ -581,7 +607,7 @@ def render(proposal):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path.cwd(), help='RS repository root')
-    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555, 557, 559, 560, 561, 562, 563, 564), default=499)
+    parser.add_argument('--checkpoint', type=int, choices=(499, 508, 516, 519, 520, 522, 525, 529, 531, 544, 545, 546, 547, 548, 551, 555, 557, 559, 560, 561, 562, 563, 564, 566), default=499)
     parser.add_argument('--correct-optical-anchors', action='store_true',
                         help='Apply the pinned locator-only correction to checkpoint 544')
     parser.add_argument('--include-governance-scope', action='store_true',
@@ -620,8 +646,10 @@ if __name__ == '__main__':
             proposal = amend_ch12_expected_null(root, proposal)
         if args.checkpoint >= 563:
             proposal = amend_ch07_causal_roles(root, proposal)
-        if args.checkpoint == 564:
+        if args.checkpoint >= 564:
             proposal = amend_ch02_knowing_boundaries(root, proposal)
+        if args.checkpoint == 566:
+            proposal = amend_fatigue_replay(root, proposal)
         rendered = render(proposal)
     except (OSError, ValueError, KeyError) as exc:
         parser.exit(2, f'{exc}\n')

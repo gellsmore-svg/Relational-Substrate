@@ -1,0 +1,59 @@
+{
+  "input_sha256": "ce9b524812b75d9e94a1e08ad9832dc64739935be474a11b567183b1465fefaf",
+  "record_field_replacements": {
+    "proposition-cbo-appb-fatigue": {
+      "description": "The project recorded directional agreement against a specified order-independent benchmark in metal fatigue and directional parallels in three other domains. It did not recover the fatigue magnitude without calibration. The programme was closed without withdrawing the bounded directional finding.",
+      "metadata.evidence": [
+        "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L13",
+        "cbo282-ch09:books/v2/manuscript/09-regularity-and-mathematics.md#L124-L128",
+        "cbo282-fatigue-status:docs/relational-substrate-validation-status.md#L42-L57",
+        "cbo282-direction-ledger:docs/cross-domain-directional-ledger.md#L12-L37"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo282-appb:books/v2/manuscript/18-appendix-b-technical.md#L13",
+        "cbo282-ch09:books/v2/manuscript/09-regularity-and-mathematics.md#L124-L128"
+      ],
+      "metadata.epistemic.applicability": "The matched fatigue pair and the graded-model replay address different questions: the direction of the named order contrast versus the size of the effect without fitting. Directional consistency across the ledger is neither independent evidence for a shared mechanism nor a quantitative success across domains. Calibrating to the known mismatch does not validate a prediction; distinct future tests would be needed. The published programme conclusion remains programme-specific.",
+      "metadata.epistemic.warrants": [
+        {
+          "kind": "demonstration",
+          "grounds": [
+            "cbo282-fatigue-status:docs/relational-substrate-validation-status.md#L42-L57",
+            "cbo282-direction-ledger:docs/cross-domain-directional-ledger.md#L12-L37"
+          ],
+          "rationale": "The documented matched-pair comparison exceeds versus falls below the order-independent linear-damage benchmark. Replay of the project’s graded readout preserves a small benefit over its linear reference but recovers none of the above-virgin enhancement in its 144 cases. A positive direction relative to one baseline is not a measured effect size relative to another.",
+          "applicability": "Reproduction of the historical project comparison from its committed transcribed data and code, not a fresh experiment, independent audit of all source values, or confirmation of the ontology."
+        }
+      ]
+    },
+    "proposition-cbo-e-032": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L96",
+        "cbo282-ch02:books/v2/manuscript/02-how-we-know.md#L59-L65"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L96",
+        "cbo282-ch02:books/v2/manuscript/02-how-we-know.md#L59-L65"
+      ],
+      "metadata.epistemic.applicability": "The book rejects using undisclosed or inadequately grounded new powers to save an interpretation. The methodological term itself is not rejected. This applies to RS and its rivals. A disclosed model revision may be tested; fitting a parameter to the challenged observations is not independent validation of the extra power."
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-fatigue-status",
+        "path": "docs/relational-substrate-validation-status.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    },
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo282-direction-ledger",
+        "path": "docs/cross-domain-directional-ledger.md",
+        "ref": "d2084057006cc8cea61c244f848b9e74996c8a9a"
+      }
+    }
+  ]
+}
