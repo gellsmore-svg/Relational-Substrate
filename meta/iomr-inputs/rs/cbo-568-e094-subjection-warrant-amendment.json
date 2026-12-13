@@ -1,0 +1,45 @@
+{
+  "input_sha256": "acddf04c22e45878f7dfc6cd3cd5d7cde5056144b5ea7343d7665a8550e7f38a",
+  "record_field_replacements": {
+    "proposition-cbo-e-094": {
+      "metadata.evidence": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L159",
+        "cbo282-ch14:books/v2/manuscript/14-corruption.md#L19-L30",
+        "cbo-e094-subjection-text:meta/iomr-inputs/rs/cbo-e094-subjection-text-check.md#L5",
+        "cbo-e094-subjection-text:meta/iomr-inputs/rs/cbo-e094-subjection-text-check.md#L6"
+      ],
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L159",
+        "cbo282-ch14:books/v2/manuscript/14-corruption.md#L19-L30"
+      ],
+      "metadata.epistemic.applicability": "Scriptural constraint in the book’s joint reading of the curse on the ground after human disobedience and creation’s subjection in hope. Romans refers to the one who subjected creation without naming him in the clause or dating the event. Keep the identification and connection explicit rather than treating either as a translation.",
+      "metadata.epistemic.warrants": [
+        {
+          "kind": "revelation",
+          "grounds": [
+            "cbo-e094-subjection-text:meta/iomr-inputs/rs/cbo-e094-subjection-text-check.md#L5",
+            "cbo-e094-subjection-text:meta/iomr-inputs/rs/cbo-e094-subjection-text-check.md#L6"
+          ],
+          "rationale": "Genesis records God pronouncing the curse on the ground because of Adam’s disobedience. Romans broadens the field to creation’s subjection, present groaning and promised liberation. The book connects the passages and identifies God as the subjecting agent.",
+          "applicability": "Scope is the book’s theological premise about subjection in hope. These passages do not specify an RS mechanism or establish the onset of animal mortality."
+        }
+      ]
+    },
+    "proposition-cbo-e-095": {
+      "metadata.epistemic.attribution": [
+        "cbo-main-e:meta/iomr-inputs/rs/appendix-e-main-source.md#L160",
+        "cbo282-ch14:books/v2/manuscript/14-corruption.md#L19-L30"
+      ]
+    }
+  },
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo-e094-subjection-text",
+        "path": "meta/iomr-inputs/rs/cbo-e094-subjection-text-check.md",
+        "ref": "03f0aa0329425f507f1b2e055d01a671338b3c16"
+      }
+    }
+  ]
+}
