@@ -10,6 +10,17 @@ I recommend the narrower reading: **the second route conditionally favours the B
 
 The [question agenda](https://github.com/gellsmore-svg/Relational-Substrate/blob/83ded41b2ce43da2b7fb0170f4c40fd0aa7ef806/meta/iomr-inputs/rs/cbo-544-author-review-routing.md) separates four author-facing choices from evidence work and open research. Its baseline was 544; the [provenance amendment](https://github.com/gellsmore-svg/Relational-Substrate/blob/237fafec0edb31ee2be5474f5e643bfcf94bba23/meta/iomr-inputs/rs/cbo-545-question-provenance-amendment.json) replaces eight broad index references with specific lines from the decision register without deciding the questions.
 
+## Choose the right review
+
+| If you want to… | Start here | What would count as done |
+| --- | --- | --- |
+| Review what the book is saying | The Chapter 3 decision above | A scoped author decision on what the second route establishes, without deciding the mechanism or approving the model as a whole. |
+| See where the model still owes grounds | [Appendix E warrant audit](cbo-576-578-appendix-e-warrant-coverage.md) | Separate grounds where relevant, explicit uncertainty where not. Both previews map all 168 rows; 12 of 169 matched records have separately cited grounds in the normal replay, 17 in the optional replay. Counts do not grade the claims. |
+| Test what a reader actually infers | [Frozen reader cases](cbo-576-semantic-packets-readme.md) | Independently scored responses to the matched cases. The packets passed preflight; no reader results yet. |
+| Make live validation possible | [Exact projection repair packet](projection-review-packet.json) | An authorised reviewer accepts the add-only projection separately. Replay the frozen 576 on the repaired live schema before deciding whether to adopt any model operations. The disposable pass is not that result. |
+
+The [four-category worked example](cbo-e089-category-bridge-review.md) is an attribution-only option on top of the optional replay. It keeps likeness, designed disclosure, embodied causation and identity separate; it adds no positive warrants. The [stopped-light wording options](cbo-optical-wording-review.md) are manuscript suggestions only. Neither changes the baseline or requires action to read the draft.
+
 ## Review and validation scope
 
 - **Authority.** The [2.8.2 manuscript](https://github.com/gellsmore-svg/Relational-Substrate/tree/d2084057006cc8cea61c244f848b9e74996c8a9a/books/v2/manuscript) is the starting authority for stated positions. Earlier editions and 186 individually crosswalked historical ideas are retained as history, not automatically adopted constraints.
