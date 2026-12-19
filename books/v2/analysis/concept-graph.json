@@ -56,11 +56,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 1,
-    "transitive_dependents": 130,
-    "betweenness": 0.009,
+    "transitive_dependents": 135,
+    "betweenness": 0.0095,
     "cross_domain_reach": 3,
-    "rank_sum": 231,
-    "rank": 40
+    "rank_sum": 235,
+    "rank": 41
    }
   },
   {
@@ -107,11 +107,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 124,
-    "betweenness": 0.0409,
+    "transitive_dependents": 129,
+    "betweenness": 0.0395,
     "cross_domain_reach": 3,
-    "rank_sum": 171,
-    "rank": 19
+    "rank_sum": 179,
+    "rank": 20
    }
   },
   {
@@ -150,11 +150,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 34,
-    "betweenness": 0.0225,
+    "transitive_dependents": 37,
+    "betweenness": 0.0247,
     "cross_domain_reach": 3,
-    "rank_sum": 214,
-    "rank": 34
+    "rank_sum": 215,
+    "rank": 31
    }
   },
   {
@@ -170,7 +170,9 @@
    "dependents": [
     "darkness-candidates"
    ],
-   "cross_domain_relations": [],
+   "cross_domain_relations": [
+    "darkness-hidden-state"
+   ],
    "evidence": [],
    "scripture_bounds": [
     "S-gen1"
@@ -189,11 +191,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 1,
-    "betweenness": 0.0029,
-    "cross_domain_reach": 2,
-    "rank_sum": 367,
-    "rank": 100
+    "transitive_dependents": 2,
+    "betweenness": 0.0071,
+    "cross_domain_reach": 3,
+    "rank_sum": 317,
+    "rank": 75
    }
   },
   {
@@ -226,11 +228,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 1,
-    "transitive_dependents": 129,
-    "betweenness": 0.0018,
+    "transitive_dependents": 133,
+    "betweenness": 0.0019,
     "cross_domain_reach": 1,
-    "rank_sum": 375,
-    "rank": 104
+    "rank_sum": 389,
+    "rank": 108
    }
   },
   {
@@ -264,11 +266,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 127,
-    "betweenness": 0.0023,
+    "transitive_dependents": 131,
+    "betweenness": 0.0022,
     "cross_domain_reach": 1,
-    "rank_sum": 368,
-    "rank": 101
+    "rank_sum": 382,
+    "rank": 105
    }
   },
   {
@@ -313,11 +315,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 24,
-    "betweenness": 0.0707,
+    "transitive_dependents": 26,
+    "betweenness": 0.0704,
     "cross_domain_reach": 3,
-    "rank_sum": 181,
-    "rank": 22
+    "rank_sum": 189,
+    "rank": 23
    }
   },
   {
@@ -352,11 +354,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 112,
+    "transitive_dependents": 115,
     "betweenness": 0.0012,
     "cross_domain_reach": 2,
-    "rank_sum": 294,
-    "rank": 66
+    "rank_sum": 304,
+    "rank": 67
    }
   },
   {
@@ -392,10 +394,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 6,
-    "betweenness": 0.0032,
+    "betweenness": 0.0031,
     "cross_domain_reach": 1,
-    "rank_sum": 399,
-    "rank": 116
+    "rank_sum": 416,
+    "rank": 121
    }
   },
   {
@@ -431,11 +433,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 1,
-    "transitive_dependents": 31,
-    "betweenness": 0.0285,
+    "transitive_dependents": 33,
+    "betweenness": 0.0266,
     "cross_domain_reach": 1,
-    "rank_sum": 319,
-    "rank": 81
+    "rank_sum": 331,
+    "rank": 85
    }
   },
   {
@@ -469,10 +471,10 @@
    "metrics": {
     "prerequisite_depth": 2,
     "transitive_dependents": 18,
-    "betweenness": 0.0044,
+    "betweenness": 0.004,
     "cross_domain_reach": 1,
-    "rank_sum": 388,
-    "rank": 113
+    "rank_sum": 405,
+    "rank": 116
    }
   },
   {
@@ -508,8 +510,8 @@
     "transitive_dependents": 17,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 424,
-    "rank": 134
+    "rank_sum": 441,
+    "rank": 140
    }
   },
   {
@@ -552,9 +554,9 @@
    "metrics": {
     "prerequisite_depth": 6,
     "transitive_dependents": 16,
-    "betweenness": 0.1518,
+    "betweenness": 0.145,
     "cross_domain_reach": 3,
-    "rank_sum": 163,
+    "rank_sum": 170,
     "rank": 16
    }
   },
@@ -594,10 +596,10 @@
    "metrics": {
     "prerequisite_depth": 2,
     "transitive_dependents": 13,
-    "betweenness": 0.0649,
+    "betweenness": 0.0628,
     "cross_domain_reach": 3,
-    "rank_sum": 209,
-    "rank": 31
+    "rank_sum": 217,
+    "rank": 32
    }
   },
   {
@@ -636,10 +638,10 @@
    "metrics": {
     "prerequisite_depth": 3,
     "transitive_dependents": 2,
-    "betweenness": 0.0248,
+    "betweenness": 0.0234,
     "cross_domain_reach": 2,
-    "rank_sum": 290,
-    "rank": 64
+    "rank_sum": 303,
+    "rank": 66
    }
   },
   {
@@ -675,9 +677,9 @@
    "metrics": {
     "prerequisite_depth": 2,
     "transitive_dependents": 17,
-    "betweenness": 0.0159,
+    "betweenness": 0.0165,
     "cross_domain_reach": 2,
-    "rank_sum": 263,
+    "rank_sum": 272,
     "rank": 55
    }
   },
@@ -712,10 +714,10 @@
    "metrics": {
     "prerequisite_depth": 2,
     "transitive_dependents": 19,
-    "betweenness": 0.0017,
+    "betweenness": 0.0016,
     "cross_domain_reach": 1,
-    "rank_sum": 412,
-    "rank": 123
+    "rank_sum": 426,
+    "rank": 127
    }
   },
   {
@@ -752,10 +754,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 18,
-    "betweenness": 0.0074,
+    "betweenness": 0.0071,
     "cross_domain_reach": 1,
-    "rank_sum": 349,
-    "rank": 94
+    "rank_sum": 364,
+    "rank": 99
    }
   },
   {
@@ -792,10 +794,10 @@
    "metrics": {
     "prerequisite_depth": 5,
     "transitive_dependents": 17,
-    "betweenness": 0.0055,
+    "betweenness": 0.0052,
     "cross_domain_reach": 1,
-    "rank_sum": 359,
-    "rank": 98
+    "rank_sum": 376,
+    "rank": 103
    }
   },
   {
@@ -835,10 +837,10 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 8,
-    "betweenness": 0.0346,
+    "betweenness": 0.0334,
     "cross_domain_reach": 2,
-    "rank_sum": 214,
-    "rank": 35
+    "rank_sum": 223,
+    "rank": 34
    }
   },
   {
@@ -876,11 +878,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 4,
-    "transitive_dependents": 6,
-    "betweenness": 0.0133,
+    "transitive_dependents": 9,
+    "betweenness": 0.0118,
     "cross_domain_reach": 2,
-    "rank_sum": 274,
-    "rank": 57
+    "rank_sum": 275,
+    "rank": 58
    }
   },
   {
@@ -918,11 +920,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 45,
-    "betweenness": 0.0266,
+    "transitive_dependents": 49,
+    "betweenness": 0.0257,
     "cross_domain_reach": 2,
-    "rank_sum": 225,
-    "rank": 39
+    "rank_sum": 234,
+    "rank": 40
    }
   },
   {
@@ -959,10 +961,10 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 5,
-    "betweenness": 0.009,
+    "betweenness": 0.0086,
     "cross_domain_reach": 2,
-    "rank_sum": 278,
-    "rank": 58
+    "rank_sum": 289,
+    "rank": 61
    }
   },
   {
@@ -1006,11 +1008,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 6,
-    "transitive_dependents": 103,
-    "betweenness": 0.1052,
+    "transitive_dependents": 106,
+    "betweenness": 0.1028,
     "cross_domain_reach": 3,
-    "rank_sum": 134,
-    "rank": 8
+    "rank_sum": 140,
+    "rank": 9
    }
   },
   {
@@ -1043,11 +1045,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 5,
-    "transitive_dependents": 104,
+    "transitive_dependents": 107,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 378,
-    "rank": 106
+    "rank_sum": 395,
+    "rank": 111
    }
   },
   {
@@ -1081,11 +1083,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 4,
-    "transitive_dependents": 105,
-    "betweenness": 0.0081,
+    "transitive_dependents": 108,
+    "betweenness": 0.0077,
     "cross_domain_reach": 2,
-    "rank_sum": 241,
-    "rank": 47
+    "rank_sum": 251,
+    "rank": 48
    }
   },
   {
@@ -1105,6 +1107,7 @@
    ],
    "cross_domain_relations": [
     "creator-creature",
+    "heavenly-referents",
     "soul-spirit"
    ],
    "evidence": [],
@@ -1129,11 +1132,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 7,
-    "transitive_dependents": 95,
-    "betweenness": 0.0656,
+    "transitive_dependents": 98,
+    "betweenness": 0.0791,
     "cross_domain_reach": 3,
-    "rank_sum": 134,
-    "rank": 9
+    "rank_sum": 138,
+    "rank": 7
    }
   },
   {
@@ -1171,10 +1174,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 8,
-    "transitive_dependents": 10,
-    "betweenness": 0.0212,
+    "transitive_dependents": 11,
+    "betweenness": 0.021,
     "cross_domain_reach": 3,
-    "rank_sum": 195,
+    "rank_sum": 200,
     "rank": 26
    }
   },
@@ -1207,10 +1210,10 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 0,
-    "betweenness": 0.006,
+    "betweenness": 0.0064,
     "cross_domain_reach": 1,
-    "rank_sum": 414,
-    "rank": 125
+    "rank_sum": 429,
+    "rank": 130
    }
   },
   {
@@ -1251,11 +1254,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 8,
-    "transitive_dependents": 92,
-    "betweenness": 0.05,
+    "transitive_dependents": 95,
+    "betweenness": 0.0506,
     "cross_domain_reach": 2,
-    "rank_sum": 155,
-    "rank": 12
+    "rank_sum": 159,
+    "rank": 13
    }
   },
   {
@@ -1289,10 +1292,10 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 0,
-    "betweenness": 0.0015,
+    "betweenness": 0.0013,
     "cross_domain_reach": 2,
-    "rank_sum": 349,
-    "rank": 95
+    "rank_sum": 364,
+    "rank": 100
    }
   },
   {
@@ -1327,10 +1330,10 @@
    "metrics": {
     "prerequisite_depth": 17,
     "transitive_dependents": 0,
-    "betweenness": 0.0123,
+    "betweenness": 0.012,
     "cross_domain_reach": 1,
-    "rank_sum": 332,
-    "rank": 88
+    "rank_sum": 344,
+    "rank": 92
    }
   },
   {
@@ -1380,10 +1383,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 9,
-    "transitive_dependents": 80,
-    "betweenness": 0.0856,
+    "transitive_dependents": 83,
+    "betweenness": 0.0815,
     "cross_domain_reach": 2,
-    "rank_sum": 140,
+    "rank_sum": 144,
     "rank": 10
    }
   },
@@ -1420,11 +1423,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 10,
-    "transitive_dependents": 73,
+    "transitive_dependents": 76,
     "betweenness": 0.0038,
     "cross_domain_reach": 1,
-    "rank_sum": 309,
-    "rank": 74
+    "rank_sum": 318,
+    "rank": 77
    }
   },
   {
@@ -1464,10 +1467,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 9,
-    "transitive_dependents": 75,
-    "betweenness": 0.0357,
+    "transitive_dependents": 78,
+    "betweenness": 0.0341,
     "cross_domain_reach": 2,
-    "rank_sum": 160,
+    "rank_sum": 166,
     "rank": 15
    }
   },
@@ -1503,11 +1506,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 11,
-    "transitive_dependents": 72,
-    "betweenness": 0.0045,
+    "transitive_dependents": 75,
+    "betweenness": 0.0043,
     "cross_domain_reach": 1,
-    "rank_sum": 296,
-    "rank": 69
+    "rank_sum": 308,
+    "rank": 70
    }
   },
   {
@@ -1551,10 +1554,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 12,
-    "transitive_dependents": 69,
-    "betweenness": 0.0883,
+    "transitive_dependents": 72,
+    "betweenness": 0.0833,
     "cross_domain_reach": 3,
-    "rank_sum": 97,
+    "rank_sum": 102,
     "rank": 2
    }
   },
@@ -1600,10 +1603,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 13,
-    "transitive_dependents": 64,
-    "betweenness": 0.0542,
+    "transitive_dependents": 67,
+    "betweenness": 0.0512,
     "cross_domain_reach": 2,
-    "rank_sum": 129,
+    "rank_sum": 133,
     "rank": 5
    }
   },
@@ -1653,11 +1656,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 15,
-    "transitive_dependents": 58,
-    "betweenness": 0.0399,
+    "transitive_dependents": 61,
+    "betweenness": 0.0383,
     "cross_domain_reach": 2,
-    "rank_sum": 132,
-    "rank": 6
+    "rank_sum": 138,
+    "rank": 8
    }
   },
   {
@@ -1694,10 +1697,10 @@
    "metrics": {
     "prerequisite_depth": 18,
     "transitive_dependents": 0,
-    "betweenness": 0.0009,
+    "betweenness": 0.0008,
     "cross_domain_reach": 2,
-    "rank_sum": 320,
-    "rank": 84
+    "rank_sum": 335,
+    "rank": 88
    }
   },
   {
@@ -1739,8 +1742,8 @@
     "transitive_dependents": 2,
     "betweenness": 0.0004,
     "cross_domain_reach": 2,
-    "rank_sum": 311,
-    "rank": 77
+    "rank_sum": 325,
+    "rank": 80
    }
   },
   {
@@ -1782,10 +1785,10 @@
    "metrics": {
     "prerequisite_depth": 16,
     "transitive_dependents": 6,
-    "betweenness": 0.0249,
+    "betweenness": 0.024,
     "cross_domain_reach": 2,
-    "rank_sum": 195,
-    "rank": 27
+    "rank_sum": 202,
+    "rank": 28
    }
   },
   {
@@ -1818,11 +1821,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 10,
-    "transitive_dependents": 59,
-    "betweenness": 0.0039,
+    "transitive_dependents": 62,
+    "betweenness": 0.0036,
     "cross_domain_reach": 1,
-    "rank_sum": 314,
-    "rank": 78
+    "rank_sum": 327,
+    "rank": 83
    }
   },
   {
@@ -1859,11 +1862,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 14,
-    "transitive_dependents": 59,
+    "transitive_dependents": 62,
     "betweenness": 0.0012,
     "cross_domain_reach": 1,
-    "rank_sum": 319,
-    "rank": 82
+    "rank_sum": 331,
+    "rank": 86
    }
   },
   {
@@ -1903,11 +1906,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 16,
-    "transitive_dependents": 51,
-    "betweenness": 0.0471,
+    "transitive_dependents": 54,
+    "betweenness": 0.0452,
     "cross_domain_reach": 2,
-    "rank_sum": 132,
-    "rank": 7
+    "rank_sum": 137,
+    "rank": 6
    }
   },
   {
@@ -1943,8 +1946,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0008,
     "cross_domain_reach": 1,
-    "rank_sum": 424,
-    "rank": 135
+    "rank_sum": 442,
+    "rank": 141
    }
   },
   {
@@ -1982,10 +1985,10 @@
    "metrics": {
     "prerequisite_depth": 17,
     "transitive_dependents": 0,
-    "betweenness": 0.0047,
+    "betweenness": 0.0043,
     "cross_domain_reach": 1,
-    "rank_sum": 376,
-    "rank": 105
+    "rank_sum": 394,
+    "rank": 110
    }
   },
   {
@@ -2018,11 +2021,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 7,
-    "transitive_dependents": 36,
-    "betweenness": 0.0119,
+    "transitive_dependents": 37,
+    "betweenness": 0.0112,
     "cross_domain_reach": 1,
-    "rank_sum": 315,
-    "rank": 79
+    "rank_sum": 325,
+    "rank": 81
    }
   },
   {
@@ -2057,11 +2060,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 8,
-    "transitive_dependents": 35,
-    "betweenness": 0.0063,
+    "transitive_dependents": 36,
+    "betweenness": 0.0062,
     "cross_domain_reach": 2,
-    "rank_sum": 245,
-    "rank": 48
+    "rank_sum": 255,
+    "rank": 50
    }
   },
   {
@@ -2100,11 +2103,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 17,
-    "transitive_dependents": 33,
-    "betweenness": 0.0453,
+    "transitive_dependents": 34,
+    "betweenness": 0.0437,
     "cross_domain_reach": 1,
-    "rank_sum": 215,
-    "rank": 36
+    "rank_sum": 223,
+    "rank": 35
    }
   },
   {
@@ -2138,8 +2141,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 418,
-    "rank": 130
+    "rank_sum": 438,
+    "rank": 137
    }
   },
   {
@@ -2174,10 +2177,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 18,
-    "transitive_dependents": 29,
-    "betweenness": 0.0207,
+    "transitive_dependents": 30,
+    "betweenness": 0.0202,
     "cross_domain_reach": 2,
-    "rank_sum": 156,
+    "rank_sum": 161,
     "rank": 14
    }
   },
@@ -2210,8 +2213,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 423,
-    "rank": 133
+    "rank_sum": 443,
+    "rank": 142
    }
   },
   {
@@ -2247,11 +2250,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 10,
-    "transitive_dependents": 30,
-    "betweenness": 0.0116,
+    "transitive_dependents": 31,
+    "betweenness": 0.0108,
     "cross_domain_reach": 2,
-    "rank_sum": 213,
-    "rank": 32
+    "rank_sum": 219,
+    "rank": 33
    }
   },
   {
@@ -2308,10 +2311,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 19,
-    "transitive_dependents": 26,
-    "betweenness": 0.2007,
+    "transitive_dependents": 27,
+    "betweenness": 0.2082,
     "cross_domain_reach": 3,
-    "rank_sum": 74,
+    "rank_sum": 77,
     "rank": 1
    }
   },
@@ -2344,10 +2347,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.004,
+    "betweenness": 0.0039,
     "cross_domain_reach": 1,
-    "rank_sum": 363,
-    "rank": 99
+    "rank_sum": 378,
+    "rank": 104
    }
   },
   {
@@ -2383,10 +2386,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0126,
+    "betweenness": 0.0129,
     "cross_domain_reach": 1,
-    "rank_sum": 323,
-    "rank": 85
+    "rank_sum": 334,
+    "rank": 87
    }
   },
   {
@@ -2421,8 +2424,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 410,
-    "rank": 122
+    "rank_sum": 428,
+    "rank": 129
    }
   },
   {
@@ -2460,8 +2463,8 @@
     "transitive_dependents": 13,
     "betweenness": 0.0008,
     "cross_domain_reach": 1,
-    "rank_sum": 372,
-    "rank": 102
+    "rank_sum": 385,
+    "rank": 106
    }
   },
   {
@@ -2498,10 +2501,10 @@
    "metrics": {
     "prerequisite_depth": 12,
     "transitive_dependents": 3,
-    "betweenness": 0.0017,
+    "betweenness": 0.0016,
     "cross_domain_reach": 1,
-    "rank_sum": 393,
-    "rank": 115
+    "rank_sum": 407,
+    "rank": 117
    }
   },
   {
@@ -2536,8 +2539,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 452,
-    "rank": 141
+    "rank_sum": 472,
+    "rank": 150
    }
   },
   {
@@ -2581,9 +2584,9 @@
    "metrics": {
     "prerequisite_depth": 13,
     "transitive_dependents": 12,
-    "betweenness": 0.053,
+    "betweenness": 0.0511,
     "cross_domain_reach": 2,
-    "rank_sum": 169,
+    "rank_sum": 173,
     "rank": 18
    }
   },
@@ -2618,8 +2621,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 456,
-    "rank": 145
+    "rank_sum": 476,
+    "rank": 152
    }
   },
   {
@@ -2664,10 +2667,10 @@
    "metrics": {
     "prerequisite_depth": 14,
     "transitive_dependents": 1,
-    "betweenness": 0.0249,
+    "betweenness": 0.0233,
     "cross_domain_reach": 1,
-    "rank_sum": 327,
-    "rank": 86
+    "rank_sum": 340,
+    "rank": 89
    }
   },
   {
@@ -2702,10 +2705,10 @@
    "metrics": {
     "prerequisite_depth": 15,
     "transitive_dependents": 0,
-    "betweenness": 0.0125,
+    "betweenness": 0.0117,
     "cross_domain_reach": 2,
-    "rank_sum": 283,
-    "rank": 60
+    "rank_sum": 296,
+    "rank": 64
    }
   },
   {
@@ -2737,10 +2740,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 3,
-    "betweenness": 0.0039,
+    "betweenness": 0.0037,
     "cross_domain_reach": 2,
-    "rank_sum": 310,
-    "rank": 76
+    "rank_sum": 321,
+    "rank": 79
    }
   },
   {
@@ -2778,11 +2781,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 17,
-    "transitive_dependents": 30,
-    "betweenness": 0.0161,
+    "transitive_dependents": 33,
+    "betweenness": 0.0178,
     "cross_domain_reach": 2,
-    "rank_sum": 174,
-    "rank": 21
+    "rank_sum": 177,
+    "rank": 19
    }
   },
   {
@@ -2798,6 +2801,7 @@
    "dependents": [
     "b1-light",
     "consciousness",
+    "covering-attenuation",
     "manifestation-interface",
     "witness-being"
    ],
@@ -2818,11 +2822,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 18,
-    "transitive_dependents": 4,
-    "betweenness": 0.0289,
+    "transitive_dependents": 6,
+    "betweenness": 0.0462,
     "cross_domain_reach": 2,
-    "rank_sum": 193,
-    "rank": 25
+    "rank_sum": 180,
+    "rank": 22
    }
   },
   {
@@ -2862,11 +2866,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 9,
-    "transitive_dependents": 10,
-    "betweenness": 0.0097,
+    "transitive_dependents": 11,
+    "betweenness": 0.0091,
     "cross_domain_reach": 2,
-    "rank_sum": 259,
-    "rank": 53
+    "rank_sum": 267,
+    "rank": 54
    }
   },
   {
@@ -2905,10 +2909,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 10,
-    "transitive_dependents": 8,
+    "transitive_dependents": 9,
     "betweenness": 0.0053,
     "cross_domain_reach": 2,
-    "rank_sum": 278,
+    "rank_sum": 285,
     "rank": 59
    }
   },
@@ -2942,10 +2946,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 0,
-    "betweenness": 0.0015,
+    "betweenness": 0.0014,
     "cross_domain_reach": 1,
-    "rank_sum": 456,
-    "rank": 146
+    "rank_sum": 474,
+    "rank": 151
    }
   },
   {
@@ -2983,9 +2987,9 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0863,
+    "betweenness": 0.0835,
     "cross_domain_reach": 3,
-    "rank_sum": 165,
+    "rank_sum": 172,
     "rank": 17
    }
   },
@@ -3027,10 +3031,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 9,
-    "betweenness": 0.0186,
+    "betweenness": 0.018,
     "cross_domain_reach": 2,
-    "rank_sum": 173,
-    "rank": 20
+    "rank_sum": 179,
+    "rank": 21
    }
   },
   {
@@ -3068,9 +3072,9 @@
    "metrics": {
     "prerequisite_depth": 21,
     "transitive_dependents": 7,
-    "betweenness": 0.009,
+    "betweenness": 0.0086,
     "cross_domain_reach": 2,
-    "rank_sum": 202,
+    "rank_sum": 209,
     "rank": 29
    }
   },
@@ -3105,10 +3109,10 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 0,
-    "betweenness": 0.0102,
+    "betweenness": 0.0106,
     "cross_domain_reach": 3,
-    "rank_sum": 239,
-    "rank": 45
+    "rank_sum": 247,
+    "rank": 47
    }
   },
   {
@@ -3151,10 +3155,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 19,
-    "transitive_dependents": 18,
-    "betweenness": 0.0443,
+    "transitive_dependents": 19,
+    "betweenness": 0.0422,
     "cross_domain_reach": 3,
-    "rank_sum": 104,
+    "rank_sum": 106,
     "rank": 3
    }
   },
@@ -3194,9 +3198,9 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0256,
+    "betweenness": 0.0273,
     "cross_domain_reach": 2,
-    "rank_sum": 239,
+    "rank_sum": 245,
     "rank": 46
    }
   },
@@ -3235,11 +3239,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 18,
-    "transitive_dependents": 20,
-    "betweenness": 0.0044,
+    "transitive_dependents": 21,
+    "betweenness": 0.0041,
     "cross_domain_reach": 2,
-    "rank_sum": 231,
-    "rank": 41
+    "rank_sum": 239,
+    "rank": 42
    }
   },
   {
@@ -3275,9 +3279,9 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 6,
-    "betweenness": 0.0101,
+    "betweenness": 0.0095,
     "cross_domain_reach": 1,
-    "rank_sum": 295,
+    "rank_sum": 306,
     "rank": 68
    }
   },
@@ -3312,11 +3316,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 20,
-    "transitive_dependents": 11,
-    "betweenness": 0.0061,
+    "transitive_dependents": 12,
+    "betweenness": 0.0057,
     "cross_domain_reach": 2,
-    "rank_sum": 213,
-    "rank": 33
+    "rank_sum": 223,
+    "rank": 36
    }
   },
   {
@@ -3352,11 +3356,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 21,
-    "transitive_dependents": 10,
-    "betweenness": 0.0044,
+    "transitive_dependents": 11,
+    "betweenness": 0.0041,
     "cross_domain_reach": 2,
-    "rank_sum": 220,
-    "rank": 37
+    "rank_sum": 227,
+    "rank": 38
    }
   },
   {
@@ -3399,10 +3403,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 22,
-    "transitive_dependents": 9,
-    "betweenness": 0.0392,
+    "transitive_dependents": 10,
+    "betweenness": 0.0381,
     "cross_domain_reach": 2,
-    "rank_sum": 146,
+    "rank_sum": 148,
     "rank": 11
    }
   },
@@ -3437,8 +3441,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 414,
-    "rank": 126
+    "rank_sum": 432,
+    "rank": 135
    }
   },
   {
@@ -3481,11 +3485,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 23,
-    "transitive_dependents": 6,
+    "transitive_dependents": 7,
     "betweenness": 0.0398,
     "cross_domain_reach": 2,
-    "rank_sum": 155,
-    "rank": 13
+    "rank_sum": 152,
+    "rank": 12
    }
   },
   {
@@ -3521,10 +3525,10 @@
    "metrics": {
     "prerequisite_depth": 24,
     "transitive_dependents": 0,
-    "betweenness": 0.011,
+    "betweenness": 0.0107,
     "cross_domain_reach": 2,
-    "rank_sum": 254,
-    "rank": 50
+    "rank_sum": 263,
+    "rank": 53
    }
   },
   {
@@ -3561,10 +3565,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 11,
-    "transitive_dependents": 7,
-    "betweenness": 0.0121,
+    "transitive_dependents": 8,
+    "betweenness": 0.0118,
     "cross_domain_reach": 2,
-    "rank_sum": 255,
+    "rank_sum": 256,
     "rank": 51
    }
   },
@@ -3601,10 +3605,10 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 8,
-    "betweenness": 0.0074,
+    "betweenness": 0.0071,
     "cross_domain_reach": 2,
-    "rank_sum": 309,
-    "rank": 75
+    "rank_sum": 320,
+    "rank": 78
    }
   },
   {
@@ -3639,10 +3643,10 @@
    "metrics": {
     "prerequisite_depth": 14,
     "transitive_dependents": 5,
-    "betweenness": 0.0105,
+    "betweenness": 0.0099,
     "cross_domain_reach": 2,
-    "rank_sum": 263,
-    "rank": 56
+    "rank_sum": 273,
+    "rank": 57
    }
   },
   {
@@ -3674,10 +3678,10 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 6,
-    "betweenness": 0.0023,
+    "betweenness": 0.0022,
     "cross_domain_reach": 1,
-    "rank_sum": 417,
-    "rank": 128
+    "rank_sum": 430,
+    "rank": 134
    }
   },
   {
@@ -3715,9 +3719,9 @@
    "metrics": {
     "prerequisite_depth": 18,
     "transitive_dependents": 4,
-    "betweenness": 0.0155,
+    "betweenness": 0.0154,
     "cross_domain_reach": 2,
-    "rank_sum": 232,
+    "rank_sum": 240,
     "rank": 43
    }
   },
@@ -3752,10 +3756,10 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 0,
-    "betweenness": 0.0044,
+    "betweenness": 0.0043,
     "cross_domain_reach": 2,
-    "rank_sum": 389,
-    "rank": 114
+    "rank_sum": 404,
+    "rank": 115
    }
   },
   {
@@ -3791,10 +3795,10 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 1,
-    "betweenness": 0.0012,
+    "betweenness": 0.0011,
     "cross_domain_reach": 2,
-    "rank_sum": 403,
-    "rank": 117
+    "rank_sum": 414,
+    "rank": 120
    }
   },
   {
@@ -3831,8 +3835,8 @@
     "transitive_dependents": 1,
     "betweenness": 0.0014,
     "cross_domain_reach": 2,
-    "rank_sum": 416,
-    "rank": 127
+    "rank_sum": 425,
+    "rank": 126
    }
   },
   {
@@ -3868,8 +3872,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 2,
-    "rank_sum": 472,
-    "rank": 150
+    "rank_sum": 492,
+    "rank": 156
    }
   },
   {
@@ -3905,8 +3909,8 @@
     "transitive_dependents": 8,
     "betweenness": 0.0002,
     "cross_domain_reach": 2,
-    "rank_sum": 355,
-    "rank": 96
+    "rank_sum": 368,
+    "rank": 102
    }
   },
   {
@@ -3942,10 +3946,10 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 9,
-    "betweenness": 0.0097,
+    "betweenness": 0.0089,
     "cross_domain_reach": 2,
-    "rank_sum": 231,
-    "rank": 42
+    "rank_sum": 240,
+    "rank": 44
    }
   },
   {
@@ -3977,10 +3981,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0034,
+    "betweenness": 0.0033,
     "cross_domain_reach": 2,
-    "rank_sum": 336,
-    "rank": 91
+    "rank_sum": 348,
+    "rank": 94
    }
   },
   {
@@ -4019,9 +4023,9 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 7,
-    "betweenness": 0.0389,
+    "betweenness": 0.0383,
     "cross_domain_reach": 2,
-    "rank_sum": 186,
+    "rank_sum": 190,
     "rank": 24
    }
   },
@@ -4060,10 +4064,10 @@
    "metrics": {
     "prerequisite_depth": 22,
     "transitive_dependents": 6,
-    "betweenness": 0.0294,
+    "betweenness": 0.0278,
     "cross_domain_reach": 2,
-    "rank_sum": 183,
-    "rank": 23
+    "rank_sum": 190,
+    "rank": 25
    }
   },
   {
@@ -4097,8 +4101,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 425,
-    "rank": 137
+    "rank_sum": 443,
+    "rank": 143
    }
   },
   {
@@ -4135,10 +4139,10 @@
    "metrics": {
     "prerequisite_depth": 3,
     "transitive_dependents": 12,
-    "betweenness": 0.0149,
+    "betweenness": 0.0143,
     "cross_domain_reach": 2,
-    "rank_sum": 317,
-    "rank": 80
+    "rank_sum": 326,
+    "rank": 82
    }
   },
   {
@@ -4176,10 +4180,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 10,
-    "betweenness": 0.0158,
+    "betweenness": 0.0148,
     "cross_domain_reach": 2,
-    "rank_sum": 305,
-    "rank": 73
+    "rank_sum": 317,
+    "rank": 76
    }
   },
   {
@@ -4215,8 +4219,8 @@
     "transitive_dependents": 1,
     "betweenness": 0.0011,
     "cross_domain_reach": 2,
-    "rank_sum": 406,
-    "rank": 120
+    "rank_sum": 416,
+    "rank": 122
    }
   },
   {
@@ -4249,10 +4253,10 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 0,
-    "betweenness": 0.0014,
+    "betweenness": 0.0013,
     "cross_domain_reach": 2,
-    "rank_sum": 424,
-    "rank": 136
+    "rank_sum": 439,
+    "rank": 138
    }
   },
   {
@@ -4284,10 +4288,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 0,
-    "betweenness": 0.0059,
+    "betweenness": 0.0056,
     "cross_domain_reach": 2,
-    "rank_sum": 427,
-    "rank": 138
+    "rank_sum": 448,
+    "rank": 144
    }
   },
   {
@@ -4326,10 +4330,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 5,
-    "transitive_dependents": 4,
-    "betweenness": 0.0189,
+    "transitive_dependents": 7,
+    "betweenness": 0.0183,
     "cross_domain_reach": 3,
-    "rank_sum": 252,
+    "rank_sum": 251,
     "rank": 49
    }
   },
@@ -4362,8 +4366,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 2,
-    "rank_sum": 454,
-    "rank": 142
+    "rank_sum": 471,
+    "rank": 148
    }
   },
   {
@@ -4398,10 +4402,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 1,
-    "betweenness": 0.0053,
+    "betweenness": 0.005,
     "cross_domain_reach": 2,
-    "rank_sum": 355,
-    "rank": 97
+    "rank_sum": 366,
+    "rank": 101
    }
   },
   {
@@ -4437,10 +4441,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 2,
-    "betweenness": 0.0083,
+    "betweenness": 0.0077,
     "cross_domain_reach": 2,
-    "rank_sum": 329,
-    "rank": 87
+    "rank_sum": 340,
+    "rank": 90
    }
   },
   {
@@ -4474,10 +4478,10 @@
    "metrics": {
     "prerequisite_depth": 11,
     "transitive_dependents": 2,
-    "betweenness": 0.0057,
+    "betweenness": 0.0059,
     "cross_domain_reach": 2,
-    "rank_sum": 332,
-    "rank": 89
+    "rank_sum": 341,
+    "rank": 91
    }
   },
   {
@@ -4514,10 +4518,10 @@
    "metrics": {
     "prerequisite_depth": 12,
     "transitive_dependents": 1,
-    "betweenness": 0.0033,
+    "betweenness": 0.0031,
     "cross_domain_reach": 1,
-    "rank_sum": 417,
-    "rank": 129
+    "rank_sum": 429,
+    "rank": 131
    }
   },
   {
@@ -4550,10 +4554,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0042,
+    "betweenness": 0.004,
     "cross_domain_reach": 1,
-    "rank_sum": 404,
-    "rank": 118
+    "rank_sum": 420,
+    "rank": 124
    }
   },
   {
@@ -4588,8 +4592,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0009,
     "cross_domain_reach": 1,
-    "rank_sum": 442,
-    "rank": 139
+    "rank_sum": 459,
+    "rank": 146
    }
   },
   {
@@ -4626,8 +4630,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 2,
-    "rank_sum": 422,
-    "rank": 132
+    "rank_sum": 439,
+    "rank": 139
    }
   },
   {
@@ -4665,8 +4669,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0016,
     "cross_domain_reach": 1,
-    "rank_sum": 408,
-    "rank": 121
+    "rank_sum": 423,
+    "rank": 125
    }
   },
   {
@@ -4700,8 +4704,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 563,
-    "rank": 156
+    "rank_sum": 586,
+    "rank": 163
    }
   },
   {
@@ -4735,11 +4739,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 4,
-    "transitive_dependents": 2,
-    "betweenness": 0.0575,
+    "transitive_dependents": 4,
+    "betweenness": 0.0653,
     "cross_domain_reach": 2,
-    "rank_sum": 319,
-    "rank": 83
+    "rank_sum": 310,
+    "rank": 72
    }
   },
   {
@@ -4775,10 +4779,10 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 4,
-    "betweenness": 0.025,
+    "betweenness": 0.0238,
     "cross_domain_reach": 2,
-    "rank_sum": 297,
-    "rank": 70
+    "rank_sum": 308,
+    "rank": 71
    }
   },
   {
@@ -4815,9 +4819,9 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 4,
-    "betweenness": 0.0349,
+    "betweenness": 0.0335,
     "cross_domain_reach": 2,
-    "rank_sum": 290,
+    "rank_sum": 299,
     "rank": 65
    }
   },
@@ -4854,8 +4858,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 2,
-    "rank_sum": 491,
-    "rank": 154
+    "rank_sum": 509,
+    "rank": 159
    }
   },
   {
@@ -4900,11 +4904,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 4,
-    "transitive_dependents": 16,
-    "betweenness": 0.0953,
+    "transitive_dependents": 17,
+    "betweenness": 0.0939,
     "cross_domain_reach": 3,
-    "rank_sum": 196,
-    "rank": 28
+    "rank_sum": 201,
+    "rank": 27
    }
   },
   {
@@ -4941,10 +4945,10 @@
    "metrics": {
     "prerequisite_depth": 5,
     "transitive_dependents": 1,
-    "betweenness": 0.0059,
+    "betweenness": 0.0056,
     "cross_domain_reach": 1,
-    "rank_sum": 454,
-    "rank": 143
+    "rank_sum": 471,
+    "rank": 149
    }
   },
   {
@@ -4992,10 +4996,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 24,
-    "betweenness": 0.0603,
+    "transitive_dependents": 25,
+    "betweenness": 0.0586,
     "cross_domain_reach": 3,
-    "rank_sum": 204,
+    "rank_sum": 212,
     "rank": 30
    }
   },
@@ -5030,10 +5034,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 0,
-    "betweenness": 0.003,
+    "betweenness": 0.0028,
     "cross_domain_reach": 2,
-    "rank_sum": 473,
-    "rank": 151
+    "rank_sum": 490,
+    "rank": 155
    }
   },
   {
@@ -5070,8 +5074,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 574,
-    "rank": 158
+    "rank_sum": 597,
+    "rank": 164
    }
   },
   {
@@ -5106,10 +5110,10 @@
    "metrics": {
     "prerequisite_depth": 23,
     "transitive_dependents": 4,
-    "betweenness": 0.0061,
+    "betweenness": 0.0058,
     "cross_domain_reach": 2,
-    "rank_sum": 260,
-    "rank": 54
+    "rank_sum": 272,
+    "rank": 56
    }
   },
   {
@@ -5148,9 +5152,9 @@
    "metrics": {
     "prerequisite_depth": 24,
     "transitive_dependents": 3,
-    "betweenness": 0.0956,
+    "betweenness": 0.0908,
     "cross_domain_reach": 3,
-    "rank_sum": 106,
+    "rank_sum": 112,
     "rank": 4
    }
   },
@@ -5184,10 +5188,10 @@
    "metrics": {
     "prerequisite_depth": 25,
     "transitive_dependents": 0,
-    "betweenness": 0.015,
+    "betweenness": 0.0139,
     "cross_domain_reach": 2,
-    "rank_sum": 285,
-    "rank": 61
+    "rank_sum": 295,
+    "rank": 63
    }
   },
   {
@@ -5223,10 +5227,10 @@
    "metrics": {
     "prerequisite_depth": 25,
     "transitive_dependents": 1,
-    "betweenness": 0.0057,
+    "betweenness": 0.0055,
     "cross_domain_reach": 1,
-    "rank_sum": 337,
-    "rank": 92
+    "rank_sum": 348,
+    "rank": 95
    }
   },
   {
@@ -5263,10 +5267,10 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 4,
-    "betweenness": 0.0178,
+    "betweenness": 0.0168,
     "cross_domain_reach": 3,
-    "rank_sum": 235,
-    "rank": 44
+    "rank_sum": 244,
+    "rank": 45
    }
   },
   {
@@ -5306,10 +5310,10 @@
    "metrics": {
     "prerequisite_depth": 21,
     "transitive_dependents": 0,
-    "betweenness": 0.0159,
+    "betweenness": 0.0152,
     "cross_domain_reach": 2,
-    "rank_sum": 301,
-    "rank": 71
+    "rank_sum": 313,
+    "rank": 74
    }
   },
   {
@@ -5349,9 +5353,9 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 1,
-    "betweenness": 0.0325,
+    "betweenness": 0.0311,
     "cross_domain_reach": 2,
-    "rank_sum": 256,
+    "rank_sum": 261,
     "rank": 52
    }
   },
@@ -5387,10 +5391,10 @@
    "metrics": {
     "prerequisite_depth": 13,
     "transitive_dependents": 0,
-    "betweenness": 0.003,
+    "betweenness": 0.0028,
     "cross_domain_reach": 1,
-    "rank_sum": 467,
-    "rank": 147
+    "rank_sum": 484,
+    "rank": 153
    }
   },
   {
@@ -5429,10 +5433,10 @@
    "metrics": {
     "prerequisite_depth": 21,
     "transitive_dependents": 4,
-    "betweenness": 0.0275,
+    "betweenness": 0.0265,
     "cross_domain_reach": 2,
-    "rank_sum": 222,
-    "rank": 38
+    "rank_sum": 229,
+    "rank": 39
    }
   },
   {
@@ -5468,10 +5472,10 @@
    "metrics": {
     "prerequisite_depth": 22,
     "transitive_dependents": 0,
-    "betweenness": 0.0071,
+    "betweenness": 0.0067,
     "cross_domain_reach": 2,
-    "rank_sum": 335,
-    "rank": 90
+    "rank_sum": 347,
+    "rank": 93
    }
   },
   {
@@ -5507,10 +5511,10 @@
    "metrics": {
     "prerequisite_depth": 24,
     "transitive_dependents": 0,
-    "betweenness": 0.0035,
+    "betweenness": 0.0034,
     "cross_domain_reach": 1,
-    "rank_sum": 404,
-    "rank": 119
+    "rank_sum": 419,
+    "rank": 123
    }
   },
   {
@@ -5547,8 +5551,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0008,
     "cross_domain_reach": 2,
-    "rank_sum": 374,
-    "rank": 103
+    "rank_sum": 385,
+    "rank": 107
    }
   },
   {
@@ -5582,8 +5586,8 @@
     "transitive_dependents": 3,
     "betweenness": 0.0009,
     "cross_domain_reach": 1,
-    "rank_sum": 455,
-    "rank": 144
+    "rank_sum": 470,
+    "rank": 147
    }
   },
   {
@@ -5617,10 +5621,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 2,
-    "betweenness": 0.0142,
+    "betweenness": 0.0136,
     "cross_domain_reach": 1,
-    "rank_sum": 380,
-    "rank": 107
+    "rank_sum": 392,
+    "rank": 109
    }
   },
   {
@@ -5652,10 +5656,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 3,
-    "betweenness": 0.0028,
+    "betweenness": 0.0027,
     "cross_domain_reach": 3,
-    "rank_sum": 301,
-    "rank": 72
+    "rank_sum": 311,
+    "rank": 73
    }
   },
   {
@@ -5688,10 +5692,10 @@
    "metrics": {
     "prerequisite_depth": 11,
     "transitive_dependents": 2,
-    "betweenness": 0.0014,
+    "betweenness": 0.0013,
     "cross_domain_reach": 2,
-    "rank_sum": 387,
-    "rank": 112
+    "rank_sum": 396,
+    "rank": 113
    }
   },
   {
@@ -5723,10 +5727,10 @@
    "metrics": {
     "prerequisite_depth": 12,
     "transitive_dependents": 0,
-    "betweenness": 0.0109,
+    "betweenness": 0.0103,
     "cross_domain_reach": 2,
-    "rank_sum": 382,
-    "rank": 109
+    "rank_sum": 395,
+    "rank": 112
    }
   },
   {
@@ -5758,8 +5762,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 529,
-    "rank": 155
+    "rank_sum": 549,
+    "rank": 160
    }
   },
   {
@@ -5791,10 +5795,10 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 1,
-    "betweenness": 0.0006,
+    "betweenness": 0.0005,
     "cross_domain_reach": 1,
-    "rank_sum": 488,
-    "rank": 153
+    "rank_sum": 502,
+    "rank": 158
    }
   },
   {
@@ -5828,10 +5832,10 @@
    "metrics": {
     "prerequisite_depth": 18,
     "transitive_dependents": 2,
-    "betweenness": 0.0014,
+    "betweenness": 0.0013,
     "cross_domain_reach": 1,
-    "rank_sum": 413,
-    "rank": 124
+    "rank_sum": 429,
+    "rank": 132
    }
   },
   {
@@ -5866,8 +5870,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 563,
-    "rank": 157
+    "rank_sum": 583,
+    "rank": 162
    }
   },
   {
@@ -5901,11 +5905,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 3,
-    "betweenness": 0.0141,
+    "transitive_dependents": 5,
+    "betweenness": 0.0106,
     "cross_domain_reach": 1,
-    "rank_sum": 447,
-    "rank": 140
+    "rank_sum": 456,
+    "rank": 145
    }
   },
   {
@@ -5937,10 +5941,10 @@
    "metrics": {
     "prerequisite_depth": 3,
     "transitive_dependents": 0,
-    "betweenness": 0.0,
+    "betweenness": 0.0006,
     "cross_domain_reach": 1,
-    "rank_sum": 607,
-    "rank": 159
+    "rank_sum": 608,
+    "rank": 165
    }
   },
   {
@@ -5955,6 +5959,7 @@
     "truth-reality"
    ],
    "dependents": [
+    "equivalence-access",
     "manifestation-interface"
    ],
    "cross_domain_relations": [],
@@ -5974,11 +5979,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 5,
-    "transitive_dependents": 1,
-    "betweenness": 0.0152,
+    "transitive_dependents": 3,
+    "betweenness": 0.0252,
     "cross_domain_reach": 2,
-    "rank_sum": 380,
-    "rank": 108
+    "rank_sum": 351,
+    "rank": 96
    }
   },
   {
@@ -6023,7 +6028,7 @@
     "transitive_dependents": 2,
     "betweenness": 0.0287,
     "cross_domain_reach": 1,
-    "rank_sum": 286,
+    "rank_sum": 294,
     "rank": 62
    }
   },
@@ -6060,8 +6065,8 @@
     "transitive_dependents": 3,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 418,
-    "rank": 131
+    "rank_sum": 432,
+    "rank": 136
    }
   },
   {
@@ -6093,16 +6098,16 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 469,
-    "rank": 148
+    "rank_sum": 485,
+    "rank": 154
    }
   },
   {
    "id": "witness-being",
    "term": "Witness from transformed being (six principles)",
-   "definition": "Influence from being; recognition through conscience; transformative conformity; propagation of the setting, not of regeneration; corroboration that does not ground Scripture's authority; manifestation of Christ as the ground of witness's integrity, beside the word (Romans 10:17 dissonance recorded).",
-   "epistemic_category": "theological inferences and RS working hypotheses (theological)",
-   "research_maturity": "frontier",
+   "definition": "Influence from being; recognition of truth and beauty through conscience; transformative conformity; propagation of the setting, not of regeneration; corroboration that does not ground Scripture's authority; the manifestation of Christ's life as a substantive ontological witness in its own right, potentially consequential before proclamation, and the ground of its credibility. Seven processes kept apart; complementary to faith through hearing (Romans 10:17), not in dissonance (2.9.1).",
+   "epistemic_category": "theological inferences and RS working hypotheses",
+   "research_maturity": "working",
    "domain": "theology",
    "prerequisites": [
     "conformity",
@@ -6122,34 +6127,36 @@
     "Ch 15",
     "Ch 18"
    ],
-   "example_needed": "1 Peter 3:1-2; 1 Thessalonians 1:5",
-   "common_misunderstanding": "that lives replace proclamation; that witness transmits salvation",
-   "conceptual_difficulty": 4,
+   "example_needed": "1 Peter 3:1-2: won without the word",
+   "common_misunderstanding": "that witness from being replaces proclamation; that recognition is saving faith; that it is only the credibility of words",
+   "conceptual_difficulty": 3,
    "abstraction_level": 4,
    "simultaneously_interacting_concepts": 3,
    "decomposable": true,
-   "context_load_hint": 11,
+   "context_load_hint": 10,
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 25,
     "transitive_dependents": 0,
-    "betweenness": 0.0239,
+    "betweenness": 0.0356,
     "cross_domain_reach": 2,
-    "rank_sum": 294,
-    "rank": 67
+    "rank_sum": 287,
+    "rank": 60
    }
   },
   {
    "id": "endurance-hope",
    "term": "From tribulation to hope",
-   "definition": "For the justified: tribulation, endurance, tested character, hope; hope not shamed because God's love is poured out by the Spirit (the ground). Endurance may prepare reception (hypothesis). Suffering is not good in itself.",
+   "definition": "For the justified: hope already held, tested in tribulation; endurance, tested character, hope developed; hope not shamed because God's love is poured out by the Spirit (the ground). Hope may be consolidated and expanded (2.9.1); endurance may enlarge the capacity to receive, appreciate and respond (hypothesis). Suffering is not good in itself.",
    "epistemic_category": "scriptural commitment + RS working hypothesis (theological)",
    "research_maturity": "working",
    "domain": "theology",
    "prerequisites": [
     "restoration"
    ],
-   "dependents": [],
+   "dependents": [
+    "hope-growth"
+   ],
    "cross_domain_relations": [],
    "evidence": [],
    "scripture_bounds": [
@@ -6159,8 +6166,8 @@
    "reactivation_points": [
     "Ch 15"
    ],
-   "example_needed": "Romans 5:1-5; Hebrews 10:36",
-   "common_misunderstanding": "that suffering earns gifts; a duty to remain in harm",
+   "example_needed": "2 Corinthians 1:10: delivered, doth deliver, will yet deliver",
+   "common_misunderstanding": "that suffering earns gifts; a duty to remain in harm; a universal law of hope",
    "conceptual_difficulty": 3,
    "abstraction_level": 3,
    "simultaneously_interacting_concepts": 2,
@@ -6169,11 +6176,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 24,
-    "transitive_dependents": 0,
-    "betweenness": 0.0,
+    "transitive_dependents": 1,
+    "betweenness": 0.0011,
     "cross_domain_reach": 1,
-    "rank_sum": 479,
-    "rank": 152
+    "rank_sum": 410,
+    "rank": 119
    }
   },
   {
@@ -6189,6 +6196,7 @@
    ],
    "dependents": [
     "darkness-candidates",
+    "heavenly-referents",
     "representation-direction"
    ],
    "cross_domain_relations": [],
@@ -6210,11 +6218,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 6,
-    "transitive_dependents": 2,
-    "betweenness": 0.009,
+    "transitive_dependents": 5,
+    "betweenness": 0.0145,
     "cross_domain_reach": 2,
-    "rank_sum": 386,
-    "rank": 110
+    "rank_sum": 352,
+    "rank": 97
    }
   },
   {
@@ -6228,7 +6236,9 @@
     "anticipatory-coherence",
     "six-relations"
    ],
-   "dependents": [],
+   "dependents": [
+    "representation-programme"
+   ],
    "cross_domain_relations": [],
    "evidence": [],
    "scripture_bounds": [
@@ -6248,11 +6258,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 7,
-    "transitive_dependents": 0,
-    "betweenness": 0.0041,
+    "transitive_dependents": 1,
+    "betweenness": 0.01,
     "cross_domain_reach": 2,
-    "rank_sum": 471,
-    "rank": 149
+    "rank_sum": 399,
+    "rank": 114
    }
   },
   {
@@ -6287,24 +6297,26 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 0,
-    "betweenness": 0.0154,
+    "betweenness": 0.016,
     "cross_domain_reach": 2,
-    "rank_sum": 348,
-    "rank": 93
+    "rank_sum": 354,
+    "rank": 98
    }
   },
   {
    "id": "darkness-candidates",
-   "term": "Darkness: six candidates",
-   "definition": "Optical absence; definite condition; independent entity (no textual anchor); substrate rest (strong form conflicts with physics, weak form empty); non-manifestation as a recurring structural correspondence (best-performing); an interface. Darkness is not evil as such.",
-   "epistemic_category": "empirical observation to open question (per candidate)",
+   "term": "Darkness: seven concepts",
+   "definition": "Optical absence; definite condition of created order; an underlying non-manifest relational state of which darkness is the manifestation (the author's hypothesis); possible entity (no textual anchor); rest as a characteristic of that state (unresolved, not rejected); non-manifestation as a structure across categories (promising, not asserted at every level); the manifestation interface. Not exclusive, not conflated; darkness is not evil as such.",
+   "epistemic_category": "empirical observation to open question (per concept)",
    "research_maturity": "frontier",
    "domain": "theology",
    "prerequisites": [
     "darkness",
     "six-relations"
    ],
-   "dependents": [],
+   "dependents": [
+    "covering-attenuation"
+   ],
    "cross_domain_relations": [],
    "evidence": [
     "E-ed"
@@ -6317,8 +6329,8 @@
     "Ch 1",
     "Ch 14"
    ],
-   "example_needed": "Psalm 18:11; Psalm 139:11-12; John 3:20-21",
-   "common_misunderstanding": "that darkness is evil; that it is a substance; that it is nothing",
+   "example_needed": "the dark room: the chair is still there",
+   "common_misunderstanding": "that darkness is nothing; that it is a substance; that a dark room is inactive",
    "conceptual_difficulty": 4,
    "abstraction_level": 4,
    "simultaneously_interacting_concepts": 3,
@@ -6327,11 +6339,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 7,
-    "transitive_dependents": 0,
-    "betweenness": 0.005,
+    "transitive_dependents": 1,
+    "betweenness": 0.0079,
     "cross_domain_reach": 3,
-    "rank_sum": 386,
-    "rank": 111
+    "rank_sum": 329,
+    "rank": 84
    }
   },
   {
@@ -6345,7 +6357,9 @@
     "inquiry-limits",
     "manifestation"
    ],
-   "dependents": [],
+   "dependents": [
+    "darkness-hidden-state"
+   ],
    "cross_domain_relations": [],
    "evidence": [],
    "scripture_bounds": [],
@@ -6363,11 +6377,242 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 19,
-    "transitive_dependents": 0,
-    "betweenness": 0.0107,
+    "transitive_dependents": 1,
+    "betweenness": 0.0166,
     "cross_domain_reach": 3,
-    "rank_sum": 286,
-    "rank": 63
+    "rank_sum": 223,
+    "rank": 37
+   }
+  },
+  {
+   "id": "darkness-hidden-state",
+   "term": "Darkness as an underlying non-manifest state",
+   "definition": "The author's hypothesis: physical darkness may be the manifestation of a definite relational state on the invisible side of the manifestation interface. Distinct from optical absence and from a condition of the manifest world; open question: for which receiver.",
+   "epistemic_category": "RS working hypothesis (the author's)",
+   "research_maturity": "frontier",
+   "domain": "physical",
+   "prerequisites": [
+    "equivalence-access",
+    "manifestation-interface"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [
+    "darkness"
+   ],
+   "evidence": [
+    "E-ed"
+   ],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 17",
+   "reactivation_points": [
+    "Ch 1",
+    "Ch 18"
+   ],
+   "example_needed": "Job 38:19-20: the place of darkness",
+   "common_misunderstanding": "that it is merely the absence of light; that it is the darkness of the manifest world",
+   "conceptual_difficulty": 4,
+   "abstraction_level": 5,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": false,
+   "context_load_hint": 12,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 20,
+    "transitive_dependents": 0,
+    "betweenness": 0.0059,
+    "cross_domain_reach": 3,
+    "rank_sum": 307,
+    "rank": 69
+   }
+  },
+  {
+   "id": "equivalence-access",
+   "term": "Equivalence, discrimination and access",
+   "definition": "Observational, ontological and mechanistic equivalence are distinct, and so are discrimination and direct access; observational equivalence does not establish ontological equivalence; lack of direct discrimination justifies neither adoption nor rejection.",
+   "epistemic_category": "methodological principle",
+   "research_maturity": "working",
+   "domain": "method",
+   "prerequisites": [
+    "inquiry-limits"
+   ],
+   "dependents": [
+    "darkness-hidden-state"
+   ],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 2",
+   "reactivation_points": [
+    "Ch 17",
+    "Ch 18"
+   ],
+   "example_needed": "two accounts of a dark room that predict the same observations",
+   "common_misunderstanding": "that what cannot be tested is false; that what is coherent is established",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 2,
+   "decomposable": false,
+   "context_load_hint": 9,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 6,
+    "transitive_dependents": 1,
+    "betweenness": 0.0058,
+    "cross_domain_reach": 2,
+    "rank_sum": 429,
+    "rank": 133
+   }
+  },
+  {
+   "id": "covering-attenuation",
+   "term": "Divine covering as attenuation",
+   "definition": "Open hypothesis: the darkness of divine covering may attenuate, withhold or limit the manifestation of God's glory to what creatures can perceive and bear; divine reality, manifested glory, creaturely capacity, concealment, physical and moral darkness kept apart; never a diminution of God's glory.",
+   "epistemic_category": "RS working hypothesis (theological)",
+   "research_maturity": "frontier",
+   "domain": "theology",
+   "prerequisites": [
+    "darkness-candidates",
+    "manifestation"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [
+    "S-ex33"
+   ],
+   "intended_first_introduction": "Ch 17",
+   "reactivation_points": [
+    "Ch 18"
+   ],
+   "example_needed": "Exodus 33:22: I will cover thee with my hand",
+   "common_misunderstanding": "that God's glory is diminished; that a mechanism or magnitude is known",
+   "conceptual_difficulty": 4,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": false,
+   "context_load_hint": 11,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 19,
+    "transitive_dependents": 0,
+    "betweenness": 0.0025,
+    "cross_domain_reach": 2,
+    "rank_sum": 426,
+    "rank": 128
+   }
+  },
+  {
+   "id": "hope-growth",
+   "term": "Consolidation and expansion of hope",
+   "definition": "Consolidation: hope strengthened when comparable pressures recur and are met again in faith. Expansion: the range of what can be faced in faith extended. Neither mechanically guaranteed; not a universal law; distinct from fulfilment; God's faithfulness the foundation.",
+   "epistemic_category": "RS working hypotheses (theological)",
+   "research_maturity": "frontier",
+   "domain": "theology",
+   "prerequisites": [
+    "endurance-hope"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [
+    "S-1sam17"
+   ],
+   "intended_first_introduction": "Ch 16",
+   "reactivation_points": [
+    "Ch 18"
+   ],
+   "example_needed": "1 Samuel 17:37: the lion, the bear, the Philistine",
+   "common_misunderstanding": "that suffering produces growth automatically; that hope rests on resilience",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 3,
+   "simultaneously_interacting_concepts": 2,
+   "decomposable": false,
+   "context_load_hint": 8,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 25,
+    "transitive_dependents": 0,
+    "betweenness": 0.0,
+    "cross_domain_reach": 1,
+    "rank_sum": 495,
+    "rank": 157
+   }
+  },
+  {
+   "id": "heavenly-referents",
+   "term": "Heavenly referents",
+   "definition": "The visible heavens, the created cosmos, the non-manifest foundation of physical order (created, not heaven), heavenly realities, the third heaven (on the author's reading God's dwelling) and God's own nature and presence are distinct; no heaven contains God.",
+   "epistemic_category": "working definition + interpretation",
+   "research_maturity": "working",
+   "domain": "method",
+   "prerequisites": [
+    "six-relations"
+   ],
+   "dependents": [
+    "representation-programme"
+   ],
+   "cross_domain_relations": [
+    "substrate"
+   ],
+   "evidence": [],
+   "scripture_bounds": [
+    "S-2cor12"
+   ],
+   "intended_first_introduction": "Ch 17",
+   "reactivation_points": [
+    "Ch 18"
+   ],
+   "example_needed": "1 Kings 8:27: the heaven of heavens cannot contain thee",
+   "common_misunderstanding": "that the unseen substrate is heaven; that God is confined to a place",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 2,
+   "decomposable": false,
+   "context_load_hint": 9,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 7,
+    "transitive_dependents": 1,
+    "betweenness": 0.01,
+    "cross_domain_reach": 2,
+    "rank_sum": 408,
+    "rank": 118
+   }
+  },
+  {
+   "id": "representation-programme",
+   "term": "Designed representation as a programme",
+   "definition": "Light and the tabernacle may be examples of a wider correspondence between created realities and prior heavenly realities, investigated case by case (bread, marriage); 'true' does not always mark priority.",
+   "epistemic_category": "RS working hypothesis (research programme)",
+   "research_maturity": "frontier",
+   "domain": "method",
+   "prerequisites": [
+    "heavenly-referents",
+    "representation-direction"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [
+    "S-heb85"
+   ],
+   "intended_first_introduction": "Ch 17",
+   "reactivation_points": [],
+   "example_needed": "John 6:32: the true bread from heaven",
+   "common_misunderstanding": "that every created thing is a designed figure; that John 1:9 contrasts true and created light",
+   "conceptual_difficulty": 4,
+   "abstraction_level": 5,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": true,
+   "context_load_hint": 12,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 8,
+    "transitive_dependents": 0,
+    "betweenness": 0.0003,
+    "cross_domain_reach": 1,
+    "rank_sum": 582,
+    "rank": 161
    }
   }
  ],
@@ -6645,6 +6890,18 @@
   {
    "id": "S-ps1811",
    "reference": "Psalm 18:11; 104:20; 139:11-12; Isaiah 45:7; John 3:19-21"
+  },
+  {
+   "id": "S-ex33",
+   "reference": "Exodus 33:18-23; 34:29-35; 1 Timothy 6:16"
+  },
+  {
+   "id": "S-2cor12",
+   "reference": "2 Corinthians 12:2-4; Hebrews 9:23-24; 1 Kings 8:27"
+  },
+  {
+   "id": "S-1sam17",
+   "reference": "1 Samuel 17:37; 2 Corinthians 1:8-10; Philippians 4:11-13; 2 Timothy 2:3"
   }
  ],
  "edges": [
@@ -8917,6 +9174,101 @@
    "source": "representation-direction",
    "type": "SCRIPTURALLY_BOUNDED_BY",
    "target": "S-2cor46"
+  },
+  {
+   "source": "darkness-hidden-state",
+   "type": "REQUIRES",
+   "target": "manifestation-interface"
+  },
+  {
+   "source": "darkness-hidden-state",
+   "type": "REQUIRES",
+   "target": "equivalence-access"
+  },
+  {
+   "source": "darkness-candidates",
+   "type": "DISTINGUISHES",
+   "target": "darkness-hidden-state"
+  },
+  {
+   "source": "darkness-hidden-state",
+   "type": "NOT_IDENTICAL_TO",
+   "target": "darkness"
+  },
+  {
+   "source": "equivalence-access",
+   "type": "REQUIRES",
+   "target": "inquiry-limits"
+  },
+  {
+   "source": "equivalence-access",
+   "type": "SUPPORTS",
+   "target": "commitment-entrenchment"
+  },
+  {
+   "source": "covering-attenuation",
+   "type": "REQUIRES",
+   "target": "darkness-candidates"
+  },
+  {
+   "source": "covering-attenuation",
+   "type": "REQUIRES",
+   "target": "manifestation"
+  },
+  {
+   "source": "covering-attenuation",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-ex33"
+  },
+  {
+   "source": "hope-growth",
+   "type": "REQUIRES",
+   "target": "endurance-hope"
+  },
+  {
+   "source": "hope-growth",
+   "type": "SUPPORTS",
+   "target": "witness-being"
+  },
+  {
+   "source": "hope-growth",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-1sam17"
+  },
+  {
+   "source": "heavenly-referents",
+   "type": "REQUIRES",
+   "target": "six-relations"
+  },
+  {
+   "source": "heavenly-referents",
+   "type": "NOT_IDENTICAL_TO",
+   "target": "substrate"
+  },
+  {
+   "source": "heavenly-referents",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-2cor12"
+  },
+  {
+   "source": "representation-programme",
+   "type": "REQUIRES",
+   "target": "representation-direction"
+  },
+  {
+   "source": "representation-programme",
+   "type": "REQUIRES",
+   "target": "heavenly-referents"
+  },
+  {
+   "source": "representation-programme",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-heb85"
+  },
+  {
+   "source": "darkness-hidden-state",
+   "type": "EVIDENCED_BY",
+   "target": "E-ed"
   }
  ]
 }
