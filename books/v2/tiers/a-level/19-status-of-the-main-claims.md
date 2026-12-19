@@ -77,7 +77,7 @@ This table condenses the second edition's Appendix E, which remains the authorit
 | The correspondence of creative acts and persisting discontinuities | Candidate coherence factor (limited weight) | 18 |
 | Whether integrated agency differs in kind from organisation | Open question | 10, 11 |
 
-## Revision 2.9 additions
+## Revision 2.9 additions (refined in 2.9.1)
 
 | Claim | Status | Maturity | Chapter |
 | --- | --- | --- | --- |
@@ -94,10 +94,11 @@ This table condenses the second edition's Appendix E, which remains the authorit
 | The creature never becomes God in essence (2 Peter 1:4 on every reading) | Scriptural/theological constraint | Proposed | 16 |
 | Ontological healing: progressive transformation of the person by God; no promise of physical cure; no mechanism | Working definition | Proposed | 16 |
 | Principles 1, 3, 5 (influence from being; conformity as transformation; visible corroboration) | Ontological inference / scriptural inference | Proposed | 16 |
-| Principles 2 and 4 (recognition through the image; transformation reaching the setting, never transmitting regeneration) | RS working hypothesis (theological, not about the substrate) | Proposed | 16 |
-| Principle 6: transformed existence grounds witness | Ontological inference; dissonance with Romans 10:17 recorded | Proposed | 16 |
+| Principles 2 and 4 (recognition of truth and beauty through the image, not saving faith; transformation reaching the setting, never transmitting regeneration) | RS working hypothesis (theological, not about the substrate) | Proposed | 16 |
+| Principle 6: the manifestation of Christ's life is a substantive witness in its own right and grounds proclamation's credibility; complementary to Romans 10:17 (2.9 dissonance superseded) | Ontological inference | Proposed | 16 |
 | Romans 5:1-5: the sequence, its scope (the justified) and its ground (God's love, not endurance) | Scriptural/theological constraint | Proposed | 16 |
-| Endurance enlarges the capacity to receive | RS working hypothesis (theological) | Proposed | 16 |
+| Growth enlarges the capacity to receive, appreciate and respond to God's blessings; never earning | RS working hypothesis (theological) | Proposed | 16 |
+| Consolidation and expansion of hope | RS working hypotheses (theological) | Proposed | 16 |
 | Suffering is good in itself; endurance requires remaining in harm | Rejected | — | 16 |
 | Healing within present conditions (Malachi 4:2) | Open question | Proposed | 16 |
 | 2 Corinthians 4:6 sets the creative command beside God's shining in hearts | Scriptural/theological constraint | Proposed | 17 |
@@ -109,10 +110,18 @@ This table condenses the second edition's Appendix E, which remains the authorit
 | Ezekiel reports real encounters through marked likeness | Scriptural/theological constraint | Proposed | 17 |
 | Light's capability belongs to B1; Genesis 1:3 is its manifestation | Author's interpretation | Author-adopted | 1, 17 |
 | How the first light was manifested | Open question | — | 17 |
-| Darkness as a definite condition of created order | Ontological inference | Author-adopted (2.8.2); grounds being mapped | 1, 17 |
-| Darkness as an independent entity | Open question; no textual anchor found | Proposed | 17 |
-| Darkness as rest at substrate depth | Mechanism candidate, not relied on | Proposed | 17 |
-| Darkness as non-manifestation across levels | RS working hypothesis | Proposed | 17 |
-| An interface between manifest and non-manifest; "non-manifest" always names its category | RS working hypothesis (architecture open); methodological principle | Author candidate; proposed | 17 |
+| Darkness (2) as a definite condition of created (manifest) order | Ontological inference | Author-adopted (2.8.2); grounds being mapped | 1, 17 |
+| Darkness (3) as the manifestation of an underlying non-manifest relational state | RS working hypothesis (the author's) | Proposed | 17 |
+| Darkness (4) as a possible entity | Open question; no textual anchor found | Proposed | 17 |
+| (5) Rest as a characteristic of the state in (3) | Mechanism candidate, not relied on; unresolved, not rejected | Proposed | 17 |
+| (6) Non-manifestation as a structure across categories; not asserted at every level | RS working hypothesis | Proposed | 17 |
+| (7) The manifestation interface; "non-manifest" always names its category | RS working hypothesis (architecture open); methodological principle | Author candidate; proposed | 17 |
 | Darkness is evil as such | Rejected | — | 14, 17 |
+| Observational, ontological and mechanistic equivalence distinct; lack of discrimination settles nothing either way | Methodological principle | Proposed | 2, 17 |
+| Darkness around God and none in God are not contradictory; presence does not exclude absence of light | Scriptural/theological constraint (inference) | Proposed | 17 |
+| Divine covering as attenuation of manifested glory | RS working hypothesis (theological) | Proposed | 17 |
+| Heavenly referents distinguished; no heaven contains God; the substrate is not heaven | Working definition | Proposed | 17, 18 |
+| The third heaven as God's heavenly dwelling | Interpretation under investigation | Proposed | 17 |
+| Designed representation as a research programme (bread, marriage) | RS working hypothesis | Proposed | 17 |
+| "True" (alēthinos) always marks ontological priority | Rejected (John 1:8-9; 1 Thessalonians 1:9) | — | 17 |
 | Limits of creaturely knowledge may be located; B1 the primary candidate region | Scriptural/theological constraint (that limits exist); open question (where) | Author candidate | 18 |
