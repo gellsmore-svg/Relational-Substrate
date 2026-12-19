@@ -115,6 +115,15 @@ Scripture is quoted from the King James Version throughout.
 - On metacognition in monkeys: R. R. Hampton, "Rhesus monkeys know when they remember", *PNAS* 98, 5359–5362 (2001).
 - On the adversarial test of two theories of consciousness: Cogitate Consortium, "Adversarial testing of global neuronal workspace and integrated information theories of consciousness", *Nature* 642, 133–142 (2025).
 
+**Chapters 1, 16 and 17 (revision 2.9).**
+
+- Scripture is quoted from the King James Version throughout. Quotations in revision 2.9 were checked against the public-domain Project Gutenberg text of the King James Bible (eBook #10).
+- The Hebrew word studies cited in Chapters 1, 16 and 17 are from the Ed project's research cases, which read every occurrence of the words concerned: light and darkness (אור, חשך, מאור, ערפל and the lesser words for darkness; case `or-hoshekh`, revision `b19470b`); רע (case `ra`, revision `3a3ae20`); the heart, לב and לבב (case `lev`, revision `3a3ae20`). Ed is an independent research instrument: its findings are reached without reference to this book's hypothesis, and its Greek and Septuagint study of these themes had not been done at the time of writing. The project records are not yet public.
+- On the direction of metaphor in embodied cognition (knowing as seeing): G. Lakoff and M. Johnson, *Metaphors We Live By* (University of Chicago Press, 1980).
+- On participation in the divine nature in Eastern Christian theology (*theosis*): Athanasius, *On the Incarnation* 54; V. Lossky, *The Mystical Theology of the Eastern Church* (1944; English translation 1957).
+- On Genesis 1:3, an avenue noted by the author and not examined in this revision: the Vilna Gaon, *Aderet Eliyahu* on Genesis 1:3.
+- The privative account of darkness, as the absence of light, has a long history in Christian thought, associated especially with Augustine. Its relation to Ed's finding that the text treats darkness as more than a lack is not examined in this revision and is recorded as further work.
+
 ## Intellectual debts
 
 The book stands within a long Christian intellectual tradition, and the following debts are the most direct.

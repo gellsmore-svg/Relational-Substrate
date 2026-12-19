@@ -31,7 +31,7 @@ A wrong act is wrong in itself, even if it never happens again: a single lie, sw
 > `But exhort one another daily, while it is called To day; lest any of you be hardened through the deceitfulness of sin.`
 > *Hebrews 3:13*
 
-> `Then when lust hath conceived, it bringeth forth sin: and when sin is finished, it bringeth forth death.`
+> `Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death.`
 > *James 1:15*
 
 Chapter 6 showed that things carry their history: a bent paper clip keeps its bending. Something with the same form appears in character. A habit of deceit makes the next deceit easier. Sin itself belongs to persons in their relation to God, and is no configuration of the substrate. But its embodied consequences are real, carried in a person's dispositions, body and relationships.
@@ -67,6 +67,8 @@ Creatures need sleep, know in part and depend on others. None of this is a defec
 ## Darkness and remembrance
 
 The darkness of Genesis 1:2 is not evil. Moral darkness is something else: the created capacity for concealment seized for evasion and deceit. "Men loved darkness rather than light, because their deeds were evil" (John 3:19).
+
+Chapter 17 looks at this again. Two points are firm. Darkness is not evil in itself: God makes darkness "his secret place" (Psalm 18:11) and gives the night to the animals (Psalm 104:20). And moral darkness is hiding: the one who does evil avoids the light "lest his deeds should be reproved" (John 3:20). Whether moral darkness is the *same* darkness as Genesis 1's, misused, is the book's interpretation, not something the Bible says outright.
 
 What holds a people aligned over time? Scripture's answer is **remembrance**: the Passover, the feasts, the retelling of the exodus and the Lord's Supper, "this do in remembrance of me" (Luke 22:19). Each is a repeated return, so that what God did is received again in each generation. Forgetting is an ordinary road into drift.
 

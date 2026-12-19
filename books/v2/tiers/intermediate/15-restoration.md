@@ -74,7 +74,9 @@ Such judgment does not depend on what a damaged record can show. Created order c
 
 ## A foretaste now
 
-Between Christ's resurrection and the renewal of all things, Scripture places the gathered people of God. In local churches believers pray, worship, teach, forgive and remember. They do not bring in the new creation; that is God's work. But they can be real, if imperfect, places where restored relation becomes visible.
+Between Christ's resurrection and the renewal of all things, Scripture places the gathered people of God. In local churches believers pray, worship, teach, forgive and remember. They do not bring in the new creation; that is God's work. But they can be real, if imperfect, places where restored relation becomes visible. Chapter 16 asks how that bears witness: how the life of Jesus is "made manifest in our mortal flesh" (2 Corinthians 4:11), alongside the spoken message and not instead of it.
+
+The next chapter follows restoration to its goal, becoming like God's Son. Chapter 17 asks about the light such lives are seen in, and the darkness it shines in.
 
 ## Chapter recap
 

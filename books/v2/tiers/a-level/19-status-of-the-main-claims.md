@@ -1,12 +1,12 @@
 # Status of the Main Claims
 
-This table condenses the second edition's Appendix E, which remains the authoritative record. It is for reference, not continuous reading. Statuses: **Scriptural/theological constraint** (taught by Scripture, or inferred from it and marked so); **Empirical observation**; **Mathematical/physical constraint**; **Ontological inference**; **RS working hypothesis**; **Mechanism candidate** (named, not relied on); **Open question**; **Rejected**. Definitions are marked **working definition**; rules for inquiry, **methodological principle**.
+This table condenses the second edition's Appendix E, which remains the authoritative record. It is for reference, not continuous reading. Statuses: **Scriptural/theological constraint** (taught by Scripture, or inferred from it and marked so); **Empirical observation**; **Mathematical/physical constraint**; **Ontological inference**; **RS working hypothesis**; **Mechanism candidate** (named, not relied on); **Open question**; **Rejected**. Definitions are marked **working definition**; rules for inquiry, **methodological principle**. The last section adds the claims of revision 2.9 with their **maturity**: *author-adopted*, *author candidate* or *proposed* (Chapter 2). Inclusion is not adoption.
 
 | Claim | Status | Chapter |
 | --- | --- | --- |
 | God created a real world, distinct from himself, and upholds it | Scriptural/theological constraint | 1 |
 | Creation contains distinct categories: material, living, personal, spiritual | Scriptural/theological constraint | 1 |
-| Four relations across categories: structural analogy, designed representation, causal connection within a person; ontological identity | Ontological inference; identity rejected | 1 |
+| Four relations across categories: structural analogy, designed representation, causal connection within a person; ontological identity (refined to six in Chapter 17) | Ontological inference; identity rejected | 1, 17 |
 | Physical description underdetermines ontology | Ontological inference | 2 |
 | A successful description of consequences does not by itself establish the nature of their cause | Ontological inference | 2 |
 | Metaphysical elasticity | Rejected | 2 |
@@ -60,7 +60,7 @@ This table condenses the second edition's Appendix E, which remains the authorit
 | Its relation to the fossil record and conventional chronology | Open question | 14, 15 |
 | Moral freedom did not require actualised evil | Scriptural/theological constraint (inference from the text) | 15 |
 | Human death is not humanity's intended end; resurrection is God's act | Scriptural/theological constraint | 15 |
-| Beauty; wonder | Working definitions | 13, 16 |
+| Beauty; wonder | Working definitions | 13, 18 |
 | *Bara* marks three creative acts (B1, B2, B3), each introducing capability | Scriptural/theological constraint (author's interpretation; lexicon consistent, not entailing) | 1 |
 | Anticipatory coherence: earlier creation constituted in view of later | Scriptural/theological constraint (author's premise) | 1, 4 |
 | Creaturely empirical access is mediated by consequential relations | RS working hypothesis | 2, 7 |
@@ -74,5 +74,45 @@ This table condenses the second edition's Appendix E, which remains the authorit
 | B2: macroscale integrated agency, described by six marks | Author's interpretation; working description | 11 |
 | Organisational novelty, including macroscopic multicellularity, can evolve in the laboratory | Empirical observation | 11 |
 | Human anticipatory coherence, distinctive chiefly by accountability | Author's theological proposition | 12 |
-| The correspondence of creative acts and persisting discontinuities | Candidate coherence factor (limited weight) | 16 |
+| The correspondence of creative acts and persisting discontinuities | Candidate coherence factor (limited weight) | 18 |
 | Whether integrated agency differs in kind from organisation | Open question | 10, 11 |
+
+## Revision 2.9 additions
+
+| Claim | Status | Maturity | Chapter |
+| --- | --- | --- | --- |
+| Truth, reality, understanding and coherence: truth governs the purpose of inquiry, coherence its pursuit | Working definitions (the author's) | Author-adopted direction; record wording proposed | 2 |
+| Some truth is inaccessible to creatures; current inaccessibility is not intrinsic | Scriptural/theological constraint (author's premise) | Author-adopted | 2 |
+| Commitment without entrenchment; four marks of maturing understanding | Methodological principles | Author-adopted | 2 |
+| Succession is not originated by Genesis 1:1; measurable time is a provision for creatures (days 1 and 4) | Scriptural/theological constraint and ontological inference (author's interpretation) | Author-adopted | 6 |
+| God's purpose: conformity to the image of his Son | Scriptural/theological constraint | Proposed (wording) | 16 |
+| How predestination operates | Open question, not decided | — | 16 |
+| The image persists after the Fall and is carried by a fallen line | Scriptural/theological constraint; Genesis 5:3 echo is interpretation | Proposed | 16 |
+| The Incarnation as embodied revelation of God and of sinless humanity | Scriptural/theological constraint (inference) | Proposed | 16 |
+| The significance of Christ's whole earthly life | Open question; speculation on its details not adopted | Proposed | 16 |
+| How restoration, new creation, adoption and union with Christ relate | Open question | Proposed | 16 |
+| The creature never becomes God in essence (2 Peter 1:4 on every reading) | Scriptural/theological constraint | Proposed | 16 |
+| Ontological healing: progressive transformation of the person by God; no promise of physical cure; no mechanism | Working definition | Proposed | 16 |
+| Principles 1, 3, 5 (influence from being; conformity as transformation; visible corroboration) | Ontological inference / scriptural inference | Proposed | 16 |
+| Principles 2 and 4 (recognition through the image; transformation reaching the setting, never transmitting regeneration) | RS working hypothesis (theological, not about the substrate) | Proposed | 16 |
+| Principle 6: transformed existence grounds witness | Ontological inference; dissonance with Romans 10:17 recorded | Proposed | 16 |
+| Romans 5:1-5: the sequence, its scope (the justified) and its ground (God's love, not endurance) | Scriptural/theological constraint | Proposed | 16 |
+| Endurance enlarges the capacity to receive | RS working hypothesis (theological) | Proposed | 16 |
+| Suffering is good in itself; endurance requires remaining in harm | Rejected | — | 16 |
+| Healing within present conditions (Malachi 4:2) | Open question | Proposed | 16 |
+| 2 Corinthians 4:6 sets the creative command beside God's shining in hearts | Scriptural/theological constraint | Proposed | 17 |
+| The linguistic and ontological directions of light-language are distinct | Ontological inference | Proposed | 17 |
+| Physical light is a designed representation of a prior spiritual reality | RS working hypothesis | Proposed | 17 |
+| Hebrews 8:5 shows specific designed representation exists | Scriptural/theological constraint | Proposed | 17 |
+| Hebrews 8:5 proves universal design | Rejected (change of scope) | — | 17 |
+| Six relations across categories, none inferred from another | Ontological inference | Proposed | 17 |
+| Ezekiel reports real encounters through marked likeness | Scriptural/theological constraint | Proposed | 17 |
+| Light's capability belongs to B1; Genesis 1:3 is its manifestation | Author's interpretation | Author-adopted | 1, 17 |
+| How the first light was manifested | Open question | — | 17 |
+| Darkness as a definite condition of created order | Ontological inference | Author-adopted (2.8.2); grounds being mapped | 1, 17 |
+| Darkness as an independent entity | Open question; no textual anchor found | Proposed | 17 |
+| Darkness as rest at substrate depth | Mechanism candidate, not relied on | Proposed | 17 |
+| Darkness as non-manifestation across levels | RS working hypothesis | Proposed | 17 |
+| An interface between manifest and non-manifest; "non-manifest" always names its category | RS working hypothesis (architecture open); methodological principle | Author candidate; proposed | 17 |
+| Darkness is evil as such | Rejected | — | 14, 17 |
+| Limits of creaturely knowledge may be located; B1 the primary candidate region | Scriptural/theological constraint (that limits exist); open question (where) | Author candidate | 18 |

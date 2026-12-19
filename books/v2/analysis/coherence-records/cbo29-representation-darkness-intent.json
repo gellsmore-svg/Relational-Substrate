@@ -1,0 +1,2756 @@
+{
+ "schema_version": "1.0",
+ "inquiry": {
+  "question": "Within the CBO's declared framework, how do the 19 Dec 2026 candidates on representation, darkness and divine ontological intent fare?",
+  "target": "U0",
+  "scope": "Textual warrant (KJV, with Ed's completed Hebrew research), internal coherence with CBO 2.8.2 and E.10/E.11, and conflict with established physics where relevant",
+  "out_of_scope": [
+   "Greek lexical research (Ed A1/A3/A4 not done)",
+   "predestination mechanics",
+   "denominational ecclesiology"
+  ],
+  "definitions": {
+   "structural correspondence": "likeness of relations across categories without identity or common mechanism"
+  }
+ },
+ "config": {
+  "low_band_max": 1,
+  "stability_tolerance": 1,
+  "required_rounds": 3,
+  "require_distinct_lenses": true
+ },
+ "premises": [
+  {
+   "id": "B1p",
+   "text": "The CBO's declared premises: Scripture as highest authority; Creator–creature distinction; spiritual order prior in being and purpose; substrate created and non-spiritual; E.10's four relations",
+   "class": "background",
+   "designated_by": "source",
+   "scope_notes": "Author premises of the book; verdicts are stated within them, not fixed by the invoking user"
+  }
+ ],
+ "units": [
+  {
+   "id": "U0",
+   "original": "Combined 19 Dec candidates",
+   "analytical": "Three clusters: representation (U1), darkness (U2), divine intent (U3)",
+   "type": "conclusion",
+   "origin": "supplied",
+   "status": "decomposed",
+   "reducibility": {
+    "RR": {
+     "score": 4,
+     "why": "several separable subclaims",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 5,
+     "why": "bundle",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 3,
+     "why": "key term ambiguous across levels",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 3,
+     "why": "rests on listed premises",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 4,
+     "why": "depends on several unresolved items",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 3,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 3,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 3,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 4,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 3,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 4,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [],
+   "open_splits": [],
+   "assumptions": [
+    "B1p"
+   ],
+   "reconstruction_check": {
+    "ok": true,
+    "note": "U1+U2+U3 recover the brief's three inquiries; no claim added"
+   }
+  },
+  {
+   "id": "U1",
+   "original": "Cross-ontological representation",
+   "analytical": "Representation candidates around light",
+   "type": "conclusion",
+   "origin": "supplied",
+   "status": "decomposed",
+   "reducibility": {
+    "RR": {
+     "score": 3,
+     "why": "contains separable subclaims",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 4,
+     "why": "many elements",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 3,
+     "why": "key term ambiguous across levels",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 3,
+     "why": "rests on listed premises",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 3,
+     "why": "depends on unresolved research",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 3,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 3,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 3,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 3,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 3,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 3,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [],
+   "open_splits": [],
+   "assumptions": [
+    "B1p"
+   ],
+   "parent": "U0",
+   "reconstruction_check": {
+    "ok": true,
+    "note": "U1.1-U1.5 recover the representation inquiry"
+   }
+  },
+  {
+   "id": "U1.1",
+   "original": "2 Cor 4:6 explicitly connects creation-light and heart-illumination",
+   "analytical": "The verse juxtaposes the Genesis command with God's shining in hearts, naming one agent for both",
+   "type": "observation",
+   "origin": "retrieved",
+   "status": "primitive",
+   "reducibility": {
+    "RR": {
+     "score": 1,
+     "why": "no meaningful split found under three lenses",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 1,
+     "why": "single claim with scope qualifier",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 1,
+     "why": "terms stable in context",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 0,
+     "why": "no added assumption",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 0,
+     "why": "no open dependency",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 5,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 4,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 5,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 2,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 2,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 0,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [
+    {
+     "round": 1,
+     "lens": "hidden_compound",
+     "RR": 1,
+     "note": "no independently variable subclaim found"
+    },
+    {
+     "round": 2,
+     "lens": "missing_assumption",
+     "RR": 1,
+     "note": "assumptions recorded"
+    },
+    {
+     "round": 3,
+     "lens": "quantifier_scope",
+     "RR": 1,
+     "note": "scope words carried"
+    }
+   ],
+   "open_splits": [],
+   "assumptions": [],
+   "parent": "U1"
+  },
+  {
+   "id": "U1.2",
+   "original": "Linguistic direction",
+   "analytical": "Paul describes spiritual illumination using familiar physical light (physical→spiritual in exposition)",
+   "type": "interpretation",
+   "origin": "inferred",
+   "status": "primitive",
+   "reducibility": {
+    "RR": {
+     "score": 1,
+     "why": "no meaningful split found under three lenses",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 1,
+     "why": "single claim with scope qualifier",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 1,
+     "why": "terms stable in context",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 1,
+     "why": "minor assumption recorded",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 0,
+     "why": "no open dependency",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 5,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 4,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 4,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 3,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 1,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 0,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [
+    {
+     "round": 1,
+     "lens": "hidden_compound",
+     "RR": 1,
+     "note": "no independently variable subclaim found"
+    },
+    {
+     "round": 2,
+     "lens": "missing_assumption",
+     "RR": 1,
+     "note": "assumptions recorded"
+    },
+    {
+     "round": 3,
+     "lens": "quantifier_scope",
+     "RR": 1,
+     "note": "scope words carried"
+    }
+   ],
+   "open_splits": [],
+   "assumptions": [],
+   "parent": "U1"
+  },
+  {
+   "id": "U1.3",
+   "original": "Physical light is a designed representation of prior spiritual reality",
+   "analytical": "Light, specifically, was constituted so as to represent aspects of a spiritual reality prior in being and purpose",
+   "type": "hypothesis",
+   "origin": "supplied",
+   "status": "unresolved",
+   "reducibility": {
+    "RR": {
+     "score": 2,
+     "why": "one possible split, judged not to change assessment",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 2,
+     "why": "two linked elements",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 3,
+     "why": "key term ambiguous across levels",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 4,
+     "why": "rests on unverified premises",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 3,
+     "why": "depends on unresolved research",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 4,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 3,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 2,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 4,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 1,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 4,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [],
+   "open_splits": [],
+   "assumptions": [
+    "E.10 premise (E19)",
+    "designer intent inferable from text",
+    "non-linguistic direction discernible"
+   ],
+   "parent": "U1"
+  },
+  {
+   "id": "U1.4",
+   "original": "Heb 8:5 precedent",
+   "analytical": "A specific heavenly pattern directed one earthly structure; it establishes that the relation type exists, not that it is universal",
+   "type": "observation",
+   "origin": "retrieved",
+   "status": "primitive",
+   "reducibility": {
+    "RR": {
+     "score": 1,
+     "why": "no meaningful split found under three lenses",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 1,
+     "why": "single claim with scope qualifier",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 1,
+     "why": "terms stable in context",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 0,
+     "why": "no added assumption",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 0,
+     "why": "no open dependency",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 5,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 5,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 5,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 2,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 4,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 0,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [
+    {
+     "round": 1,
+     "lens": "hidden_compound",
+     "RR": 1,
+     "note": "no independently variable subclaim found"
+    },
+    {
+     "round": 2,
+     "lens": "missing_assumption",
+     "RR": 1,
+     "note": "assumptions recorded"
+    },
+    {
+     "round": 3,
+     "lens": "quantifier_scope",
+     "RR": 1,
+     "note": "scope words carried"
+    }
+   ],
+   "open_splits": [],
+   "assumptions": [],
+   "parent": "U1"
+  },
+  {
+   "id": "U1.5",
+   "original": "Ezekiel's likeness language",
+   "analytical": "Visionary report of a real referent through layered likeness; comparison without identity",
+   "type": "interpretation",
+   "origin": "inferred",
+   "status": "primitive",
+   "reducibility": {
+    "RR": {
+     "score": 1,
+     "why": "no meaningful split found under three lenses",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 1,
+     "why": "single claim with scope qualifier",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 1,
+     "why": "terms stable in context",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 1,
+     "why": "minor assumption recorded",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 1,
+     "why": "minor open dependency",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 5,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 4,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 4,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 2,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 3,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 1,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [
+    {
+     "round": 1,
+     "lens": "hidden_compound",
+     "RR": 1,
+     "note": "no independently variable subclaim found"
+    },
+    {
+     "round": 2,
+     "lens": "missing_assumption",
+     "RR": 1,
+     "note": "assumptions recorded"
+    },
+    {
+     "round": 3,
+     "lens": "quantifier_scope",
+     "RR": 1,
+     "note": "scope words carried"
+    }
+   ],
+   "open_splits": [],
+   "assumptions": [],
+   "parent": "U1"
+  },
+  {
+   "id": "H1",
+   "original": "'True' (alethinos) marks the prior pole",
+   "analytical": "Where Scripture calls the spiritual/heavenly referent 'true' and the earthly a figure, the direction of representation runs prior→derived",
+   "type": "bridge",
+   "origin": "generated",
+   "status": "unresolved",
+   "reducibility": {
+    "RR": {
+     "score": 2,
+     "why": "one possible split, judged not to change assessment",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 1,
+     "why": "single claim with scope qualifier",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 2,
+     "why": "one term needs scoping",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 3,
+     "why": "rests on listed premises",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 3,
+     "why": "depends on unresolved research",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 3,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 3,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 2,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 3,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 3,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 3,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [],
+   "open_splits": [],
+   "assumptions": [
+    "recalled Greek, not Ed-verified",
+    "Johannine and Hebrews usage comparable"
+   ],
+   "parent": "U1",
+   "gap": "Linguistic evidence alone cannot separate rich metaphor from designed representation",
+   "decision": "unresolved"
+  },
+  {
+   "id": "H2",
+   "original": "Anticipatory coherence reconciles the two directions",
+   "analytical": "If God designed embodied cognition in view of spiritual realities (E.11), the linguistic direction and the ontological direction coincide; but then language cannot discriminate them",
+   "type": "bridge",
+   "origin": "generated",
+   "status": "unresolved",
+   "reducibility": {
+    "RR": {
+     "score": 2,
+     "why": "one possible split, judged not to change assessment",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 2,
+     "why": "two linked elements",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 2,
+     "why": "one term needs scoping",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 3,
+     "why": "rests on listed premises",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 2,
+     "why": "some open dependency",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 4,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 3,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 2,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 4,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 1,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 3,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [],
+   "open_splits": [],
+   "assumptions": [
+    "E.11 anticipatory coherence premise"
+   ],
+   "parent": "U1",
+   "gap": "Apparent rivalry between conceptual-metaphor and designed-representation readings",
+   "decision": "unresolved"
+  },
+  {
+   "id": "U2",
+   "original": "Darkness candidates",
+   "analytical": "Six candidate accounts of darkness",
+   "type": "conclusion",
+   "origin": "supplied",
+   "status": "decomposed",
+   "reducibility": {
+    "RR": {
+     "score": 4,
+     "why": "several separable subclaims",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 5,
+     "why": "bundle",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 4,
+     "why": "several ambiguous terms",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 3,
+     "why": "rests on listed premises",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 4,
+     "why": "depends on several unresolved items",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 3,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 3,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 3,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 3,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 3,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 4,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [],
+   "open_splits": [],
+   "assumptions": [
+    "B1p"
+   ],
+   "parent": "U0",
+   "reconstruction_check": {
+    "ok": true,
+    "note": "U2.1-U2.6 are the brief's six candidates, kept separate"
+   }
+  },
+  {
+   "id": "U2.1",
+   "original": "Optical absence",
+   "analytical": "Physical darkness is insufficient light to see by",
+   "type": "claim",
+   "origin": "supplied",
+   "status": "primitive",
+   "reducibility": {
+    "RR": {
+     "score": 1,
+     "why": "no meaningful split found under three lenses",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 0,
+     "why": "single claim",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 1,
+     "why": "terms stable in context",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 0,
+     "why": "no added assumption",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 0,
+     "why": "no open dependency",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 5,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 5,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 5,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 3,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 3,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 0,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [
+    {
+     "round": 1,
+     "lens": "hidden_compound",
+     "RR": 1,
+     "note": "no independently variable subclaim found"
+    },
+    {
+     "round": 2,
+     "lens": "missing_assumption",
+     "RR": 1,
+     "note": "assumptions recorded"
+    },
+    {
+     "round": 3,
+     "lens": "quantifier_scope",
+     "RR": 1,
+     "note": "scope words carried"
+    }
+   ],
+   "open_splits": [],
+   "assumptions": [],
+   "parent": "U2"
+  },
+  {
+   "id": "U2.2",
+   "original": "Definite condition",
+   "analytical": "Darkness in the text is a real, nameable, bounded aspect of created order, not nothing",
+   "type": "interpretation",
+   "origin": "supplied",
+   "status": "unresolved",
+   "reducibility": {
+    "RR": {
+     "score": 2,
+     "why": "one possible split, judged not to change assessment",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 2,
+     "why": "two linked elements",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 3,
+     "why": "key term ambiguous across levels",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 2,
+     "why": "assumption recorded and modest",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 2,
+     "why": "some open dependency",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 4,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 2,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 3,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 3,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 1,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 2,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [],
+   "open_splits": [],
+   "assumptions": [],
+   "parent": "U2"
+  },
+  {
+   "id": "U2.3",
+   "original": "Independent entity",
+   "analytical": "Darkness exists as an entity in its own right",
+   "type": "hypothesis",
+   "origin": "supplied",
+   "status": "unresolved",
+   "reducibility": {
+    "RR": {
+     "score": 2,
+     "why": "one possible split, judged not to change assessment",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 2,
+     "why": "two linked elements",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 3,
+     "why": "key term ambiguous across levels",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 4,
+     "why": "rests on unverified premises",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 3,
+     "why": "depends on unresolved research",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 2,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 2,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 1,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 2,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 1,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 4,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [],
+   "open_splits": [],
+   "assumptions": [
+    "grammatical agency implies entity (rejected inference)",
+    "entity would be created (Isa 45:7)"
+   ],
+   "parent": "U2"
+  },
+  {
+   "id": "U2.4",
+   "original": "Substrate rest/inactivity",
+   "analytical": "Darkness corresponds to inactivity at substrate depth",
+   "type": "hypothesis",
+   "origin": "supplied",
+   "status": "unresolved",
+   "reducibility": {
+    "RR": {
+     "score": 3,
+     "why": "contains separable subclaims",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 2,
+     "why": "two linked elements",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 3,
+     "why": "key term ambiguous across levels",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 4,
+     "why": "rests on unverified premises",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 4,
+     "why": "depends on several unresolved items",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 2,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 1,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 1,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 2,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 2,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 5,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [],
+   "open_splits": [],
+   "assumptions": [
+    "relational substrate (RS hypothesis)",
+    "manifestation interface (U2.6)"
+   ],
+   "parent": "U2"
+  },
+  {
+   "id": "U2.5",
+   "original": "Non-manifestation / limited access as recurring structure",
+   "analytical": "A structural correspondence (not identity, not mechanism) links physical, epistemic, moral and divine-covering uses: darkness as what does not appear or is not accessible",
+   "type": "hypothesis",
+   "origin": "supplied",
+   "status": "unresolved",
+   "reducibility": {
+    "RR": {
+     "score": 2,
+     "why": "one possible split, judged not to change assessment",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 2,
+     "why": "two linked elements",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 3,
+     "why": "key term ambiguous across levels",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 2,
+     "why": "assumption recorded and modest",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 2,
+     "why": "some open dependency",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 4,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 3,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 3,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 4,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 3,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 2,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [],
+   "open_splits": [],
+   "assumptions": [],
+   "parent": "U2"
+  },
+  {
+   "id": "U2.6",
+   "original": "Manifestation interface",
+   "analytical": "A conceptual distinction between the manifest order and its non-manifest basis; architecture unspecified",
+   "type": "hypothesis",
+   "origin": "supplied",
+   "status": "unresolved",
+   "reducibility": {
+    "RR": {
+     "score": 2,
+     "why": "one possible split, judged not to change assessment",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 2,
+     "why": "two linked elements",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 3,
+     "why": "key term ambiguous across levels",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 3,
+     "why": "rests on listed premises",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 3,
+     "why": "depends on unresolved research",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 4,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 3,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 3,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 3,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 1,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 3,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [],
+   "open_splits": [],
+   "assumptions": [
+    "Heb 11:3 read ontologically",
+    "category index required: spiritual vs substrate non-manifest"
+   ],
+   "parent": "U2"
+  },
+  {
+   "id": "U3",
+   "original": "Divine ontological intent",
+   "analytical": "Purpose, continuity chain, six principles, endurance chain",
+   "type": "conclusion",
+   "origin": "supplied",
+   "status": "decomposed",
+   "reducibility": {
+    "RR": {
+     "score": 3,
+     "why": "contains separable subclaims",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 4,
+     "why": "many elements",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 2,
+     "why": "one term needs scoping",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 3,
+     "why": "rests on listed premises",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 3,
+     "why": "depends on unresolved research",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 4,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 3,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 4,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 4,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 3,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 3,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [],
+   "open_splits": [],
+   "assumptions": [
+    "B1p"
+   ],
+   "parent": "U0",
+   "reconstruction_check": {
+    "ok": true,
+    "note": "U3.1-U3.9 recover purpose, principles and Romans 5 inquiry"
+   }
+  },
+  {
+   "id": "U3.1",
+   "original": "Romans 8:29 purpose",
+   "analytical": "God's stated purpose for those foreknown is conformity to the Son's image; mechanism not specified by the purpose",
+   "type": "observation",
+   "origin": "retrieved",
+   "status": "primitive",
+   "reducibility": {
+    "RR": {
+     "score": 1,
+     "why": "no meaningful split found under three lenses",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 1,
+     "why": "single claim with scope qualifier",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 1,
+     "why": "terms stable in context",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 0,
+     "why": "no added assumption",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 1,
+     "why": "minor open dependency",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 5,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 5,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 5,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 4,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 3,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 1,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [
+    {
+     "round": 1,
+     "lens": "hidden_compound",
+     "RR": 1,
+     "note": "no independently variable subclaim found"
+    },
+    {
+     "round": 2,
+     "lens": "missing_assumption",
+     "RR": 1,
+     "note": "assumptions recorded"
+    },
+    {
+     "round": 3,
+     "lens": "quantifier_scope",
+     "RR": 1,
+     "note": "scope words carried"
+    }
+   ],
+   "open_splits": [],
+   "assumptions": [],
+   "parent": "U3"
+  },
+  {
+   "id": "U3.2",
+   "original": "P1 relational influence from being",
+   "analytical": "Influence arises also from the quality of being as encountered",
+   "type": "claim",
+   "origin": "supplied",
+   "status": "unresolved",
+   "reducibility": {
+    "RR": {
+     "score": 2,
+     "why": "one possible split, judged not to change assessment",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 2,
+     "why": "two linked elements",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 2,
+     "why": "one term needs scoping",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 2,
+     "why": "assumption recorded and modest",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 1,
+     "why": "minor open dependency",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 4,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 3,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 4,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 3,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 2,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 1,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [],
+   "open_splits": [],
+   "assumptions": [],
+   "parent": "U3"
+  },
+  {
+   "id": "U3.3",
+   "original": "P2 recognition via created constitution",
+   "analytical": "Encounter with greater coherence may elicit recognition through conscience; recognition is not acceptance",
+   "type": "hypothesis",
+   "origin": "supplied",
+   "status": "unresolved",
+   "reducibility": {
+    "RR": {
+     "score": 2,
+     "why": "one possible split, judged not to change assessment",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 2,
+     "why": "two linked elements",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 2,
+     "why": "one term needs scoping",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 3,
+     "why": "rests on listed premises",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 2,
+     "why": "some open dependency",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 4,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 3,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 3,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 3,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 2,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 2,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [],
+   "open_splits": [],
+   "assumptions": [
+    "conscience as receiver (E12)",
+    "Spirit's conviction distinct (John 16:8)"
+   ],
+   "parent": "U3"
+  },
+  {
+   "id": "U3.4",
+   "original": "P3 transformative conformity",
+   "analytical": "Conformity is transformation by God, not only imitation",
+   "type": "claim",
+   "origin": "supplied",
+   "status": "unresolved",
+   "reducibility": {
+    "RR": {
+     "score": 1,
+     "why": "no meaningful split found under three lenses",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 1,
+     "why": "single claim with scope qualifier",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 1,
+     "why": "terms stable in context",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 1,
+     "why": "minor assumption recorded",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 1,
+     "why": "minor open dependency",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 5,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 4,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 5,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 3,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 3,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 1,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [],
+   "open_splits": [],
+   "assumptions": [],
+   "parent": "U3"
+  },
+  {
+   "id": "U3.5",
+   "original": "P4 propagation",
+   "analytical": "Transformation may increase capacity to manifest truth; no automatic transmission",
+   "type": "hypothesis",
+   "origin": "supplied",
+   "status": "unresolved",
+   "reducibility": {
+    "RR": {
+     "score": 2,
+     "why": "one possible split, judged not to change assessment",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 2,
+     "why": "two linked elements",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 3,
+     "why": "key term ambiguous across levels",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 2,
+     "why": "assumption recorded and modest",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 2,
+     "why": "some open dependency",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 4,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 2,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 3,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 3,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 1,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 2,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [],
+   "open_splits": [],
+   "assumptions": [],
+   "parent": "U3"
+  },
+  {
+   "id": "U3.6",
+   "original": "P5 embodied corroboration",
+   "analytical": "Transformed life makes consequences of truth visible; Scripture's authority does not depend on it",
+   "type": "claim",
+   "origin": "supplied",
+   "status": "unresolved",
+   "reducibility": {
+    "RR": {
+     "score": 1,
+     "why": "no meaningful split found under three lenses",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 2,
+     "why": "two linked elements",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 1,
+     "why": "terms stable in context",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 1,
+     "why": "minor assumption recorded",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 1,
+     "why": "minor open dependency",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 5,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 4,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 4,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 3,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 2,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 1,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [],
+   "open_splits": [],
+   "assumptions": [],
+   "parent": "U3"
+  },
+  {
+   "id": "U3.7",
+   "original": "P6 witness foundation",
+   "analytical": "Manifestation of Christ in mortal existence underlies proclamation and works",
+   "type": "claim",
+   "origin": "supplied",
+   "status": "unresolved",
+   "reducibility": {
+    "RR": {
+     "score": 2,
+     "why": "one possible split, judged not to change assessment",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 2,
+     "why": "two linked elements",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 3,
+     "why": "key term ambiguous across levels",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 2,
+     "why": "assumption recorded and modest",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 2,
+     "why": "some open dependency",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 3,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 2,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 3,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 4,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 2,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 2,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [],
+   "open_splits": [],
+   "assumptions": [],
+   "parent": "U3"
+  },
+  {
+   "id": "U3.8",
+   "original": "Romans 5:3-5 chain",
+   "analytical": "For the justified, tribulation works endurance, endurance tested character, tested character hope; hope does not shame because God's love is poured out by the Spirit",
+   "type": "observation",
+   "origin": "retrieved",
+   "status": "primitive",
+   "reducibility": {
+    "RR": {
+     "score": 1,
+     "why": "no meaningful split found under three lenses",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 1,
+     "why": "single claim with scope qualifier",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 1,
+     "why": "terms stable in context",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 1,
+     "why": "minor assumption recorded",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 0,
+     "why": "no open dependency",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 5,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 5,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 5,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 3,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 3,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 0,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [
+    {
+     "round": 1,
+     "lens": "hidden_compound",
+     "RR": 1,
+     "note": "no independently variable subclaim found"
+    },
+    {
+     "round": 2,
+     "lens": "missing_assumption",
+     "RR": 1,
+     "note": "assumptions recorded"
+    },
+    {
+     "round": 3,
+     "lens": "quantifier_scope",
+     "RR": 1,
+     "note": "scope words carried"
+    }
+   ],
+   "open_splits": [],
+   "assumptions": [],
+   "parent": "U3"
+  },
+  {
+   "id": "U3.9",
+   "original": "Endurance prepares reception",
+   "analytical": "Endurance in faith may prepare persons to receive God's gifts and promises with joy",
+   "type": "hypothesis",
+   "origin": "supplied",
+   "status": "unresolved",
+   "reducibility": {
+    "RR": {
+     "score": 2,
+     "why": "one possible split, judged not to change assessment",
+     "conf": "med"
+    },
+    "CP": {
+     "score": 2,
+     "why": "two linked elements",
+     "conf": "med"
+    },
+    "SA": {
+     "score": 3,
+     "why": "key term ambiguous across levels",
+     "conf": "med"
+    },
+    "AB": {
+     "score": 2,
+     "why": "assumption recorded and modest",
+     "conf": "med"
+    },
+    "UD": {
+     "score": 2,
+     "why": "some open dependency",
+     "conf": "med"
+    }
+   },
+   "coherence": {
+    "local": {
+     "C": {
+      "score": 4,
+      "why": "consistency with book and text (see analysis record)",
+      "conf": "med"
+     },
+     "P": {
+      "score": 3,
+      "why": "stability of meaning and scope (see analysis record)",
+      "conf": "med"
+     },
+     "A": {
+      "score": 3,
+      "why": "anchoring in text, Ed or physics (see analysis record)",
+      "conf": "med"
+     },
+     "R": {
+      "score": 3,
+      "why": "coverage actually earned (see analysis record)",
+      "conf": "med"
+     },
+     "D": {
+      "score": 2,
+      "why": "ability to separate rivals (see analysis record)",
+      "conf": "med"
+     },
+     "U": {
+      "score": 2,
+      "why": "open assumptions and bridges (see analysis record)",
+      "conf": "med"
+     }
+    }
+   },
+   "history": [],
+   "open_splits": [],
+   "assumptions": [],
+   "parent": "U3"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "observation",
+   "provenance": "retrieved",
+   "citation": "2 Corinthians 4:6 (KJV): For God, who commanded the light to shine out of darkness, hath shined in our hearts, to give the light of the knowledge of the glory of God in the face of Jesus Christ.",
+   "source_group": "S-2cor4",
+   "summary": "Explicit juxtaposition of the creative command and illumination of hearts."
+  },
+  {
+   "id": "E2",
+   "kind": "observation",
+   "provenance": "retrieved",
+   "citation": "Hebrews 8:5 (KJV): Who serve unto the example and shadow of heavenly things, as Moses was admonished of God when he was about to make the tabernacle: for, See, saith he, that thou make all things according to the pattern shewed to thee in the mount.",
+   "source_group": "S-heb8",
+   "summary": "A specific, directed, God-shown pattern for one earthly structure."
+  },
+  {
+   "id": "E3",
+   "kind": "observation",
+   "provenance": "retrieved",
+   "citation": "Ezekiel 1:28 (KJV): As the appearance of the bow that is in the cloud in the day of rain, so was the appearance of the brightness round about. This was the appearance of the likeness of the glory of the LORD. And when I saw it, I fell upon my face, and I heard a voice of one that spake.",
+   "source_group": "S-ezek1",
+   "summary": "Layered comparison marks the gap between vision and referent while reporting a real encounter."
+  },
+  {
+   "id": "E4",
+   "kind": "interpretation",
+   "provenance": "recalled",
+   "citation": "John 1:9; Hebrews 8:2; 9:24 (KJV): 'That was the true Light'; 'the true tabernacle, which the Lord pitched, and not man'; 'figures of the true'. Greek alethinos in each (recalled, not Ed-verified).",
+   "source_group": "S-alethinos",
+   "summary": "'True' attaches to the heavenly/spiritual pole in Hebrews' pattern language and in John's light language."
+  },
+  {
+   "id": "E5",
+   "kind": "empirical",
+   "provenance": "retrieved",
+   "citation": "Ed or-hoshekh case, Ed b19470b (read at b9ae201): חשך 'Obscurity, where there is too little light to see by' (mahalath:MPL-006:a4f95ac9329ecf6356ec99ee); overreaches table: 'Darkness is a substance, because God sends it' and 'Darkness is nothing but a lack' both go too far; God's covering (Ps 18:12 MT) and night for animals (Ps 104:20).",
+   "source_group": "S-ed-orhoshekh",
+   "summary": "Independent lexical study: darkness neither substance nor mere lack in the text; not uniformly evil."
+  },
+  {
+   "id": "E6",
+   "kind": "observation",
+   "provenance": "retrieved",
+   "citation": "Psalm 18:11 (KJV): He made darkness his secret place; his pavilion round about him were dark waters and thick clouds of the skies. 1 Kings 8:12 (KJV): Then spake Solomon, The LORD said that he would dwell in the thick darkness.",
+   "source_group": "S-covering",
+   "summary": "Darkness as divine covering: concealment of a present reality, not absence or evil."
+  },
+  {
+   "id": "E7",
+   "kind": "observation",
+   "provenance": "retrieved",
+   "citation": "John 3:19-21 (KJV): ...men loved darkness rather than light, because their deeds were evil. For every one that doeth evil hateth the light, neither cometh to the light, lest his deeds should be reproved. But he that doeth truth cometh to the light, that his deeds may be made manifest, that they are wrought in God.",
+   "source_group": "S-john3",
+   "summary": "Moral darkness framed by the text's own manifest/concealment vocabulary."
+  },
+  {
+   "id": "E8",
+   "kind": "observation",
+   "provenance": "retrieved",
+   "citation": "Exodus 10:21 (KJV): And the LORD said unto Moses, Stretch out thine hand toward heaven, that there may be darkness over the land of Egypt, even darkness which may be felt.",
+   "source_group": "S-ex10",
+   "summary": "A palpable physical darkness that sits poorly with 'mere non-manifestation'."
+  },
+  {
+   "id": "E9",
+   "kind": "empirical",
+   "provenance": "recalled",
+   "citation": "Established physics: regions without visible light are not physically inactive (fields, gravitation, matter, vacuum structure remain); optical darkness is accounted for by absence of incident radiation in the visible band.",
+   "source_group": "S-physics",
+   "summary": "Strong form of 'darkness = substrate rest' conflicts with physical description; weak form collapses to optical absence."
+  },
+  {
+   "id": "E10",
+   "kind": "observation",
+   "provenance": "retrieved",
+   "citation": "Romans 8:29-30 (KJV): For whom he did foreknow, he also did predestinate to be conformed to the image of his Son, that he might be the firstborn among many brethren. Moreover whom he did predestinate, them he also called: and whom he called, them he also justified: and whom he justified, them he also glorified.",
+   "source_group": "S-rom8",
+   "summary": "Explicit purpose clause: conformity to the Son's image; mechanism of predestination not specified by the purpose."
+  },
+  {
+   "id": "E11",
+   "kind": "observation",
+   "provenance": "retrieved",
+   "citation": "1 Peter 3:1-2 (KJV): Likewise, ye wives, be in subjection to your own husbands; that, if any obey not the word, they also may without the word be won by the conversation of the wives; While they behold your chaste conversation coupled with fear.",
+   "source_group": "S-1pet3",
+   "summary": "Explicit embodied witness independent of verbal communication."
+  },
+  {
+   "id": "E12",
+   "kind": "observation",
+   "provenance": "retrieved",
+   "citation": "2 Corinthians 4:2 (KJV): But have renounced the hidden things of dishonesty, not walking in craftiness, nor handling the word of God deceitfully; but by manifestation of the truth commending ourselves to every man's conscience in the sight of God.",
+   "source_group": "S-2cor4",
+   "summary": "Conscience as the receiver of manifested truth (shares the 2 Cor 4 context with E1, so one source group)."
+  },
+  {
+   "id": "E13",
+   "kind": "observation",
+   "provenance": "retrieved",
+   "citation": "Romans 10:17 (KJV): So then faith cometh by hearing, and hearing by the word of God.",
+   "source_group": "S-rom10",
+   "summary": "Verbal proclamation is the stated route of faith; limits any priority claim for embodied witness."
+  },
+  {
+   "id": "E14",
+   "kind": "observation",
+   "provenance": "retrieved",
+   "citation": "1 Thessalonians 1:5 (KJV): For our gospel came not unto you in word only, but also in power, and in the Holy Ghost, and in much assurance; as ye know what manner of men we were among you for your sake.",
+   "source_group": "S-1thess1",
+   "summary": "Word, power, Spirit and manner of life held together."
+  },
+  {
+   "id": "E15",
+   "kind": "observation",
+   "provenance": "retrieved",
+   "citation": "Romans 5:1-5 (KJV), esp. 5:5: And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us.",
+   "source_group": "S-rom5",
+   "summary": "Sequence for the justified ('we', 5:1); hope already present in 5:2; ground of not-ashamed is God's love given, not endurance."
+  },
+  {
+   "id": "E16",
+   "kind": "observation",
+   "provenance": "retrieved",
+   "citation": "Hebrews 10:36 (KJV): For ye have need of patience, that, after ye have done the will of God, ye might receive the promise. James 1:12 (KJV): Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.",
+   "source_group": "S-heb10-jas1",
+   "summary": "Explicit sequence endurance → receiving promise, in promissory/eschatological scope."
+  },
+  {
+   "id": "E17",
+   "kind": "observation",
+   "provenance": "retrieved",
+   "citation": "James 1:17 (KJV): Every good gift and every perfect gift is from above, and cometh down from the Father of lights, with whom is no variableness, neither shadow of turning. Romans 6:23 (KJV): ...the gift of God is eternal life through Jesus Christ our Lord.",
+   "source_group": "S-gift",
+   "summary": "Gifts are gifts; counter-pressure on any 'earned' reading."
+  },
+  {
+   "id": "E18",
+   "kind": "observation",
+   "provenance": "retrieved",
+   "citation": "2 Corinthians 3:18 (KJV): But we all, with open face beholding as in a glass the glory of the Lord, are changed into the same image from glory to glory, even as by the Spirit of the Lord. Galatians 4:19 (KJV): My little children, of whom I travail in birth again until Christ be formed in you.",
+   "source_group": "S-2cor3-gal4",
+   "summary": "Transformation into the image by the Spirit; formation, not imitation only."
+  },
+  {
+   "id": "E19",
+   "kind": "definition",
+   "provenance": "retrieved",
+   "citation": "CBO 2.8.2 Appendix E.10: the spiritual and moral order is prior in being and purpose; the created runtime order depends on it and, by design, represents it (author's premise); four cross-category relations.",
+   "source_group": "S-cbo",
+   "summary": "Book premise making general designed representation a premise, leaving light-specific representation open."
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "type": "evidence_for",
+   "from": [
+    "E1"
+   ],
+   "to": "U1.1",
+   "joint": false,
+   "validity": "valid",
+   "note": "Direct reading"
+  },
+  {
+   "id": "R2",
+   "type": "evidence_for",
+   "from": [
+    "E2"
+   ],
+   "to": "U1.4",
+   "joint": false,
+   "validity": "valid",
+   "note": "Direct reading"
+  },
+  {
+   "id": "R3",
+   "type": "evidence_for",
+   "from": [
+    "E3"
+   ],
+   "to": "U1.5",
+   "joint": false,
+   "validity": "valid",
+   "note": "Layered 'appearance of the likeness'"
+  },
+  {
+   "id": "R4",
+   "type": "supports",
+   "from": [
+    "U1.1"
+   ],
+   "to": "U1.3",
+   "joint": false,
+   "validity": "questionable",
+   "note": "2 Cor 4:6 motivates but does not entail designed representation of light; one agent for two acts is compatible with trope"
+  },
+  {
+   "id": "R5",
+   "type": "supports",
+   "from": [
+    "U1.4"
+   ],
+   "to": "U1.3",
+   "joint": false,
+   "validity": "invalid",
+   "note": "Generalising one specific pattern to all creation is an invalid scope shift; Heb 8:5 supports only that the relation type exists"
+  },
+  {
+   "id": "R6",
+   "type": "infers",
+   "from": [
+    "E19",
+    "U1.1",
+    "H1"
+   ],
+   "to": "U1.3",
+   "joint": true,
+   "validity": "questionable",
+   "note": "Under the book's premise, plus the explicit text, plus the 'true' bridge, light-specific representation becomes a reasoned candidate; H1 unverified"
+  },
+  {
+   "id": "R7",
+   "type": "alternative_to",
+   "from": [
+    "U1.2"
+   ],
+   "to": "U1.3",
+   "joint": false,
+   "validity": "valid",
+   "note": "Rich metaphor explains recurrence without designed representation; H2 shows they can coincide"
+  },
+  {
+   "id": "R8",
+   "type": "evidence_for",
+   "from": [
+    "E4"
+   ],
+   "to": "H1",
+   "joint": false,
+   "validity": "questionable",
+   "note": "Recalled lexical pattern; Ed A1 not done"
+  },
+  {
+   "id": "R9",
+   "type": "evidence_for",
+   "from": [
+    "E5"
+   ],
+   "to": "U2.1",
+   "joint": false,
+   "validity": "valid",
+   "note": "Ed: obscurity, too little light to see by"
+  },
+  {
+   "id": "R10",
+   "type": "qualifies",
+   "from": [
+    "E5"
+   ],
+   "to": "U2.2",
+   "joint": false,
+   "validity": "valid",
+   "note": "Ed: 'nothing but a lack' overreaches (named, divided, bounded) but also 'substance' overreaches"
+  },
+  {
+   "id": "R11",
+   "type": "contradicts",
+   "from": [
+    "E5"
+   ],
+   "to": "U2.3",
+   "joint": false,
+   "validity": "questionable",
+   "note": "Ed rejects the inference from being sent to substance; entity reading lacks textual anchor though not refuted as ontology"
+  },
+  {
+   "id": "R12",
+   "type": "contradicts",
+   "from": [
+    "E9"
+   ],
+   "to": "U2.4",
+   "joint": false,
+   "validity": "valid",
+   "note": "Strong form conflicts with physics; weak form redescribes U2.1"
+  },
+  {
+   "id": "R13",
+   "type": "evidence_for",
+   "from": [
+    "E6",
+    "E7"
+   ],
+   "to": "U2.5",
+   "joint": false,
+   "validity": "valid",
+   "note": "Divine covering and moral concealment both fit non-manifestation without equating darkness with evil"
+  },
+  {
+   "id": "R14",
+   "type": "contradicts",
+   "from": [
+    "E8"
+   ],
+   "to": "U2.5",
+   "joint": false,
+   "validity": "questionable",
+   "note": "Palpable darkness is an awkward case; may be physical plague with no bearing on structure"
+  },
+  {
+   "id": "R15",
+   "type": "distinguishes",
+   "from": [
+    "E6"
+   ],
+   "to": "U2.5",
+   "joint": false,
+   "validity": "valid",
+   "note": "Divine covering discriminates non-manifestation from 'darkness = evil' and from 'darkness = absence'",
+   "between": [
+    "U2.5",
+    "U2.3"
+   ]
+  },
+  {
+   "id": "R16",
+   "type": "depends_on",
+   "from": [
+    "U2.4"
+   ],
+   "to": "U2.6",
+   "joint": false,
+   "validity": "valid",
+   "note": "Rest mechanism presupposes the interface"
+  },
+  {
+   "id": "R17",
+   "type": "evidence_for",
+   "from": [
+    "E10"
+   ],
+   "to": "U3.1",
+   "joint": false,
+   "validity": "valid",
+   "note": "Explicit purpose clause"
+  },
+  {
+   "id": "R18",
+   "type": "evidence_for",
+   "from": [
+    "E11",
+    "E14"
+   ],
+   "to": "U3.2",
+   "joint": false,
+   "validity": "valid",
+   "note": "Won without the word; manner of men"
+  },
+  {
+   "id": "R19",
+   "type": "evidence_for",
+   "from": [
+    "E12"
+   ],
+   "to": "U3.3",
+   "joint": false,
+   "validity": "valid",
+   "note": "Manifestation of truth commends to conscience"
+  },
+  {
+   "id": "R20",
+   "type": "evidence_for",
+   "from": [
+    "E18"
+   ],
+   "to": "U3.4",
+   "joint": false,
+   "validity": "valid",
+   "note": "Changed into the same image by the Spirit; Christ formed"
+  },
+  {
+   "id": "R21",
+   "type": "evidence_for",
+   "from": [
+    "E11",
+    "E14"
+   ],
+   "to": "U3.6",
+   "joint": false,
+   "validity": "valid",
+   "note": "Conduct makes truth visible"
+  },
+  {
+   "id": "R22",
+   "type": "qualifies",
+   "from": [
+    "E13"
+   ],
+   "to": "U3.7",
+   "joint": false,
+   "validity": "valid",
+   "note": "Faith comes by hearing: 'foundation' cannot mean the primary route of faith"
+  },
+  {
+   "id": "R23",
+   "type": "evidence_for",
+   "from": [
+    "E14"
+   ],
+   "to": "U3.7",
+   "joint": false,
+   "validity": "valid",
+   "note": "Word and manner of life together"
+  },
+  {
+   "id": "R24",
+   "type": "evidence_for",
+   "from": [
+    "E15"
+   ],
+   "to": "U3.8",
+   "joint": false,
+   "validity": "valid",
+   "note": "Text; scope 'we' justified; ground is love given"
+  },
+  {
+   "id": "R25",
+   "type": "evidence_for",
+   "from": [
+    "E16"
+   ],
+   "to": "U3.9",
+   "joint": false,
+   "validity": "valid",
+   "note": "Endurance then receive the promise, crown"
+  },
+  {
+   "id": "R26",
+   "type": "qualifies",
+   "from": [
+    "E17"
+   ],
+   "to": "U3.9",
+   "joint": false,
+   "validity": "valid",
+   "note": "Gifts are gifts; 'capacity to receive' not 'earning'"
+  },
+  {
+   "id": "R27",
+   "type": "depends_on",
+   "from": [
+    "U3.5"
+   ],
+   "to": "U3.4",
+   "joint": false,
+   "validity": "valid",
+   "note": "Propagation presupposes transformation"
+  },
+  {
+   "id": "R28",
+   "type": "depends_on",
+   "from": [
+    "U3.3"
+   ],
+   "to": "U3.2",
+   "joint": false,
+   "validity": "valid",
+   "note": "Recognition extends influence"
+  }
+ ],
+ "regions": [
+  {
+   "id": "G1",
+   "name": "representation",
+   "members": [
+    "U1.1",
+    "U1.2",
+    "U1.3",
+    "U1.4",
+    "U1.5",
+    "H1",
+    "H2"
+   ],
+   "coherence": {
+    "C": {
+     "score": 4,
+     "why": "no contradiction once scope kept",
+     "conf": "med"
+    },
+    "A": {
+     "score": 3,
+     "why": "textual anchors strong, light-specific claim weak",
+     "conf": "med"
+    },
+    "U": {
+     "score": 3,
+     "why": "H1 unverified",
+     "conf": "med"
+    }
+   },
+   "aggregation_rule": "A = min over critical path; U = max"
+  },
+  {
+   "id": "G2",
+   "name": "darkness",
+   "members": [
+    "U2.1",
+    "U2.2",
+    "U2.3",
+    "U2.4",
+    "U2.5",
+    "U2.6"
+   ],
+   "coherence": {
+    "C": {
+     "score": 3,
+     "why": "candidates mutually compatible only if levels kept",
+     "conf": "med"
+    },
+    "A": {
+     "score": 3,
+     "why": "U2.1, U2.5 anchored; U2.3, U2.4 not",
+     "conf": "med"
+    },
+    "U": {
+     "score": 4,
+     "why": "interface architecture open",
+     "conf": "med"
+    }
+   },
+   "aggregation_rule": "per-candidate; not averaged"
+  },
+  {
+   "id": "G3",
+   "name": "divine intent",
+   "members": [
+    "U3.1",
+    "U3.2",
+    "U3.3",
+    "U3.4",
+    "U3.5",
+    "U3.6",
+    "U3.7",
+    "U3.8",
+    "U3.9"
+   ],
+   "coherence": {
+    "C": {
+     "score": 4,
+     "why": "coheres with Ch 12, 15",
+     "conf": "med"
+    },
+    "A": {
+     "score": 4,
+     "why": "dense textual anchors",
+     "conf": "med"
+    },
+    "U": {
+     "score": 2,
+     "why": "P6 scope, P4 mechanism",
+     "conf": "med"
+    }
+   },
+   "aggregation_rule": "A = min over P-chain; U = max"
+  }
+ ],
+ "global": {
+  "coherence": {
+   "C": {
+    "score": 4,
+    "why": "coherent within premises when levels kept distinct",
+    "conf": "med"
+   },
+   "P": {
+    "score": 3,
+    "why": "several terms need scoping",
+    "conf": "med"
+   },
+   "A": {
+    "score": 3,
+    "why": "mixed by cluster",
+    "conf": "med"
+   },
+   "R": {
+    "score": 4,
+    "why": "wide reach",
+    "conf": "med"
+   },
+   "D": {
+    "score": 2,
+    "why": "few discriminating tests yet",
+    "conf": "med"
+   },
+   "U": {
+    "score": 4,
+    "why": "Ed Greek work and interface open",
+    "conf": "med"
+   }
+  },
+  "coverage_gaps": [
+   "Greek and LXX evidence (Ed A1, A3, A4 not done)",
+   "history of interpretation (Augustine on darkness as privation; Vilna Gaon) not examined",
+   "conceptual metaphor literature recalled only"
+  ],
+  "external_conflicts": [
+   "E9 against U2.4 strong form"
+  ]
+ },
+ "verdict": {
+  "status": "multiple_surviving",
+  "conditional_on": [],
+  "stop_reason": "scope_limit",
+  "summary": "Within the book's declared framework: textual anchors (U1.1, U1.4, U1.5, U3.1, U3.8) primitive and supported; light-specific designed representation unresolved (not discriminable from rich metaphor by language alone); darkness: optical absence supported for the physical level, non-manifestation the best-performing structural candidate, definite condition qualified, entity unanchored, substrate rest rejected in strong form and empty in weak form; six principles qualified-to-supported with P6 limited by Romans 10:17; Romans 5 chain supported for its scope, reception hypothesis qualified."
+ },
+ "deferred": [
+  {
+   "id": "X1",
+   "item": "Ed A1 Greek light/darkness",
+   "reason": "not done"
+  },
+  {
+   "id": "X2",
+   "item": "Interface architecture",
+   "reason": "open RS question"
+  },
+  {
+   "id": "X3",
+   "item": "History of interpretation",
+   "reason": "outside this pass"
+  }
+ ],
+ "assessment_log": [
+  {
+   "step": 1,
+   "note": "framed under book premises as background, not fixed"
+  },
+  {
+   "step": 2,
+   "note": "decomposed into 24 units; 7 primitive after 3 distinct-lens rounds"
+  }
+ ]
+}

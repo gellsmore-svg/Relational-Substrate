@@ -189,6 +189,21 @@ N = {
  "absence-kinds": ("Four kinds of absence", "Not yet made; sought but not obtained; reasonably expected; inaccessible to present methods. Absence counts only when expectation, opportunity and sensitivity are warranted; never by itself proof of impossibility.", "methodological principle", "working", 3, 3, True, False, "that absence of evidence proves impossibility; that technology must already have reproduced every transition", "searching the drawer versus glancing across the garden"),
  "fully-costed": ("Fully costed ontology", "Every account declares commitments, support, dependencies, achievements, unresolved questions, added assumptions, and what would weaken it.", "methodological principle", "working", 2, 3, False, True, "that listing debts concedes defeat", "a business plan that declares both revenues and debts"),
  "tcr-modes": ("Propagation, retention, transduction", "Three functional modes of carriage: preservation across space, across time without travel, and across changes of physical embodiment. Complementary and composable; not stages; no new substrate operation.", "working definition (within RS hypothesis)", "working", 3, 3, True, True, "a compulsory multi-stage pipeline; new fundamental operations; information without embodiment", "ripples, a footprint, a telephone call; stopped light in atoms"),
+ # ---- revision 2.9: divine ontological intent, representation across the orders, living model
+ "maturity-label": ("Status and maturity", "Each claim keeps its status (what kind of claim) and, from 2.9, a maturity (author-adopted, author candidate, proposed, open, rejected, superseded). Inclusion in the living book is not adoption.", "methodological principle", "working", 2, 3, False, True, "that printing a proposal endorses it; that maturity is truth", "a proposal printed with its label"),
+ "truth-reality": ("Truth, reality, understanding, coherence", "Truth is the totality of what is true; reality (in this inquiry) the domain of truth creatures can encounter; understanding our incomplete grasp; coherence the governing discipline. Truth governs purpose; coherence governs pursuit.", "working definitions (author's, contextual)", "working", 3, 4, False, True, "that coherence guarantees truth; that inaccessible means non-existent", "Deuteronomy 29:29"),
+ "commitment-entrenchment": ("Commitment without entrenchment", "Inhabit adopted coherence constraints wholeheartedly and develop them; expose and trace dissonance; revise when grounds require; no numerical confidence scores.", "methodological principle", "working", 2, 3, False, True, "that commitment means defending at all costs; that openness means withholding commitment", "the darkness reading refined in Chapter 17"),
+ "inquiry-limits": ("Limits of creaturely inquiry", "Limits exist (author's premise); where they lie is open; identifying a limit is a legitimate result; B1 is a candidate region, not a cut-off.", "theological premise + open question", "frontier", 3, 4, False, True, "that present ignorance shows intrinsic inaccessibility; that everything is knowable", "the atom, long thought indivisible"),
+ "conformity": ("Conformity to the image of the Son", "God's stated purpose (Romans 8:29): those he foreknew conformed to the image of his Son, the firstborn among many brethren; transformation by God, not imitation only; the mechanism of predestination is not settled by the purpose.", "scriptural commitment + theological inference", "working", 3, 4, False, True, "that conformity is identity with Christ; that the purpose settles predestination mechanics", "a family resemblance with Christ at its head"),
+ "embodied-revelation": ("Christ as embodied revelation", "The Incarnation reveals God and sinless humanity in one truly human, fully divine life; exemplar and, by God's work, means; his whole life significant, undocumented years included.", "theological inference", "working", 3, 4, False, True, "speculative physiology; that he is only a teacher", "Luke 2:52"),
+ "ontological-healing": ("Ontological healing", "Working definition: progressive transformation of the person by God toward conformity to Christ; whole embodied person; no promise of physical healing; no physical mechanism.", "working definition", "frontier", 3, 3, False, False, "that it promises cure; that it names a neural mechanism", "Paul's thorn in the flesh kept"),
+ "witness-being": ("Witness from transformed being (six principles)", "Influence from being; recognition through conscience; transformative conformity; propagation of the setting, not of regeneration; corroboration that does not ground Scripture's authority; manifestation of Christ as the ground of witness's integrity, beside the word (Romans 10:17 dissonance recorded).", "theological inferences and RS working hypotheses (theological)", "frontier", 4, 4, True, True, "that lives replace proclamation; that witness transmits salvation", "1 Peter 3:1-2; 1 Thessalonians 1:5"),
+ "endurance-hope": ("From tribulation to hope", "For the justified: tribulation, endurance, tested character, hope; hope not shamed because God's love is poured out by the Spirit (the ground). Endurance may prepare reception (hypothesis). Suffering is not good in itself.", "scriptural commitment + RS working hypothesis (theological)", "working", 3, 3, True, True, "that suffering earns gifts; a duty to remain in harm", "Romans 5:1-5; Hebrews 10:36"),
+ "six-relations": ("Six relations across categories", "Linguistic metaphor, structural analogy, typology, designed representation (general or specific), causal connection, ontological identity (rejected). Refines the four of Chapter 1; no relation inferred from another.", "ontological inference", "working", 3, 4, True, True, "that resemblance shows design; that design shows common mechanism", "the tabernacle: typology and designed representation at once"),
+ "representation-direction": ("Two directions of light-language", "The linguistic direction (familiar light speaks of spiritual illumination) and a candidate ontological direction (created light made to represent a prior reality) are distinct and may coincide; language alone cannot decide between them.", "ontological inference + RS working hypothesis", "frontier", 4, 5, True, True, "that metaphor makes its referent unreal; that the word pattern proves design", "2 Corinthians 4:6; 'the true Light'"),
+ "b1-light": ("B1 light: capability and manifestation", "The capability for light belongs to B1 (Genesis 1:1); Genesis 1:3 is its manifestation, with no intervening bara; the mechanism is open; the light-givers come on the fourth day.", "theological interpretation (author-adopted)", "working", 3, 3, False, False, "the lightbulb picture as a mechanism", "Genesis 1:3, 14-18"),
+ "darkness-candidates": ("Darkness: six candidates", "Optical absence; definite condition; independent entity (no textual anchor); substrate rest (strong form conflicts with physics, weak form empty); non-manifestation as a recurring structural correspondence (best-performing); an interface. Darkness is not evil as such.", "empirical observation to open question (per candidate)", "frontier", 4, 4, True, True, "that darkness is evil; that it is a substance; that it is nothing", "Psalm 18:11; Psalm 139:11-12; John 3:20-21"),
+ "manifestation-interface": ("Manifestation interface", "A conceptual distinction between the manifest order and its non-manifest basis; architecture open; 'non-manifest' must say which category (spiritual reality or the basis of physical order).", "RS working hypothesis (conceptual)", "frontier", 4, 5, False, True, "that the spiritual and the substrate are one 'unseen'", "Hebrews 11:3; 2 Corinthians 4:18"),
 }
 
 # Evidence and Scripture nodes (sources, not reader concepts)
@@ -220,6 +235,7 @@ E = {
  "E-fitness": "Fitness of the environment (Henderson 1913): consistent with anticipatory coherence, not proof of it",
  "E-animal": "Animal planning (Raby et al. 2007; Mulcahy and Call 2006)",
  "E-bio": "Responsiveness without animal agency (Berg and Brown 1972; Nakagaki et al. 2000; Leys 2015)",
+ "E-ed": "Ed Hebrew cases or-hoshekh (b19470b), ra and lev (3a3ae20): independent; Greek study not done",
 }
 S = {
  "S-gen1": "Genesis 1:1–5", "S-gen27": "Genesis 2:7", "S-col1": "Colossians 1:16–17",
@@ -235,6 +251,9 @@ S = {
  "S-isa4518": "Isaiah 45:18; 46:9-10", "S-acts1724": "Acts 17:24-28", "S-gen120": "Genesis 1:11-12, 20-25, 30; 2:19-20",
  "S-luke1428": "Luke 14:28-30; Exodus 31:1-5; Proverbs 6:6-8; Jeremiah 8:7", "S-john316": "John 3:16-21; Romans 1:19-20; Proverbs 16:9; Ephesians 2:10",
  "S-eph110": "Ephesians 1:9-10; 1 Corinthians 15:20-23; Colossians 1:15-20; 3:10", "S-gen65": "Genesis 6:5; 9:6; 11:4-6", "S-ps5110": "Psalm 51:10",
+ "S-rom829": "Romans 8:28-30; 2 Corinthians 3:18; Galatians 4:19; 1 John 3:2", "S-2cor46": "2 Corinthians 4:2-11",
+ "S-heb85": "Hebrews 8:1-5; 9:24; Ezekiel 1:26-28", "S-rom535": "Romans 5:1-5; Hebrews 10:36; 12:5-11",
+ "S-ps1811": "Psalm 18:11; 104:20; 139:11-12; Isaiah 45:7; John 3:19-21",
 }
 
 R = "REQUIRES"
@@ -427,6 +446,22 @@ EDGES = [
  ("equal-standards", R, "bidirectional"), ("equal-standards", R, "global-coherence"), ("central-question", R, "global-coherence"),
  ("central-question", R, "anticipatory-coherence"), ("tcr", "EXPLAINS", "creaturely-access"), ("creaturely-access", "SUPPORTS", "knowing-coherence"),
  ("proof-senses", "CONSTRAINS", "non-emergence"), ("equal-standards", "CONSTRAINS", "non-emergence"), ("anticipatory-coherence", "EXPLAINS", "central-question"),
+ # revision 2.9
+ ("maturity-label", R, "not-proof"), ("truth-reality", R, "coherence"), ("commitment-entrenchment", R, "truth-reality"),
+ ("inquiry-limits", R, "creaturely-access"), ("inquiry-limits", R, "truth-reality"),
+ ("conformity", R, "image"), ("conformity", R, "restoration"), ("embodied-revelation", R, "image"), ("conformity", R, "embodied-revelation"),
+ ("ontological-healing", R, "conformity"), ("witness-being", R, "conformity"), ("witness-being", R, "manifestation"),
+ ("witness-being", "ANALOGOUS_TO", "tcr"), ("endurance-hope", R, "restoration"), ("endurance-hope", "SUPPORTS", "witness-being"),
+ ("conformity", "SUPPORTS", "intention-fulfilled"), ("conformity", R, "human-ac"),
+ ("six-relations", R, "bridge-relations"), ("six-relations", R, "analogy-vs-identity"), ("representation-direction", R, "six-relations"),
+ ("representation-direction", R, "anticipatory-coherence"), ("b1-light", R, "bara-acts"), ("b1-light", R, "manifestation"),
+ ("b1-light", "SUPPORTS", "succession"), ("darkness-candidates", R, "darkness"), ("darkness-candidates", R, "six-relations"),
+ ("manifestation-interface", R, "manifestation"), ("manifestation-interface", R, "inquiry-limits"), ("darkness-candidates", "DISTINGUISHES", "manifestation-interface"),
+ ("conformity", "NOT_IDENTICAL_TO", "embodied-revelation"), ("witness-being", "NOT_IDENTICAL_TO", "restoration"),
+ ("darkness-candidates", "EVIDENCED_BY", "E-ed"), ("b1-light", "EVIDENCED_BY", "E-ed"),
+ ("conformity", "SCRIPTURALLY_BOUNDED_BY", "S-rom829"), ("witness-being", "SCRIPTURALLY_BOUNDED_BY", "S-2cor46"),
+ ("six-relations", "SCRIPTURALLY_BOUNDED_BY", "S-heb85"), ("endurance-hope", "SCRIPTURALLY_BOUNDED_BY", "S-rom535"),
+ ("darkness-candidates", "SCRIPTURALLY_BOUNDED_BY", "S-ps1811"), ("representation-direction", "SCRIPTURALLY_BOUNDED_BY", "S-2cor46"),
 ]
 
 # Chapter of first introduction under the selected architecture (see architecture-candidates.md).
@@ -503,7 +538,8 @@ METHOD = {"scripture", "creator-creature", "creation-real", "darkness", "descrip
           "knowing-coherence", "coherence-not-fidelity", "empirical-constraint", "not-proof", "analogy-vs-identity",
           "category", "connectivity", "boundary-validity", "propagation-cycle", "bidirectional", "three-coherences",
         "creaturely-access", "proof-senses", "equal-standards", "central-question",
-        "warrant-proof", "evidential-symmetry", "cap-expr-orig", "descriptive-tiers", "evidential-audit", "absence-kinds", "fully-costed"}
+        "warrant-proof", "evidential-symmetry", "cap-expr-orig", "descriptive-tiers", "evidential-audit", "absence-kinds", "fully-costed",
+        "maturity-label", "truth-reality", "commitment-entrenchment", "inquiry-limits", "six-relations", "representation-direction"}
 PHYS = {"relation", "object-first", "interoperability", "t0-open", "reachable", "tcr-recursive", "causation", "substrate", "runtime", "mediation", "possibility", "admissibility", "tendency",
         "actualisation", "stochasticity", "constrained-stochasticity", "identity-invariant", "persistence",
         "information-loss", "memory-configuration", "difference", "equivalence", "provenance",
@@ -511,7 +547,7 @@ PHYS = {"relation", "object-first", "interoperability", "t0-open", "reachable", 
         "recovery-kinds", "endogenous-carrier", "individual-continuity", "transmit", "carry", "substitutability", "receive",
         "tcr", "nested-tcr", "coordination", "local-global", "regularity", "mathematics", "time", "matter",
         "manifestation", "purpose-upstream", "non-agentic", "constraint-generative", "capability-domain", "closure",
-        "suitability", "tcr-domains", "theatre", "tcr-modes"}
+        "suitability", "tcr-domains", "theatre", "tcr-modes", "b1-light", "manifestation-interface"}
 
 
 def main():

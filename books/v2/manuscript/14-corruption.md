@@ -93,7 +93,7 @@ Scripture describes sin in exactly these terms: not as a series of isolated laps
 > `Jesus answered them, Verily, verily, I say unto you, Whosoever committeth sin is the servant of sin.`
 > *John 8:34*
 
-> `But every man is tempted, when he is drawn away of his own lust, and enticed. Then when lust hath conceived, it bringeth forth sin: and when sin is finished, it bringeth forth death.`
+> `But every man is tempted, when he is drawn away of his own lust, and enticed. Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death.`
 > *James 1:14-15*
 
 Lust conceives and brings forth sin. Sin, finished, brings forth death. Sin hardens and enslaves. Misalignment that is not restored does not stay where it is. It propagates, entrenches and steadily narrows the very capacity that might have turned it back.
@@ -172,6 +172,8 @@ If every limit were treated as evil, creaturehood itself would become a fault, a
 ## Darkness, again
 
 Chapter 1 insisted that the darkness of Genesis 1:2 is not evil. On the reading given there, it is a real, created condition of the world before light, not yet made manifest, and not malign. That distinction must hold even now. Later Scripture uses darkness for ignorance, concealment, judgment and sin, and rightly. But moral darkness is not a substance created alongside light. It is something more like *hiddenness turned to disorder*: the created capacity for concealment, which in God's purpose can be a place of rest, mystery and reverence, seized for evasion, deceit and revolt. "Men loved darkness rather than light, because their deeds were evil" (John 3:19). The darkness they love is not the darkness of Genesis 1. It is that darkness misused.
+
+Revision 2.9 examines this reading further in Chapter 17. Two things in it hold firm. Darkness is not evil as such: God makes darkness his secret place (Psalm 18:11) and gives the night to the beasts (Psalm 104:20). And moral darkness is, on the text's own terms, concealment: the evildoer avoids the light "lest his deeds should be reproved", while the one who does truth comes to it "that his deeds may be made manifest" (John 3:20–21). That moral darkness is the *same* darkness as that of Genesis 1, misused, is a stronger claim. It is the book's interpretation, and Chapter 17 keeps it beside other candidates. The most promising of them treats darkness at every level as non-manifestation, what is not available to be met, without making the levels one thing.
 
 ## Remembrance
 

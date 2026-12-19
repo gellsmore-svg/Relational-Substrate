@@ -55,6 +55,8 @@ Three things are distinguished from it. **Cadence** is the ordered pattern of oc
 
 Created things persist within equivalence classes and wear out like a garment; God's sameness is underived, since he is not a configuration. Whether a *person's* identity is an equivalence class of bodily configuration is a further question, answered no in Chapters 12 and 15.
 
+The author refined this in December 2026 (author-adopted). First, succession is not originated by the first creative act: Genesis 1:1 establishes the physical order, but it does not say when physical temporality began, and the ordering of before and after is prior to every measurement of it. Divine and angelic activity may have succession without being timed by physical clocks; this neither binds God to a created clock nor gives any duration to anything before creation. Second, Genesis distinguishes two moments in the provision of measurable time: on the first day light and darkness are named Day and Night and "the evening and the morning were the first day" (Genesis 1:5); on the fourth the lights are appointed "for signs, and for seasons, and for days, and years" (1:14). How the first days were measured is not said, and the book does not infer from that silence that they were not days. Third, measurable time is a divine provision for finite creatures, set in place before they needed it: anticipatory coherence (Chapter 4), concerning the whole creation, with no exclusive purpose claimed. **Status:** scriptural/theological constraint and ontological inference (author's interpretation).
+
 ## What this chapter establishes
 
 - Identity of kind is the relevant equivalence class judged by reachable futures; invariants certify it; individual continuity requires lineage and is open physically.

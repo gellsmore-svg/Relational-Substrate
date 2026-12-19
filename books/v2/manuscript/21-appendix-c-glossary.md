@@ -2,7 +2,7 @@
 
 Each term is used in this book in the single sense given here. The chapter in brackets is where the term is first explained. For the status of each claim, and the structure of the ontology as a whole, see Appendix E.
 
-**Absence, four kinds of.** An observation may be absent because it has not yet been made; because it was sought and not obtained; because a hypothesis led us reasonably to expect it and it did not appear; or because present methods cannot reach it. Only the third can count in comparing accounts, and only when the expectation, the access and the sensitivity of the search are all warranted. Absence is never by itself proof of impossibility. (Ch 2, Ch 16)
+**Absence, four kinds of.** An observation may be absent because it has not yet been made; because it was sought and not obtained; because a hypothesis led us reasonably to expect it and it did not appear; or because present methods cannot reach it. Only the third can count in comparing accounts, and only when the expectation, the access and the sensitivity of the search are all warranted. Absence is never by itself proof of impossibility. (Ch 2, Ch 18)
 
 **Actuality, actualisation (T1).** Actualisation is the coming-to-be of one admissible configuration or transition among those that are possible. Actuality is what has come to be, and it is not a memoryless snapshot: it carries the relational traces of its own past. (Ch 4, Ch 6)
 
@@ -20,7 +20,7 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Bara; asah; yatsar.** The Hebrew verbs rendered "create", "make" and "form". In the verbal form used in Genesis 1, *bara* takes only God as subject and never names a material; but the three verbs overlap (Isaiah 43:7; 45:18), and *bara* is also used of ongoing and renewing acts (Psalm 104:30; 51:10). They are not three dictionary boxes. (Ch 1)
 
-**Beauty.** The apprehensible expression of the relational patterns of goodness, spiritual in origin, within created material or logical organisation. True beauty depends on goodness. Not reducible to symmetry or to preference. (Ch 16)
+**Beauty.** The apprehensible expression of the relational patterns of goodness, spiritual in origin, within created material or logical organisation. True beauty depends on goodness. Not reducible to symmetry or to preference. (Ch 18)
 
 **Cadence.** The ordered pattern or relative spacing of opportunities or events, regular or not. The *opportunity cadence* (when actualisation could occur) and the *actualisation cadence* (when it does) can differ. Measured time compares one cadence with a reference cadence. (Ch 6)
 
@@ -34,11 +34,13 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Chaotic.** Deterministic but so sensitive to its starting point that prediction becomes impractical. Distinct from stochastic. (Ch 5)
 
-**Coherence.** Non-contradiction is necessary but not sufficient. Coherence also requires real connection between the parts of an account, valid interfaces where domains meet, meaning kept through explanatory layers and round trips, stability when one domain is repaired, accountable distinctions between kinds of knowing, and preservation of real distinctions. *Local*: a model explains a bounded phenomenon. *Regional*: neighbouring domains integrate. *Global*: the whole account of reality passes these tests together. Global coherence runs both ways: it tests the metaphysics that commonly travels with physics as well as the book's own proposal. Coherence is not the same as truth. (Ch 2, Ch 10)
+**Coherence.** Non-contradiction is necessary but not sufficient. Coherence also requires real connection between the parts of an account, valid interfaces where domains meet, meaning kept through explanatory layers and round trips, stability when one domain is repaired, accountable distinctions between kinds of knowing, and preservation of real distinctions. *Local*: a model explains a bounded phenomenon. *Regional*: neighbouring domains integrate. *Global*: the whole account of reality passes these tests together. Global coherence runs both ways: it tests the metaphysics that commonly travels with physics as well as the book's own proposal. Coherence is not the same as truth. In the author's formula of revision 2.9, truth governs the purpose of inquiry and coherence governs its pursuit: coherence is the governing discipline, not a guarantee of truth. (Ch 2, Ch 10)
 
 **Coherence factor.** A relation admitted for reuse in further reasoning because it has sufficient warrant, with its scope, provenance, uncertainties and revision triggers kept visible. A candidate in a finite inquiry, never a constituent of God's knowledge. (Ch 2)
 
 **Coherence: ontological, epistemological, moral.** *Ontological coherence* is the relational constitution of reality, which on the author's premise belongs first to God's creative intention. *Epistemological coherence* is human recognition of that order and the recursive refinement of understanding. *Moral coherence* is the responsible orientation of agency toward truth, goodness and right relationship. Connected, not identical: consistency is not goodness. (Ch 2, Ch 12)
+
+**Commitment without entrenchment.** Wholehearted inhabiting and development of the adopted coherence constraints, together with openness to refine them: dissonance exposed and traced to the claim it touches, not hidden or used as a reason to abandon commitment. The other side of disciplined confidence. (Ch 2)
 
 **Comparative evidential audit.** The book's method for weighing accounts at a creative threshold. For each account, and at each descriptive tier, it records what is *observed*, what is *inferred* and what is *assumed*. The observed column is the same for every account. Its purpose is to expose each account's explanatory debts, not to conceal them. (Ch 10, Ch 11, Ch 12)
 
@@ -47,6 +49,8 @@ Each term is used in this book in the single sense given here. The chapter in br
 **Conditions of expression.** The configurations, mechanisms and circumstances through which a capability becomes consequential: the hall, instruments and trained fingers through which an orchestra's music is heard. Explaining them is not explaining the capability's *origination*. Chapter 10's *operation* and *formation* are the two halves of this question. (Ch 4, Ch 10)
 
 **Configuration closure; capability closure.** The *configuration closure* of a set of capabilities is every configuration and actualisation reachable with them under a domain's admissible rules, over any history. The *capability closure* is every capability those configurations can realise under the same rules. Emergence within a domain stays inside its capability closure. Working definitions in a formal model (Appendix E.11), which clarify a premise and do not prove it. (Ch 10)
+
+**Conformity to Christ.** God's stated purpose for his people: to be "conformed to the image of his Son" (Romans 8:29). Transformation of the person by God, not only imitation of behaviour; the believer is conformed to the Son and does not become the Son. (Ch 16)
 
 **Constrained stochastic actualisation.** The Relational Substrate hypothesis that what becomes actual is stochastic in the ontic sense: which admissible option occurs is not uniquely determined by the preceding created configuration and its governing relations, though it is weighted by tendency and shaped by constraint. The openness is relative to created determination and does not imply that God lacks knowledge of the outcome. (Ch 5)
 
@@ -62,13 +66,15 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Creaturely accessibility.** The principle that created observers investigate reality from within it, so that empirical access is mediated by consequential relations compatible with their reception (in the book's proposal, T-C-R). Instruments extend reception without giving access to intrinsic constitution. Inference and revelation reach further by other routes. (Ch 2, Ch 7)
 
+**Darkness.** At the physical level, too little light to see by. In Scripture also named, bounded and created (Genesis 1:5; Job 38:19–20; Isaiah 45:7), God's covering (Psalm 18:11), the night given to the beasts (Psalm 104:20), and, at the moral level, chosen concealment (John 3:20–21). Not evil as such and not a substance. Whether a single structural correspondence, non-manifestation, unites the levels is a working hypothesis. (Ch 1, Ch 14, Ch 17)
+
 **Deductive proof; empirical warrant.** A deductive proof establishes its conclusion within stated axioms, definitions and rules, with a certainty relative to those starting points. Empirical warrant is knowledge constrained by observation; it can become strong enough to stake lives on, as in engineering, without becoming deductive proof or exhaustive knowledge of what things ultimately are. (Ch 2)
 
 **Descriptive tiers.** Three levels at which evidence about a capability is gathered: *component mechanisms* (individual processes such as a nerve firing), *higher-order organisation* (many components coordinated, where organisational emergence is found) and *whole-agent capability* (an integrated creature or person acting as a whole). Levels of investigation, not domains of reality or creative acts. Evidence at one tier does not answer questions at another. (Ch 10)
 
 **Determinism.** Given a complete preceding configuration and the governing relations that apply to it, exactly one subsequent configuration follows. Necessary constraint is not determinism. See also *effective* and *mathematical determinism*. (Ch 5, Ch 9)
 
-**Disciplined confidence.** Commitment proportionate to warrant: confidence must not outrun the warrant, and justified insight must not be discounted for want of exhaustive knowledge. (Ch 2, Ch 16)
+**Disciplined confidence.** Commitment proportionate to warrant: confidence must not outrun the warrant, and justified insight must not be discounted for want of exhaustive knowledge. (Ch 2, Ch 18)
 
 **Distinction (source distinction).** A distinguishable state or relation that could make a difference to something other than itself. (Ch 7)
 
@@ -110,11 +116,13 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Joint process.** How chance events are related to one another, as distinct from the chance of each event alone (its *marginal* probability). Equal marginals do not imply the same joint process or the same behaviour of the whole. (Ch 9)
 
+**Linguistic metaphor.** One thing described in terms of another, usually from the familiar to the less familiar. Its direction in speech does not settle the direction of being. (Ch 17)
+
 **Logic; reasoning; relational inference.** Logic is the necessary relational structure of consistency, implication, exclusion and possibility. Reasoning is its application, which can be done well or badly. At higher orders, reasoning about represented relationships is relational inference. (Ch 2, Ch 12)
 
 **Macroscale integrated agency.** The author's name for the repertoire introduced at B2: an integrated, holistically coherent range of animate capabilities, including specialised bodily structures, joints and musculature, locomotion, perception and navigation, coordinated sensing and movement, adaptive behaviour, reproduction and organismic continuity, and a consequential part in ecosystems. Different creatures express different selections of it; it is not a checklist, a single mechanism or a substance. (Ch 11)
 
-**Manifestation.** Created order presenting itself to other things: detectable and encounterable. A physical matter, distinct from anyone's awareness of it. (Ch 6)
+**Manifestation.** Created order presenting itself to other things: detectable and encounterable. A physical matter, distinct from anyone's awareness of it. Also used of a capability brought into actual expression: on the author's reading, Genesis 1:3 is the manifestation of the capability for light given in the first creative act. *Non-manifest* always says which category it means: spiritual reality that does not appear, or the hypothesised basis of physical order. (Ch 6, Ch 17)
 
 **Material.** Working definition: exhibiting persistent, spatially individuated identity that can, in principle, be mechanically manipulated or relocated while preserving continuity as an identifiable entity. Narrower than *physical*. Not to be widened to rescue a proposition. (Ch 3)
 
@@ -124,11 +132,17 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Matter.** Material individuals and the kinds they belong to. On the book's working hypothesis, stable relational form, not primitive substance. Real, measurable and consequential. See *material*. (Ch 3, Ch 6)
 
+**Maturing understanding, four marks of.** Constraining power, resilience, adaptability and discriminating power: a working framework for judging whether an inquiry is progressing, not a scorecard. (Ch 2)
+
+**Maturity (of a claim).** How far a claim has travelled through the author's review: author-adopted, author candidate, proposed, open, rejected, superseded. Kept separate from *status*, which says what kind of claim it is; neither says the claim is true. Introduced with the living publication policy in revision 2.9. (Ch 2; Appendix E.13)
+
 **Memory (physical).** Past distinctions embodied in present relations so that they alter what is currently reachable, how likely it is, or how a thing responds. No separate memory substance is required. A working hypothesis. (Ch 6)
 
 **Metaphysical elasticity.** Assigning additional, insufficiently justified properties to an explanatory entity whenever they are needed to preserve an interpretation, without acknowledging the added assumptions or evidential burden. Colloquially, the *Harry Potter problem*. (Ch 2)
 
 **Non-emergence (principle).** The author's theological and metaphysical premise that emergence is permitted within each domain, but the defining capabilities of a later creative domain do not emerge from the earlier ones: a distinct creative act introduces what was not already generable. Stated with *ontological discontinuity within teleological unity* and *distinct in origin, irreducible in capability, inseparable in intended function*. It concerns origin, not operation or formation, and it is a premise reasoned from, not a conclusion awaiting proof that every alternative is impossible. (Ch 10)
+
+**Ontological healing.** Working definition: the progressive transformation of the person, by God, toward conformity to Christ. It concerns the whole embodied person; it is not a promise of physical healing in mortal life and names no physical mechanism. (Ch 16)
 
 **Ontology.** An account of what must be there for described behaviour to be possible. Distinct from description. (Ch 2)
 
@@ -158,6 +172,8 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Qualitative plausibility.** A comparative judgment that one account is more or less plausible than another, given stated observations, constraints, assumptions and alternatives. Distinct from logical possibility and from numerical probability, and valid without the latter. Classed as robust, conditional or unavailable. (Ch 2)
 
+**Reality (in this inquiry).** That domain of truth which creatures can encounter in some way, including through experience, awareness and revelation; not only what is known or measurable. A contextual meaning, not imposed on other uses of the word. (Ch 2)
+
 **Reception.** Another state changed, or constrained in what it can become, because of the source distinction. Reception is consequence, not mere arrival. How a receiver treats repeated or continuing arrivals (once, continuously, cumulatively, or harmlessly repeated) is a property of the receiver. (Ch 7)
 
 **Receiver compatibility.** What a receiver can register, and how it responds, as set by its own admissibility. Consequential reception depends on compatibility between the organisation in which a distinction is preserved and the organisation of the receiver. (Ch 7)
@@ -170,7 +186,7 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Relational substrate.** The proposed created relational order within which physical things are constituted and act. It is not matter, not ether, not a field under another name, not a mind, not a soul and not God. Whether it is itself spatial is open. (Ch 3)
 
-**Representation.** A created form that, by design, shows something of the spiritual order (Romans 1:20). One of four relations across categories: structural analogy, representation, causal connection within embodied personhood, and ontological identity (rejected). (Ch 1)
+**Representation.** A created form that, by design, shows something of another reality. It has a direction (from what is represented to what represents it) and needs evidence of design. *General* representation is creation's disclosure of the spiritual order as a whole (Romans 1:20; the author's premise). *Specific* designed representation is a particular earthly thing made after a particular heavenly pattern (Hebrews 8:5). One of six relations across categories kept apart since revision 2.9: linguistic metaphor, structural analogy, typology, designed representation, causal connection, and ontological identity (rejected). Whether physical light is a specific designed representation is a working hypothesis. (Ch 1, Ch 17)
 
 **Rhythm.** Recurrence with a cadence: recurring opportunities or events in relative spacing or phase, possibly irregular or compound. (Ch 6)
 
@@ -200,6 +216,14 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **True randomness.** Occurrence with no governing admissibility relation or pattern. Rejected by the book as incompatible with a coherent created order. Distinct from stochasticity. (Ch 5)
 
+**Truth.** The totality of what is true, including what creatures cannot reach. Distinct from our understanding of it. (Ch 2)
+
+**Typology.** A textually warranted relation of anticipation and fulfilment between persons, events or institutions in Scripture, such as the tabernacle and Christ's entry into heaven (Hebrews 9:24). (Ch 17)
+
+**Understanding.** Our evolving and incomplete grasp of accessible reality. What the book versions and refines; it does not version truth. (Ch 2)
+
 **Universal interoperability.** The observed fact that independently located physical things share one grammar of interaction: they can affect one another, have compatible receptivity and commensurable quantities, and compose into stable structures. Every ontology must account for it. (Ch 3)
 
-**Wonder.** A creaturely response to coherence that is intelligible and yet exceeds present comprehension. It invites inquiry rather than ending it. (Ch 16)
+**Witness (ontological foundation of).** The proposal that the manifestation of Christ in mortal existence underlies Christian witness, as the ground of its integrity and credibility, beside proclamation and never replacing it ("faith cometh by hearing", Romans 10:17). Proposed; dissonance recorded. (Ch 16)
+
+**Wonder.** A creaturely response to coherence that is intelligible and yet exceeds present comprehension. It invites inquiry rather than ending it. (Ch 18)

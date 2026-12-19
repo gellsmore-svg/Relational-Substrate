@@ -63,6 +63,8 @@ Genesis joins the image of God to a charge: humanity is made in God's image *and
 
 What makes a person *this* person is not finally a configuration of dust, however stable. It is being known, called and named by God.
 
+The image also has a destination. God's purpose is that his people be "conformed to the image of his Son" (Romans 8:29), and Christ is "the image of the invisible God" (Colossians 1:15). Humanity was made *in* the image; Christ *is* the image. Chapter 16 follows that line.
+
 ## Planning with a conscience
 
 Animals plan: jays hide food where they will be hungry tomorrow, and apes keep a tool for later. What the author proposes as special about people is planning that can be thought about, explained to others, and above all **answered for**: people are addressed by God and responsible for what they aim at. The ant gathers food in summer, but it does not ask whether its gathering is fair.

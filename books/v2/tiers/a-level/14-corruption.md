@@ -33,7 +33,7 @@ Misalignment alone is not the whole of corruption: growing creatures depart from
 > `But exhort one another daily, while it is called To day; lest any of you be hardened through the deceitfulness of sin.`
 > *Hebrews 3:13*
 
-> `Then when lust hath conceived, it bringeth forth sin: and when sin is finished, it bringeth forth death.`
+> `Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death.`
 > *James 1:15*
 
 Chapter 6 helps in two of Chapter 1's senses. As **structural analogy**: the past persisting in present configuration, narrowing what is next, has the same form in the bent paper clip and in a habit of deceit. As **causal connection**: sin belongs to persons in relation to God and is no configuration of the substrate, but its embodied consequences are real configurations, carried in dispositions, body and relations. Corruption works with the grain of a relational world against the purpose for which it was made.
@@ -52,7 +52,7 @@ Scripture voices suffering without denying creation's goodness ("My God, my God,
 
 **Limitation is not corruption.** Finitude (sleep, partial knowledge, location, dependence) is good creaturehood, which Genesis calls very good. If every limit were evil, salvation would mean ceasing to be a creature; if corruption were collapsed into limitation, death, cruelty and injustice would be softened into mere finitude.
 
-**Darkness, again.** The darkness of Genesis 1:2 is not evil. Moral darkness is not a created substance but *hiddenness turned to disorder*: the created capacity for concealment seized for evasion and deceit (John 3:19).
+**Darkness, again.** The darkness of Genesis 1:2 is not evil. Moral darkness is not a created substance but *hiddenness turned to disorder*: the created capacity for concealment seized for evasion and deceit (John 3:19). Chapter 17 examines this further. Two things hold firm: darkness is not evil as such (God makes darkness "his secret place", Psalm 18:11, and gives the night to the beasts, Psalm 104:20); and moral darkness is, on the text's own terms, concealment (the evildoer avoids the light "lest his deeds should be reproved", John 3:20). That moral darkness is the *same* darkness as Genesis 1's, misused, is a stronger claim: the book's interpretation, kept beside other candidates. The most promising treats darkness at every level as non-manifestation, what is not available to be met, without making the levels one thing.
 
 **Remembrance.** What holds a people aligned over time? Scripture insists on remembrance: Passover, memorial stones, feasts, the retold exodus, the Lord's Supper (Luke 22:19). In the book's terms, remembrance is how a people keeps carrying what was given, so that what God did is received again in each generation. Forgetting is an ordinary road into drift.
 

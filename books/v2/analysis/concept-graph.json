@@ -56,11 +56,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 1,
-    "transitive_dependents": 119,
-    "betweenness": 0.0103,
+    "transitive_dependents": 130,
+    "betweenness": 0.009,
     "cross_domain_reach": 3,
-    "rank_sum": 206,
-    "rank": 37
+    "rank_sum": 231,
+    "rank": 40
    }
   },
   {
@@ -95,7 +95,7 @@
     "Ch 4",
     "Ch 10",
     "Ch 15",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "Psalm 100:3; Romans 1:25",
    "common_misunderstanding": "that the substrate is part of God",
@@ -107,10 +107,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 113,
-    "betweenness": 0.0455,
+    "transitive_dependents": 124,
+    "betweenness": 0.0409,
     "cross_domain_reach": 3,
-    "rank_sum": 159,
+    "rank_sum": 171,
     "rank": 19
    }
   },
@@ -150,11 +150,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 27,
-    "betweenness": 0.0249,
+    "transitive_dependents": 34,
+    "betweenness": 0.0225,
     "cross_domain_reach": 3,
-    "rank_sum": 196,
-    "rank": 31
+    "rank_sum": 214,
+    "rank": 34
    }
   },
   {
@@ -167,7 +167,9 @@
    "prerequisites": [
     "creation-real"
    ],
-   "dependents": [],
+   "dependents": [
+    "darkness-candidates"
+   ],
    "cross_domain_relations": [],
    "evidence": [],
    "scripture_bounds": [
@@ -187,11 +189,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 0,
-    "betweenness": 0.0,
-    "cross_domain_reach": 1,
-    "rank_sum": 449,
-    "rank": 140
+    "transitive_dependents": 1,
+    "betweenness": 0.0029,
+    "cross_domain_reach": 2,
+    "rank_sum": 367,
+    "rank": 100
    }
   },
   {
@@ -224,11 +226,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 1,
-    "transitive_dependents": 120,
-    "betweenness": 0.0022,
+    "transitive_dependents": 129,
+    "betweenness": 0.0018,
     "cross_domain_reach": 1,
-    "rank_sum": 342,
-    "rank": 95
+    "rank_sum": 375,
+    "rank": 104
    }
   },
   {
@@ -262,11 +264,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 118,
+    "transitive_dependents": 127,
     "betweenness": 0.0023,
     "cross_domain_reach": 1,
-    "rank_sum": 338,
-    "rank": 93
+    "rank_sum": 368,
+    "rank": 101
    }
   },
   {
@@ -311,11 +313,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 21,
-    "betweenness": 0.0709,
+    "transitive_dependents": 24,
+    "betweenness": 0.0707,
     "cross_domain_reach": 3,
-    "rank_sum": 170,
-    "rank": 21
+    "rank_sum": 181,
+    "rank": 22
    }
   },
   {
@@ -350,11 +352,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 105,
-    "betweenness": 0.0015,
+    "transitive_dependents": 112,
+    "betweenness": 0.0012,
     "cross_domain_reach": 2,
-    "rank_sum": 266,
-    "rank": 60
+    "rank_sum": 294,
+    "rank": 66
    }
   },
   {
@@ -377,7 +379,7 @@
    "intended_first_introduction": "Ch 2",
    "reactivation_points": [
     "Ch 9",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "a measured half-life versus its interpretation",
    "common_misunderstanding": "that labelling claims weakens them",
@@ -390,10 +392,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 6,
-    "betweenness": 0.0034,
+    "betweenness": 0.0032,
     "cross_domain_reach": 1,
-    "rank_sum": 363,
-    "rank": 107
+    "rank_sum": 399,
+    "rank": 116
    }
   },
   {
@@ -407,7 +409,8 @@
    "dependents": [
     "connectivity",
     "knowing-coherence",
-    "local-coherence"
+    "local-coherence",
+    "truth-reality"
    ],
    "cross_domain_relations": [
     "coherence-not-fidelity"
@@ -428,11 +431,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 1,
-    "transitive_dependents": 26,
-    "betweenness": 0.0151,
+    "transitive_dependents": 31,
+    "betweenness": 0.0285,
     "cross_domain_reach": 1,
-    "rank_sum": 314,
-    "rank": 84
+    "rank_sum": 319,
+    "rank": 81
    }
   },
   {
@@ -465,11 +468,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 17,
-    "betweenness": 0.003,
+    "transitive_dependents": 18,
+    "betweenness": 0.0044,
     "cross_domain_reach": 1,
-    "rank_sum": 370,
-    "rank": 109
+    "rank_sum": 388,
+    "rank": 113
    }
   },
   {
@@ -502,11 +505,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 16,
+    "transitive_dependents": 17,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 394,
-    "rank": 124
+    "rank_sum": 424,
+    "rank": 134
    }
   },
   {
@@ -536,7 +539,7 @@
    "intended_first_introduction": "Ch 2",
    "reactivation_points": [
     "Ch 10",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "a worldview that explains physics but makes responsibility unintelligible fails globally",
    "common_misunderstanding": "that it overrides evidence",
@@ -548,11 +551,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 6,
-    "transitive_dependents": 15,
-    "betweenness": 0.1542,
+    "transitive_dependents": 16,
+    "betweenness": 0.1518,
     "cross_domain_reach": 3,
-    "rank_sum": 151,
-    "rank": 15
+    "rank_sum": 163,
+    "rank": 16
    }
   },
   {
@@ -590,11 +593,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 12,
-    "betweenness": 0.0656,
+    "transitive_dependents": 13,
+    "betweenness": 0.0649,
     "cross_domain_reach": 3,
-    "rank_sum": 196,
-    "rank": 32
+    "rank_sum": 209,
+    "rank": 31
    }
   },
   {
@@ -620,7 +623,7 @@
    "scripture_bounds": [],
    "intended_first_introduction": "Ch 10",
    "reactivation_points": [
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "a confident consensus built on one mistaken premise",
    "common_misunderstanding": "that coherence guarantees truth",
@@ -633,10 +636,10 @@
    "metrics": {
     "prerequisite_depth": 3,
     "transitive_dependents": 2,
-    "betweenness": 0.026,
+    "betweenness": 0.0248,
     "cross_domain_reach": 2,
-    "rank_sum": 262,
-    "rank": 57
+    "rank_sum": 290,
+    "rank": 64
    }
   },
   {
@@ -671,11 +674,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 16,
-    "betweenness": 0.0169,
+    "transitive_dependents": 17,
+    "betweenness": 0.0159,
     "cross_domain_reach": 2,
-    "rank_sum": 241,
-    "rank": 49
+    "rank_sum": 263,
+    "rank": 55
    }
   },
   {
@@ -708,11 +711,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 18,
-    "betweenness": 0.0013,
+    "transitive_dependents": 19,
+    "betweenness": 0.0017,
     "cross_domain_reach": 1,
-    "rank_sum": 389,
-    "rank": 120
+    "rank_sum": 412,
+    "rank": 123
    }
   },
   {
@@ -748,11 +751,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 4,
-    "transitive_dependents": 17,
-    "betweenness": 0.0081,
+    "transitive_dependents": 18,
+    "betweenness": 0.0074,
     "cross_domain_reach": 1,
-    "rank_sum": 320,
-    "rank": 88
+    "rank_sum": 349,
+    "rank": 94
    }
   },
   {
@@ -776,7 +779,7 @@
    "intended_first_introduction": "Ch 2",
    "reactivation_points": [
     "Ch 10",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "identity: physical → organism → person → body",
    "common_misunderstanding": "that plausible paragraphs add up to coherence",
@@ -788,11 +791,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 5,
-    "transitive_dependents": 16,
-    "betweenness": 0.0065,
+    "transitive_dependents": 17,
+    "betweenness": 0.0055,
     "cross_domain_reach": 1,
-    "rank_sum": 325,
-    "rank": 89
+    "rank_sum": 359,
+    "rank": 98
    }
   },
   {
@@ -810,6 +813,7 @@
    ],
    "dependents": [
     "coherence-factor",
+    "maturity-label",
     "proof-senses"
    ],
    "cross_domain_relations": [],
@@ -818,7 +822,7 @@
    "intended_first_introduction": "Ch 2",
    "reactivation_points": [
     "Ch 10",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "a mathematical theorem versus an experimental result versus a coherence factor",
    "common_misunderstanding": "that proof means possessing the whole truth; that unproven means unconstrained",
@@ -830,11 +834,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 7,
-    "transitive_dependents": 7,
-    "betweenness": 0.0251,
+    "transitive_dependents": 8,
+    "betweenness": 0.0346,
     "cross_domain_reach": 2,
-    "rank_sum": 207,
-    "rank": 38
+    "rank_sum": 214,
+    "rank": 35
    }
   },
   {
@@ -849,7 +853,8 @@
    ],
    "dependents": [
     "bridge",
-    "bridge-relations"
+    "bridge-relations",
+    "six-relations"
    ],
    "cross_domain_relations": [],
    "evidence": [],
@@ -871,11 +876,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 4,
-    "transitive_dependents": 3,
-    "betweenness": 0.0074,
+    "transitive_dependents": 6,
+    "betweenness": 0.0133,
     "cross_domain_reach": 2,
-    "rank_sum": 283,
-    "rank": 69
+    "rank_sum": 274,
+    "rank": 57
    }
   },
   {
@@ -901,7 +906,7 @@
    "reactivation_points": [
     "Ch 10",
     "Ch 12",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "a body and a person",
    "common_misunderstanding": "that relation erases category",
@@ -913,11 +918,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 36,
-    "betweenness": 0.0287,
+    "transitive_dependents": 45,
+    "betweenness": 0.0266,
     "cross_domain_reach": 2,
-    "rank_sum": 205,
-    "rank": 35
+    "rank_sum": 225,
+    "rank": 39
    }
   },
   {
@@ -941,7 +946,7 @@
    "intended_first_introduction": "Ch 2",
    "reactivation_points": [
     "Ch 9",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "measurement versus a picture of what was measured",
    "common_misunderstanding": "that this rejects physics",
@@ -954,10 +959,10 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 5,
-    "betweenness": 0.0103,
+    "betweenness": 0.009,
     "cross_domain_reach": 2,
-    "rank_sum": 254,
-    "rank": 53
+    "rank_sum": 278,
+    "rank": 58
    }
   },
   {
@@ -989,7 +994,7 @@
     "Ch 7",
     "Ch 10",
     "Ch 12",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "a knot exists only as the crossing of strands",
    "common_misunderstanding": "relation as a mental association",
@@ -1001,10 +1006,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 6,
-    "transitive_dependents": 96,
-    "betweenness": 0.1169,
+    "transitive_dependents": 103,
+    "betweenness": 0.1052,
     "cross_domain_reach": 3,
-    "rank_sum": 124,
+    "rank_sum": 134,
     "rank": 8
    }
   },
@@ -1038,11 +1043,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 5,
-    "transitive_dependents": 97,
+    "transitive_dependents": 104,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 351,
-    "rank": 98
+    "rank_sum": 378,
+    "rank": 106
    }
   },
   {
@@ -1076,11 +1081,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 4,
-    "transitive_dependents": 98,
-    "betweenness": 0.0093,
+    "transitive_dependents": 105,
+    "betweenness": 0.0081,
     "cross_domain_reach": 2,
-    "rank_sum": 216,
-    "rank": 42
+    "rank_sum": 241,
+    "rank": 47
    }
   },
   {
@@ -1112,7 +1117,7 @@
    "reactivation_points": [
     "Ch 4",
     "Ch 10",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "the order of a language within which words have their sense",
    "common_misunderstanding": "a hidden jelly or ether; a second world; a deity",
@@ -1124,10 +1129,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 7,
-    "transitive_dependents": 88,
-    "betweenness": 0.0772,
+    "transitive_dependents": 95,
+    "betweenness": 0.0656,
     "cross_domain_reach": 3,
-    "rank_sum": 125,
+    "rank_sum": 134,
     "rank": 9
    }
   },
@@ -1166,11 +1171,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 8,
-    "transitive_dependents": 6,
-    "betweenness": 0.024,
+    "transitive_dependents": 10,
+    "betweenness": 0.0212,
     "cross_domain_reach": 3,
-    "rank_sum": 192,
-    "rank": 29
+    "rank_sum": 195,
+    "rank": 26
    }
   },
   {
@@ -1202,10 +1207,10 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 0,
-    "betweenness": 0.0055,
+    "betweenness": 0.006,
     "cross_domain_reach": 1,
-    "rank_sum": 391,
-    "rank": 123
+    "rank_sum": 414,
+    "rank": 125
    }
   },
   {
@@ -1246,10 +1251,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 8,
-    "transitive_dependents": 85,
-    "betweenness": 0.062,
+    "transitive_dependents": 92,
+    "betweenness": 0.05,
     "cross_domain_reach": 2,
-    "rank_sum": 141,
+    "rank_sum": 155,
     "rank": 12
    }
   },
@@ -1284,10 +1289,10 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 0,
-    "betweenness": 0.0018,
+    "betweenness": 0.0015,
     "cross_domain_reach": 2,
-    "rank_sum": 319,
-    "rank": 87
+    "rank_sum": 349,
+    "rank": 95
    }
   },
   {
@@ -1322,10 +1327,10 @@
    "metrics": {
     "prerequisite_depth": 17,
     "transitive_dependents": 0,
-    "betweenness": 0.015,
+    "betweenness": 0.0123,
     "cross_domain_reach": 1,
-    "rank_sum": 300,
-    "rank": 81
+    "rank_sum": 332,
+    "rank": 88
    }
   },
   {
@@ -1375,10 +1380,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 9,
-    "transitive_dependents": 73,
-    "betweenness": 0.1025,
+    "transitive_dependents": 80,
+    "betweenness": 0.0856,
     "cross_domain_reach": 2,
-    "rank_sum": 127,
+    "rank_sum": 140,
     "rank": 10
    }
   },
@@ -1415,11 +1420,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 10,
-    "transitive_dependents": 66,
-    "betweenness": 0.004,
+    "transitive_dependents": 73,
+    "betweenness": 0.0038,
     "cross_domain_reach": 1,
-    "rank_sum": 285,
-    "rank": 73
+    "rank_sum": 309,
+    "rank": 74
    }
   },
   {
@@ -1459,11 +1464,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 9,
-    "transitive_dependents": 68,
-    "betweenness": 0.0473,
+    "transitive_dependents": 75,
+    "betweenness": 0.0357,
     "cross_domain_reach": 2,
-    "rank_sum": 144,
-    "rank": 13
+    "rank_sum": 160,
+    "rank": 15
    }
   },
   {
@@ -1498,11 +1503,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 11,
-    "transitive_dependents": 65,
-    "betweenness": 0.005,
+    "transitive_dependents": 72,
+    "betweenness": 0.0045,
     "cross_domain_reach": 1,
-    "rank_sum": 277,
-    "rank": 66
+    "rank_sum": 296,
+    "rank": 69
    }
   },
   {
@@ -1546,10 +1551,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 12,
-    "transitive_dependents": 62,
-    "betweenness": 0.0984,
+    "transitive_dependents": 69,
+    "betweenness": 0.0883,
     "cross_domain_reach": 3,
-    "rank_sum": 90,
+    "rank_sum": 97,
     "rank": 2
    }
   },
@@ -1595,10 +1600,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 13,
-    "transitive_dependents": 57,
-    "betweenness": 0.0594,
+    "transitive_dependents": 64,
+    "betweenness": 0.0542,
     "cross_domain_reach": 2,
-    "rank_sum": 119,
+    "rank_sum": 129,
     "rank": 5
    }
   },
@@ -1648,10 +1653,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 15,
-    "transitive_dependents": 51,
-    "betweenness": 0.0456,
+    "transitive_dependents": 58,
+    "betweenness": 0.0399,
     "cross_domain_reach": 2,
-    "rank_sum": 121,
+    "rank_sum": 132,
     "rank": 6
    }
   },
@@ -1689,10 +1694,10 @@
    "metrics": {
     "prerequisite_depth": 18,
     "transitive_dependents": 0,
-    "betweenness": 0.0008,
+    "betweenness": 0.0009,
     "cross_domain_reach": 2,
-    "rank_sum": 296,
-    "rank": 79
+    "rank_sum": 320,
+    "rank": 84
    }
   },
   {
@@ -1719,7 +1724,7 @@
    "reactivation_points": [
     "Ch 12",
     "Ch 15",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "two coins from the same die",
    "common_misunderstanding": "that equivalence settles individuality",
@@ -1732,10 +1737,10 @@
    "metrics": {
     "prerequisite_depth": 17,
     "transitive_dependents": 2,
-    "betweenness": 0.0003,
+    "betweenness": 0.0004,
     "cross_domain_reach": 2,
-    "rank_sum": 284,
-    "rank": 71
+    "rank_sum": 311,
+    "rank": 77
    }
   },
   {
@@ -1777,10 +1782,10 @@
    "metrics": {
     "prerequisite_depth": 16,
     "transitive_dependents": 6,
-    "betweenness": 0.028,
+    "betweenness": 0.0249,
     "cross_domain_reach": 2,
-    "rank_sum": 172,
-    "rank": 24
+    "rank_sum": 195,
+    "rank": 27
    }
   },
   {
@@ -1813,11 +1818,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 10,
-    "transitive_dependents": 52,
-    "betweenness": 0.0048,
+    "transitive_dependents": 59,
+    "betweenness": 0.0039,
     "cross_domain_reach": 1,
-    "rank_sum": 288,
-    "rank": 74
+    "rank_sum": 314,
+    "rank": 78
    }
   },
   {
@@ -1854,11 +1859,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 14,
-    "transitive_dependents": 52,
-    "betweenness": 0.0015,
+    "transitive_dependents": 59,
+    "betweenness": 0.0012,
     "cross_domain_reach": 1,
-    "rank_sum": 290,
-    "rank": 75
+    "rank_sum": 319,
+    "rank": 82
    }
   },
   {
@@ -1898,10 +1903,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 16,
-    "transitive_dependents": 44,
-    "betweenness": 0.0518,
+    "transitive_dependents": 51,
+    "betweenness": 0.0471,
     "cross_domain_reach": 2,
-    "rank_sum": 122,
+    "rank_sum": 132,
     "rank": 7
    }
   },
@@ -1936,10 +1941,10 @@
    "metrics": {
     "prerequisite_depth": 14,
     "transitive_dependents": 0,
-    "betweenness": 0.001,
+    "betweenness": 0.0008,
     "cross_domain_reach": 1,
-    "rank_sum": 389,
-    "rank": 121
+    "rank_sum": 424,
+    "rank": 135
    }
   },
   {
@@ -1977,10 +1982,10 @@
    "metrics": {
     "prerequisite_depth": 17,
     "transitive_dependents": 0,
-    "betweenness": 0.0055,
+    "betweenness": 0.0047,
     "cross_domain_reach": 1,
-    "rank_sum": 346,
-    "rank": 97
+    "rank_sum": 376,
+    "rank": 105
    }
   },
   {
@@ -2013,11 +2018,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 7,
-    "transitive_dependents": 32,
-    "betweenness": 0.0143,
+    "transitive_dependents": 36,
+    "betweenness": 0.0119,
     "cross_domain_reach": 1,
-    "rank_sum": 290,
-    "rank": 76
+    "rank_sum": 315,
+    "rank": 79
    }
   },
   {
@@ -2052,11 +2057,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 8,
-    "transitive_dependents": 31,
-    "betweenness": 0.0064,
+    "transitive_dependents": 35,
+    "betweenness": 0.0063,
     "cross_domain_reach": 2,
-    "rank_sum": 231,
-    "rank": 46
+    "rank_sum": 245,
+    "rank": 48
    }
   },
   {
@@ -2095,11 +2100,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 17,
-    "transitive_dependents": 29,
-    "betweenness": 0.0496,
+    "transitive_dependents": 33,
+    "betweenness": 0.0453,
     "cross_domain_reach": 1,
-    "rank_sum": 200,
-    "rank": 33
+    "rank_sum": 215,
+    "rank": 36
    }
   },
   {
@@ -2133,8 +2138,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 389,
-    "rank": 122
+    "rank_sum": 418,
+    "rank": 130
    }
   },
   {
@@ -2169,11 +2174,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 18,
-    "transitive_dependents": 25,
-    "betweenness": 0.0211,
+    "transitive_dependents": 29,
+    "betweenness": 0.0207,
     "cross_domain_reach": 2,
-    "rank_sum": 140,
-    "rank": 11
+    "rank_sum": 156,
+    "rank": 14
    }
   },
   {
@@ -2205,8 +2210,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 394,
-    "rank": 125
+    "rank_sum": 423,
+    "rank": 133
    }
   },
   {
@@ -2242,11 +2247,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 10,
-    "transitive_dependents": 26,
-    "betweenness": 0.015,
+    "transitive_dependents": 30,
+    "betweenness": 0.0116,
     "cross_domain_reach": 2,
-    "rank_sum": 189,
-    "rank": 27
+    "rank_sum": 213,
+    "rank": 32
    }
   },
   {
@@ -2275,7 +2280,8 @@
     "consciousness",
     "corruption",
     "life",
-    "soul-spirit"
+    "soul-spirit",
+    "witness-being"
    ],
    "evidence": [],
    "scripture_bounds": [
@@ -2290,7 +2296,7 @@
     "Ch 12",
     "Ch 14",
     "Ch 15",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "seeing a stone in daylight",
    "common_misunderstanding": "packet transport; that soul or revelation is a physical signal",
@@ -2302,10 +2308,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 19,
-    "transitive_dependents": 22,
-    "betweenness": 0.1809,
+    "transitive_dependents": 26,
+    "betweenness": 0.2007,
     "cross_domain_reach": 3,
-    "rank_sum": 69,
+    "rank_sum": 74,
     "rank": 1
    }
   },
@@ -2325,7 +2331,7 @@
    "scripture_bounds": [],
    "intended_first_introduction": "Ch 7",
    "reactivation_points": [
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "molecule to cell to nerve to speech",
    "common_misunderstanding": "a linear pipeline",
@@ -2338,10 +2344,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0041,
+    "betweenness": 0.004,
     "cross_domain_reach": 1,
-    "rank_sum": 335,
-    "rank": 92
+    "rank_sum": 363,
+    "rank": 99
    }
   },
   {
@@ -2364,7 +2370,7 @@
    "scripture_bounds": [],
    "intended_first_introduction": "Ch 7",
    "reactivation_points": [
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "a current gate weighting the next event; its initial value forgotten",
    "common_misunderstanding": "cause as deterministic production only",
@@ -2377,10 +2383,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0123,
+    "betweenness": 0.0126,
     "cross_domain_reach": 1,
-    "rank_sum": 302,
-    "rank": 82
+    "rank_sum": 323,
+    "rank": 85
    }
   },
   {
@@ -2415,8 +2421,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 383,
-    "rank": 116
+    "rank_sum": 410,
+    "rank": 122
    }
   },
   {
@@ -2452,10 +2458,10 @@
    "metrics": {
     "prerequisite_depth": 12,
     "transitive_dependents": 13,
-    "betweenness": 0.001,
+    "betweenness": 0.0008,
     "cross_domain_reach": 1,
-    "rank_sum": 341,
-    "rank": 94
+    "rank_sum": 372,
+    "rank": 102
    }
   },
   {
@@ -2492,10 +2498,10 @@
    "metrics": {
     "prerequisite_depth": 12,
     "transitive_dependents": 3,
-    "betweenness": 0.002,
+    "betweenness": 0.0017,
     "cross_domain_reach": 1,
-    "rank_sum": 362,
-    "rank": 106
+    "rank_sum": 393,
+    "rank": 115
    }
   },
   {
@@ -2515,7 +2521,7 @@
    "scripture_bounds": [],
    "intended_first_introduction": "Ch 9",
    "reactivation_points": [
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "same average, different fluctuations",
    "common_misunderstanding": "that 'stable' means one thing",
@@ -2530,8 +2536,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 423,
-    "rank": 132
+    "rank_sum": 452,
+    "rank": 141
    }
   },
   {
@@ -2575,9 +2581,9 @@
    "metrics": {
     "prerequisite_depth": 13,
     "transitive_dependents": 12,
-    "betweenness": 0.0602,
+    "betweenness": 0.053,
     "cross_domain_reach": 2,
-    "rank_sum": 156,
+    "rank_sum": 169,
     "rank": 18
    }
   },
@@ -2612,8 +2618,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 427,
-    "rank": 134
+    "rank_sum": 456,
+    "rank": 145
    }
   },
   {
@@ -2658,10 +2664,10 @@
    "metrics": {
     "prerequisite_depth": 14,
     "transitive_dependents": 1,
-    "betweenness": 0.0283,
+    "betweenness": 0.0249,
     "cross_domain_reach": 1,
-    "rank_sum": 297,
-    "rank": 80
+    "rank_sum": 327,
+    "rank": 86
    }
   },
   {
@@ -2683,7 +2689,7 @@
    "scripture_bounds": [],
    "intended_first_introduction": "Ch 9",
    "reactivation_points": [
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "Navier–Stokes as an effective description of fluids",
    "common_misunderstanding": "that this demotes mathematics",
@@ -2696,10 +2702,10 @@
    "metrics": {
     "prerequisite_depth": 15,
     "transitive_dependents": 0,
-    "betweenness": 0.0148,
+    "betweenness": 0.0125,
     "cross_domain_reach": 2,
-    "rank_sum": 258,
-    "rank": 56
+    "rank_sum": 283,
+    "rank": 60
    }
   },
   {
@@ -2731,10 +2737,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 3,
-    "betweenness": 0.0099,
+    "betweenness": 0.0039,
     "cross_domain_reach": 2,
-    "rank_sum": 257,
-    "rank": 54
+    "rank_sum": 310,
+    "rank": 76
    }
   },
   {
@@ -2772,11 +2778,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 17,
-    "transitive_dependents": 23,
-    "betweenness": 0.0145,
+    "transitive_dependents": 30,
+    "betweenness": 0.0161,
     "cross_domain_reach": 2,
-    "rank_sum": 170,
-    "rank": 22
+    "rank_sum": 174,
+    "rank": 21
    }
   },
   {
@@ -2790,7 +2796,10 @@
     "matter"
    ],
    "dependents": [
-    "consciousness"
+    "b1-light",
+    "consciousness",
+    "manifestation-interface",
+    "witness-being"
    ],
    "cross_domain_relations": [],
    "evidence": [],
@@ -2809,11 +2818,11 @@
    "load_bearing_declared": false,
    "metrics": {
     "prerequisite_depth": 18,
-    "transitive_dependents": 1,
-    "betweenness": 0.0024,
+    "transitive_dependents": 4,
+    "betweenness": 0.0289,
     "cross_domain_reach": 2,
-    "rank_sum": 274,
-    "rank": 64
+    "rank_sum": 193,
+    "rank": 25
    }
   },
   {
@@ -2853,11 +2862,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 9,
-    "transitive_dependents": 6,
-    "betweenness": 0.0112,
+    "transitive_dependents": 10,
+    "betweenness": 0.0097,
     "cross_domain_reach": 2,
-    "rank_sum": 249,
-    "rank": 51
+    "rank_sum": 259,
+    "rank": 53
    }
   },
   {
@@ -2896,11 +2905,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 10,
-    "transitive_dependents": 4,
-    "betweenness": 0.0054,
+    "transitive_dependents": 8,
+    "betweenness": 0.0053,
     "cross_domain_reach": 2,
-    "rank_sum": 272,
-    "rank": 61
+    "rank_sum": 278,
+    "rank": 59
    }
   },
   {
@@ -2933,10 +2942,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 0,
-    "betweenness": 0.0018,
+    "betweenness": 0.0015,
     "cross_domain_reach": 1,
-    "rank_sum": 424,
-    "rank": 133
+    "rank_sum": 456,
+    "rank": 146
    }
   },
   {
@@ -2961,7 +2970,7 @@
     "Ch 12",
     "Ch 13",
     "Ch 14",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "a world of sealed objects cannot ground promise-keeping",
    "common_misunderstanding": "that morality is physics",
@@ -2974,10 +2983,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0874,
+    "betweenness": 0.0863,
     "cross_domain_reach": 3,
-    "rank_sum": 154,
-    "rank": 16
+    "rank_sum": 165,
+    "rank": 17
    }
   },
   {
@@ -3018,10 +3027,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 9,
-    "betweenness": 0.0196,
+    "betweenness": 0.0186,
     "cross_domain_reach": 2,
-    "rank_sum": 155,
-    "rank": 17
+    "rank_sum": 173,
+    "rank": 20
    }
   },
   {
@@ -3059,10 +3068,10 @@
    "metrics": {
     "prerequisite_depth": 21,
     "transitive_dependents": 7,
-    "betweenness": 0.0104,
+    "betweenness": 0.009,
     "cross_domain_reach": 2,
-    "rank_sum": 177,
-    "rank": 25
+    "rank_sum": 202,
+    "rank": 29
    }
   },
   {
@@ -3096,9 +3105,9 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 0,
-    "betweenness": 0.0106,
+    "betweenness": 0.0102,
     "cross_domain_reach": 3,
-    "rank_sum": 221,
+    "rank_sum": 239,
     "rank": 45
    }
   },
@@ -3142,11 +3151,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 19,
-    "transitive_dependents": 13,
-    "betweenness": 0.0525,
+    "transitive_dependents": 18,
+    "betweenness": 0.0443,
     "cross_domain_reach": 3,
-    "rank_sum": 101,
-    "rank": 4
+    "rank_sum": 104,
+    "rank": 3
    }
   },
   {
@@ -3185,10 +3194,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0298,
+    "betweenness": 0.0256,
     "cross_domain_reach": 2,
-    "rank_sum": 218,
-    "rank": 43
+    "rank_sum": 239,
+    "rank": 46
    }
   },
   {
@@ -3226,11 +3235,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 18,
-    "transitive_dependents": 15,
-    "betweenness": 0.0051,
+    "transitive_dependents": 20,
+    "betweenness": 0.0044,
     "cross_domain_reach": 2,
-    "rank_sum": 218,
-    "rank": 44
+    "rank_sum": 231,
+    "rank": 41
    }
   },
   {
@@ -3244,6 +3253,8 @@
     "personhood"
    ],
    "dependents": [
+    "conformity",
+    "embodied-revelation",
     "human-ac"
    ],
    "cross_domain_relations": [],
@@ -3263,11 +3274,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 20,
-    "transitive_dependents": 2,
-    "betweenness": 0.0053,
+    "transitive_dependents": 6,
+    "betweenness": 0.0101,
     "cross_domain_reach": 1,
-    "rank_sum": 317,
-    "rank": 86
+    "rank_sum": 295,
+    "rank": 68
    }
   },
   {
@@ -3301,11 +3312,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 20,
-    "transitive_dependents": 7,
-    "betweenness": 0.0072,
+    "transitive_dependents": 11,
+    "betweenness": 0.0061,
     "cross_domain_reach": 2,
-    "rank_sum": 203,
-    "rank": 34
+    "rank_sum": 213,
+    "rank": 33
    }
   },
   {
@@ -3341,11 +3352,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 21,
-    "transitive_dependents": 6,
-    "betweenness": 0.0053,
+    "transitive_dependents": 10,
+    "betweenness": 0.0044,
     "cross_domain_reach": 2,
-    "rank_sum": 212,
-    "rank": 40
+    "rank_sum": 220,
+    "rank": 37
    }
   },
   {
@@ -3388,11 +3399,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 22,
-    "transitive_dependents": 5,
-    "betweenness": 0.0438,
+    "transitive_dependents": 9,
+    "betweenness": 0.0392,
     "cross_domain_reach": 2,
-    "rank_sum": 149,
-    "rank": 14
+    "rank_sum": 146,
+    "rank": 11
    }
   },
   {
@@ -3426,8 +3437,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 388,
-    "rank": 119
+    "rank_sum": 414,
+    "rank": 126
    }
   },
   {
@@ -3442,11 +3453,14 @@
     "divine-action"
    ],
    "dependents": [
+    "conformity",
+    "endurance-hope",
     "intention-fulfilled",
     "resurrection"
    ],
    "cross_domain_relations": [
-    "persistence"
+    "persistence",
+    "witness-being"
    ],
    "evidence": [],
    "scripture_bounds": [
@@ -3455,7 +3469,7 @@
    ],
    "intended_first_introduction": "Ch 15",
    "reactivation_points": [
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "resurrection of the same person",
    "common_misunderstanding": "redemption as mechanism",
@@ -3467,11 +3481,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 23,
-    "transitive_dependents": 2,
-    "betweenness": 0.024,
+    "transitive_dependents": 6,
+    "betweenness": 0.0398,
     "cross_domain_reach": 2,
-    "rank_sum": 178,
-    "rank": 26
+    "rank_sum": 155,
+    "rank": 13
    }
   },
   {
@@ -3507,10 +3521,10 @@
    "metrics": {
     "prerequisite_depth": 24,
     "transitive_dependents": 0,
-    "betweenness": 0.008,
+    "betweenness": 0.011,
     "cross_domain_reach": 2,
-    "rank_sum": 249,
-    "rank": 52
+    "rank_sum": 254,
+    "rank": 50
    }
   },
   {
@@ -3535,7 +3549,7 @@
    ],
    "intended_first_introduction": "Ch 15",
    "reactivation_points": [
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "the resurrection of Christ",
    "common_misunderstanding": "miracles as hidden physics",
@@ -3547,11 +3561,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 11,
-    "transitive_dependents": 3,
-    "betweenness": 0.0103,
+    "transitive_dependents": 7,
+    "betweenness": 0.0121,
     "cross_domain_reach": 2,
-    "rank_sum": 263,
-    "rank": 58
+    "rank_sum": 255,
+    "rank": 51
    }
   },
   {
@@ -3574,7 +3588,7 @@
    "intended_first_introduction": "Ch 3",
    "reactivation_points": [
     "Ch 6",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "picking up the stone and carrying it",
    "common_misunderstanding": "that whatever physics finds is thereby material",
@@ -3587,10 +3601,10 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 8,
-    "betweenness": 0.0083,
+    "betweenness": 0.0074,
     "cross_domain_reach": 2,
-    "rank_sum": 280,
-    "rank": 68
+    "rank_sum": 309,
+    "rank": 75
    }
   },
   {
@@ -3625,10 +3639,10 @@
    "metrics": {
     "prerequisite_depth": 14,
     "transitive_dependents": 5,
-    "betweenness": 0.0119,
+    "betweenness": 0.0105,
     "cross_domain_reach": 2,
-    "rank_sum": 239,
-    "rank": 47
+    "rank_sum": 263,
+    "rank": 56
    }
   },
   {
@@ -3660,10 +3674,10 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 6,
-    "betweenness": 0.0027,
+    "betweenness": 0.0023,
     "cross_domain_reach": 1,
-    "rank_sum": 384,
-    "rank": 117
+    "rank_sum": 417,
+    "rank": 128
    }
   },
   {
@@ -3701,10 +3715,10 @@
    "metrics": {
     "prerequisite_depth": 18,
     "transitive_dependents": 4,
-    "betweenness": 0.0175,
+    "betweenness": 0.0155,
     "cross_domain_reach": 2,
-    "rank_sum": 208,
-    "rank": 39
+    "rank_sum": 232,
+    "rank": 43
    }
   },
   {
@@ -3738,10 +3752,10 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 0,
-    "betweenness": 0.0053,
+    "betweenness": 0.0044,
     "cross_domain_reach": 2,
-    "rank_sum": 364,
-    "rank": 108
+    "rank_sum": 389,
+    "rank": 114
    }
   },
   {
@@ -3779,8 +3793,8 @@
     "transitive_dependents": 1,
     "betweenness": 0.0012,
     "cross_domain_reach": 2,
-    "rank_sum": 374,
-    "rank": 111
+    "rank_sum": 403,
+    "rank": 117
    }
   },
   {
@@ -3815,10 +3829,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 1,
-    "betweenness": 0.0015,
+    "betweenness": 0.0014,
     "cross_domain_reach": 2,
-    "rank_sum": 385,
-    "rank": 118
+    "rank_sum": 416,
+    "rank": 127
    }
   },
   {
@@ -3839,7 +3853,7 @@
    "scripture_bounds": [],
    "intended_first_introduction": "Ch 2",
    "reactivation_points": [
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "two drums that sound the same",
    "common_misunderstanding": "that unobserved means unreal, or that all will be observed",
@@ -3854,8 +3868,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 2,
-    "rank_sum": 442,
-    "rank": 139
+    "rank_sum": 472,
+    "rank": 150
    }
   },
   {
@@ -3891,8 +3905,8 @@
     "transitive_dependents": 8,
     "betweenness": 0.0002,
     "cross_domain_reach": 2,
-    "rank_sum": 328,
-    "rank": 91
+    "rank_sum": 355,
+    "rank": 96
    }
   },
   {
@@ -3928,10 +3942,10 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 9,
-    "betweenness": 0.0114,
+    "betweenness": 0.0097,
     "cross_domain_reach": 2,
-    "rank_sum": 205,
-    "rank": 36
+    "rank_sum": 231,
+    "rank": 42
    }
   },
   {
@@ -3963,10 +3977,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0041,
+    "betweenness": 0.0034,
     "cross_domain_reach": 2,
-    "rank_sum": 308,
-    "rank": 83
+    "rank_sum": 336,
+    "rank": 91
    }
   },
   {
@@ -4005,10 +4019,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 7,
-    "betweenness": 0.0423,
+    "betweenness": 0.0389,
     "cross_domain_reach": 2,
-    "rank_sum": 171,
-    "rank": 23
+    "rank_sum": 186,
+    "rank": 24
    }
   },
   {
@@ -4033,7 +4047,7 @@
    "scripture_bounds": [],
    "intended_first_introduction": "Ch 8",
    "reactivation_points": [
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "notes, chords, phrase, suite",
    "common_misunderstanding": "that stages are layers of reality; that every pattern is a new order",
@@ -4046,10 +4060,10 @@
    "metrics": {
     "prerequisite_depth": 22,
     "transitive_dependents": 6,
-    "betweenness": 0.034,
+    "betweenness": 0.0294,
     "cross_domain_reach": 2,
-    "rank_sum": 168,
-    "rank": 20
+    "rank_sum": 183,
+    "rank": 23
    }
   },
   {
@@ -4083,8 +4097,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 399,
-    "rank": 129
+    "rank_sum": 425,
+    "rank": 137
    }
   },
   {
@@ -4108,7 +4122,7 @@
    "scripture_bounds": [],
    "intended_first_introduction": "Ch 2",
    "reactivation_points": [
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "God's knowledge versus a doctor's diagnosis",
    "common_misunderstanding": "that it is an impersonal order of reality; that a human model is it",
@@ -4120,11 +4134,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 11,
-    "betweenness": 0.0163,
+    "transitive_dependents": 12,
+    "betweenness": 0.0149,
     "cross_domain_reach": 2,
-    "rank_sum": 292,
-    "rank": 77
+    "rank_sum": 317,
+    "rank": 80
    }
   },
   {
@@ -4149,7 +4163,7 @@
    "scripture_bounds": [],
    "intended_first_introduction": "Ch 2",
    "reactivation_points": [
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "a diagnosis revised by a new test",
    "common_misunderstanding": "that revising a model revises reality",
@@ -4161,11 +4175,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 4,
-    "transitive_dependents": 9,
-    "betweenness": 0.0163,
+    "transitive_dependents": 10,
+    "betweenness": 0.0158,
     "cross_domain_reach": 2,
-    "rank_sum": 284,
-    "rank": 72
+    "rank_sum": 305,
+    "rank": 73
    }
   },
   {
@@ -4199,10 +4213,10 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 1,
-    "betweenness": 0.0013,
+    "betweenness": 0.0011,
     "cross_domain_reach": 2,
-    "rank_sum": 376,
-    "rank": 112
+    "rank_sum": 406,
+    "rank": 120
    }
   },
   {
@@ -4235,10 +4249,10 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 0,
-    "betweenness": 0.0015,
+    "betweenness": 0.0014,
     "cross_domain_reach": 2,
-    "rank_sum": 396,
-    "rank": 126
+    "rank_sum": 424,
+    "rank": 136
    }
   },
   {
@@ -4270,10 +4284,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 0,
-    "betweenness": 0.0065,
+    "betweenness": 0.0059,
     "cross_domain_reach": 2,
-    "rank_sum": 397,
-    "rank": 127
+    "rank_sum": 427,
+    "rank": 138
    }
   },
   {
@@ -4287,7 +4301,8 @@
     "analogy-vs-identity"
    ],
    "dependents": [
-    "embodied-act"
+    "embodied-act",
+    "six-relations"
    ],
    "cross_domain_relations": [],
    "evidence": [],
@@ -4299,7 +4314,7 @@
     "Ch 7",
     "Ch 12",
     "Ch 14",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "light and Christ; Romans 1:20; a spoken lie",
    "common_misunderstanding": "that representation is identity; that analogy is all there is",
@@ -4311,11 +4326,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 5,
-    "transitive_dependents": 1,
-    "betweenness": 0.0121,
+    "transitive_dependents": 4,
+    "betweenness": 0.0189,
     "cross_domain_reach": 3,
-    "rank_sum": 274,
-    "rank": 65
+    "rank_sum": 252,
+    "rank": 49
    }
   },
   {
@@ -4347,8 +4362,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 2,
-    "rank_sum": 429,
-    "rank": 136
+    "rank_sum": 454,
+    "rank": 142
    }
   },
   {
@@ -4383,10 +4398,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 1,
-    "betweenness": 0.0064,
+    "betweenness": 0.0053,
     "cross_domain_reach": 2,
-    "rank_sum": 325,
-    "rank": 90
+    "rank_sum": 355,
+    "rank": 97
    }
   },
   {
@@ -4422,10 +4437,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 2,
-    "betweenness": 0.012,
+    "betweenness": 0.0083,
     "cross_domain_reach": 2,
-    "rank_sum": 295,
-    "rank": 78
+    "rank_sum": 329,
+    "rank": 87
    }
   },
   {
@@ -4459,10 +4474,10 @@
    "metrics": {
     "prerequisite_depth": 11,
     "transitive_dependents": 2,
-    "betweenness": 0.0004,
+    "betweenness": 0.0057,
     "cross_domain_reach": 2,
-    "rank_sum": 355,
-    "rank": 101
+    "rank_sum": 332,
+    "rank": 89
    }
   },
   {
@@ -4499,10 +4514,10 @@
    "metrics": {
     "prerequisite_depth": 12,
     "transitive_dependents": 1,
-    "betweenness": 0.0058,
+    "betweenness": 0.0033,
     "cross_domain_reach": 1,
-    "rank_sum": 370,
-    "rank": 110
+    "rank_sum": 417,
+    "rank": 129
    }
   },
   {
@@ -4535,10 +4550,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.007,
+    "betweenness": 0.0042,
     "cross_domain_reach": 1,
-    "rank_sum": 361,
-    "rank": 105
+    "rank_sum": 404,
+    "rank": 118
    }
   },
   {
@@ -4573,8 +4588,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0009,
     "cross_domain_reach": 1,
-    "rank_sum": 417,
-    "rank": 131
+    "rank_sum": 442,
+    "rank": 139
    }
   },
   {
@@ -4611,8 +4626,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 2,
-    "rank_sum": 397,
-    "rank": 128
+    "rank_sum": 422,
+    "rank": 132
    }
   },
   {
@@ -4648,10 +4663,10 @@
    "metrics": {
     "prerequisite_depth": 23,
     "transitive_dependents": 0,
-    "betweenness": 0.0017,
+    "betweenness": 0.0016,
     "cross_domain_reach": 1,
-    "rank_sum": 382,
-    "rank": 115
+    "rank_sum": 408,
+    "rank": 121
    }
   },
   {
@@ -4670,7 +4685,7 @@
    "scripture_bounds": [
     "S-john146"
    ],
-   "intended_first_introduction": "Ch 16",
+   "intended_first_introduction": "Ch 18",
    "reactivation_points": [],
    "example_needed": "John 14:6 read as way, truth and life",
    "common_misunderstanding": "that beauty is symmetry or preference",
@@ -4685,8 +4700,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 529,
-    "rank": 144
+    "rank_sum": 563,
+    "rank": 156
    }
   },
   {
@@ -4699,14 +4714,16 @@
    "prerequisites": [
     "desc-not-ont"
    ],
-   "dependents": [],
+   "dependents": [
+    "inquiry-limits"
+   ],
    "cross_domain_relations": [],
    "evidence": [],
    "scripture_bounds": [],
    "intended_first_introduction": "Ch 2",
    "reactivation_points": [
     "Ch 7",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "a gravitational-wave detector is a better receiver, not a view from outside",
    "common_misunderstanding": "that what is unobserved is unreal or unknowable; that instruments give access to constitution",
@@ -4718,11 +4735,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 4,
-    "transitive_dependents": 0,
-    "betweenness": 0.0385,
+    "transitive_dependents": 2,
+    "betweenness": 0.0575,
     "cross_domain_reach": 2,
-    "rank_sum": 359,
-    "rank": 103
+    "rank_sum": 319,
+    "rank": 83
    }
   },
   {
@@ -4758,10 +4775,10 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 4,
-    "betweenness": 0.0266,
+    "betweenness": 0.025,
     "cross_domain_reach": 2,
-    "rank_sum": 277,
-    "rank": 67
+    "rank_sum": 297,
+    "rank": 70
    }
   },
   {
@@ -4785,7 +4802,7 @@
    "intended_first_introduction": "Ch 2",
    "reactivation_points": [
     "Ch 10",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "the seven questions of Chapter 2",
    "common_misunderstanding": "that RS must meet a standard rivals are excused; that theological premises exempt RS from criticism",
@@ -4798,10 +4815,10 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 4,
-    "betweenness": 0.0384,
+    "betweenness": 0.0349,
     "cross_domain_reach": 2,
-    "rank_sum": 273,
-    "rank": 62
+    "rank_sum": 290,
+    "rank": 65
    }
   },
   {
@@ -4822,7 +4839,7 @@
    "intended_first_introduction": "Ch 2",
    "reactivation_points": [
     "Ch 10",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "light suited to eyes, bodies suited to agency",
    "common_misunderstanding": "that the question is only whether the system works",
@@ -4837,8 +4854,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 2,
-    "rank_sum": 466,
-    "rank": 142
+    "rank_sum": 491,
+    "rank": 154
    }
   },
   {
@@ -4856,6 +4873,7 @@
     "central-question",
     "discontinuity-unity",
     "human-ac",
+    "representation-direction",
     "suitability",
     "two-orders"
    ],
@@ -4870,7 +4888,7 @@
     "Ch 4",
     "Ch 10",
     "Ch 12",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "light fitted to eyes before there was any eye",
    "common_misunderstanding": "retrocausality; that later domains are adaptations of, or emergences from, earlier ones",
@@ -4882,10 +4900,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 4,
-    "transitive_dependents": 12,
-    "betweenness": 0.0794,
+    "transitive_dependents": 16,
+    "betweenness": 0.0953,
     "cross_domain_reach": 3,
-    "rank_sum": 190,
+    "rank_sum": 196,
     "rank": 28
    }
   },
@@ -4923,10 +4941,10 @@
    "metrics": {
     "prerequisite_depth": 5,
     "transitive_dependents": 1,
-    "betweenness": 0.0075,
+    "betweenness": 0.0059,
     "cross_domain_reach": 1,
-    "rank_sum": 414,
-    "rank": 130
+    "rank_sum": 454,
+    "rank": 143
    }
   },
   {
@@ -4943,6 +4961,7 @@
    "dependents": [
     "anticipatory-coherence",
     "b0",
+    "b1-light",
     "capability-domain",
     "creation-formation",
     "macro-agency",
@@ -4961,7 +4980,7 @@
     "Ch 10",
     "Ch 11",
     "Ch 12",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "Genesis 1:1, 1:21, 1:27",
    "common_misunderstanding": "that bara, asah and yatsar are three dictionary boxes; that the lexicon proves the reading",
@@ -4973,10 +4992,10 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 19,
-    "betweenness": 0.0526,
+    "transitive_dependents": 24,
+    "betweenness": 0.0603,
     "cross_domain_reach": 3,
-    "rank_sum": 195,
+    "rank_sum": 204,
     "rank": 30
    }
   },
@@ -5011,10 +5030,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 0,
-    "betweenness": 0.0041,
+    "betweenness": 0.003,
     "cross_domain_reach": 2,
-    "rank_sum": 437,
-    "rank": 138
+    "rank_sum": 473,
+    "rank": 151
    }
   },
   {
@@ -5051,8 +5070,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 541,
-    "rank": 145
+    "rank_sum": 574,
+    "rank": 158
    }
   },
   {
@@ -5087,10 +5106,10 @@
    "metrics": {
     "prerequisite_depth": 23,
     "transitive_dependents": 4,
-    "betweenness": 0.0062,
+    "betweenness": 0.0061,
     "cross_domain_reach": 2,
-    "rank_sum": 243,
-    "rank": 50
+    "rank_sum": 260,
+    "rank": 54
    }
   },
   {
@@ -5116,7 +5135,7 @@
     "Ch 11",
     "Ch 12",
     "Ch 15",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "how a woodlouse moves versus where its repertoire comes from",
    "common_misunderstanding": "that it denies biology's mechanisms; that it awaits proof that every alternative is impossible; that it needs a vital fluid",
@@ -5129,10 +5148,10 @@
    "metrics": {
     "prerequisite_depth": 24,
     "transitive_dependents": 3,
-    "betweenness": 0.1089,
+    "betweenness": 0.0956,
     "cross_domain_reach": 3,
-    "rank_sum": 99,
-    "rank": 3
+    "rank_sum": 106,
+    "rank": 4
    }
   },
   {
@@ -5165,10 +5184,10 @@
    "metrics": {
     "prerequisite_depth": 25,
     "transitive_dependents": 0,
-    "betweenness": 0.019,
+    "betweenness": 0.015,
     "cross_domain_reach": 2,
-    "rank_sum": 264,
-    "rank": 59
+    "rank_sum": 285,
+    "rank": 61
    }
   },
   {
@@ -5191,7 +5210,7 @@
    "intended_first_introduction": "Ch 10",
    "reactivation_points": [
     "Ch 11",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "a person acts through an animal body in a physical world",
    "common_misunderstanding": "that discontinuity means disconnection; that unity means one kind",
@@ -5204,10 +5223,10 @@
    "metrics": {
     "prerequisite_depth": 25,
     "transitive_dependents": 1,
-    "betweenness": 0.006,
+    "betweenness": 0.0057,
     "cross_domain_reach": 1,
-    "rank_sum": 315,
-    "rank": 85
+    "rank_sum": 337,
+    "rank": 92
    }
   },
   {
@@ -5244,10 +5263,10 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 4,
-    "betweenness": 0.0202,
+    "betweenness": 0.0178,
     "cross_domain_reach": 3,
-    "rank_sum": 215,
-    "rank": 41
+    "rank_sum": 235,
+    "rank": 44
    }
   },
   {
@@ -5287,10 +5306,10 @@
    "metrics": {
     "prerequisite_depth": 21,
     "transitive_dependents": 0,
-    "betweenness": 0.017,
+    "betweenness": 0.0159,
     "cross_domain_reach": 2,
-    "rank_sum": 283,
-    "rank": 70
+    "rank_sum": 301,
+    "rank": 71
    }
   },
   {
@@ -5317,7 +5336,7 @@
    "scripture_bounds": [],
    "intended_first_introduction": "Ch 7",
    "reactivation_points": [
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "light on the stone, a blackbird's perception, a person's recognition",
    "common_misunderstanding": "B1 = transmit, B2 = carry, B3 = receive; shared grammar = shared nature",
@@ -5330,10 +5349,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 1,
-    "betweenness": 0.0374,
+    "betweenness": 0.0325,
     "cross_domain_reach": 2,
-    "rank_sum": 239,
-    "rank": 48
+    "rank_sum": 256,
+    "rank": 52
    }
   },
   {
@@ -5368,10 +5387,10 @@
    "metrics": {
     "prerequisite_depth": 13,
     "transitive_dependents": 0,
-    "betweenness": 0.0032,
+    "betweenness": 0.003,
     "cross_domain_reach": 1,
-    "rank_sum": 436,
-    "rank": 137
+    "rank_sum": 467,
+    "rank": 147
    }
   },
   {
@@ -5386,6 +5405,7 @@
     "image"
    ],
    "dependents": [
+    "conformity",
     "three-coherences"
    ],
    "cross_domain_relations": [],
@@ -5396,7 +5416,7 @@
    "intended_first_introduction": "Ch 12",
    "reactivation_points": [
     "Ch 14",
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "the tower builder who counts the cost (Luke 14:28-30)",
    "common_misunderstanding": "that animals do not plan; that human making is ex nihilo",
@@ -5408,11 +5428,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 21,
-    "transitive_dependents": 1,
-    "betweenness": 0.0126,
+    "transitive_dependents": 4,
+    "betweenness": 0.0275,
     "cross_domain_reach": 2,
-    "rank_sum": 257,
-    "rank": 55
+    "rank_sum": 222,
+    "rank": 38
    }
   },
   {
@@ -5448,10 +5468,10 @@
    "metrics": {
     "prerequisite_depth": 22,
     "transitive_dependents": 0,
-    "betweenness": 0.0031,
+    "betweenness": 0.0071,
     "cross_domain_reach": 2,
-    "rank_sum": 342,
-    "rank": 96
+    "rank_sum": 335,
+    "rank": 90
    }
   },
   {
@@ -5474,7 +5494,7 @@
    ],
    "intended_first_introduction": "Ch 15",
    "reactivation_points": [
-    "Ch 16"
+    "Ch 18"
    ],
    "example_needed": "1 Corinthians 15:20-23",
    "common_misunderstanding": "that redemption is a second plan; that the Fall was necessary",
@@ -5487,10 +5507,10 @@
    "metrics": {
     "prerequisite_depth": 24,
     "transitive_dependents": 0,
-    "betweenness": 0.0039,
+    "betweenness": 0.0035,
     "cross_domain_reach": 1,
-    "rank_sum": 380,
-    "rank": 113
+    "rank_sum": 404,
+    "rank": 119
    }
   },
   {
@@ -5510,7 +5530,7 @@
    "scripture_bounds": [
     "S-eph110"
    ],
-   "intended_first_introduction": "Ch 16",
+   "intended_first_introduction": "Ch 18",
    "reactivation_points": [
     "App E"
    ],
@@ -5525,10 +5545,10 @@
    "metrics": {
     "prerequisite_depth": 26,
     "transitive_dependents": 0,
-    "betweenness": 0.001,
+    "betweenness": 0.0008,
     "cross_domain_reach": 2,
-    "rank_sum": 353,
-    "rank": 100
+    "rank_sum": 374,
+    "rank": 103
    }
   },
   {
@@ -5562,8 +5582,8 @@
     "transitive_dependents": 3,
     "betweenness": 0.0009,
     "cross_domain_reach": 1,
-    "rank_sum": 427,
-    "rank": 135
+    "rank_sum": 455,
+    "rank": 144
    }
   },
   {
@@ -5597,10 +5617,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 2,
-    "betweenness": 0.0156,
+    "betweenness": 0.0142,
     "cross_domain_reach": 1,
-    "rank_sum": 351,
-    "rank": 99
+    "rank_sum": 380,
+    "rank": 107
    }
   },
   {
@@ -5632,10 +5652,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 3,
-    "betweenness": 0.0034,
+    "betweenness": 0.0028,
     "cross_domain_reach": 3,
-    "rank_sum": 273,
-    "rank": 63
+    "rank_sum": 301,
+    "rank": 72
    }
   },
   {
@@ -5668,10 +5688,10 @@
    "metrics": {
     "prerequisite_depth": 11,
     "transitive_dependents": 2,
-    "betweenness": 0.0015,
+    "betweenness": 0.0014,
     "cross_domain_reach": 2,
-    "rank_sum": 359,
-    "rank": 104
+    "rank_sum": 387,
+    "rank": 112
    }
   },
   {
@@ -5703,10 +5723,10 @@
    "metrics": {
     "prerequisite_depth": 12,
     "transitive_dependents": 0,
-    "betweenness": 0.0125,
+    "betweenness": 0.0109,
     "cross_domain_reach": 2,
-    "rank_sum": 356,
-    "rank": 102
+    "rank_sum": 382,
+    "rank": 109
    }
   },
   {
@@ -5738,8 +5758,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 501,
-    "rank": 143
+    "rank_sum": 529,
+    "rank": 155
    }
   },
   {
@@ -5773,8 +5793,8 @@
     "transitive_dependents": 1,
     "betweenness": 0.0006,
     "cross_domain_reach": 1,
-    "rank_sum": 457,
-    "rank": 141
+    "rank_sum": 488,
+    "rank": 153
    }
   },
   {
@@ -5808,10 +5828,546 @@
    "metrics": {
     "prerequisite_depth": 18,
     "transitive_dependents": 2,
-    "betweenness": 0.0018,
+    "betweenness": 0.0014,
     "cross_domain_reach": 1,
+    "rank_sum": 413,
+    "rank": 124
+   }
+  },
+  {
+   "id": "maturity-label",
+   "term": "Status and maturity",
+   "definition": "Each claim keeps its status (what kind of claim) and, from 2.9, a maturity (author-adopted, author candidate, proposed, open, rejected, superseded). Inclusion in the living book is not adoption.",
+   "epistemic_category": "methodological principle",
+   "research_maturity": "working",
+   "domain": "method",
+   "prerequisites": [
+    "not-proof"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 2",
+   "reactivation_points": [
+    "Ch 16",
+    "Ch 17"
+   ],
+   "example_needed": "a proposal printed with its label",
+   "common_misunderstanding": "that printing a proposal endorses it; that maturity is truth",
+   "conceptual_difficulty": 2,
+   "abstraction_level": 3,
+   "simultaneously_interacting_concepts": 2,
+   "decomposable": false,
+   "context_load_hint": 7,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 8,
+    "transitive_dependents": 0,
+    "betweenness": 0.0,
+    "cross_domain_reach": 1,
+    "rank_sum": 563,
+    "rank": 157
+   }
+  },
+  {
+   "id": "truth-reality",
+   "term": "Truth, reality, understanding, coherence",
+   "definition": "Truth is the totality of what is true; reality (in this inquiry) the domain of truth creatures can encounter; understanding our incomplete grasp; coherence the governing discipline. Truth governs purpose; coherence governs pursuit.",
+   "epistemic_category": "working definitions (author's, contextual)",
+   "research_maturity": "working",
+   "domain": "method",
+   "prerequisites": [
+    "coherence"
+   ],
+   "dependents": [
+    "commitment-entrenchment",
+    "inquiry-limits"
+   ],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 2",
+   "reactivation_points": [
+    "Ch 18"
+   ],
+   "example_needed": "Deuteronomy 29:29",
+   "common_misunderstanding": "that coherence guarantees truth; that inaccessible means non-existent",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 2,
+   "decomposable": false,
+   "context_load_hint": 9,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 2,
+    "transitive_dependents": 3,
+    "betweenness": 0.0141,
+    "cross_domain_reach": 1,
+    "rank_sum": 447,
+    "rank": 140
+   }
+  },
+  {
+   "id": "commitment-entrenchment",
+   "term": "Commitment without entrenchment",
+   "definition": "Inhabit adopted coherence constraints wholeheartedly and develop them; expose and trace dissonance; revise when grounds require; no numerical confidence scores.",
+   "epistemic_category": "methodological principle",
+   "research_maturity": "working",
+   "domain": "method",
+   "prerequisites": [
+    "truth-reality"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 2",
+   "reactivation_points": [
+    "Ch 17"
+   ],
+   "example_needed": "the darkness reading refined in Chapter 17",
+   "common_misunderstanding": "that commitment means defending at all costs; that openness means withholding commitment",
+   "conceptual_difficulty": 2,
+   "abstraction_level": 3,
+   "simultaneously_interacting_concepts": 2,
+   "decomposable": false,
+   "context_load_hint": 7,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 3,
+    "transitive_dependents": 0,
+    "betweenness": 0.0,
+    "cross_domain_reach": 1,
+    "rank_sum": 607,
+    "rank": 159
+   }
+  },
+  {
+   "id": "inquiry-limits",
+   "term": "Limits of creaturely inquiry",
+   "definition": "Limits exist (author's premise); where they lie is open; identifying a limit is a legitimate result; B1 is a candidate region, not a cut-off.",
+   "epistemic_category": "theological premise + open question",
+   "research_maturity": "frontier",
+   "domain": "method",
+   "prerequisites": [
+    "creaturely-access",
+    "truth-reality"
+   ],
+   "dependents": [
+    "manifestation-interface"
+   ],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 18",
+   "reactivation_points": [
+    "Ch 17"
+   ],
+   "example_needed": "the atom, long thought indivisible",
+   "common_misunderstanding": "that present ignorance shows intrinsic inaccessibility; that everything is knowable",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": false,
+   "context_load_hint": 10,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 5,
+    "transitive_dependents": 1,
+    "betweenness": 0.0152,
+    "cross_domain_reach": 2,
     "rank_sum": 380,
-    "rank": 114
+    "rank": 108
+   }
+  },
+  {
+   "id": "conformity",
+   "term": "Conformity to the image of the Son",
+   "definition": "God's stated purpose (Romans 8:29): those he foreknew conformed to the image of his Son, the firstborn among many brethren; transformation by God, not imitation only; the mechanism of predestination is not settled by the purpose.",
+   "epistemic_category": "scriptural commitment + theological inference",
+   "research_maturity": "working",
+   "domain": "theology",
+   "prerequisites": [
+    "embodied-revelation",
+    "human-ac",
+    "image",
+    "restoration"
+   ],
+   "dependents": [
+    "ontological-healing",
+    "witness-being"
+   ],
+   "cross_domain_relations": [
+    "embodied-revelation"
+   ],
+   "evidence": [],
+   "scripture_bounds": [
+    "S-rom829"
+   ],
+   "intended_first_introduction": "Ch 16",
+   "reactivation_points": [
+    "Ch 12",
+    "Ch 18"
+   ],
+   "example_needed": "a family resemblance with Christ at its head",
+   "common_misunderstanding": "that conformity is identity with Christ; that the purpose settles predestination mechanics",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 5,
+   "decomposable": false,
+   "context_load_hint": 12,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 24,
+    "transitive_dependents": 2,
+    "betweenness": 0.0287,
+    "cross_domain_reach": 1,
+    "rank_sum": 286,
+    "rank": 62
+   }
+  },
+  {
+   "id": "embodied-revelation",
+   "term": "Christ as embodied revelation",
+   "definition": "The Incarnation reveals God and sinless humanity in one truly human, fully divine life; exemplar and, by God's work, means; his whole life significant, undocumented years included.",
+   "epistemic_category": "theological inference",
+   "research_maturity": "working",
+   "domain": "theology",
+   "prerequisites": [
+    "image"
+   ],
+   "dependents": [
+    "conformity"
+   ],
+   "cross_domain_relations": [
+    "conformity"
+   ],
+   "evidence": [],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 16",
+   "reactivation_points": [],
+   "example_needed": "Luke 2:52",
+   "common_misunderstanding": "speculative physiology; that he is only a teacher",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 2,
+   "decomposable": false,
+   "context_load_hint": 9,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 21,
+    "transitive_dependents": 3,
+    "betweenness": 0.0,
+    "cross_domain_reach": 1,
+    "rank_sum": 418,
+    "rank": 131
+   }
+  },
+  {
+   "id": "ontological-healing",
+   "term": "Ontological healing",
+   "definition": "Working definition: progressive transformation of the person by God toward conformity to Christ; whole embodied person; no promise of physical healing; no physical mechanism.",
+   "epistemic_category": "working definition",
+   "research_maturity": "frontier",
+   "domain": "theology",
+   "prerequisites": [
+    "conformity"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 16",
+   "reactivation_points": [],
+   "example_needed": "Paul's thorn in the flesh kept",
+   "common_misunderstanding": "that it promises cure; that it names a neural mechanism",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 3,
+   "simultaneously_interacting_concepts": 2,
+   "decomposable": false,
+   "context_load_hint": 8,
+   "load_bearing_declared": false,
+   "metrics": {
+    "prerequisite_depth": 25,
+    "transitive_dependents": 0,
+    "betweenness": 0.0,
+    "cross_domain_reach": 1,
+    "rank_sum": 469,
+    "rank": 148
+   }
+  },
+  {
+   "id": "witness-being",
+   "term": "Witness from transformed being (six principles)",
+   "definition": "Influence from being; recognition through conscience; transformative conformity; propagation of the setting, not of regeneration; corroboration that does not ground Scripture's authority; manifestation of Christ as the ground of witness's integrity, beside the word (Romans 10:17 dissonance recorded).",
+   "epistemic_category": "theological inferences and RS working hypotheses (theological)",
+   "research_maturity": "frontier",
+   "domain": "theology",
+   "prerequisites": [
+    "conformity",
+    "manifestation"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [
+    "restoration",
+    "tcr"
+   ],
+   "evidence": [],
+   "scripture_bounds": [
+    "S-2cor46"
+   ],
+   "intended_first_introduction": "Ch 16",
+   "reactivation_points": [
+    "Ch 15",
+    "Ch 18"
+   ],
+   "example_needed": "1 Peter 3:1-2; 1 Thessalonians 1:5",
+   "common_misunderstanding": "that lives replace proclamation; that witness transmits salvation",
+   "conceptual_difficulty": 4,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": true,
+   "context_load_hint": 11,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 25,
+    "transitive_dependents": 0,
+    "betweenness": 0.0239,
+    "cross_domain_reach": 2,
+    "rank_sum": 294,
+    "rank": 67
+   }
+  },
+  {
+   "id": "endurance-hope",
+   "term": "From tribulation to hope",
+   "definition": "For the justified: tribulation, endurance, tested character, hope; hope not shamed because God's love is poured out by the Spirit (the ground). Endurance may prepare reception (hypothesis). Suffering is not good in itself.",
+   "epistemic_category": "scriptural commitment + RS working hypothesis (theological)",
+   "research_maturity": "working",
+   "domain": "theology",
+   "prerequisites": [
+    "restoration"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [
+    "S-rom535"
+   ],
+   "intended_first_introduction": "Ch 16",
+   "reactivation_points": [
+    "Ch 15"
+   ],
+   "example_needed": "Romans 5:1-5; Hebrews 10:36",
+   "common_misunderstanding": "that suffering earns gifts; a duty to remain in harm",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 3,
+   "simultaneously_interacting_concepts": 2,
+   "decomposable": true,
+   "context_load_hint": 8,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 24,
+    "transitive_dependents": 0,
+    "betweenness": 0.0,
+    "cross_domain_reach": 1,
+    "rank_sum": 479,
+    "rank": 152
+   }
+  },
+  {
+   "id": "six-relations",
+   "term": "Six relations across categories",
+   "definition": "Linguistic metaphor, structural analogy, typology, designed representation (general or specific), causal connection, ontological identity (rejected). Refines the four of Chapter 1; no relation inferred from another.",
+   "epistemic_category": "ontological inference",
+   "research_maturity": "working",
+   "domain": "method",
+   "prerequisites": [
+    "analogy-vs-identity",
+    "bridge-relations"
+   ],
+   "dependents": [
+    "darkness-candidates",
+    "representation-direction"
+   ],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [
+    "S-heb85"
+   ],
+   "intended_first_introduction": "Ch 17",
+   "reactivation_points": [
+    "Ch 1"
+   ],
+   "example_needed": "the tabernacle: typology and designed representation at once",
+   "common_misunderstanding": "that resemblance shows design; that design shows common mechanism",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": true,
+   "context_load_hint": 10,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 6,
+    "transitive_dependents": 2,
+    "betweenness": 0.009,
+    "cross_domain_reach": 2,
+    "rank_sum": 386,
+    "rank": 110
+   }
+  },
+  {
+   "id": "representation-direction",
+   "term": "Two directions of light-language",
+   "definition": "The linguistic direction (familiar light speaks of spiritual illumination) and a candidate ontological direction (created light made to represent a prior reality) are distinct and may coincide; language alone cannot decide between them.",
+   "epistemic_category": "ontological inference + RS working hypothesis",
+   "research_maturity": "frontier",
+   "domain": "method",
+   "prerequisites": [
+    "anticipatory-coherence",
+    "six-relations"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [
+    "S-2cor46"
+   ],
+   "intended_first_introduction": "Ch 17",
+   "reactivation_points": [
+    "Ch 1"
+   ],
+   "example_needed": "2 Corinthians 4:6; 'the true Light'",
+   "common_misunderstanding": "that metaphor makes its referent unreal; that the word pattern proves design",
+   "conceptual_difficulty": 4,
+   "abstraction_level": 5,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": true,
+   "context_load_hint": 12,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 7,
+    "transitive_dependents": 0,
+    "betweenness": 0.0041,
+    "cross_domain_reach": 2,
+    "rank_sum": 471,
+    "rank": 149
+   }
+  },
+  {
+   "id": "b1-light",
+   "term": "B1 light: capability and manifestation",
+   "definition": "The capability for light belongs to B1 (Genesis 1:1); Genesis 1:3 is its manifestation, with no intervening bara; the mechanism is open; the light-givers come on the fourth day.",
+   "epistemic_category": "theological interpretation (author-adopted)",
+   "research_maturity": "working",
+   "domain": "physical",
+   "prerequisites": [
+    "bara-acts",
+    "manifestation"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [
+    "E-ed"
+   ],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 17",
+   "reactivation_points": [
+    "Ch 1"
+   ],
+   "example_needed": "Genesis 1:3, 14-18",
+   "common_misunderstanding": "the lightbulb picture as a mechanism",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 3,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": false,
+   "context_load_hint": 9,
+   "load_bearing_declared": false,
+   "metrics": {
+    "prerequisite_depth": 19,
+    "transitive_dependents": 0,
+    "betweenness": 0.0154,
+    "cross_domain_reach": 2,
+    "rank_sum": 348,
+    "rank": 93
+   }
+  },
+  {
+   "id": "darkness-candidates",
+   "term": "Darkness: six candidates",
+   "definition": "Optical absence; definite condition; independent entity (no textual anchor); substrate rest (strong form conflicts with physics, weak form empty); non-manifestation as a recurring structural correspondence (best-performing); an interface. Darkness is not evil as such.",
+   "epistemic_category": "empirical observation to open question (per candidate)",
+   "research_maturity": "frontier",
+   "domain": "theology",
+   "prerequisites": [
+    "darkness",
+    "six-relations"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [
+    "E-ed"
+   ],
+   "scripture_bounds": [
+    "S-ps1811"
+   ],
+   "intended_first_introduction": "Ch 17",
+   "reactivation_points": [
+    "Ch 1",
+    "Ch 14"
+   ],
+   "example_needed": "Psalm 18:11; Psalm 139:11-12; John 3:20-21",
+   "common_misunderstanding": "that darkness is evil; that it is a substance; that it is nothing",
+   "conceptual_difficulty": 4,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": true,
+   "context_load_hint": 11,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 7,
+    "transitive_dependents": 0,
+    "betweenness": 0.005,
+    "cross_domain_reach": 3,
+    "rank_sum": 386,
+    "rank": 111
+   }
+  },
+  {
+   "id": "manifestation-interface",
+   "term": "Manifestation interface",
+   "definition": "A conceptual distinction between the manifest order and its non-manifest basis; architecture open; 'non-manifest' must say which category (spiritual reality or the basis of physical order).",
+   "epistemic_category": "RS working hypothesis (conceptual)",
+   "research_maturity": "frontier",
+   "domain": "physical",
+   "prerequisites": [
+    "inquiry-limits",
+    "manifestation"
+   ],
+   "dependents": [],
+   "cross_domain_relations": [],
+   "evidence": [],
+   "scripture_bounds": [],
+   "intended_first_introduction": "Ch 17",
+   "reactivation_points": [
+    "Ch 18"
+   ],
+   "example_needed": "Hebrews 11:3; 2 Corinthians 4:18",
+   "common_misunderstanding": "that the spiritual and the substrate are one 'unseen'",
+   "conceptual_difficulty": 4,
+   "abstraction_level": 5,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": false,
+   "context_load_hint": 12,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 19,
+    "transitive_dependents": 0,
+    "betweenness": 0.0107,
+    "cross_domain_reach": 3,
+    "rank_sum": 286,
+    "rank": 63
    }
   }
  ],
@@ -5923,6 +6479,10 @@
   {
    "id": "E-bio",
    "label": "Responsiveness without animal agency (Berg and Brown 1972; Nakagaki et al. 2000; Leys 2015)"
+  },
+  {
+   "id": "E-ed",
+   "label": "Ed Hebrew cases or-hoshekh (b19470b), ra and lev (3a3ae20): independent; Greek study not done"
   }
  ],
  "scripture_nodes": [
@@ -6065,6 +6625,26 @@
   {
    "id": "S-ps5110",
    "reference": "Psalm 51:10"
+  },
+  {
+   "id": "S-rom829",
+   "reference": "Romans 8:28-30; 2 Corinthians 3:18; Galatians 4:19; 1 John 3:2"
+  },
+  {
+   "id": "S-2cor46",
+   "reference": "2 Corinthians 4:2-11"
+  },
+  {
+   "id": "S-heb85",
+   "reference": "Hebrews 8:1-5; 9:24; Ezekiel 1:26-28"
+  },
+  {
+   "id": "S-rom535",
+   "reference": "Romans 5:1-5; Hebrews 10:36; 12:5-11"
+  },
+  {
+   "id": "S-ps1811",
+   "reference": "Psalm 18:11; 104:20; 139:11-12; Isaiah 45:7; John 3:19-21"
   }
  ],
  "edges": [
@@ -8142,6 +8722,201 @@
    "source": "anticipatory-coherence",
    "type": "EXPLAINS",
    "target": "central-question"
+  },
+  {
+   "source": "maturity-label",
+   "type": "REQUIRES",
+   "target": "not-proof"
+  },
+  {
+   "source": "truth-reality",
+   "type": "REQUIRES",
+   "target": "coherence"
+  },
+  {
+   "source": "commitment-entrenchment",
+   "type": "REQUIRES",
+   "target": "truth-reality"
+  },
+  {
+   "source": "inquiry-limits",
+   "type": "REQUIRES",
+   "target": "creaturely-access"
+  },
+  {
+   "source": "inquiry-limits",
+   "type": "REQUIRES",
+   "target": "truth-reality"
+  },
+  {
+   "source": "conformity",
+   "type": "REQUIRES",
+   "target": "image"
+  },
+  {
+   "source": "conformity",
+   "type": "REQUIRES",
+   "target": "restoration"
+  },
+  {
+   "source": "embodied-revelation",
+   "type": "REQUIRES",
+   "target": "image"
+  },
+  {
+   "source": "conformity",
+   "type": "REQUIRES",
+   "target": "embodied-revelation"
+  },
+  {
+   "source": "ontological-healing",
+   "type": "REQUIRES",
+   "target": "conformity"
+  },
+  {
+   "source": "witness-being",
+   "type": "REQUIRES",
+   "target": "conformity"
+  },
+  {
+   "source": "witness-being",
+   "type": "REQUIRES",
+   "target": "manifestation"
+  },
+  {
+   "source": "witness-being",
+   "type": "ANALOGOUS_TO",
+   "target": "tcr"
+  },
+  {
+   "source": "endurance-hope",
+   "type": "REQUIRES",
+   "target": "restoration"
+  },
+  {
+   "source": "endurance-hope",
+   "type": "SUPPORTS",
+   "target": "witness-being"
+  },
+  {
+   "source": "conformity",
+   "type": "SUPPORTS",
+   "target": "intention-fulfilled"
+  },
+  {
+   "source": "conformity",
+   "type": "REQUIRES",
+   "target": "human-ac"
+  },
+  {
+   "source": "six-relations",
+   "type": "REQUIRES",
+   "target": "bridge-relations"
+  },
+  {
+   "source": "six-relations",
+   "type": "REQUIRES",
+   "target": "analogy-vs-identity"
+  },
+  {
+   "source": "representation-direction",
+   "type": "REQUIRES",
+   "target": "six-relations"
+  },
+  {
+   "source": "representation-direction",
+   "type": "REQUIRES",
+   "target": "anticipatory-coherence"
+  },
+  {
+   "source": "b1-light",
+   "type": "REQUIRES",
+   "target": "bara-acts"
+  },
+  {
+   "source": "b1-light",
+   "type": "REQUIRES",
+   "target": "manifestation"
+  },
+  {
+   "source": "b1-light",
+   "type": "SUPPORTS",
+   "target": "succession"
+  },
+  {
+   "source": "darkness-candidates",
+   "type": "REQUIRES",
+   "target": "darkness"
+  },
+  {
+   "source": "darkness-candidates",
+   "type": "REQUIRES",
+   "target": "six-relations"
+  },
+  {
+   "source": "manifestation-interface",
+   "type": "REQUIRES",
+   "target": "manifestation"
+  },
+  {
+   "source": "manifestation-interface",
+   "type": "REQUIRES",
+   "target": "inquiry-limits"
+  },
+  {
+   "source": "darkness-candidates",
+   "type": "DISTINGUISHES",
+   "target": "manifestation-interface"
+  },
+  {
+   "source": "conformity",
+   "type": "NOT_IDENTICAL_TO",
+   "target": "embodied-revelation"
+  },
+  {
+   "source": "witness-being",
+   "type": "NOT_IDENTICAL_TO",
+   "target": "restoration"
+  },
+  {
+   "source": "darkness-candidates",
+   "type": "EVIDENCED_BY",
+   "target": "E-ed"
+  },
+  {
+   "source": "b1-light",
+   "type": "EVIDENCED_BY",
+   "target": "E-ed"
+  },
+  {
+   "source": "conformity",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-rom829"
+  },
+  {
+   "source": "witness-being",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-2cor46"
+  },
+  {
+   "source": "six-relations",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-heb85"
+  },
+  {
+   "source": "endurance-hope",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-rom535"
+  },
+  {
+   "source": "darkness-candidates",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-ps1811"
+  },
+  {
+   "source": "representation-direction",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-2cor46"
   }
  ]
 }

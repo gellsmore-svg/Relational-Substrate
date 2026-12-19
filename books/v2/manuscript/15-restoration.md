@@ -116,6 +116,8 @@ Restoration does not erase history. Forgiveness changes what can follow from a w
 > `But he knoweth the way that I take: when he hath tried me, I shall come forth as gold.`
 > *Job 23:10*
 
+Paul's sentence in Romans 5 does not end at verse 4. It goes on: "And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us" (Romans 5:5). The ground of the hope is not the endurance but the love of God already poured out. Chapter 16 quotes the whole passage and examines it step by step.
+
 Four clarifications keep this from being misheard.
 
 First, disorder is not good in itself, suffering is not valuable in itself, and evil is not God's means of producing good. The higher alignment comes only when disorder is truthfully confronted and repaired, "unto them which are exercised thereby". Otherwise corruption simply deepens. God redeems evil that has occurred. That is a different and greater claim than that evil was needed.
@@ -180,7 +182,7 @@ Such judgment does not depend on what a damaged or partial record can establish.
 
 ## A foretaste in the gathered people of God
 
-Between the resurrection of Christ and the renewal of all things, Scripture places the gathered people of God. In concrete local assemblies, believers pray, worship, teach, correct, suffer and serve together. These assemblies do not bring in the new creation; that is God's work. But they can be real, if imperfect, places where restored relation becomes visible: where truth is spoken and received, wrongs are confessed and forgiven, and remembrance (Chapter 14) is kept. The book does not attempt a doctrine of the church, and readers from different traditions will fill this out differently. It notes only that the restoration Scripture promises has a present, embodied, communal foretaste, not only a future one.
+Between the resurrection of Christ and the renewal of all things, Scripture places the gathered people of God. In concrete local assemblies, believers pray, worship, teach, correct, suffer and serve together. These assemblies do not bring in the new creation; that is God's work. But they can be real, if imperfect, places where restored relation becomes visible: where truth is spoken and received, wrongs are confessed and forgiven, and remembrance (Chapter 14) is kept. The book does not attempt a doctrine of the church, and readers from different traditions will fill this out differently. It notes only that the restoration Scripture promises has a present, embodied, communal foretaste, not only a future one. Chapter 16 considers how that foretaste bears witness: how the life of Jesus is "made manifest in our mortal flesh" (2 Corinthians 4:11), in persons and in churches, and how that manifestation stands beside the spoken word without replacing it.
 
 ## The ground of hope
 
@@ -192,4 +194,4 @@ The final answer to corruption is not intellectual elegance, and it is not a bet
 > `He which testifieth these things saith, Surely I come quickly. Amen. Even so, come, Lord Jesus.`
 > *Revelation 22:20*
 
-What the ontology can do, and has tried to do, is show that this hope is about the same world we inhabit: the world of stones and light, of living things and persons, of promises and wounds. A relational creation, wounded but not abolished, is the kind of world in which the redemption Scripture describes can be redemption of everything that is real. The last chapter gathers the whole picture together.
+What the ontology can do, and has tried to do, is show that this hope is about the same world we inhabit: the world of stones and light, of living things and persons, of promises and wounds. A relational creation, wounded but not abolished, is the kind of world in which the redemption Scripture describes can be redemption of everything that is real. The next chapter follows the purpose that restoration serves into the lives of persons: conformity to the image of God's Son. Chapter 17 asks about the light in which such lives are seen, and the darkness in which it shines, and the last chapter gathers the whole picture together.

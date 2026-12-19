@@ -4,7 +4,7 @@
 
 *A Scripture-first account of a relational creation*
 
-Intermediate edition, December 2026, drawn from the second edition (revision 2.8.2). It replaces the earlier GCSE edition. A shorter Beginner's edition and a fuller A-level edition are also available, and the full second edition goes deeper still.
+Intermediate edition, December 2026, drawn from the second edition (revision 2.9). It replaces the earlier GCSE edition. A shorter Beginner's edition and a fuller A-level edition are also available, and the full second edition goes deeper still.
 
 ---
 
@@ -31,6 +31,8 @@ The book makes several kinds of claim, and it labels them. Watch for these:
 | **Open question** | How consciousness relates to the physical world. |
 
 Two more labels say where a result came from. A **model result** happened in one of the project's computer models. A model can show that an idea is possible and workable. It cannot show that nature works that way.
+
+A second label, **maturity**, says how far the author has reviewed a claim: *author-adopted*, *author candidate* or *proposed* (Chapter 2). Including a proposal is not adopting it.
 
 The most important label is the fifth. The book's central idea, the **Relational Substrate**, is a hypothesis. Scripture never mentions it, and the book never presents it as biblical teaching.
 

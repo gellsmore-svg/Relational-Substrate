@@ -4,7 +4,7 @@
 
 *A Scripture-first account of a relational creation: physical order, life, persons, corruption and restoration*
 
-A-level edition, December 2026, drawn from the second edition (revision 2.8.2). Beginner's and Intermediate editions are also available. The full second edition develops every argument here at greater length, with appendices on the research record, sources and the book's current ontology.
+A-level edition, December 2026, drawn from the second edition (revision 2.9). Beginner's and Intermediate editions are also available. The full second edition develops every argument here at greater length, with appendices on the research record, sources and the book's current ontology.
 
 ---
 
@@ -22,7 +22,7 @@ Scripture governs the whole. The biblical distinctions between Creator and creat
 
 The standard is **global coherence**: a proposal about what exists must hold together across every domain it touches, without changing the meaning of its terms, without unexplained interfaces, and without breaking one domain to fix another. The standard runs both ways. The book must not contradict observation, measurement or successful mathematics. Equally, the picture usually carried along with physics, independent objects in a container of space, is itself a proposal, tested the same way.
 
-The book labels its claims: Scriptural or theological constraint; empirical observation; mathematical or physical constraint; ontological inference; Relational Substrate (RS) working hypothesis; mechanism candidate; open question; rejected. A **model result** comes from the project's computer models; it can show an idea is possible and workable, not that nature works that way. A status table at the end of this edition gathers the main claims.
+The book labels its claims: Scriptural or theological constraint; empirical observation; mathematical or physical constraint; ontological inference; Relational Substrate (RS) working hypothesis; mechanism candidate; open question; rejected. A **model result** comes from the project's computer models; it can show an idea is possible and workable, not that nature works that way. A second label, **maturity**, records how far the author has reviewed a claim: *author-adopted*, *author candidate* or *proposed* (Chapter 2); inclusion is not adoption. A status table at the end of this edition gathers the main claims.
 
 No measurement could display the deepest structure of created reality directly, so the warrant offered is that of a global coherence argument, not of experiment. The book states its hypothesis clearly enough to be wrong, says why it is believed, what supports it and what would count against it, and follows its consequences.
 

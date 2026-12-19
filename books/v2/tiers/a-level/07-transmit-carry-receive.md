@@ -71,7 +71,7 @@ Follow the light from the stone through the three creative acts. In the physical
 > `So shall my word be that goeth forth out of my mouth: it shall not return unto me void, but it shall accomplish that which I please, and it shall prosper in the thing whereto I sent it.`
 > *Isaiah 55:11*
 
-Isaiah's image is physical rain; its subject is God's word. Paul traces sending, preaching, hearing and believing (Romans 10:14-17). The form is that of something made available, carried and received. On Chapter 1's four relations, this is at least a **structural analogy**; whether created consequence was also designed to **represent** how God's word works is a question about creation's purpose (Chapter 16). It is not identity: God's word is not a physical signal, and faith is not the absorption of light.
+Isaiah's image is physical rain; its subject is God's word. Paul traces sending, preaching, hearing and believing (Romans 10:14-17). The form is that of something made available, carried and received. On Chapter 1's four relations, this is at least a **structural analogy**; whether created consequence was also designed to **represent** how God's word works is a question about creation's purpose (Chapters 17 and 18). It is not identity: God's word is not a physical signal, and faith is not the absorption of light.
 
 ## What this chapter establishes
 

@@ -66,7 +66,7 @@ The author also thinks God had the whole plan in mind from the start. Before a h
 
 Here is a trap to avoid. The Bible uses the word *light* for the light God made in Genesis 1, for Jesus ("I am the light of the world", John 8:12) and for God himself ("God is light", 1 John 1:5). Does that mean God is made of sunlight? Of course not.
 
-The word is not used by accident, though. Light makes things visible, and Jesus does something *like* that when he shows us the truth about God. The two share a *likeness of form*. They are not the *same kind of thing*. Whenever this book points out a pattern that appears in very different places, that is what it means. It never means that God's work is secretly physics.
+The word is not used by accident, though. Light makes things visible, and Jesus does something *like* that when he shows us the truth about God. The two share a *likeness of form*. They are not the *same kind of thing*. Whenever this book points out a pattern that appears in very different places, that is what it means. It never means that God's work is secretly physics. Chapter 13 comes back to light and darkness, and asks whether ordinary light might have been made *on purpose* to show us something about God.
 
 ## What this chapter has shown
 

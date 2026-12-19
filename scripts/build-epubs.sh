@@ -73,7 +73,7 @@ build_second_edition() {
     --metadata 'lang=en-GB' \
     --metadata "rights=$rights" \
     --metadata 'identifier=https://github.com/gellsmore-svg/Relational-Substrate#coherent-biblical-ontology-second-edition' \
-    --metadata 'date=2026-11' \
+    --metadata 'date=2026-12' \
     --metadata 'description=A Scripture-first account of a relational creation: physical order, life, persons, corruption and restoration.' \
     --output "$output"
 
@@ -101,7 +101,7 @@ build_tier() {
     --metadata 'lang=en-GB' \
     --metadata "rights=$rights" \
     --metadata "identifier=https://github.com/gellsmore-svg/Relational-Substrate#coherent-biblical-ontology-$tier" \
-    --metadata 'date=2026-10' \
+    --metadata 'date=2026-12' \
     --metadata "description=$description" \
     --output "$output"
 

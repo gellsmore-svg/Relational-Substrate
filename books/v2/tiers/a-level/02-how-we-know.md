@@ -86,6 +86,23 @@ An absence can mean four things: an observation **not yet made**; one **sought b
 
 **Coherence is not truth**: a consistent flat-Earth story is still false. Observation rules out accounts that contradict it, reveals regularities any account must respect, and tests specific proposals; several of the project's have failed, and the failures are recorded. It narrows the field without displaying the deepest structure of reality. The book's warrant is therefore a global coherence argument, held with **disciplined confidence**: confidence must not outrun warrant, and justified understanding should not be discounted for falling short of exhaustive knowledge.
 
+## Truth, reality and the pursuit of understanding
+
+In December 2026 the author fixed four meanings for this inquiry (contextual, not imposed on every use of the words). **Truth** is the totality of what is true, including what creatures cannot reach. **Reality**, here, is the domain of truth creatures can encounter in some way, through experience, awareness and revelation; it is neither only what is known nor only what is measurable. **Understanding** is our evolving, incomplete grasp of that reality. **Coherence** is the discipline by which understanding is pursued and refined, not a guarantee of truth. In short: *truth governs the purpose of inquiry; coherence governs its pursuit.* **Status:** working definitions (the author's).
+
+Some truth is accessible to creatures and some is not. Revelation extends creaturely awareness, and some things belong to God alone:
+
+> `The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law.`
+> *Deuteronomy 29:29*
+
+What is *currently* inaccessible is not thereby *intrinsically* inaccessible. Nothing should be inferred to be non-existent merely because it cannot be reached, or to exist merely because it is possible. **Status:** scriptural/theological constraint (author's premise).
+
+The stance this asks for the author calls **commitment without entrenchment**: inhabit the coherence constraints one has adopted wholeheartedly and develop them in depth, rather than withholding commitment until a proof arrives that no account will have; and stay open, exposing dissonance, tracing it to the exact claim it touches, and revising the claim, its scope or the inference when the grounds require. Disciplined confidence says how far to trust a claim; commitment without entrenchment says how to live inside the claims one trusts. The book gives no numerical confidence scores, which would disguise judgment as measurement. **Status:** methodological principle.
+
+Four marks show whether understanding is maturing (a working framework, not a scorecard): **constraining power** (admitted factors actually restrict what can reasonably be believed); **resilience** (withstanding substantive challenge without artificial accommodation); **adaptability** (finding and resolving genuine dissonance, and abandoning a hypothesis if truth requires it); **discriminating power** (telling competing accounts apart, including against this one). Chapter 17 gives a worked example in the refinement of the book's own reading of darkness. **Status:** methodological principle.
+
+**Maturity.** From revision 2.9 the book uses a second label beside status. A claim's **maturity** says how far it has travelled through the author's review: *author-adopted* (explicitly adopted), *author candidate* (accepted for review), or *proposed* (articulated, usually by an assistant working from the author's direction, and awaiting review of its wording). The author's policy is that the book is a living representation of current understanding, so it includes unreviewed proposals, open questions and rejected readings, each labelled. Inclusion is not adoption. Status says what kind of claim something is; maturity says how settled the author's decision on it is; neither says it is true.
+
 ## What this chapter establishes
 
 - Description underdetermines ontology; behavioural knowledge is genuine but not knowledge of intrinsic nature.
@@ -94,3 +111,4 @@ An absence can mean four things: an observation **not yet made**; one **sought b
 - Proof is bounded warrant yielding a coherence factor; coherence is not truth, and disciplined confidence is the posture.
 - Creaturely access runs through consequential relations; deductive proof and empirical warrant differ; no account has exhaustive ontological proof.
 - Evidential symmetry: seven propositions kept apart; operation is not origination; absence counts only under three conditions.
+- Truth governs the purpose of inquiry and coherence its pursuit; current inaccessibility is not intrinsic inaccessibility; commitment without entrenchment; maturity is labelled separately from status, and inclusion is not adoption.

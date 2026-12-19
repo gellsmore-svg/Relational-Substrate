@@ -4,7 +4,7 @@
 
 *The world God made, and what it really is*
 
-Beginner's edition, December 2026, drawn from the second edition (revision 2.8.2). Fuller versions of this book exist at Intermediate and A-level, and the full second edition goes deeper still.
+Beginner's edition, December 2026, drawn from the second edition (revision 2.9). Fuller versions of this book exist at Intermediate and A-level, and the full second edition goes deeper still.
 
 ---
 
@@ -28,6 +28,8 @@ The book makes different kinds of claim, and it tries to tell you which is which
 - **Nobody knows yet.** Some questions are open, and the book says so.
 
 The most important thing to remember is this: the book's big new idea, which it calls the *Relational Substrate*, belongs to the third kind. It is a careful guess about how God's world works. It is not something the Bible teaches, and the book will never pretend that it is.
+
+Some of the author's newest ideas are marked **new idea, still being checked**. The author has not yet finished reviewing how they are worded. They are in the book so you can see the whole of the current thinking, not because they are settled.
 
 ## One ordinary scene
 
@@ -109,7 +111,7 @@ The author also thinks God had the whole plan in mind from the start. Before a h
 
 Here is a trap to avoid. The Bible uses the word *light* for the light God made in Genesis 1, for Jesus ("I am the light of the world", John 8:12) and for God himself ("God is light", 1 John 1:5). Does that mean God is made of sunlight? Of course not.
 
-The word is not used by accident, though. Light makes things visible, and Jesus does something *like* that when he shows us the truth about God. The two share a *likeness of form*. They are not the *same kind of thing*. Whenever this book points out a pattern that appears in very different places, that is what it means. It never means that God's work is secretly physics.
+The word is not used by accident, though. Light makes things visible, and Jesus does something *like* that when he shows us the truth about God. The two share a *likeness of form*. They are not the *same kind of thing*. Whenever this book points out a pattern that appears in very different places, that is what it means. It never means that God's work is secretly physics. Chapter 13 comes back to light and darkness, and asks whether ordinary light might have been made *on purpose* to show us something about God.
 
 ## What this chapter has shown
 
@@ -170,11 +172,18 @@ One warning before we go on. A story can hang together perfectly and still be fa
 
 That is why this book tries to say plainly what it thinks, why it thinks it, what supports it, what would count against it, and what is still unknown.
 
+The author puts it like this: *truth is what we are after; coherence is how we go after it.* Some things only God knows:
+
+> `The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law.`
+> *Deuteronomy 29:29*
+
+But something we can't find out *yet* is not the same as something we can *never* find out. So a good thinker commits fully to the best picture they have, and still stays ready to change it if the evidence says so.
+
 ## What this chapter has shown
 
 - Knowing how something behaves is not knowing what it is.
 - Every picture has starting points, and no explanation may grow new powers to escape a problem.
-- The best picture makes everything fit together, but fitting together is not the same as being true.
+- The best picture makes everything fit together, but fitting together is not the same as being true. Truth is what we are after; coherence is how we go after it.
 - A fair argument asks both sides the same questions. How something works is different from how it came to be, and not finding something only counts if someone really looked.
 
 ---
@@ -559,6 +568,8 @@ Above everything else, humans are made in God's image (Genesis 1:27). That is no
 > `Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine.`
 > *Isaiah 43:1*
 
+And God's image has a goal. God's plan is for his people to become like Jesus, who *is* "the image of the invisible God" (Colossians 1:15). Chapter 12 follows that story.
+
 ## Every person counts
 
 A baby cannot yet think about right and wrong. Some people lose the ability to remember, and some never have the ability to speak. Each of them is fully a person. Being a person does not depend on what you can do. It depends on God, who knows each person and calls them by name.
@@ -736,7 +747,7 @@ That does **not** mean evil was needed, or that suffering is good in itself. God
 
 ## A taste now
 
-Between Jesus' resurrection and the renewal of everything, God gathers his people together. In local churches, people pray, worship, forgive, remember and serve. They do not bring in the new creation; only God does that. But they can give a real, if imperfect, taste of it now.
+Between Jesus' resurrection and the renewal of everything, God gathers his people together. In local churches, people pray, worship, forgive, remember and serve. They do not bring in the new creation; only God does that. But they can give a real, if imperfect, taste of it now. Chapter 12 looks at how people can see God's work in ordinary Christian lives.
 
 ## What this chapter has shown
 
@@ -746,7 +757,213 @@ Between Jesus' resurrection and the renewal of everything, God gathers his peopl
 
 ---
 
-# Chapter 12: Putting It Together
+# Chapter 12: Becoming Like Jesus
+
+Think of someone whose life made you believe that God is real, maybe before you could have explained why. Perhaps it was a grandmother who stayed kind and patient through a long illness, or a teacher who told the truth even when it cost them. Nobody had to tell you there was something different about them. You could see it.
+
+Chapter 11 said that God is putting things right. This chapter asks: putting things right *toward what*? What is God doing in a person's life, between the day they first trust him and the day he raises them? And why can other people see it?
+
+## A new kind of label
+
+Some ideas in this chapter come straight from the Bible. Some are the author's newest thoughts, written down in December 2026, and the author has not yet finished checking exactly how they are worded. The book still includes them, because it wants to show you the whole of its current thinking. But it marks them as **new ideas, still being checked**. Being in the book does not make an idea settled.
+
+## God's plan: to make us like his Son
+
+The Bible states God's purpose plainly:
+
+> `For whom he did foreknow, he also did predestinate to be conformed to the image of his Son, that he might be the firstborn among many brethren.`
+> *Romans 8:29*
+
+"Foreknow" means God knew his people beforehand, and "predestinate" means he decided beforehand what they would become. "Conformed to the image of his Son" means *made like Jesus*. And "the firstborn among many brethren" means God is not just improving people one by one. He is making a family, with Jesus as the eldest brother, and all the brothers and sisters growing to look like him.
+
+Christians have argued for a long time about *how* God's plan works, and how it fits with our choices. The book does not try to settle that. What the verse clearly tells us is *what* God intends.
+
+## Made in God's image, and bent
+
+Remember Chapter 8: people are made "in the image of God". When people turned away from God (Chapter 10), they did not stop being in God's image. The Bible still says human life is precious "for in the image of God made he man" (Genesis 9:6). But the image was bent. People still love, think and plan, but often toward the wrong things.
+
+Now here is something wonderful. The Bible calls Jesus "the image of the invisible God" (Colossians 1:15). We are made *in* the image. Jesus *is* the image. That is why becoming like Jesus never means becoming God. A child can grow to look like a parent without becoming the parent.
+
+## Jesus shows us God, and shows us us
+
+> `And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.`
+> *John 1:14*
+
+When God became a man in Jesus, he showed two things at once. He showed what God is like. And he showed what a human being was always meant to be: someone who faced every kind of temptation and never sinned (Hebrews 4:15).
+
+The Bible tells us almost nothing about Jesus' life between the ages of twelve and thirty. Just one sentence: "Jesus increased in wisdom and stature, and in favour with God and man" (Luke 2:52). Those quiet years mattered. A perfect human life was being lived among ordinary neighbours. The book does not make up stories about them.
+
+## A new beginning
+
+Jesus told a man named Nicodemus that people need a new start:
+
+> `Jesus answered and said unto him, Verily, verily, I say unto thee, Except a man be born again, he cannot see the kingdom of God.`
+> *John 3:3*
+
+Being "born again" is not being born a second time from your mother, and it is not just changing your mind. It is real, and it is God's work. It is not a change in the deep order underneath the physical world either (Chapter 3). It belongs to God's spiritual work, which is a different kind of reality. The Bible describes it in several ways: being made new ("a new creature", 2 Corinthians 5:17), being healed, and being adopted as God's child. However we put it, it is God who does it, and it never makes anyone into God.
+
+## Changed, little by little
+
+> `But we all, with open face beholding as in a glass the glory of the Lord, are changed into the same image from glory to glory, even as by the Spirit of the Lord.`
+> *2 Corinthians 3:18*
+
+"From glory to glory" means step by step. God changes a person gradually. And he changes *who they are*, not just how they behave. Copying Jesus is good, but on its own it could be just acting. God does something deeper.
+
+The book calls this **healing from the inside**. It can make a real difference to how people feel, how they get on with others, even how they sleep. But it is **not** a promise that sick people will always get better in this life. Paul himself had a "thorn in the flesh" that God did not take away (2 Corinthians 12:7). And the book does not claim to know how this healing works inside the body. **New idea, still being checked.**
+
+## Seen in ordinary life
+
+> `But we have this treasure in earthen vessels, that the excellency of the power may be of God, and not of us.`
+> *2 Corinthians 4:7*
+
+"Earthen vessels" are clay pots: ordinary, breakable. Paul says the life of Jesus shows up in ordinary, breakable people, so that everyone can see the power is God's, not theirs. That is why the grandmother and the teacher could be seen.
+
+## Six ideas about how a changed life is seen
+
+The author suggested six ideas about how a changed life helps others believe. All six are **new ideas, still being checked**.
+
+1. **Who you are speaks,** not only what you say.
+2. **People may recognise a good life when they see it,** because God's image in them, though bent, still answers to it. But they can also turn away from it (John 3:20).
+3. **Becoming like Jesus means really being changed,** not just copying.
+4. **A changed life affects the people around it,** like a pleasant smell filling a room (2 Corinthians 2:14). But no one can make someone else a Christian. Only God can do that (1 Corinthians 3:6).
+5. **A changed life lets people see the Bible's truth at work.** But the Bible is true whether or not Christians live well. The author's picture: the Bible is like the banks of a river, and a changed life is the river flowing between them.
+6. **A changed life is the ground of Christian witness,** alongside telling people the good news, never instead of it. The Bible says "faith cometh by hearing" (Romans 10:17), so the words still matter. The author has still to decide exactly how strongly to put this sixth idea.
+
+## When life is hard
+
+The author once wrote about a famous passage on suffering:
+
+> `And not only so, but we glory in tribulations also: knowing that tribulation worketh patience; And patience, experience; and experience, hope: And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us.`
+> *Romans 5:3-5*
+
+In today's words: trouble can produce steady endurance; endurance produces character that has been tested and found real; and that produces hope. And hope will not let us down, **because God has already poured his love into our hearts**. That last part is the most important. Our hope does not rest on how well we endure. It rests on God's love, which came first.
+
+Three things this passage does **not** say:
+
+- It does not say suffering is good in itself.
+- It does not say suffering always makes people better. Sometimes people become bitter. Paul is talking about people who already trust God.
+- It does not mean anyone should stay somewhere they are being hurt or are in danger. Paul himself escaped from danger when he could (Acts 9:23-25).
+
+## What is still to come
+
+> `Beloved, now are we the sons of God, and it doth not yet appear what we shall be: but we know that, when he shall appear, we shall be like him; for we shall see him as he is.`
+> *1 John 3:2*
+
+One day God will finish what he started. We shall be *like* Jesus, body and all. We will still be ourselves, and we will still be God's creatures, not God.
+
+## What this chapter has shown
+
+- God's plan is to make his people like his Son, a family who look like Jesus.
+- We are made *in* God's image; Jesus *is* the image; becoming like him never makes anyone God.
+- God changes people from the inside, step by step. It is not a promise of being cured of every illness.
+- Hope rests on God's love, not on how much we suffer, and enduring never means staying where you are being hurt.
+
+---
+
+# Chapter 13: Light and Darkness
+
+Walk into your bedroom at night without turning on the light. Your chair is still there, and your bed, and the thing on the floor you are about to trip over. When you flick the switch, the light does not *make* the chair. It **shows** the chair. The darkness did not take the chair away. It just left you no way to see it.
+
+This chapter is about light and darkness. What is darkness: a thing, or nothing, or a kind of hiding? And why does the Bible talk about light in two ways, both the light God made on the first day and the light of knowing God through Jesus?
+
+Much of this chapter is the author's ideas, and some of them are **new ideas, still being checked**. The chapter will tell you which parts are which.
+
+## Four kinds of light and dark
+
+We use the words "light" and "dark" in at least four ways:
+
+- **The kind you see:** sunshine, a torch, a dark cave.
+- **The kind you know:** "I'm in the dark about it" means "I don't know".
+- **Right and wrong:** "dark deeds" are wicked ones.
+- **God's own glory:** "God is light."
+
+These are connected, which is why we use the same words. But they are not the same thing. Mixing them up causes a lot of muddle, as you will see.
+
+## The God who made light shine
+
+> `For God, who commanded the light to shine out of darkness, hath shined in our hearts, to give the light of the knowledge of the glory of God in the face of Jesus Christ.`
+> *2 Corinthians 4:6*
+
+Paul puts two things side by side. On the first day of creation God said, "Let there be light." And now God shines "in our hearts", so that people can know him through Jesus. Same God, same word, and the same shape: light comes into darkness and shows what was hidden. The Bible itself makes that link.
+
+Here is a question the author has asked. We often borrow words from things we can see to talk about things we can't, like "I see what you mean". Is that all that is happening with "light"? Or did God make ordinary light *on purpose*, so that it would show us something about his own, deeper light? The book calls that idea a **designed picture**. It is the author's idea, and words alone cannot prove it either way. **New idea, still being checked.**
+
+There is one place where the Bible clearly says God made something on earth as a picture of something in heaven. When Moses built the tabernacle, God told him, "See… that thou make all things according to the pattern shewed to thee in the mount" (Hebrews 8:5). So designed pictures are real. But one tent being a picture does not prove that *everything* is, or that light is. The book is careful not to jump that far.
+
+## Light on the first day
+
+> `And God said, Let there be light: and there was light.`
+> *Genesis 1:3*
+
+Remember Chapter 1: Genesis uses its special word for creating, *bara*, three times. It is not used here. So the author reads verse 3 as God *bringing out* light that was already part of the first great act of creation, not making something completely new. That is the author's reading of the Bible. How God did it, nobody knows.
+
+## What the Bible says about darkness
+
+Some people say darkness is simply nothing. Others treat darkness as a *thing*, usually an evil one. The Bible fits neither.
+
+A research project called Ed read every verse in the Hebrew Bible that uses the words for light and dark. Here is what it found. Darkness is *named*: "the darkness he called Night" (Genesis 1:5). It has a place and a boundary (Job 38:19-20). And God says he makes it:
+
+> `I form the light, and create darkness: I make peace, and create evil: I the LORD do all these things.`
+> *Isaiah 45:7*
+
+(The word "evil" here means disaster or hard times, the opposite of peace. It does not mean God does wrong.)
+
+So darkness is not nothing. But no verse says darkness is a substance, or that it is evil in itself.
+
+The book changed its own mind a little because of this. It used to say the darkness at the start of Genesis was "a real condition". It still says that, but more carefully: darkness is real, named and bounded, but not a *thing*. Changing a claim when new evidence arrives is part of thinking honestly.
+
+## God and darkness
+
+Here are two verses that seem to disagree:
+
+> `He made darkness his secret place; his pavilion round about him were dark waters and thick clouds of the skies.`
+> *Psalm 18:11*
+
+> `This then is the message which we have heard of him, and declare unto you, that God is light, and in him is no darkness at all.`
+> *1 John 1:5*
+
+(A pavilion is a tent.) How can God both live in darkness and have no darkness in him? Use the four kinds. In 1 John, the darkness means wrongdoing: there is no evil in God at all. In Psalm 18, the darkness is *around* God, like a curtain, hiding him from our eyes. Both are true.
+
+And here is a wonderful verse:
+
+> `Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.`
+> *Psalm 139:12*
+
+Darkness hides things from *us*. It hides nothing from God.
+
+## So what is darkness?
+
+The author has several ideas about this. The one that fits the Bible best is simple. **Darkness is what you can't reach or see.**
+
+- In your room at night, it is the chair you can't see.
+- In knowing, it is what you don't know.
+- In right and wrong, it is hiding: Jesus said people who do wrong avoid the light "lest his deeds should be reproved" (John 3:20).
+- With God, it is the curtain that hides him from us, though not us from him.
+
+That idea is the author's best guess, not something proved. There is even one story it doesn't fit well: the plague of "darkness which may be felt" in Egypt (Exodus 10:21). The book does not hide that. **New idea, still being checked.**
+
+The author also wondered whether darkness might mean that the deep order underneath the world is "resting". The book is careful here. A dark room still has moving air and gravity pulling on everything, so "nothing is happening in the dark" is not true. The book does not rely on that idea.
+
+## Darkness is not evil
+
+The night is a gift: "Thou makest darkness, and it is night: wherein all the beasts of the forest do creep forth" (Psalm 104:20). God gives the dark to owls and foxes. So darkness in itself is not bad. What is bad is *hiding wrong*. And the good news is that God brings people out of hiding: "For ye were sometimes darkness, but now are ye light in the Lord" (Ephesians 5:8). That is the change Chapter 12 described.
+
+## Things we cannot see
+
+The Bible says there is much more than we can see: "the things which are seen are temporal; but the things which are not seen are eternal" (2 Corinthians 4:18). Careful, though. "Unseen" can mean two different things. It can mean God's eternal kingdom. Or, in this book's big idea, it can mean the deep order beneath the physical world, which God made and which is not spiritual. The book always says which one it means.
+
+Might there be things about the world that creatures can never find out? The author thinks there may be, somewhere at the very deepest level of creation. But people once thought atoms could never be split, and they were wrong. So the book doesn't say anything is unknowable too quickly.
+
+## What this chapter has shown
+
+- Light *shows* what is there. God, who made light on the first day, also shines in people's hearts.
+- Whether ordinary light was made *on purpose* as a picture of God's light is the author's idea, still being checked.
+- Darkness is not nothing, and it is not evil in itself. The best idea so far is that darkness is what we can't reach or see.
+- Darkness hides nothing from God.
+
+---
+
+# Chapter 14: Putting It Together
 
 The stone is still on the path. Nothing about it has changed since the start of the book. What has changed, hopefully, is how much you can see in it.
 
@@ -758,6 +975,8 @@ On the book's big idea, it is a steady pattern within a deep order of relationsh
 
 And you, who see it, are made from the same dust, alive by the same gift that keeps the woodlouse alive, and yet a person: known and called by God, able to keep or break a promise, hurt by what has gone wrong and offered healing. You belong to the same world as the stone. You are not the same kind of thing.
 
+And God has a goal for you: to make you like Jesus, step by step, from the inside (Chapter 12). Even the light you see the stone by tells a story. It *shows* what is there, and the God who made it also shines in people's hearts. The dark hides things from you, but nothing from him (Chapter 13).
+
 ## How sure is the book?
 
 Remember the four kinds of claim from the start. Here they are again, with what belongs to each.
@@ -766,6 +985,7 @@ Remember the four kinds of claim from the start. Here they are again, with what 
 - **We can see and measure it**: stones fall, light bends, and science describes the world with amazing accuracy. The book does not argue with any of that.
 - **The book's best idea**: that the physical world is made of relationships; that chance works within rules; that *transmit, carry, receive* is how one thing makes a difference to another; and that matter is a steady pattern. These are ideas. The book's computer models show they are possible and workable. They do not show that the world really works this way.
 - **The author's reading of the Bible**: that Genesis shows three great acts of creation, that God made the world ready for what came later, and that animals and people were new acts of God, not products of nature alone. When both sides are asked the same questions, nobody can watch how animals or people first came to be, so this question is still argued, not proved.
+- **New ideas, still being checked**: the author's newest thoughts, such as the six ideas about how a changed life is seen, and the idea that darkness is what we can't reach or see. They are in the book so you can see the whole picture, not because they are settled.
 - **Nobody knows yet**: how matter could arise from something that is not matter; what gravity really is; how seeing becomes experience; how the fossil record fits the author's view of animal death.
 
 ## What could prove it wrong?
@@ -789,6 +1009,8 @@ We know the world from the inside and cannot see its foundations as God does. Bu
 
 > `It is the glory of God to conceal a thing: but the honour of kings is to search out a matter.`
 > *Proverbs 25:2*
+
+There may even be things about the world that creatures can never find out. But people once said atoms could never be split, so the book is slow to call anything unknowable.
 
 The right response to a world like this is **wonder**: being amazed by something you can partly understand and that is still bigger than you.
 

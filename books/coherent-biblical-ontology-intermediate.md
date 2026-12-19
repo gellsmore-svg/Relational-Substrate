@@ -4,7 +4,7 @@
 
 *A Scripture-first account of a relational creation*
 
-Intermediate edition, December 2026, drawn from the second edition (revision 2.8.2). It replaces the earlier GCSE edition. A shorter Beginner's edition and a fuller A-level edition are also available, and the full second edition goes deeper still.
+Intermediate edition, December 2026, drawn from the second edition (revision 2.9). It replaces the earlier GCSE edition. A shorter Beginner's edition and a fuller A-level edition are also available, and the full second edition goes deeper still.
 
 ---
 
@@ -31,6 +31,8 @@ The book makes several kinds of claim, and it labels them. Watch for these:
 | **Open question** | How consciousness relates to the physical world. |
 
 Two more labels say where a result came from. A **model result** happened in one of the project's computer models. A model can show that an idea is possible and workable. It cannot show that nature works that way.
+
+A second label, **maturity**, says how far the author has reviewed a claim: *author-adopted*, *author candidate* or *proposed* (Chapter 2). Including a proposal is not adopting it.
 
 The most important label is the fifth. The book's central idea, the **Relational Substrate**, is a hypothesis. Scripture never mentions it, and the book never presents it as biblical teaching.
 
@@ -85,6 +87,8 @@ Notice the order. The world is created in verse 1. In verse 2 the earth, the dee
 That shapes how we read the darkness of verse 2. It is not nothing, because the earth and waters are there with it. It is not called evil. The book infers, and labels it as an inference, that this darkness is a real condition of a real world not yet made manifest.
 
 If darkness were nothing, then whatever cannot be seen would seem less real than what can. Genesis forbids that. **Visibility is not the measure of reality.**
+
+Revision 2.9 marks the limits of this reading more carefully (Chapter 17). The Ed project's study of the Hebrew word for darkness found that the Bible treats darkness as more than nothing (it is named, given a border, and created, Isaiah 45:7), but never as a substance. So "a real condition" means real, named and bounded, not a thing. And notice that verse 3 uses no word for creating: the author reads it as light being *manifested*, brought out from the first creative act of verse 1, not a new creation. How God did it is left open.
 
 > `Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear.`
 > *Hebrews 11:3*
@@ -141,6 +145,8 @@ The book uses four ways of linking categories, and says which it means each time
 | **Representation** | Creation was designed to show something of God: "the invisible things of him... are clearly seen, being understood by the things that are made" (Romans 1:20). |
 | **Causal connection** | Within one person, a lie spoken with the tongue is also a wrong. The two are connected, not the same. |
 | **Ontological identity** | Rejected. Different categories are never the same kind of thing. |
+
+Chapter 17 refines this list to six, adding metaphor and typology, and separates two questions: the direction of *language* (we borrow the word "light" from what we can see) and the direction of *being* (created light may have been made to show a spiritual light that came first).
 
 ## What Scripture leaves open
 
@@ -262,6 +268,21 @@ A detailed, consistent story about a flat Earth is still false. Coherence is not
 
 The right posture is **disciplined confidence**. Confidence must not outrun its grounds. And justified understanding should not be discounted just because it is incomplete.
 
+## Truth, and how we pursue it
+
+In December 2026 the author clarified what the whole inquiry is for. **Truth** is everything that is true, including what creatures cannot reach. **Reality**, in this book, is the part of truth creatures can meet in some way: by experience, by awareness and by revelation. **Understanding** is our growing, incomplete grasp of it. **Coherence** is the discipline we use to pursue understanding, not a guarantee of truth. In short: *truth is what we are after; coherence is how we go after it.*
+
+Some things are beyond us, and Scripture says so:
+
+> `The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law.`
+> *Deuteronomy 29:29*
+
+But what we cannot reach *yet* is not the same as what we can *never* reach. Nothing should be assumed not to exist just because we can't reach it, or to exist just because it is possible.
+
+The author calls the right attitude **commitment without entrenchment**: commit fully to the framework you have adopted and develop it properly, rather than refusing to commit until some final proof arrives; but stay open, name problems honestly, and change a claim when the evidence requires. The book gives no confidence percentages, because they would pretend that a judgment is a measurement.
+
+**Maturity.** From revision 2.9 the book uses one more label. A claim's **maturity** says how far the author has reviewed it: **author-adopted** (the author has accepted it), **author candidate** (accepted for review), or **proposed** (written up from the author's direction, but its wording not yet reviewed). The book includes all three, each labelled, so that readers can see the whole of the current understanding. Including an idea is not adopting it, and neither label says a claim is true.
+
 ## Chapter recap
 
 - Describing behaviour does not by itself settle what a thing is, and no explanation may stretch to fit whatever turns up.
@@ -269,6 +290,7 @@ The right posture is **disciplined confidence**. Confidence must not outrun its 
 - Plausibility can be compared without numbers; coherence is a guide, not a guarantee of truth.
 - Mathematical proof and strong scientific evidence are different; we know reality from inside it.
 - Evidential symmetry: both sides answer the same questions; "works through" is not "produced by"; not finding something counts only under the right conditions.
+- Truth is what inquiry is after, and coherence is how it goes after it; "not yet known" is not "unknowable"; maturity labels show how settled the author's decision is, and inclusion is not adoption.
 
 ---
 
@@ -611,6 +633,8 @@ The first supplies analogies and questions for the second. It does not demonstra
 If change is actualisation, then **time is the ordering of actualisation**: the before-and-after of change itself, not an empty container ticking on its own. It must fit what is measured, including clocks that run at different rates at different heights.
 
 The order has a **direction** from consequence: the bell sounds because it was struck, not the reverse. The book calls this **succession** and holds it as a theological and philosophical premise. To **measure** time is to compare one recurring process with another, such as a pendulum; clocks count succession, they do not create it.
+
+The author refined this in December 2026. Succession did not begin with the first creative act: before and after are prior to every clock, and the book gives no length or measure to anything before creation. Genesis also shows two steps in God's gift of measurable time. On the first day, "the evening and the morning were the first day" (Genesis 1:5). On the fourth, the sun, moon and stars are set "for signs, and for seasons, and for days, and years" (Genesis 1:14). The author reads measurable time as God's provision for creatures, set in place before they needed it. **Maturity:** author-adopted.
 
 ## Two kinds of sameness
 
@@ -1124,6 +1148,8 @@ Genesis joins the image of God to a charge: humanity is made in God's image *and
 
 What makes a person *this* person is not finally a configuration of dust, however stable. It is being known, called and named by God.
 
+The image also has a destination. God's purpose is that his people be "conformed to the image of his Son" (Romans 8:29), and Christ is "the image of the invisible God" (Colossians 1:15). Humanity was made *in* the image; Christ *is* the image. Chapter 16 follows that line.
+
 ## Planning with a conscience
 
 Animals plan: jays hide food where they will be hungry tomorrow, and apes keep a tool for later. What the author proposes as special about people is planning that can be thought about, explained to others, and above all **answered for**: people are addressed by God and responsible for what they aim at. The ant gathers food in summer, but it does not ask whether its gathering is fair.
@@ -1264,7 +1290,7 @@ A wrong act is wrong in itself, even if it never happens again: a single lie, sw
 > `But exhort one another daily, while it is called To day; lest any of you be hardened through the deceitfulness of sin.`
 > *Hebrews 3:13*
 
-> `Then when lust hath conceived, it bringeth forth sin: and when sin is finished, it bringeth forth death.`
+> `Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death.`
 > *James 1:15*
 
 Chapter 6 showed that things carry their history: a bent paper clip keeps its bending. Something with the same form appears in character. A habit of deceit makes the next deceit easier. Sin itself belongs to persons in their relation to God, and is no configuration of the substrate. But its embodied consequences are real, carried in a person's dispositions, body and relationships.
@@ -1300,6 +1326,8 @@ Creatures need sleep, know in part and depend on others. None of this is a defec
 ## Darkness and remembrance
 
 The darkness of Genesis 1:2 is not evil. Moral darkness is something else: the created capacity for concealment seized for evasion and deceit. "Men loved darkness rather than light, because their deeds were evil" (John 3:19).
+
+Chapter 17 looks at this again. Two points are firm. Darkness is not evil in itself: God makes darkness "his secret place" (Psalm 18:11) and gives the night to the animals (Psalm 104:20). And moral darkness is hiding: the one who does evil avoids the light "lest his deeds should be reproved" (John 3:20). Whether moral darkness is the *same* darkness as Genesis 1's, misused, is the book's interpretation, not something the Bible says outright.
 
 What holds a people aligned over time? Scripture's answer is **remembrance**: the Passover, the feasts, the retelling of the exodus and the Lord's Supper, "this do in remembrance of me" (Luke 22:19). Each is a repeated return, so that what God did is received again in each generation. Forgetting is an ordinary road into drift.
 
@@ -1387,7 +1415,9 @@ Such judgment does not depend on what a damaged record can show. Created order c
 
 ## A foretaste now
 
-Between Christ's resurrection and the renewal of all things, Scripture places the gathered people of God. In local churches believers pray, worship, teach, forgive and remember. They do not bring in the new creation; that is God's work. But they can be real, if imperfect, places where restored relation becomes visible.
+Between Christ's resurrection and the renewal of all things, Scripture places the gathered people of God. In local churches believers pray, worship, teach, forgive and remember. They do not bring in the new creation; that is God's work. But they can be real, if imperfect, places where restored relation becomes visible. Chapter 16 asks how that bears witness: how the life of Jesus is "made manifest in our mortal flesh" (2 Corinthians 4:11), alongside the spoken message and not instead of it.
+
+The next chapter follows restoration to its goal, becoming like God's Son. Chapter 17 asks about the light such lives are seen in, and the darkness it shines in.
 
 ## Chapter recap
 
@@ -1397,7 +1427,292 @@ Between Christ's resurrection and the renewal of all things, Scripture places th
 
 ---
 
-# Chapter 16: One World, Many Kinds
+# Chapter 16: Conformed to the Image of His Son
+
+Many Christians can name someone who made the gospel believable to them before they could have explained it. Perhaps it was a grandmother whose patience in a long illness was not the patience of someone gritting her teeth, or a colleague who told the truth when it cost him. Nobody had to be told that something was different about them. It could be seen. Later the words came, and they fitted what had already been seen.
+
+Chapter 15 showed that restoration is God's act. This chapter asks: restoration toward *what*? What is God doing in a person between the day they are born again and the day they are raised? And why should anyone else be able to see it?
+
+A note before starting. Some of this chapter is taught plainly by Scripture, and some is inferred from it, and the chapter says which. Some of it is newer: ideas the author proposed in December 2026 that have not yet been reviewed in their exact wording. The book includes them because it aims to show the author's whole current understanding, but it labels them **proposed**. Including an idea is not the same as adopting it (Chapter 2).
+
+## The purpose God has stated
+
+> `And we know that all things work together for good to them that love God, to them who are the called according to his purpose. For whom he did foreknow, he also did predestinate to be conformed to the image of his Son, that he might be the firstborn among many brethren. Moreover whom he did predestinate, them he also called: and whom he called, them he also justified: and whom he justified, them he also glorified.`
+> *Romans 8:28-30*
+
+Two things are in this passage, and they need to be kept apart.
+
+The first is a **purpose**. God intends his people "to be conformed to the image of his Son": to become like Jesus. And that has a further purpose, "that he might be the firstborn among many brethren". God is not improving isolated individuals in private. He is forming a family that resembles its eldest brother. The "good" of verse 28 is defined by verse 29: all things work together toward *this*.
+
+The second is the question of **how** God's foreknowing and predestining work, and how they fit with human choice. Christians have disagreed about this for centuries, carefully and in good faith. This chapter does not settle it, and does not need to. A parent can say, "I intend my children to grow up honest", and mean it completely, without that sentence saying how it will happen. Romans 8:29 tells us *what* God intends. **Status:** Scripture teaches the purpose; how predestination works is an open question.
+
+## The image given, and the image turned
+
+Becoming like an image means there is an image to become like. Scripture begins there:
+
+> `So God created man in his own image, in the image of God created he him; male and female created he them.`
+> *Genesis 1:27*
+
+Chapter 12 read the image as a status and a calling. Here is one more thing about it: to be made "in" an image is to be made with reference to a pattern beyond yourself.
+
+Chapter 14 showed that the Fall did not remove human abilities but bent their direction. Scripture says the image remains: after the flood, human life is protected "for in the image of God made he man" (Genesis 9:6). But it also says something was passed on with it. Adam "begat a son in his own likeness, and after his image" (Genesis 5:3). The image of God is still there, now carried by a fallen family line. People still love, reason and imagine the future; what they love and aim at is turned.
+
+## The image made visible
+
+> `Who is the image of the invisible God, the firstborn of every creature:`
+> *Colossians 1:15*
+
+Here is a small word with a large meaning. Humanity was made *in* the image. Christ *is* the image. That is the difference between a creature and the One through whom creatures were made. It is why becoming like Christ never means becoming Christ.
+
+> `And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.`
+> *John 1:14*
+
+In Jesus two things were shown at once. He showed what God is like. And he showed what a human being was meant to be: he was "in all points tempted like as we are, yet without sin" (Hebrews 4:15). The book calls this an **embodied revelation**. Jesus is the example to follow (1 Peter 2:21) and also the one through whom God brings about the change. **Maturity:** proposed.
+
+That draws attention to the whole of his life, not only its last week. Of the years between his boyhood and his ministry, Scripture says one sentence: "Jesus increased in wisdom and stature, and in favour with God and man" (Luke 2:52). A sinless human life was being lived among ordinary neighbours. The book does not invent what those years held, and makes no claim about the biology of his birth.
+
+## Born from above
+
+> `Jesus answered and said unto him, Verily, verily, I say unto thee, Except a man be born again, he cannot see the kingdom of God. Nicodemus saith unto him, How can a man be born when he is old? can he enter the second time into his mother's womb, and be born? Jesus answered, Verily, verily, I say unto thee, Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God. That which is born of the flesh is flesh; and that which is born of the Spirit is spirit.`
+> *John 3:3-6*
+
+Nicodemus took the words physically and found them absurd. But spiritual birth is real, and it is not physical. It belongs to the spiritual order, not to the substrate. It is not a rearrangement of matter, and it is not just a change of opinion.
+
+Scripture describes what begins at that birth in three ways: **restoration** of the image; **new creation** ("if any man be in Christ, he is a new creature", 2 Corinthians 5:17); and **adoption**, being made a son and heir rather than a servant (Galatians 4:4-7). These are related but not obviously the same, and how they fit together is an open question. The book holds three things firmly: all of them are God's work; none of them is the person's own achievement; and none of them makes a person divine. Even "partakers of the divine nature" (2 Peter 1:4), read in different ways by different traditions, never means becoming God.
+
+## Changed into the same image
+
+> `But we all, with open face beholding as in a glass the glory of the Lord, are changed into the same image from glory to glory, even as by the Spirit of the Lord.`
+> *2 Corinthians 3:18*
+
+The change has three features. It is **gradual**: "from glory to glory", which fits Chapter 6's picture of a person who carries their history. It is a change **of the person**, not only of behaviour: Paul writes of labouring "until Christ be formed in you" (Galatians 4:19). Copying Jesus is right and commanded, but copying alone could be acting. And the change is **God's**, "by the Spirit of the Lord", though the person takes part willingly.
+
+The book gives this change a name: **ontological healing**, the gradual transformation of the whole person, by God, toward being like Christ. "Ontological" means it changes what a person *is*, not only what they do. "Healing" means it undoes a real wound. It may affect emotions, relationships and even the body. But it is **not** a promise of physical cure in this life (Paul kept his "thorn in the flesh", 2 Corinthians 12:7), and the book does **not** say how it works in the brain or the substrate. **Status:** working definition. **Maturity:** proposed.
+
+## Made manifest in mortal flesh
+
+> `But we have this treasure in earthen vessels, that the excellency of the power may be of God, and not of us. We are troubled on every side, yet not distressed; we are perplexed, but not in despair; Persecuted, but not forsaken; cast down, but not destroyed; Always bearing about in the body the dying of the Lord Jesus, that the life also of Jesus might be made manifest in our body. For we which live are alway delivered unto death for Jesus' sake, that the life also of Jesus might be made manifest in our mortal flesh.`
+> *2 Corinthians 4:7-11*
+
+This is the centre of the chapter. The ordinary life of a Christian, in a body, under pressure, is where the life of Jesus becomes visible. It is seen not by escaping weakness but *through* "earthen vessels", so that the power is clearly God's. That is why the grandmother and the colleague could be seen.
+
+## Six principles of witness
+
+The author proposed six principles about how a changed life bears witness. All six are **proposed**, and each comes with what it does *not* claim.
+
+1. **Influence comes from who you are,** not only from what you intend or achieve. Peter expects husbands who "obey not the word" to be won "without the word" by the way their wives live (1 Peter 3:1-2). *Not claimed:* a measurable supernatural force.
+2. **People may recognise a life that is more whole,** because the image of God in them, bent but not removed, answers to it. Paul commends the truth "to every man's conscience" (2 Corinthians 4:2). *Not claimed:* that recognising is accepting (people can recognise the light and hate it, John 3:19-20), that it cannot be blocked, or that it is the Holy Spirit's own work. **Status:** working hypothesis.
+3. **Becoming like Christ is transformation,** not only copying behaviour (above).
+4. **A changed life affects the setting others live in,** like a fragrance that reaches everyone nearby (2 Corinthians 2:14-16). *Not claimed:* that one person can pass on salvation or new birth to another. "God gave the increase" (1 Corinthians 3:6). **Status:** working hypothesis.
+5. **A changed life lets people see the Bible's truth at work,** like a letter "known and read of all men" (2 Corinthians 3:2). *Not claimed:* that the Bible's truth depends on anyone's life. A believer's failure does not make Scripture false. The author's picture: Scripture is the riverbanks; a changed life is the river flowing between them. Seeing the river does not make the banks.
+6. **A changed life is the ground of Christian witness,** with preaching and good works expressing it, not replacing it. "Ye are the light of the world. A city that is set on an hill cannot be hid" (Matthew 5:14).
+
+The sixth principle has a tension, and the book records it rather than hiding it:
+
+> `So then faith cometh by hearing, and hearing by the word of God.`
+> *Romans 10:17*
+
+If the sixth principle meant that faith usually comes from watching lives instead of hearing the message, it would contradict this verse. The book reads it another way: a changed life is what makes the spoken message believable, not a replacement for it. Paul holds the two together: "our gospel came not unto you in word only, but also in power… as ye know what manner of men we were among you" (1 Thessalonians 1:5). Whether that is what the author means is left for the author to decide.
+
+Taken together, the principles describe a familiar shape: something is formed, shown, carried and received. That is Chapter 7's *transmit, carry, receive* again, as a **structural analogy**. It does not mean grace is a physical process or that witness can be engineered. "What hast thou that thou didst not receive?" (1 Corinthians 4:7).
+
+## From tribulation to hope
+
+The author once wrote a paper called *From Tribulation to Hope*. Here is the passage it studied, in full, because its last verse changes how the rest should be read:
+
+> `Therefore being justified by faith, we have peace with God through our Lord Jesus Christ: By whom also we have access by faith into this grace wherein we stand, and rejoice in hope of the glory of God. And not only so, but we glory in tribulations also: knowing that tribulation worketh patience; And patience, experience; and experience, hope: And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us.`
+> *Romans 5:1-5*
+
+In modern words: **tribulation** is pressure or suffering; **patience** is steady endurance; **experience** is character that has been tested and proved genuine; **hope** is confident expectation of what God has promised.
+
+Three points are easy to miss:
+
+- **The "we" is believers.** Paul is not saying suffering always makes people better. Often it makes them bitter. He describes what it works in those who already stand in God's grace.
+- **Hope is there before the sequence starts.** Verse 2 already rejoices "in hope". The sequence tests and deepens a hope already given.
+- **Hope rests on God's love, not on endurance.** Hope does not disappoint "*because* the love of God is shed abroad in our hearts". Endurance does not earn God's love. It is the love, already given, that keeps hope secure.
+
+The book is just as clear about what the passage does **not** say. Suffering is not good in itself. It does not automatically make anyone better. God's gifts are not payment for pain. And nothing here means anyone should stay in an abusive or dangerous situation: Paul himself escaped danger when he could (Acts 9:23-25). Enduring in faith is not the same as putting up with harm.
+
+The author's paper also proposed that endurance may enlarge a person's **capacity to receive** God's gifts with joy and thanks rather than entitlement. Some verses set endurance before receiving ("ye have need of patience, that, after ye have done the will of God, ye might receive the promise", Hebrews 10:36), but "capacity to receive" is the author's phrase, not the Bible's, and gifts remain gifts (James 1:17). **Status:** working hypothesis. **Maturity:** proposed.
+
+## Healing now, and glory to come
+
+> `But unto you that fear my name shall the Sun of righteousness arise with healing in his wings; and ye shall go forth, and grow up as calves of the stall.`
+> *Malachi 4:2*
+
+The picture is of morning after a long night, and young calves let out into the field. It invites thought about healing *now*, within ordinary life, not only after it. (The "Sun"/"Son" link works only in English; the Hebrew word just means the sun.) What that healing includes now is an open question.
+
+Its completion is still to come:
+
+> `Beloved, now are we the sons of God, and it doth not yet appear what we shall be: but we know that, when he shall appear, we shall be like him; for we shall see him as he is. And every man that hath this hope in him purifieth himself, even as he is pure.`
+> *1 John 3:2-3*
+
+"We shall be like him." Not *be* him. Glory includes the body (Philippians 3:21), and it never erases the difference between Creator and creature. The people glorified are the same people whose lives were lived and whose hope was tested, now made like the One they were becoming like all along.
+
+## Where this fits
+
+- Becoming like Christ concerns the third creative act, B3: human persons. It is God turning their abilities back toward their pattern, not a new creative act and not people fixing themselves.
+- New birth and transformation belong to the spiritual order. They are not patterns in the substrate, which is created and not spiritual.
+- The *transmit, carry, receive* shape in witness is a structural analogy, not an explanation of grace.
+
+## What this chapter has shown
+
+- God's stated purpose is that his people become like his Son. How predestination works is left open.
+- The image of God remains after the Fall; Christ *is* the image; becoming like him never means becoming God.
+- Ontological healing is God's gradual change of the whole person. It promises no physical cure and claims no mechanism.
+- Six proposed principles describe how changed lives bear witness. The sixth has a recorded tension with Romans 10:17.
+- In Romans 5, hope rests on God's love, not on endurance. Suffering is not good in itself, and endurance never means staying in harm.
+
+---
+
+# Chapter 17: Light Out of Darkness
+
+Walk into a familiar room at night without switching on the light. The chair is where it always is. When you find the switch, the light does not *make* the chair. It makes the chair **manifest**: visible, findable, available to you. The darkness did not remove the chair. It just left you with no way to meet it.
+
+That small experience holds this chapter's questions. What is darkness: a thing, an absence, a hiding? What does light do? And why does the Bible use light and darkness in two ways at once? There is the light God commanded on the first day, and the light of knowing God in the face of Jesus Christ. There is the darkness over the deep in Genesis 1, and the darkness people love "because their deeds were evil".
+
+Chapter 1 began to answer: the same word is not the same thing, and the darkness of Genesis 1:2 is real and not evil. This chapter goes further, using the author's ideas from December 2026 and the independent Hebrew research of the Ed project. Much of it is hypothesis, and it says so as it goes.
+
+## Four levels
+
+The words "light" and "darkness" are used at four levels:
+
+- **Physical:** sunlight, lamplight; night, a dark cave.
+- **Knowing:** understanding and not understanding. "That shed light on it."
+- **Moral:** good and evil, truth and lies.
+- **God's own glory and hiddenness:** "God is light", and the thick darkness where God dwells.
+
+The levels are connected, which is why one set of words serves them all. But they are not the same, and mixing them up causes most of the confusion this chapter meets. Every claim below says which level it is about.
+
+## The God who commanded the light
+
+> `For God, who commanded the light to shine out of darkness, hath shined in our hearts, to give the light of the knowledge of the glory of God in the face of Jesus Christ.`
+> *2 Corinthians 4:6*
+
+Paul puts two acts of God side by side. The first is "Let there be light" in Genesis 1:3. The second is God shining "in our hearts" so that people come to know him in Christ. The same God does both, the same word names both, and in both, light comes where there was darkness and makes something visible. That link is in the text itself. **Status:** Scripture teaches it.
+
+"Heart" here does not mean only feelings. Ed studied all 853 uses of the Hebrew words for "heart" and found they mean the inner person, "where one understands, wills and feels". So God's light in the heart is about understanding as much as emotion.
+
+What the text does *not* say is what *kind* of link joins the two acts. There are two different questions.
+
+**The direction of language.** Paul uses visible light to describe an inner light nobody could see from outside. That is how metaphors normally work: we borrow words from what we can see for what we can't. "I see what you mean."
+
+**The direction of being.** The author proposes that in reality the direction may run the other way. On the book's starting point, the spiritual order comes first and created things were made to show something of it (Chapter 1). If so, created light may have been made *in order to* show something of God's spiritual light. The book calls this a **designed representation**. Physical light would then be the copy, and the spiritual light the original.
+
+These two directions are different, and one does not prove the other. A metaphor can run from physical to spiritual in our speech even if, in reality, the physical was made to point to the spiritual. **Status:** that light is a designed representation is a working hypothesis. **Maturity:** proposed.
+
+### Why words alone can't decide
+
+If God made human minds to understand the things they were meant to grasp, it is no accident that "light" is our natural word for understanding. But a purely linguistic explanation says the same: creatures who see with their eyes naturally talk about knowing as seeing. Both explanations predict the same words, so the words can't decide between them.
+
+What could? One clue is the word "true". John calls Jesus "the true Light" (John 1:9). The letter to the Hebrews uses the same Greek word for the heavenly original that the earthly tabernacle copied: "the true tabernacle, which the Lord pitched, and not man" (Hebrews 8:2). If the Bible regularly calls the original "true" and the earthly thing its copy, then John's phrase suggests created light is the copy. That has not yet been tested, because Ed has not yet studied the Greek.
+
+## A pattern shown on the mountain
+
+> `Who serve unto the example and shadow of heavenly things, as Moses was admonished of God when he was about to make the tabernacle: for, See, saith he, that thou make all things according to the pattern shewed to thee in the mount.`
+> *Hebrews 8:5*
+
+Here is a clear case of designed representation. There is a heavenly reality. There is an earthly tent, made later. God, the designer, showed Moses the pattern. And the tent is "the example and shadow of heavenly things". So designed representation is a real idea in the Bible, not a modern invention. **Status:** Scripture teaches it.
+
+But it does not follow that *everything* in creation is a designed copy, or that light is. One tent described that way does not make every created thing that way. The book rejects that leap. Hebrews 8:5 is an example, not a proof.
+
+The book's wider belief rests instead on verses about creation as a whole, like "the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made" (Romans 1:20). So there are two strengths: **general** (all creation shows something of God) and **specific** (one thing made after one heavenly pattern). Whether light is specific is the open question.
+
+### Six relations, not four
+
+Chapter 1 listed four ways different kinds of thing can be linked. This chapter makes it six:
+
+1. **Metaphor:** describing one thing in words borrowed from another.
+2. **Structural analogy:** two different kinds of thing with a similar pattern.
+3. **Typology:** something in the Bible that points forward to a later fulfilment, like the tabernacle pointing to Christ.
+4. **Designed representation:** a created thing made on purpose to show something of another reality.
+5. **Causal connection:** one thing really affecting another, like an act and its moral reality in a person.
+6. **Identity:** two different kinds of thing being the same kind. The book rejects it.
+
+More than one can apply at once: the tabernacle is both typology and designed representation. But you can't jump from one to another. A similar pattern does not show that two things are the same. A likeness does not prove design. **Maturity:** proposed.
+
+## Ezekiel's careful words
+
+> `And above the firmament that was over their heads was the likeness of a throne, as the appearance of a sapphire stone: and upon the likeness of the throne was the likeness as the appearance of a man above upon it. And I saw as the colour of amber, as the appearance of fire round about within it, from the appearance of his loins even upward, and from the appearance of his loins even downward, I saw as it were the appearance of fire, and it had brightness round about. As the appearance of the bow that is in the cloud in the day of rain, so was the appearance of the brightness round about. This was the appearance of the likeness of the glory of the LORD. And when I saw it, I fell upon my face, and I heard a voice of one that spake.`
+> *Ezekiel 1:26-28*
+
+Ezekiel does not say "This was the LORD". He says "the *appearance* of the *likeness* of the *glory* of the LORD": three steps of distance. Two things are true together. He really met something: he fell on his face and heard a voice. And his careful words mark the gap between what he saw and God himself. Likeness is not identity.
+
+## The first light
+
+> `And God said, Let there be light: and there was light.`
+> *Genesis 1:3*
+
+Genesis uses its special word for creating, *bara*, at three points: verses 1, 21 and 27 (B1, B2 and B3; Chapter 1). There is no *bara* in verse 3, and Ed confirms that none of the Bible's making-words is used there. So the author reads the ability for light as part of the first creative act (B1), and verse 3 as light being **manifested**, brought into actual expression, not a new act of creation. That is the author's reading, not something the Hebrew proves. **Maturity:** author-adopted. *How* God did it is an open question; the picture of switching on a bulb is only an illustration.
+
+On the fourth day God makes the "lights", which Ed reads as the *givers of light*. Light comes first, its bearers later, appointed "for signs, and for seasons, and for days, and years" (Genesis 1:14). The author sees measurable time as God's provision for creatures, set in place before they needed it (Chapter 6).
+
+## What the Bible says about darkness
+
+Two careless answers are common. One says darkness is simply nothing. The other treats it as a thing, usually an evil one. The Bible fits neither.
+
+Ed read every verse in the Hebrew Bible that uses the words for light and darkness, without any theory of what light physically is. Ed's plain meanings: light is "brightness, by which things can be seen"; darkness is "obscurity, where there is too little light to see by". But the verses say more than "nothing". Darkness is *named* ("the darkness he called Night", Genesis 1:5). It has a place and a border (Job 38:19-20). And God says he creates it:
+
+> `I form the light, and create darkness: I make peace, and create evil: I the LORD do all these things.`
+> *Isaiah 45:7*
+
+(Ed found that "evil" here means disaster, the opposite of peace, not wrongdoing.)
+
+Ed also found what the verses do **not** say: that darkness was never made, that it is a substance, that it is evil, or what it is made of.
+
+**How the book changed its own mind.** The book's earlier reading called the darkness of Genesis 1:2 "a real condition of a real world". Ed's findings supported "more than nothing" but not "a thing". So the reading was kept, but more carefully bounded: darkness is real, named, bounded and created, and the book no longer lets that be read as "darkness is a substance". This is the book's method in miniature: a new fact arrives, the tension is named, and the claim is refined, not defended at all costs and not dropped.
+
+## Six ideas about darkness
+
+1. **Too little light to see by.** True at the physical level; every bigger idea must beat it.
+2. **A real, bounded condition of creation.** The book's reading, now more carefully limited. **Maturity:** author-adopted.
+3. **A thing in its own right.** The Bible speaks of "the power of darkness" (Colossians 1:13), but that means a realm of rebellion against God, not a substance. And if darkness were a thing, Isaiah 45:7 would make it created, never God's equal. No verse supports it. **Status:** open question.
+4. **Rest or stillness deep in the substrate.** If it means "nothing happens where there is no light", physics contradicts it: a dark room still has moving air and gravity. If it means only "the light-making part is not active", it just repeats idea 1. **Status:** a candidate, not relied on.
+5. **What is not available to be met.** Darkness at every level is something real that you can't reach or see. This fits the hardest verses best (below). Its risk is that a very broad idea can explain anything, and so explains nothing; Ed has a test for it still to run. **Status:** working hypothesis.
+6. **The edge between what appears and what does not.** "Things which are seen were not made of things which do appear" (Hebrews 11:3). Is darkness linked to the hidden side of that edge? **Status:** working hypothesis; open.
+
+## Darkness around God, and no darkness in him
+
+The hardest verses are the most important evidence. God dwells in darkness:
+
+> `He made darkness his secret place; his pavilion round about him were dark waters and thick clouds of the skies.`
+> *Psalm 18:11*
+
+That darkness can't be evil, and can't be absence: God is *there*. It is a covering, a presence not shown to sight.
+
+Yet John writes:
+
+> `This then is the message which we have heard of him, and declare unto you, that God is light, and in him is no darkness at all.`
+> *1 John 1:5*
+
+If darkness had only one meaning, these two verses would contradict each other. Keep the levels apart and they don't. In 1 John the darkness is moral: there is no evil *in* God. In Psalm 18 the darkness is *around* God, covering him from creatures.
+
+> `Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.`
+> *Psalm 139:12*
+
+For God, darkness hides nothing. Darkness is darkness *for creatures*. Ordinary night is a gift too: "Thou makest darkness, and it is night: wherein all the beasts of the forest do creep forth" (Psalm 104:20). And moral darkness, Jesus says, is hiding: the one who does evil "hateth the light, neither cometh to the light, lest his deeds should be reproved" (John 3:20).
+
+One case fits idea 5 poorly: the plague of "darkness which may be felt" in Egypt (Exodus 10:21). The book records that honestly rather than explaining it away.
+
+The pattern: darkness is not evil in itself, and it is not nothing. At every level where it can be tested, it is what is not available to be met. That is a working hypothesis, not a proof. **Maturity:** proposed.
+
+## Two kinds of "unseen"
+
+"The things which are seen are temporal; but the things which are not seen are eternal" (2 Corinthians 4:18). Careful: "unseen" can mean two very different things. Paul means God's eternal kingdom. The book's hypothesis also has an unseen basis for physical things, the substrate, but that is created and not spiritual. So the book follows a rule: **whenever it says "hidden" or "non-manifest", it says which kind it means.**
+
+The author's candidate idea (Chapter 18) is that there may be a limit to what creatures can ever know about the physical world, somewhere in the deepest structure of creation. But the history of the atom, once thought uncuttable and then split, warns against calling anything unknowable too soon. The book does not claim a hidden "material darkness", or that darkness lives at some tiny scale.
+
+## What this chapter has shown
+
+- 2 Corinthians 4:6 links the light of creation with God's light in the heart. Whether created light was *designed* to show spiritual light is a hypothesis words alone can't settle.
+- Hebrews 8:5 shows designed representation is real, but not that everything is designed that way.
+- Six relations are kept apart, and none can be assumed from another.
+- Genesis 1:3 is light manifested, not newly created (the author's reading); how is open.
+- Darkness is not evil in itself and not nothing. The best-fitting idea is that darkness is what is not available to be met, and that is still a hypothesis to test.
+
+---
+
+# Chapter 18: One World, Many Kinds
 
 The stone is still on the path. Nothing about it has changed since the first page. What has changed, the book hopes, is how much can be seen in it.
 
@@ -1410,6 +1725,8 @@ And you, who see it, are formed from the same dust, alive by the same gift as th
 God creates and upholds reality. The book's deepest proposal is that created physical order is **relational rather than object-first**, with outcomes drawn by **constrained chance** from what is forbidden and favoured, and **T-C-R** as the way any difference becomes consequential. **Matter** is one achievement of that order; that it rests on a non-material foundation is a premise, and how is a hypothesis.
 
 Because the physical world is relational from its foundation, life, persons, morality, corruption and restoration need not be bolted onto a world of a different kind. Yet the categories stay distinct. The substrate is not the soul. A law of physics is not a commandment. Creation is not God.
+
+Restoration has a goal, and Scripture names it: becoming like God's Son (Romans 8:29). The image given in creation, bent in the Fall and shown perfectly in Christ is renewed in people by God, from new birth to glory. That change is seen in ordinary, mortal lives, and it is what makes Christian witness believable, alongside the spoken message and not instead of it (Chapter 16). Light, at every level, is what makes the real visible; darkness, wherever it can be tested, is what is not available to be met. Whether created light was made in order to show God's glory in Christ remains a hypothesis (Chapter 17).
 
 ## What kind of confidence this deserves
 
@@ -1434,6 +1751,8 @@ The three creative acts, anticipatory coherence and non-emergence are the author
 > *1 Corinthians 13:12*
 
 We know from inside creation, learning its behaviour well without its inner nature being fixed by what we learn. But Job's question is no rebuke to inquiry. Partial knowledge is still knowledge, and searching out creation is one of the honours God gives to those made in his image.
+
+The author has also suggested, for review, that inquiry may help us find *where* the limits of creaturely knowledge lie, and that finding a limit is a real result. Two mistakes are ruled out: assuming everything is knowable, and calling something unknowable too soon. The author's leading candidate for such a limit is the deepest level of the physical creation itself. It is a candidate, not a settled boundary, and the atom, once thought impossible to split, is a warning. **Status:** that limits exist is the author's belief from Scripture; where they lie is open. **Maturity:** author candidate.
 
 The author reads Christ's words "I am the way, the truth, and the life" (John 14:6) with this in mind: the way as a road walked, the truth as what grounds it, the life as sharing in it. That is a theological reading, offered as one. Truth is what is so. The way towards it is walked by creatures, and is not the same as the truth it seeks.
 

@@ -4,7 +4,7 @@
 
 *The world God made, and what it really is*
 
-Beginner's edition, December 2026, drawn from the second edition (revision 2.8.2). Fuller versions of this book exist at Intermediate and A-level, and the full second edition goes deeper still.
+Beginner's edition, December 2026, drawn from the second edition (revision 2.9). Fuller versions of this book exist at Intermediate and A-level, and the full second edition goes deeper still.
 
 ---
 
@@ -28,6 +28,8 @@ The book makes different kinds of claim, and it tries to tell you which is which
 - **Nobody knows yet.** Some questions are open, and the book says so.
 
 The most important thing to remember is this: the book's big new idea, which it calls the *Relational Substrate*, belongs to the third kind. It is a careful guess about how God's world works. It is not something the Bible teaches, and the book will never pretend that it is.
+
+Some of the author's newest ideas are marked **new idea, still being checked**. The author has not yet finished reviewing how they are worded. They are in the book so you can see the whole of the current thinking, not because they are settled.
 
 ## One ordinary scene
 

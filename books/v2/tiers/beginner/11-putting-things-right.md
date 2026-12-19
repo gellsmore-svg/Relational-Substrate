@@ -42,7 +42,7 @@ That does **not** mean evil was needed, or that suffering is good in itself. God
 
 ## A taste now
 
-Between Jesus' resurrection and the renewal of everything, God gathers his people together. In local churches, people pray, worship, forgive, remember and serve. They do not bring in the new creation; only God does that. But they can give a real, if imperfect, taste of it now.
+Between Jesus' resurrection and the renewal of everything, God gathers his people together. In local churches, people pray, worship, forgive, remember and serve. They do not bring in the new creation; only God does that. But they can give a real, if imperfect, taste of it now. Chapter 12 looks at how people can see God's work in ordinary Christian lives.
 
 ## What this chapter has shown
 

@@ -4,7 +4,7 @@
 
 *A Scripture-first account of a relational creation: physical order, life, persons, corruption and restoration*
 
-A-level edition, December 2026, drawn from the second edition (revision 2.8.2). Beginner's and Intermediate editions are also available. The full second edition develops every argument here at greater length, with appendices on the research record, sources and the book's current ontology.
+A-level edition, December 2026, drawn from the second edition (revision 2.9). Beginner's and Intermediate editions are also available. The full second edition develops every argument here at greater length, with appendices on the research record, sources and the book's current ontology.
 
 ---
 
@@ -22,7 +22,7 @@ Scripture governs the whole. The biblical distinctions between Creator and creat
 
 The standard is **global coherence**: a proposal about what exists must hold together across every domain it touches, without changing the meaning of its terms, without unexplained interfaces, and without breaking one domain to fix another. The standard runs both ways. The book must not contradict observation, measurement or successful mathematics. Equally, the picture usually carried along with physics, independent objects in a container of space, is itself a proposal, tested the same way.
 
-The book labels its claims: Scriptural or theological constraint; empirical observation; mathematical or physical constraint; ontological inference; Relational Substrate (RS) working hypothesis; mechanism candidate; open question; rejected. A **model result** comes from the project's computer models; it can show an idea is possible and workable, not that nature works that way. A status table at the end of this edition gathers the main claims.
+The book labels its claims: Scriptural or theological constraint; empirical observation; mathematical or physical constraint; ontological inference; Relational Substrate (RS) working hypothesis; mechanism candidate; open question; rejected. A **model result** comes from the project's computer models; it can show an idea is possible and workable, not that nature works that way. A second label, **maturity**, records how far the author has reviewed a claim: *author-adopted*, *author candidate* or *proposed* (Chapter 2); inclusion is not adoption. A status table at the end of this edition gathers the main claims.
 
 No measurement could display the deepest structure of created reality directly, so the warrant offered is that of a global coherence argument, not of experiment. The book states its hypothesis clearly enough to be wrong, says why it is believed, what supports it and what would count against it, and follows its consequences.
 
@@ -64,6 +64,8 @@ Only the first sets binding boundaries. The others never borrow its authority.
 The sequence matters. The heaven and the earth are created in verse 1; in verse 2 the earth, the deep and the waters already exist, unformed; only then is light spoken. Genesis 1:1 is best read as a real beginning, and what follows as formation, separation and filling *within* an existing world.
 
 That bears on the darkness of verse 2. Two things are plain in the text: it is not nothing, since the earth and waters are there with it, and it is not presented as evil. From the sequence the book infers, and labels the inference, that this darkness is a real condition of a real world not yet manifest in the visible order. If darkness were nothing, light would be the arrival of existence itself, and the unseen would seem less real than the seen. Genesis forbids that inference. **Visibility is not the measure of reality.**
+
+Revision 2.9 bounds this reading more carefully (Chapter 17). The Ed project's study of every verse with the Hebrew word for darkness found that the text treats darkness as more than a lack (it is divided, named, given a place and a border, and created, Isaiah 45:7) but nowhere makes it a substance. So "a real condition" means real, nameable and bounded, not a thing. And the light of verse 3 is spoken without any verb of creating: the author reads it as the *manifestation* of a capability for light belonging to the first creative act of verse 1, not a further creation, and treats how God manifested it as open.
 
 > `Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear.`
 > *Hebrews 11:3*
@@ -114,6 +116,8 @@ The book distinguishes four ways categories may be related, and says which it me
 - **Representation**: a created form that, by design, shows something of the spiritual order. Creation was made to disclose: "the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made" (Romans 1:20). It instructs without being conscious of doing so.
 - **Causal connection**: within one human person, between an embodied act and its moral reality. A lie is spoken with a tongue and is also a wrong; the two are connected, not identical.
 - **Ontological identity**: sameness of kind across categories. The book rejects it.
+
+Chapter 17 refines the list to six. It separates linguistic metaphor and typology from the others, distinguishes a *general* representation of the spiritual order by all creation (Romans 1:20) from a *specific* designed pattern such as the tabernacle (Hebrews 8:5), and distinguishes the direction of language (familiar light used to speak of spiritual illumination) from the direction of being (created light possibly made to represent a spiritual reality prior to it).
 
 ## What Scripture leaves open
 
@@ -220,6 +224,23 @@ An absence can mean four things: an observation **not yet made**; one **sought b
 
 **Coherence is not truth**: a consistent flat-Earth story is still false. Observation rules out accounts that contradict it, reveals regularities any account must respect, and tests specific proposals; several of the project's have failed, and the failures are recorded. It narrows the field without displaying the deepest structure of reality. The book's warrant is therefore a global coherence argument, held with **disciplined confidence**: confidence must not outrun warrant, and justified understanding should not be discounted for falling short of exhaustive knowledge.
 
+## Truth, reality and the pursuit of understanding
+
+In December 2026 the author fixed four meanings for this inquiry (contextual, not imposed on every use of the words). **Truth** is the totality of what is true, including what creatures cannot reach. **Reality**, here, is the domain of truth creatures can encounter in some way, through experience, awareness and revelation; it is neither only what is known nor only what is measurable. **Understanding** is our evolving, incomplete grasp of that reality. **Coherence** is the discipline by which understanding is pursued and refined, not a guarantee of truth. In short: *truth governs the purpose of inquiry; coherence governs its pursuit.* **Status:** working definitions (the author's).
+
+Some truth is accessible to creatures and some is not. Revelation extends creaturely awareness, and some things belong to God alone:
+
+> `The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law.`
+> *Deuteronomy 29:29*
+
+What is *currently* inaccessible is not thereby *intrinsically* inaccessible. Nothing should be inferred to be non-existent merely because it cannot be reached, or to exist merely because it is possible. **Status:** scriptural/theological constraint (author's premise).
+
+The stance this asks for the author calls **commitment without entrenchment**: inhabit the coherence constraints one has adopted wholeheartedly and develop them in depth, rather than withholding commitment until a proof arrives that no account will have; and stay open, exposing dissonance, tracing it to the exact claim it touches, and revising the claim, its scope or the inference when the grounds require. Disciplined confidence says how far to trust a claim; commitment without entrenchment says how to live inside the claims one trusts. The book gives no numerical confidence scores, which would disguise judgment as measurement. **Status:** methodological principle.
+
+Four marks show whether understanding is maturing (a working framework, not a scorecard): **constraining power** (admitted factors actually restrict what can reasonably be believed); **resilience** (withstanding substantive challenge without artificial accommodation); **adaptability** (finding and resolving genuine dissonance, and abandoning a hypothesis if truth requires it); **discriminating power** (telling competing accounts apart, including against this one). Chapter 17 gives a worked example in the refinement of the book's own reading of darkness. **Status:** methodological principle.
+
+**Maturity.** From revision 2.9 the book uses a second label beside status. A claim's **maturity** says how far it has travelled through the author's review: *author-adopted* (explicitly adopted), *author candidate* (accepted for review), or *proposed* (articulated, usually by an assistant working from the author's direction, and awaiting review of its wording). The author's policy is that the book is a living representation of current understanding, so it includes unreviewed proposals, open questions and rejected readings, each labelled. Inclusion is not adoption. Status says what kind of claim something is; maturity says how settled the author's decision on it is; neither says it is true.
+
 ## What this chapter establishes
 
 - Description underdetermines ontology; behavioural knowledge is genuine but not knowledge of intrinsic nature.
@@ -228,6 +249,7 @@ An absence can mean four things: an observation **not yet made**; one **sought b
 - Proof is bounded warrant yielding a coherence factor; coherence is not truth, and disciplined confidence is the posture.
 - Creaturely access runs through consequential relations; deductive proof and empirical warrant differ; no account has exhaustive ontological proof.
 - Evidential symmetry: seven propositions kept apart; operation is not origination; absence counts only under three conditions.
+- Truth governs the purpose of inquiry and coherence its pursuit; current inaccessibility is not intrinsic inaccessibility; commitment without entrenchment; maturity is labelled separately from status, and inclusion is not adoption.
 
 ---
 
@@ -488,6 +510,8 @@ Three things are distinguished from it. **Cadence** is the ordered pattern of oc
 
 Created things persist within equivalence classes and wear out like a garment; God's sameness is underived, since he is not a configuration. Whether a *person's* identity is an equivalence class of bodily configuration is a further question, answered no in Chapters 12 and 15.
 
+The author refined this in December 2026 (author-adopted). First, succession is not originated by the first creative act: Genesis 1:1 establishes the physical order, but it does not say when physical temporality began, and the ordering of before and after is prior to every measurement of it. Divine and angelic activity may have succession without being timed by physical clocks; this neither binds God to a created clock nor gives any duration to anything before creation. Second, Genesis distinguishes two moments in the provision of measurable time: on the first day light and darkness are named Day and Night and "the evening and the morning were the first day" (Genesis 1:5); on the fourth the lights are appointed "for signs, and for seasons, and for days, and years" (1:14). How the first days were measured is not said, and the book does not infer from that silence that they were not days. Third, measurable time is a divine provision for finite creatures, set in place before they needed it: anticipatory coherence (Chapter 4), concerning the whole creation, with no exclusive purpose claimed. **Status:** scriptural/theological constraint and ontological inference (author's interpretation).
+
 ## What this chapter establishes
 
 - Identity of kind is the relevant equivalence class judged by reachable futures; invariants certify it; individual continuity requires lineage and is open physically.
@@ -570,7 +594,7 @@ Follow the light from the stone through the three creative acts. In the physical
 > `So shall my word be that goeth forth out of my mouth: it shall not return unto me void, but it shall accomplish that which I please, and it shall prosper in the thing whereto I sent it.`
 > *Isaiah 55:11*
 
-Isaiah's image is physical rain; its subject is God's word. Paul traces sending, preaching, hearing and believing (Romans 10:14-17). The form is that of something made available, carried and received. On Chapter 1's four relations, this is at least a **structural analogy**; whether created consequence was also designed to **represent** how God's word works is a question about creation's purpose (Chapter 16). It is not identity: God's word is not a physical signal, and faith is not the absorption of light.
+Isaiah's image is physical rain; its subject is God's word. Paul traces sending, preaching, hearing and believing (Romans 10:14-17). The form is that of something made available, carried and received. On Chapter 1's four relations, this is at least a **structural analogy**; whether created consequence was also designed to **represent** how God's word works is a question about creation's purpose (Chapters 17 and 18). It is not identity: God's word is not a physical signal, and faith is not the absorption of light.
 
 ## What this chapter establishes
 
@@ -943,6 +967,8 @@ The image of God has been read as reason, moral capacity, dominion, relationship
 
 Addressed to Israel, the verse reveals a pattern for personal identity: what makes a person *this* person is not finally a configuration of dust but being known, called and named by God.
 
+The image also has a destination. Scripture states God's purpose for his people as conformity "to the image of his Son" (Romans 8:29), and calls Christ "the image of the invisible God" (Colossians 1:15). Humanity was made *in* the image; Christ *is* the image. Chapter 16 follows that line from the image given, through the image turned in the Fall, to the image made visible in Christ and the transformation of persons toward him.
+
 ## The image and the making of futures
 
 Exodus 31:1-5 says God filled Bezaleel "to devise cunning works": to design. The author proposes **human anticipatory coherence** as a finite, derivative expression of the image: conceiving a future, understanding what it requires, reasoning back to enabling conditions, establishing capabilities and constraints, realising progressively, evaluating and refining (compare Luke 14:28-30). Animals plan: scrub jays cache food where they will be hungry next morning, apes keep tools for later use, rhesus monkeys behave as though they know when their memory is weak. What is proposed as distinctive is anticipation held in concepts, communicable, oriented to the coherence of the whole, and above all **accountable**: being addressed by God and answerable for one's ends, the mark not treated as a matter of degree (Jeremiah 8:7). Three coherences are distinguished: **ontological** (reality's constitution), **epistemological** (understanding) and **moral** (right orientation); consistency is not goodness. **Status:** the author's theological proposition; the animal observations are empirical.
@@ -1085,7 +1111,7 @@ Misalignment alone is not the whole of corruption: growing creatures depart from
 > `But exhort one another daily, while it is called To day; lest any of you be hardened through the deceitfulness of sin.`
 > *Hebrews 3:13*
 
-> `Then when lust hath conceived, it bringeth forth sin: and when sin is finished, it bringeth forth death.`
+> `Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death.`
 > *James 1:15*
 
 Chapter 6 helps in two of Chapter 1's senses. As **structural analogy**: the past persisting in present configuration, narrowing what is next, has the same form in the bent paper clip and in a habit of deceit. As **causal connection**: sin belongs to persons in relation to God and is no configuration of the substrate, but its embodied consequences are real configurations, carried in dispositions, body and relations. Corruption works with the grain of a relational world against the purpose for which it was made.
@@ -1104,7 +1130,7 @@ Scripture voices suffering without denying creation's goodness ("My God, my God,
 
 **Limitation is not corruption.** Finitude (sleep, partial knowledge, location, dependence) is good creaturehood, which Genesis calls very good. If every limit were evil, salvation would mean ceasing to be a creature; if corruption were collapsed into limitation, death, cruelty and injustice would be softened into mere finitude.
 
-**Darkness, again.** The darkness of Genesis 1:2 is not evil. Moral darkness is not a created substance but *hiddenness turned to disorder*: the created capacity for concealment seized for evasion and deceit (John 3:19).
+**Darkness, again.** The darkness of Genesis 1:2 is not evil. Moral darkness is not a created substance but *hiddenness turned to disorder*: the created capacity for concealment seized for evasion and deceit (John 3:19). Chapter 17 examines this further. Two things hold firm: darkness is not evil as such (God makes darkness "his secret place", Psalm 18:11, and gives the night to the beasts, Psalm 104:20); and moral darkness is, on the text's own terms, concealment (the evildoer avoids the light "lest his deeds should be reproved", John 3:20). That moral darkness is the *same* darkness as Genesis 1's, misused, is a stronger claim: the book's interpretation, kept beside other candidates. The most promising treats darkness at every level as non-manifestation, what is not available to be met, without making the levels one thing.
 
 **Remembrance.** What holds a people aligned over time? Scripture insists on remembrance: Passover, memorial stones, feasts, the retold exodus, the Lord's Supper (Luke 22:19). In the book's terms, remembrance is how a people keeps carrying what was given, so that what God did is received again in each generation. Forgetting is an ordinary road into drift.
 
@@ -1172,7 +1198,7 @@ In the ordinary case death is corruption prevailing over a creature that cannot 
 
 ## Restored alignment can be higher than before
 
-Offered as theological and pastoral reflection, not binding doctrine and not a claim that evil was necessary: untested innocence is real goodness but unowned. Disorder exposes what was hidden; truthfully faced, repented of and repaired, it can yield alignment that is conscious, tested, chosen and humbler, as in a marriage rebuilt or a faith come through doubt. Restoration does not erase history: forgiveness changes what can follow from a wrong without undoing every effect, and wound and repair remain part of the story (Hebrews 12:11; Romans 5:3-4).
+Offered as theological and pastoral reflection, not binding doctrine and not a claim that evil was necessary: untested innocence is real goodness but unowned. Disorder exposes what was hidden; truthfully faced, repented of and repaired, it can yield alignment that is conscious, tested, chosen and humbler, as in a marriage rebuilt or a faith come through doubt. Restoration does not erase history: forgiveness changes what can follow from a wrong without undoing every effect, and wound and repair remain part of the story (Hebrews 12:11; Romans 5:3-4). Paul's sentence does not end at verse 4: "hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us" (Romans 5:5). Hope's ground is the love already poured out, not the endurance; Chapter 16 quotes the whole passage.
 
 Four clarifications. First, disorder is not good in itself; God redeems evil that occurred, a greater claim than that evil was needed. Second, restoration is costly; at creation's scale it cost the Cross, foreordained "before the foundation of the world" (1 Peter 1:20), which the author reads as a real commitment made before creation concerning an event within its history, a decision rather than a forecast. Third, freedom is for love and trust, not a licence; faith must be a genuine, willing response, however the traditions describe the freedom involved. Fourth, freedom never required actualised evil: before the Fall the command and the possibility of disobedience were real (Genesis 2:16-17), yet creation was "very good" (Genesis 1:31). **Status:** scriptural constraint (inference from the text).
 
@@ -1180,9 +1206,9 @@ Four clarifications. First, disorder is not good in itself; God redeems evil tha
 
 The hope is consummation, not mere return to Eden: death "swallowed up in victory" (1 Corinthians 15:54). Judgment belongs to it; without judgment redemption would be sentimental (Matthew 25:46). Such judgment does not depend on what a damaged record can establish. Created order carries every act's consequences but not every act's provenance; God knows the whole history of each act, its intention, circumstances, effects and responsibility, which is why his judgment can be just where human courts fail. Greater material damage is not by itself greater guilt.
 
-Between Christ's resurrection and the renewal of all things, the gathered people of God, in concrete local assemblies, can be real if imperfect places where restored relation becomes visible: truth spoken and received, wrongs confessed and forgiven, remembrance kept. The book attempts no doctrine of the church.
+Between Christ's resurrection and the renewal of all things, the gathered people of God, in concrete local assemblies, can be real if imperfect places where restored relation becomes visible: truth spoken and received, wrongs confessed and forgiven, remembrance kept. The book attempts no doctrine of the church. Chapter 16 considers how that foretaste bears witness: how the life of Jesus is "made manifest in our mortal flesh" (2 Corinthians 4:11), in persons and in churches, beside the spoken word and not in place of it.
 
-The final answer to corruption is not a better ontology but the Lord who creates, judges, redeems and renews. What the ontology can show is that this hope concerns the world we inhabit.
+The final answer to corruption is not a better ontology but the Lord who creates, judges, redeems and renews. What the ontology can show is that this hope concerns the world we inhabit. The next chapter follows the purpose restoration serves into the lives of persons, conformity to the image of God's Son; Chapter 17 asks about the light in which such lives are seen and the darkness it shines in.
 
 ## What this chapter establishes
 
@@ -1193,7 +1219,344 @@ The final answer to corruption is not a better ontology but the Lord who creates
 
 ---
 
-# Chapter 16: One World, Many Kinds
+# Chapter 16: Conformed to the Image of His Son
+
+Many Christians can name someone who made the gospel believable to them before they could have explained it: a patient grandmother in long illness, a colleague who told the truth when it cost him. Nobody had to be told that something was different about them. It could be seen, and when the words came later, they fitted what had been seen.
+
+That raises a question the book has not yet asked directly. Chapter 15 showed that restoration is God's act and that what is restored in persons is the image itself. But restoration toward *what*? What is God doing in a person between new birth and resurrection, and why should it be visible to anyone else? This chapter answers from Scripture first, tracing one line: the image given and turned, the image made visible in Christ, spiritual birth, present transformation, witness, and glory still to come.
+
+**A note on maturity.** Much of this chapter is stated in Scripture or inferred from it, and it says which. Some of it is newer: proposals the author made in December 2026, recorded in the project's model and not yet reviewed in their exact wording. Their **maturity** is *proposed*. Maturity (Chapter 2) is separate from status: status says what kind of claim something is; maturity says how settled the author's decision on it is. Including a proposal is not adopting it.
+
+## The purpose God has stated
+
+> `And we know that all things work together for good to them that love God, to them who are the called according to his purpose. For whom he did foreknow, he also did predestinate to be conformed to the image of his Son, that he might be the firstborn among many brethren. Moreover whom he did predestinate, them he also called: and whom he called, them he also justified: and whom he justified, them he also glorified.`
+> *Romans 8:28-30*
+
+Two things in this passage must be held apart. The first is a **purpose with a named outcome**: conformity "to the image of his Son", with a further end, "that he might be the firstborn among many brethren". God's intention is a family resembling its head, not isolated individuals improved in private, and the "good" of verse 28 is defined by verse 29. The second is **how** foreknowing and predestining operate: what "foreknow" includes and how divine purpose relates to human choice. The traditions have long disagreed on this in good faith. A purpose can be stated with complete clarity while the manner of its fulfilment is left open. **Status:** scriptural/theological constraint (the purpose); open question (the mechanism of predestination), not decided here.
+
+## The image given, turned and made visible
+
+> `And God said, Let us make man in our image, after our likeness: and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth. So God created man in his own image, in the image of God created he him; male and female created he them.`
+> *Genesis 1:26-27*
+
+Chapter 12 read the image as a status and a calling. This chapter adds that the image is, from the start, a *relation to a pattern*: to be made "in" an image is to be made with reference to something beyond oneself.
+
+Chapter 14 showed that the Fall corrupted the orientation of B3 capabilities without removing them. Scripture is careful on both sides. The image persists: "in the image of God made he man" (Genesis 9:6) still protects human life after the flood. But a fallen likeness is passed on with it:
+
+> `And Adam lived an hundred and thirty years, and begat a son in his own likeness, and after his image; and called his name Seth:`
+> *Genesis 5:3*
+
+The image of God remains, carried by a fallen line. **Status:** scriptural/theological constraint (the image persists); interpretation (Genesis 5:3 as a deliberate echo of 1:26).
+
+The New Testament names the original after which the image was made:
+
+> `Who is the image of the invisible God, the firstborn of every creature:`
+> *Colossians 1:15*
+
+Humanity was made *in* the image; Christ *is* the image. That one preposition marks the Creator–creature distinction, and it is why the conformity of Romans 8:29 never becomes identity. The believer is conformed to the Son and does not become the Son.
+
+> `And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.`
+> *John 1:14*
+
+The Incarnation is an **embodied revelation**, of God and of sinless humanity at once: Christ declares the invisible God (John 1:18), and he is truly human, "in all points tempted like as we are, yet without sin" (Hebrews 4:15). He is the exemplar of the image and, through God's work, the means by which others are conformed to it. **Status:** scriptural/theological constraint (inference). **Maturity:** proposed.
+
+That draws attention to the whole of Christ's earthly life, not only its last week. Of the hidden years Scripture says one thing: "Jesus increased in wisdom and stature, and in favour with God and man" (Luke 2:52). A sinless human life was being lived among ordinary neighbours; its significance is distinct from, and inseparable from, his death and resurrection. The book does not invent what those years contained, and makes no claim about the biology of the Incarnation: Scripture establishes a supernatural conception without describing its mechanism. **Status:** open question (the significance of the whole life); speculation about its details not adopted.
+
+## Born from above
+
+> `Jesus answered and said unto him, Verily, verily, I say unto thee, Except a man be born again, he cannot see the kingdom of God. Nicodemus saith unto him, How can a man be born when he is old? can he enter the second time into his mother's womb, and be born? Jesus answered, Verily, verily, I say unto thee, Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God. That which is born of the flesh is flesh; and that which is born of the Spirit is spirit.`
+> *John 3:3-6*
+
+Spiritual birth is real, neither a second physical birth nor only a figure of speech. It belongs to the spiritual order, prior in being and purpose, not to the created runtime order of the substrate; it is not a configuration of matter. **Status:** scriptural/theological constraint.
+
+Scripture describes what begins at that birth in at least three ways: **restoration** of the image (Colossians 3:10); **new creation**, "if any man be in Christ, he is a new creature" (2 Corinthians 5:17); and **adoption**, from servant to son and heir, sealed by "the Spirit of his Son… crying, Abba, Father" (Galatians 4:6). Union with Christ runs through all three. They are related and not obviously identical: restoration suggests what was there is brought back, new creation something that was not there, adoption a change of standing rather than of constitution. The book records how they relate as an open question, and holds firmly that all are God's work, none is the creature's achievement, and none makes the creature divine.
+
+> `Whereby are given unto us exceeding great and precious promises: that by these ye might be partakers of the divine nature, having escaped the corruption that is in the world through lust.`
+> *2 Peter 1:4*
+
+"Partakers of the divine nature" is Scripture's own phrase. Eastern traditions read it as *theosis*, participation in God's life and energies while his essence remains beyond every creature; Western traditions more often as moral likeness and communion through the Spirit. Every reading keeps the line the book keeps: the creature shares in God's life by grace and never becomes God in essence.
+
+## Ontological healing
+
+> `But we all, with open face beholding as in a glass the glory of the Lord, are changed into the same image from glory to glory, even as by the Spirit of the Lord.`
+> *2 Corinthians 3:18*
+
+> `My little children, of whom I travail in birth again until Christ be formed in you,`
+> *Galatians 4:19*
+
+Three features matter for an ontology. The change is **progressive**, "from glory to glory", which fits Chapter 6's account of a person as a history-bearing reality. It is **of the person**, not only of behaviour: "be ye transformed by the renewing of your mind" (Romans 12:2), "until Christ be formed in you". Imitation is real and commanded (1 Peter 2:21), but imitation alone could be performance. And it is **God's**, "even as by the Spirit of the Lord", though the person is not passive; "he which hath begun a good work in you will perform it" (Philippians 1:6).
+
+The book names this **ontological healing**: the progressive transformation of the person, by God, toward conformity to Christ. "Ontological" because what is healed is what the person *is*; "healing" because what is undone is the real wound of Chapter 14. Its limits matter as much as its meaning. It may have emotional, relational, cognitive and bodily consequences, but it is **not** a promise of physical healing in this life (Paul kept his "thorn in the flesh", 2 Corinthians 12:7-9), and the book identifies **no** mechanism of it in the nervous system or the substrate. The connection between spiritual reality and embodied life is causal and consequential, and how it works is open. **Status:** working definition. **Maturity:** proposed.
+
+## Made manifest in mortal flesh
+
+> `But we have this treasure in earthen vessels, that the excellency of the power may be of God, and not of us. We are troubled on every side, yet not distressed; we are perplexed, but not in despair; Persecuted, but not forsaken; cast down, but not destroyed; Always bearing about in the body the dying of the Lord Jesus, that the life also of Jesus might be made manifest in our body. For we which live are alway delivered unto death for Jesus' sake, that the life also of Jesus might be made manifest in our mortal flesh.`
+> *2 Corinthians 4:7-11*
+
+This is the chapter's hinge. Present mortal life, under the pressure of a fallen world, is the arena in which the life of Jesus becomes visible, not by escaping weakness but through "earthen vessels", so that the power is seen to be God's.
+
+## Six principles of witness from being
+
+The author proposed six principles in December 2026. Each is given with its ground, what it does not claim, and its status. All six are of *proposed* maturity.
+
+1. **Influence from being.** Influence comes not only from what a person intends or accomplishes but from the coherence of what they are. Peter expects husbands who "obey not the word" to be won "without the word" by the manner of life (KJV "conversation") they behold (1 Peter 3:1-2). Christ is the unique and supreme case. *Not claimed:* a quantified supernatural mechanism; ordinary influence is real without being miraculous. **Status:** ontological inference (theological).
+2. **Recognition through what remains of the image.** Someone meeting a greater coherence may recognise it before it is explained, because their own created constitution, the image turned but not removed, answers to it. Paul commends himself "by manifestation of the truth… to every man's conscience" (2 Corinthians 4:2), and conscience bears witness even in those without the law (Romans 2:14-15). *Not claimed:* that recognition is acceptance (light can be recognised and hated, John 3:19-21), that it cannot be blocked ("the god of this world hath blinded the minds", 2 Corinthians 4:4), or that it is the Spirit's conviction (John 16:8) or produces new birth. It is not a proved psychological process. **Status:** RS working hypothesis (theological, not a claim about the substrate).
+3. **Conformity as transformation.** Conformity to Christ is the transformation of the person by God toward intended created coherence, not merely the reproduction of behaviour (above). **Status:** scriptural/theological constraint (inference).
+4. **Transformation that reaches others.** A transformed person's capacity to manifest truth may grow, and with it their effect on the setting in which others meet it: "a sweet savour of Christ", life to some and death to others (2 Corinthians 2:14-16). *Not claimed:* that transformation transmits regeneration, salvation or divinity. "God gave the increase" (1 Corinthians 3:6-7). What may propagate is the setting: the visibility of truth and the credibility of the words. **Status:** RS working hypothesis (theological, not a claim about the substrate).
+5. **Corroboration that can be seen.** A transformed life makes the consequences of scriptural truth visible: "ye are our epistle… known and read of all men" (2 Corinthians 3:2-3); servants "adorn the doctrine" (Titus 2:10). *Not claimed:* that Scripture's truth depends on anyone's witness. Experience corroborates; it does not prove (Chapter 2). The author's image: Scripture is the riverbanks, giving the course its direction and bounds; transformation is the river flowing within them. The image is bounded, since a river neither lives nor chooses. **Status:** ontological inference (theological).
+6. **The ground of witness.** The manifestation of Christ in mortal existence underlies Christian witness; proclamation and good works articulate and extend it without replacing it, and it does not replace them. Persons and churches are light: "A city that is set on an hill cannot be hid" (Matthew 5:14), and Jesus prays that his people's unity will show "that thou hast sent me" (John 17:21). **Status:** ontological inference (theological).
+
+**A recorded dissonance.** The sixth principle meets a text that seems to pull against it:
+
+> `How then shall they call on him in whom they have not believed? and how shall they believe in him of whom they have not heard? and how shall they hear without a preacher? And how shall they preach, except they be sent? as it is written, How beautiful are the feet of them that preach the gospel of peace, and bring glad tidings of good things! But they have not all obeyed the gospel. For Esaias saith, Lord, who hath believed our report? So then faith cometh by hearing, and hearing by the word of God.`
+> *Romans 10:14-17*
+
+If "foundation" meant that faith ordinarily arises by watching lives rather than hearing the word, the principle would contradict Romans 10. The coherence assessment found one consistent reading: transformed existence grounds the *integrity and credibility* of witness, the reason the words are not hollow; it is not a rival route by which faith arises. Paul holds the two together:
+
+> `For our gospel came not unto you in word only, but also in power, and in the Holy Ghost, and in much assurance; as ye know what manner of men we were among you for your sake.`
+> *1 Thessalonians 1:5*
+
+Whether that reading is what the author intends is left for the author. Two further boundaries: spiritual birth remains God's work whatever the quality of the witness; and the church's present witness within a fallen creation is not the future renewal of creation.
+
+**What the principles add up to.** Something real is formed, manifested, carried and received: God forms Christ in a person; the formation becomes manifest in mortal flesh; it reaches others; it is received or refused by conscience; and proclamation names what has been seen. That is the T-C-R grammar of Chapter 7 recurring as a **structural analogy**. It is not a claim that grace is a physical process, that holiness travels through the substrate, or that witness can be engineered. "What hast thou that thou didst not receive?" (1 Corinthians 4:7).
+
+## From tribulation to hope
+
+The author's earlier paper *From Tribulation to Hope* survives only in the author's account of 19 December 2026; its proposals are held as such. Chapter 15 cited verses 3–4; the passage is quoted whole here because verse 5 changes how the rest is read:
+
+> `Therefore being justified by faith, we have peace with God through our Lord Jesus Christ: By whom also we have access by faith into this grace wherein we stand, and rejoice in hope of the glory of God. And not only so, but we glory in tribulations also: knowing that tribulation worketh patience; And patience, experience; and experience, hope: And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us.`
+> *Romans 5:1-5*
+
+The standard glosses of the Greek: **tribulation** (*thlipsis*), pressure or affliction; **patience** (*hypomonē*), steadfast endurance under a load; **experience** (*dokimē*), tested and proven character; **hope** (*elpis*), confident expectation of what God has promised. (The Ed project has not yet examined the Greek of this passage.)
+
+Three features are easily missed:
+
+- **The subject is the justified.** The sequence describes what tribulation works in those who already stand in grace, not what suffering does to people in general, which is often bitterness.
+- **Hope comes before the sequence as well as after it.** Verse 2 already rejoices "in hope of the glory of God"; the sequence proves and deepens a hope already given.
+- **The ground of hope is not the sequence.** Hope does not shame "*because* the love of God is shed abroad in our hearts". The causal direction runs from God's gift to hope's security, not from endurance to God's love. Any account that reverses this has gone wrong.
+
+**Status:** scriptural/theological constraint (the sequence, its scope and its ground). **Maturity:** proposed.
+
+**What the sequence does not say.** Suffering is not good in itself, is not required in every case, and is not an automatic means of transformation: chastening yields fruit "unto them which are exercised thereby" (Hebrews 12:11). Gifts are not payment for pain. Scripture distinguishes trial and testing, tribulation, a Father's discipline, persecution, ordinary pressure, and avoidable harm; what it says of one does not automatically apply to another. And nothing here implies a duty to remain in abusive or dangerous circumstances. Paul escaped danger when he could (Acts 9:23-25). Endurance in faith is not submission to harm.
+
+**Endurance and receiving.** The author's paper proposed that endurance in faith may prepare a person to *receive* God's gifts, promises, joy and thanksgiving. Texts do set endurance before receiving: "ye have need of patience, that, after ye have done the will of God, ye might receive the promise" (Hebrews 10:36); "when he is tried, he shall receive the crown of life" (James 1:12). But they are promissory and often eschatological, and they stand beside texts that keep gifts as gifts:
+
+> `Every good gift and every perfect gift is from above, and cometh down from the Father of lights, with whom is no variableness, neither shadow of turning.`
+> *James 1:17*
+
+The proposal's best footing is Hebrews 12:10, where chastening makes a person "partakers of his holiness", a change in the receiver. But "capacity to receive" is the hypothesis's wording, not Scripture's. **Status:** RS working hypothesis (theological, not a claim about the substrate). **Maturity:** proposed. A person whose hope has been proved may then manifest *received* love in ordinary life, which connects the sequence to the witness above: "Rejoicing in hope; patient in tribulation; continuing instant in prayer" (Romans 12:12).
+
+## Healing within the conditions we live in
+
+> `But unto you that fear my name shall the Sun of righteousness arise with healing in his wings; and ye shall go forth, and grow up as calves of the stall.`
+> *Malachi 4:2*
+
+The verse invites reflection on healing and flourishing *within* creaturely conditions, not only after them. Two cautions: "Sun"/"Son" is an English coincidence (the Hebrew is *shemesh*, the sun), so hearing Christ here is a canonical reading, not a feature of the word; and the calves are no proof about animal health. What the healing includes now, and what it awaits, is an **open question**. **Maturity:** proposed.
+
+## Glory still to come
+
+> `Beloved, now are we the sons of God, and it doth not yet appear what we shall be: but we know that, when he shall appear, we shall be like him; for we shall see him as he is. And every man that hath this hope in him purifieth himself, even as he is pure.`
+> *1 John 3:2-3*
+
+The present change comes by beholding "as in a glass"; its completion by seeing him "as he is". It includes the body, "fashioned like unto his glorious body" (Philippians 3:21), which is why Scripture's hope is not souls escaping matter. And glory does not erase the creature: the glorified are *like* him, not him. The Creator–creature distinction is not a stage glory leaves behind; it is the shape of the relationship glory completes.
+
+## Where this sits in the ontology
+
+- **The creative acts.** Conformity concerns B3. Transformation is God's re-orientation of B3 capabilities toward their pattern: not a fourth creative domain, and not B3 repairing itself.
+- **Spiritual order and substrate.** New birth and transformation belong to the spiritual order. They are not configurations of the relational substrate, which is created, non-conscious and not spiritual. The connection with embodied life is causal and consequential; its mechanism is open.
+- **The grammar.** Forming, manifesting, carrying and receiving recur in witness as a structural analogy, not an identity and not an explanation of grace.
+
+## What this chapter establishes
+
+- God's stated purpose for his people is conformity to the image of his Son (scriptural); how predestination operates is left open.
+- The image persists after the Fall, is shown in Christ, who *is* the image, and is restored by God, without the creature ever becoming God.
+- Ontological healing names the progressive transformation of the person; it promises no physical cure and identifies no mechanism.
+- Six principles describe witness from transformed being; all are proposed, two are working hypotheses, and the sixth carries a recorded dissonance with Romans 10:17.
+- In Romans 5, hope's ground is God's love already given, not endurance; suffering is not good in itself, and endurance never means remaining in harm.
+
+---
+
+# Chapter 17: Light Out of Darkness
+
+Walk into a familiar room at night. The chair is where it always is. When you find the switch, the light does not make the chair; it makes the chair *manifest*: visible, locatable, available to you. Darkness did not remove the chair. It left it without anything by which you could meet it.
+
+That holds most of this chapter's questions. What is darkness: a thing, a condition, an absence, a concealment? What does light do? And why does Scripture speak of light and darkness in two registers at once: the light commanded on the first day and the light of the knowledge of God's glory in the face of Jesus Christ; the darkness on the deep and the darkness men love because their deeds are evil? Chapter 1 began to answer: the same word is not the same thing, and the darkness of Genesis 1:2 is real and not evil. This chapter, following the author's direction of December 2026 and the independent Hebrew research of the Ed project, goes further. Much of it is hypothesis, and it says so at each step.
+
+## Four levels, kept apart
+
+"Light" and "darkness" are used at four levels:
+
+- **Physical:** sunlight and lamplight; night and the dark of a cave.
+- **Epistemic:** knowing and not knowing; what is disclosed and what is hidden.
+- **Moral:** good and evil, truth and deceit: "men loved darkness rather than light, because their deeds were evil".
+- **Divine glory and hiddenness:** "God is light"; and the thick darkness in which he dwells.
+
+The levels are connected, which is why one vocabulary serves them all. They are not identical, and treating them as one causes most of the confusions below. Every claim in this chapter says which level it concerns.
+
+## The God who commanded the light
+
+> `For God, who commanded the light to shine out of darkness, hath shined in our hearts, to give the light of the knowledge of the glory of God in the face of Jesus Christ.`
+> *2 Corinthians 4:6*
+
+Paul sets the command of Genesis 1:3 beside God's shining "in our hearts". The same God does both; the same word names both; and in each, light comes where there was darkness, by God's command, and makes something manifest. That correspondence is explicit. **Status:** scriptural/theological constraint.
+
+The "heart" is not mainly the seat of feeling. Ed read all 853 occurrences of the Hebrew words for heart (לב, לבב) and concluded that they name "what is inside: of a person, where one understands, wills and feels". Light shining in the heart "to give the light of the knowledge" is an illumination of the whole inner person, understanding included. (Ed has not yet studied the Greek *kardia*.)
+
+What the text does not say is what *kind* of correspondence joins the two acts. Two questions must be separated.
+
+**The direction of language.** Paul uses visible light to speak of an illumination no one could see from outside. That is the ordinary direction of metaphor, from the familiar to the less familiar: "I see what you mean".
+
+**The direction of being.** The author proposes that the direction of being may run the other way. On the book's premise the spiritual order is prior in being and purpose, and created order represents it by design (Chapter 1). If so, created light may have been constituted *in order to* represent the spiritual reality Paul describes. The book calls this a **designed representation**. The first day's light would then be the copy, made to show forth an original prior to it.
+
+The directions are distinct and neither entails the other. Figurative language does not make its referent unreal, and borrowing a word does not prove the thing borrowed from was designed for it. **Status:** that the directions are distinct, ontological inference; that physical light is a designed representation of a prior spiritual reality, RS working hypothesis. **Maturity:** proposed.
+
+### Why language alone cannot settle it
+
+If God made human understanding in view of the realities it was meant to grasp (Chapter 4's anticipatory coherence), it is no accident that light is the natural word for illumination: eye, language and light would have been fitted to one another and to the spiritual reality from the start, and the two directions would coincide. But a purely linguistic account, that embodied creatures think of knowing as seeing, explains the same pattern without design. Both accounts predict the words, so the words cannot decide between them. Three discriminators could:
+
+- **Explicit texts.** Scripture says that created things disclose God (Romans 1:20; Psalm 19:1-4), and in one case that an earthly thing was made after a heavenly pattern (Hebrews 8:5). Does it say anything comparable about light?
+- **The language of "true".** John calls Christ "the true Light" (John 1:9). Hebrews uses the same Greek adjective for the heavenly original of which the earthly tabernacle is "the figure": "the true tabernacle, which the Lord pitched, and not man" (Hebrews 8:2). If Scripture consistently calls the prior reality "true" and the earthly one its figure, John's phrase would suggest that created light is the figure. This is a real discriminator, untested until Ed studies the Greek.
+- **Many relations at once.** Light discloses, gives life, guides, exposes and glorifies. A correspondence carrying many independent relations is more plausibly designed, though a rich metaphor can carry many too.
+
+**Status:** methodological proposal; none yet applied.
+
+## A pattern shown in the mount
+
+> `Who serve unto the example and shadow of heavenly things, as Moses was admonished of God when he was about to make the tabernacle: for, See, saith he, that thou make all things according to the pattern shewed to thee in the mount.`
+> *Hebrews 8:5*
+
+Here, for one case, is everything the proposal needs: a heavenly reality prior in being; an earthly structure made later; a designer who showed the pattern; a direction ("the example and shadow of heavenly things"; "the figures of the true", Hebrews 9:24); and a purpose. So **designed representation is a real relation in Scripture's account**, not a modern imposition. **Status:** scriptural/theological constraint.
+
+It does not follow that everything in creation is such a representation, or that light is. Moving from one structure explicitly so described to all structures changes the scope of the claim; the coherence assessment marked that inference invalid. Hebrews 8:5 is a precedent, not a proof. **Status:** rejected (the generalisation).
+
+The book's broader premise rests on texts about creation as a whole:
+
+> `For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made, even his eternal power and Godhead; so that they are without excuse:`
+> *Romans 1:20*
+
+So there are two strengths of designed representation. **General:** creation as a whole is made to disclose its Maker. **Specific:** a particular earthly thing made after a particular heavenly pattern. Whether light is a *specific* representation is exactly the open question.
+
+### Six relations, not four
+
+Chapter 1 kept four relations apart. This chapter refines them to six, removing nothing:
+
+1. **Linguistic metaphor:** one thing described in terms of another; direction from familiar to less familiar.
+2. **Structural analogy:** a likeness of relations between different kinds of thing.
+3. **Typology:** a person, event or institution anticipating a later fulfilment, with Scripture warranting the link.
+4. **Designed representation:** a created form constituted to show something of another reality; directional; needs evidence of design; general or specific.
+5. **Causal or consequential connection:** influence or dependence beyond resemblance, as between an embodied act and its moral reality.
+6. **Ontological identity:** two things across categories being the same kind of thing. Rejected.
+
+They are not exclusive: the tabernacle is both typology and designed representation, and light may be metaphor, analogy and designed representation at once. But no relation may be inferred from another. Shared structure does not show identity; resemblance does not show design; design does not show a common mechanism. **Status:** ontological inference (refines Chapter 1). **Maturity:** proposed.
+
+## The appearance of the likeness of the glory
+
+> `And above the firmament that was over their heads was the likeness of a throne, as the appearance of a sapphire stone: and upon the likeness of the throne was the likeness as the appearance of a man above upon it. And I saw as the colour of amber, as the appearance of fire round about within it, from the appearance of his loins even upward, and from the appearance of his loins even downward, I saw as it were the appearance of fire, and it had brightness round about. As the appearance of the bow that is in the cloud in the day of rain, so was the appearance of the brightness round about. This was the appearance of the likeness of the glory of the LORD. And when I saw it, I fell upon my face, and I heard a voice of one that spake.`
+> *Ezekiel 1:26-28*
+
+Ezekiel does not say "This was the LORD", but "the *appearance* of the *likeness* of the *glory* of the LORD": three steps of distance. Two things hold together. He reports a **real encounter**: he fell on his face and heard a voice, so the layered language is not a sign that nothing was there. And the language **marks the distance**: the appearance is not the glory, and the glory is not God in his essence. Likeness is not identity. Reading the figure "as the appearance of a man" as the pre-incarnate Christ is a canonical interpretation, not explicit in Ezekiel. **Status:** scriptural/theological constraint (real encounter through marked likeness); interpretation (the identification).
+
+Scripture's last book closes the circle: "the city had no need of the sun… for the glory of God did lighten it, and the Lamb is the light thereof" (Revelation 21:23). If the proposal is right, that is what a designed representation's completion looks like: the figure gives way to what it figured. The fit is a coherence observation, not evidence.
+
+## Light that belongs to the first creative act
+
+> `And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters. And God said, Let there be light: and there was light. And God saw the light, that it was good: and God divided the light from the darkness. And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day.`
+> *Genesis 1:2-5*
+
+There is no *bara* in verse 3, and Ed confirms that none of the three verbs of making is used there. The author's reading: the physical capability for light belongs to **B1**, introduced in Genesis 1:1, and verse 3 describes its **manifestation**, not a further introduction of capability. That is the author's interpretation within the three-act reading, not something the verb proves. **Status:** scriptural/theological constraint (author's interpretation). **Maturity:** author-adopted (9 December 2026).
+
+*How* God manifested light is **open**. The picture of switching on a bulb by supplying energy to a filament is an illustration, not a proposed mechanism; no source, energy budget or process is adopted. The Vilna Gaon's commentary on Genesis 1:3 is noted as a line of historical inquiry, not an authority.
+
+The fourth day's lights are the מאורות, the *givers of light*: light first, its bearers later, appointed "for signs, and for seasons, and for days, and years" (Genesis 1:14). The author reads measurable time as a provision for finite creatures, set in place before they needed it (Chapter 6). **Maturity:** author-adopted.
+
+## What Scripture says about darkness
+
+Ed read every verse with the Hebrew words for light and darkness (121 with אור, 80 with חשך, and 49 with the lesser words), without consulting any theory of light or this book's hypothesis. Ed's findings constrain the book, not the reverse. Its plain meanings: **אור**, "brightness, by which things can be seen"; **חשך**, "obscurity, where there is too little light to see by". But the verses say more than "absence". Darkness is divided from light and *named* (Genesis 1:5); given a place and a border:
+
+> `Where is the way where light dwelleth? and as for darkness, where is the place thereof, That thou shouldest take it to the bound thereof, and that thou shouldest know the paths to the house thereof?`
+> *Job 38:19-20*
+
+and created, in the only verse where either noun is the object of a verb of making:
+
+> `I form the light, and create darkness: I make peace, and create evil: I the LORD do all these things.`
+> *Isaiah 45:7*
+
+(Ed found that רע here, "evil", means adversity, the opposite of peace, not moral wrongdoing.)
+
+Ed also listed what goes **beyond** the verses: that the darkness of Genesis 1:2 was never made (silence is not denial, and Isaiah 45:7 says the LORD creates darkness); that darkness is a substance because God sends it (he also sends famine, Psalm 105:16, 28); that it is nothing but a lack; that it is evil; and that any verse says what light or darkness consists of. **Status:** empirical observation of the text; the overreach judgments are Ed's, independently reached.
+
+**How the book's reading changed.** This is the method at small scale. *Position:* revision 2.8.2 read the darkness of Genesis 1:2 as "a real condition of a real world, not yet manifest". *New factors:* the author's note that a positive account of darkness is interpretive and its grounds unmapped; Ed's finding of "more than a lack" but not "substance"; and the author's December candidates. *Dissonance:* did "real condition" claim more than the text supports? *Result:* the reading survives, more precisely bounded. The text supports darkness as real, nameable, bounded and created; it does not decide between a definite *state* and a *condition* of a region, as night is. The inference is kept, with its grounds being mapped, and may no longer be read as "darkness is a thing". **Status:** ontological inference. **Maturity:** author-adopted (2.8.2); grounds-mapping requested.
+
+## Six candidates for darkness
+
+These are different hypotheses, examined separately.
+
+1. **Optical absence.** Too little light to see by. Certain at the physical level, and the baseline every stronger proposal must beat. **Status:** empirical observation.
+2. **A definite condition of created order.** Darkness in Genesis 1:2 is real, nameable and bounded. Supported by the text; limited because naming and bounding do not distinguish a state from a condition. **Status:** ontological inference. **Maturity:** author-adopted (2.8.2); grounds-mapping requested.
+3. **An independent entity.** Scripture speaks of darkness being sent, covering, having a place, and of "the power of darkness" (Colossians 1:13). But grammatical agency is not evidence of an entity, and Paul's phrase sets two realms of authority side by side, rebellion and the kingdom of the Son. If darkness were an entity, Isaiah 45:7 would make it created, never co-eternal with God; every dualism of light and darkness as rival first principles is rejected. No textual anchor was found. **Status:** open question. **Maturity:** proposed.
+4. **Rest or inactivity at substrate depth.** In its *strong* form (where there is no light, the underlying order is inactive) it conflicts with physics: a dark region still has gravitation, fields and moving matter. In its *weak* form (the light-bearing mode is not excited) it is consistent but only restates optical absence. A surviving version would have to say what it adds and how that could be distinguished from optical absence. **Status:** mechanism candidate, not relied on; the strong form conflicts with physical description. **Maturity:** proposed.
+5. **Non-manifestation, or limited access.** What unites the levels is not a substance or an absence but a relation: something real that is not available to be met. It performs best of the cross-level proposals. Its chief risk is breadth: a notion that can explain anything explains nothing. Its proposed test: Scripture's darkness language should pair more consistently with the vocabulary of hiding, covering and revealing than with that of destruction. Ed has not yet run it. **Status:** RS working hypothesis (a structural correspondence, not an identity or a mechanism). **Maturity:** proposed.
+6. **An interface between what appears and what does not.** "Things which are seen were not made of things which do appear" (Hebrews 11:3). Appendix E already maps a consequence-preserving relation between substrate and manifest world, its architecture unknown. The author asks whether darkness might be associated with the non-manifest side of that interface. **Status:** RS working hypothesis (conceptual); architecture open. **Maturity:** author candidate; proposed.
+
+## Darkness around God, and no darkness in him
+
+The hardest cases are the most important evidence. First, God dwells in darkness:
+
+> `He made darkness his secret place; his pavilion round about him were dark waters and thick clouds of the skies.`
+> *Psalm 18:11*
+
+"Moses drew near unto the thick darkness where God was" (Exodus 20:21). This darkness cannot be evil and cannot be absence: God is *there*. It is **covering**, a presence not available to sight: non-manifestation in its purest form.
+
+Second, a verse that seems to say the opposite:
+
+> `This then is the message which we have heard of him, and declare unto you, that God is light, and in him is no darkness at all.`
+> *1 John 1:5*
+
+With one meaning of darkness, Psalm 18 and 1 John 1 contradict each other. With the levels kept apart, they do not. In 1 John the context is moral ("if we… walk in darkness, we lie", 1:6): there is no moral darkness *in* God. In Psalm 18 darkness is *around* God, a covering from creatures.
+
+Third:
+
+> `If I say, Surely the darkness shall cover me; even the night shall be light about me. Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.`
+> *Psalm 139:11-12*
+
+Darkness is darkness *for creatures*: a limit on what they can see and reach, not on God. That fits the fifth candidate closely.
+
+Fourth, ordinary night: "Thou makest darkness, and it is night: wherein all the beasts of the forest do creep forth" (Psalm 104:20). Neither evil nor holy covering; any account that makes darkness evil as such fails here.
+
+Fifth, moral darkness. Jesus describes it in the vocabulary of manifestation:
+
+> `And this is the condemnation, that light is come into the world, and men loved darkness rather than light, because their deeds were evil. For every one that doeth evil hateth the light, neither cometh to the light, lest his deeds should be reproved. But he that doeth truth cometh to the light, that his deeds may be made manifest, that they are wrought in God.`
+> *John 3:19-21*
+
+On the text's own terms, moral darkness is chosen concealment, which agrees with Chapter 14. "Ye were sometimes darkness, but now are ye light in the Lord" (Ephesians 5:8) is Chapter 16's transformation in this chapter's vocabulary.
+
+One case fits poorly: the plague of "darkness which may be felt" (Exodus 10:21). It is not easily described as mere non-manifestation, and Ed lists the force of the phrase as open. It is the hardest case for the fifth candidate, recorded rather than explained away.
+
+The pattern: darkness is not evil as such; it is not nothing; and at every level where it can be tested it is associated with what is not available to be met. That is a structural correspondence across levels, not an identity of the levels and not a mechanism. **Status:** RS working hypothesis. **Maturity:** proposed.
+
+## At the edge of what appears
+
+> `While we look not at the things which are seen, but at the things which are not seen: for the things which are seen are temporal; but the things which are not seen are eternal.`
+> *2 Corinthians 4:18*
+
+A danger lies here. "What is not seen" names two different things. In 2 Corinthians 4:18 the unseen things are eternal: God's kingdom and the glory to come. On the book's hypothesis, the unseen basis of physical order is created and temporal: the substrate is a creature, not spiritual. Speaking of "the non-manifest" without saying which would slide between the spiritual order and the substrate. So: **"non-manifest" always says which category it means.** **Status:** methodological principle.
+
+Within physical order, is there a boundary between what becomes manifest to creatures and a basis that does not, and is it a boundary of inquiry as well as of sight? The author's candidate (Chapter 18) is that B1 is the primary region where a limit of creaturely knowing might lie: not an established cut-off, perhaps a grey zone, and with the history of the atom as a warning against confusing present ignorance with permanent inaccessibility. Put candidates 5 and 6 together and darkness would be the creaturely experience of the edge of manifestation. That picture is coherent; no observation yet distinguishes it from the ordinary account, and what would is an open question.
+
+The chapter asserts no hidden material darkness, no subatomic scale at which darkness lives, no mechanism of rest in the substrate, and no claim that the absence of light reveals hidden structure.
+
+## What this chapter establishes
+
+- 2 Corinthians 4:6 explicitly sets creation's light beside God's shining in hearts. The direction of language and the direction of being are distinct; that light is a *designed* representation of a prior spiritual reality is a hypothesis that language alone cannot settle, with discriminators named and untested.
+- Hebrews 8:5 shows that specific designed representation exists; generalising it to all creation is rejected.
+- Six relations across categories are kept apart, and none is inferred from another.
+- Light's capability belongs to B1, and Genesis 1:3 is its manifestation (author-adopted); how is open.
+- Darkness is not evil as such and not nothing. Of six candidates, non-manifestation fits best and carries a test; rest at substrate depth is not relied on; an independent entity has no textual anchor.
+- The Ed study of the Greek has not yet been done; claims depending on it stay hypotheses.
+
+---
+
+# Chapter 18: One World, Many Kinds
 
 The stone is still on the path, unchanged since the first page. What has changed, the book hopes, is how much can be seen in it. It is a creature, made and held by God. On the book's proposal it is a stable form within a created order of relation: real and distinct, but constituted within relation. Its possible forms were bounded and weighted before any became actual, those bounds shaped by purpose though the stone intends nothing. Its history unfolded by constrained chance. It persists because its changes preserve what it is. It reaches you because a difference at its surface constrains the light, is preserved by a chain of dependency, and becomes a consequence in you. And you, who see it, are formed from the same dust and yet a person: known and called by God, answerable, wounded by corruption and offered restoration. You belong to the same world as the stone, and are not the same kind of thing.
 
@@ -1202,6 +1565,8 @@ The stone is still on the path, unchanged since the first page. What has changed
 God creates and upholds reality; created physical order is real and not self-grounding. The RS proposal is that it is relational rather than object-first. Actualisation is conditioned in advance (T0) by what is forbidden and favoured; actual history shapes what is currently reachable; actualisation is, on the working hypothesis, constrained-stochastic, consistent with but not established by quantum theory. Sameness of kind is the relevant equivalence class judged by reachable futures, certified by invariants; individual continuity is a further, open question of lineage. Regularity is the stable behaviour of many events, constrained and coordinated; mathematics describes it without being it. T-C-R names how any distinction becomes consequential, and the book proposes it as the form of consequential relation itself, with cause as a distinction modifying what another state can become. Material things are one achievement of this order, distinct from material organisation such as sound; *that* materiality rests on a non-material foundation is a premise, *how* a hypothesis. Organised identities persist across carriers where constitutive relations are preserved and compatible receivers recover them; identities gather recursively from distinction to higher-order wholes.
 
 Because material reality is relational from its foundation, life, personhood, morality, consequence, corruption and restoration need not be bolted onto a world of a different kind. Yet the categories remain distinct: the substrate is not the soul, physical transmission is not divine speech, a law of physics is not a commandment, and creation is not God.
+
+Restoration has an end in view, and Scripture names it: conformity to the image of God's Son (Romans 8:29). The image given in creation, turned in the Fall and made visible in Christ is renewed in persons by God, from new birth through present transformation to glory. That transformation is made manifest in mortal flesh, and grounds the integrity of Christian witness, beside the spoken word and not in place of it (Chapter 16). Light, at every level Scripture uses the word, is what makes the real manifest; darkness, at every level where it can be tested, is what is not available to be met. Whether created light was made in order to represent the light of the knowledge of the glory of God remains a hypothesis (Chapter 17).
 
 ## What kind of confidence this deserves
 
@@ -1227,6 +1592,8 @@ That calls for **disciplined confidence**: confidence where grounds are strong, 
 
 Creatures know from inside creation, through effects, instruments and inference. Like the caller of a private function (Chapter 2), we learn behaviour well without its inner nature being fixed by what we learn. That is not a defect research will remove; it is creatureliness, and it is why the book's warrant is a coherence argument held with disciplined confidence, within the frame of Scripture, which comes from the One who laid the foundations. Yet Job's question is no rebuke to inquiry: the God who asks it invites Job to look, and "the honour of kings is to search out a matter" (Proverbs 25:2). Partial knowledge is knowledge.
 
+The author accepted a further candidate principle for review in December 2026. Inquiry may help to find where the limits of creaturely knowledge lie, and identifying a limit is a legitimate result even when it yields no prediction or use. Two errors are excluded: assuming everything is knowable, and declaring a subject unknowable too early. The primary candidate region is the first creative domain itself: the boundary, if there is one, between the physical world as manifested to creatures and the non-manifest basis on which, on the book's hypothesis, it rests. It is a candidate, perhaps a grey zone rather than a line; the atom, long thought indivisible and then divided, warns against mistaking present ignorance for intrinsic inaccessibility. Job's questions about the foundations and the place of light and darkness (Job 38:4-6, 19-20) motivate the inquiry without establishing any physical threshold. **Status:** scriptural/theological constraint (that limits exist); open question (where). **Maturity:** author candidate.
+
 > `Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.`
 > *John 14:6*
 
@@ -1249,13 +1616,13 @@ The framework ends there, because that is where everything it describes finally 
 
 # Status of the Main Claims
 
-This table condenses the second edition's Appendix E, which remains the authoritative record. It is for reference, not continuous reading. Statuses: **Scriptural/theological constraint** (taught by Scripture, or inferred from it and marked so); **Empirical observation**; **Mathematical/physical constraint**; **Ontological inference**; **RS working hypothesis**; **Mechanism candidate** (named, not relied on); **Open question**; **Rejected**. Definitions are marked **working definition**; rules for inquiry, **methodological principle**.
+This table condenses the second edition's Appendix E, which remains the authoritative record. It is for reference, not continuous reading. Statuses: **Scriptural/theological constraint** (taught by Scripture, or inferred from it and marked so); **Empirical observation**; **Mathematical/physical constraint**; **Ontological inference**; **RS working hypothesis**; **Mechanism candidate** (named, not relied on); **Open question**; **Rejected**. Definitions are marked **working definition**; rules for inquiry, **methodological principle**. The last section adds the claims of revision 2.9 with their **maturity**: *author-adopted*, *author candidate* or *proposed* (Chapter 2). Inclusion is not adoption.
 
 | Claim | Status | Chapter |
 | --- | --- | --- |
 | God created a real world, distinct from himself, and upholds it | Scriptural/theological constraint | 1 |
 | Creation contains distinct categories: material, living, personal, spiritual | Scriptural/theological constraint | 1 |
-| Four relations across categories: structural analogy, designed representation, causal connection within a person; ontological identity | Ontological inference; identity rejected | 1 |
+| Four relations across categories: structural analogy, designed representation, causal connection within a person; ontological identity (refined to six in Chapter 17) | Ontological inference; identity rejected | 1, 17 |
 | Physical description underdetermines ontology | Ontological inference | 2 |
 | A successful description of consequences does not by itself establish the nature of their cause | Ontological inference | 2 |
 | Metaphysical elasticity | Rejected | 2 |
@@ -1309,7 +1676,7 @@ This table condenses the second edition's Appendix E, which remains the authorit
 | Its relation to the fossil record and conventional chronology | Open question | 14, 15 |
 | Moral freedom did not require actualised evil | Scriptural/theological constraint (inference from the text) | 15 |
 | Human death is not humanity's intended end; resurrection is God's act | Scriptural/theological constraint | 15 |
-| Beauty; wonder | Working definitions | 13, 16 |
+| Beauty; wonder | Working definitions | 13, 18 |
 | *Bara* marks three creative acts (B1, B2, B3), each introducing capability | Scriptural/theological constraint (author's interpretation; lexicon consistent, not entailing) | 1 |
 | Anticipatory coherence: earlier creation constituted in view of later | Scriptural/theological constraint (author's premise) | 1, 4 |
 | Creaturely empirical access is mediated by consequential relations | RS working hypothesis | 2, 7 |
@@ -1323,5 +1690,45 @@ This table condenses the second edition's Appendix E, which remains the authorit
 | B2: macroscale integrated agency, described by six marks | Author's interpretation; working description | 11 |
 | Organisational novelty, including macroscopic multicellularity, can evolve in the laboratory | Empirical observation | 11 |
 | Human anticipatory coherence, distinctive chiefly by accountability | Author's theological proposition | 12 |
-| The correspondence of creative acts and persisting discontinuities | Candidate coherence factor (limited weight) | 16 |
+| The correspondence of creative acts and persisting discontinuities | Candidate coherence factor (limited weight) | 18 |
 | Whether integrated agency differs in kind from organisation | Open question | 10, 11 |
+
+## Revision 2.9 additions
+
+| Claim | Status | Maturity | Chapter |
+| --- | --- | --- | --- |
+| Truth, reality, understanding and coherence: truth governs the purpose of inquiry, coherence its pursuit | Working definitions (the author's) | Author-adopted direction; record wording proposed | 2 |
+| Some truth is inaccessible to creatures; current inaccessibility is not intrinsic | Scriptural/theological constraint (author's premise) | Author-adopted | 2 |
+| Commitment without entrenchment; four marks of maturing understanding | Methodological principles | Author-adopted | 2 |
+| Succession is not originated by Genesis 1:1; measurable time is a provision for creatures (days 1 and 4) | Scriptural/theological constraint and ontological inference (author's interpretation) | Author-adopted | 6 |
+| God's purpose: conformity to the image of his Son | Scriptural/theological constraint | Proposed (wording) | 16 |
+| How predestination operates | Open question, not decided | — | 16 |
+| The image persists after the Fall and is carried by a fallen line | Scriptural/theological constraint; Genesis 5:3 echo is interpretation | Proposed | 16 |
+| The Incarnation as embodied revelation of God and of sinless humanity | Scriptural/theological constraint (inference) | Proposed | 16 |
+| The significance of Christ's whole earthly life | Open question; speculation on its details not adopted | Proposed | 16 |
+| How restoration, new creation, adoption and union with Christ relate | Open question | Proposed | 16 |
+| The creature never becomes God in essence (2 Peter 1:4 on every reading) | Scriptural/theological constraint | Proposed | 16 |
+| Ontological healing: progressive transformation of the person by God; no promise of physical cure; no mechanism | Working definition | Proposed | 16 |
+| Principles 1, 3, 5 (influence from being; conformity as transformation; visible corroboration) | Ontological inference / scriptural inference | Proposed | 16 |
+| Principles 2 and 4 (recognition through the image; transformation reaching the setting, never transmitting regeneration) | RS working hypothesis (theological, not about the substrate) | Proposed | 16 |
+| Principle 6: transformed existence grounds witness | Ontological inference; dissonance with Romans 10:17 recorded | Proposed | 16 |
+| Romans 5:1-5: the sequence, its scope (the justified) and its ground (God's love, not endurance) | Scriptural/theological constraint | Proposed | 16 |
+| Endurance enlarges the capacity to receive | RS working hypothesis (theological) | Proposed | 16 |
+| Suffering is good in itself; endurance requires remaining in harm | Rejected | — | 16 |
+| Healing within present conditions (Malachi 4:2) | Open question | Proposed | 16 |
+| 2 Corinthians 4:6 sets the creative command beside God's shining in hearts | Scriptural/theological constraint | Proposed | 17 |
+| The linguistic and ontological directions of light-language are distinct | Ontological inference | Proposed | 17 |
+| Physical light is a designed representation of a prior spiritual reality | RS working hypothesis | Proposed | 17 |
+| Hebrews 8:5 shows specific designed representation exists | Scriptural/theological constraint | Proposed | 17 |
+| Hebrews 8:5 proves universal design | Rejected (change of scope) | — | 17 |
+| Six relations across categories, none inferred from another | Ontological inference | Proposed | 17 |
+| Ezekiel reports real encounters through marked likeness | Scriptural/theological constraint | Proposed | 17 |
+| Light's capability belongs to B1; Genesis 1:3 is its manifestation | Author's interpretation | Author-adopted | 1, 17 |
+| How the first light was manifested | Open question | — | 17 |
+| Darkness as a definite condition of created order | Ontological inference | Author-adopted (2.8.2); grounds being mapped | 1, 17 |
+| Darkness as an independent entity | Open question; no textual anchor found | Proposed | 17 |
+| Darkness as rest at substrate depth | Mechanism candidate, not relied on | Proposed | 17 |
+| Darkness as non-manifestation across levels | RS working hypothesis | Proposed | 17 |
+| An interface between manifest and non-manifest; "non-manifest" always names its category | RS working hypothesis (architecture open); methodological principle | Author candidate; proposed | 17 |
+| Darkness is evil as such | Rejected | — | 14, 17 |
+| Limits of creaturely knowledge may be located; B1 the primary candidate region | Scriptural/theological constraint (that limits exist); open question (where) | Author candidate | 18 |
