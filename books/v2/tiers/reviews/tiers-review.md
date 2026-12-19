@@ -183,5 +183,5 @@ The surface gradient between tiers is preserved, and each new chapter sits at or
 | 8 | Beginner I25 gap (new birth is not a change in the deep order) | Done |
 | 9 | Six-item sections at Beginner and Intermediate exceed the per-section limit | Open: kept for integrity; author's call whether to trim Beginner to the three principles with the clearest boundaries |
 | 10 | Beginner retention of "designed picture" and of Principle 6 without their labels (red-team 2, 3) | Open: author's call; tied to the Principle 6 decision |
-| 11 | The tier EPUBs show their revision only through content, because the front-matter edition line does not survive into the EPUB (true in 2.8.2 also) | Open: build question, not a text question |
+| 11 | The EPUBs did not show their revision: `scripts/epub-v2.lua` dropped the whole title block, edition line included (true in 2.8.2 also, and for the full second edition) | Done: the filter now keeps the title block's tagline and edition line as a "This Edition" page after the title page, listed in the contents |
 | 12 | No human read-through of the six new tier chapters | Open |
