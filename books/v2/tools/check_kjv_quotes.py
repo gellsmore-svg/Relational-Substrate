@@ -3,7 +3,8 @@
 Usage: python3 -I books/v2/tools/check_kjv_quotes.py /path/to/pg10.txt [manuscript files...]
 The KJV text is Project Gutenberg eBook #10 (public domain), supplied by the caller and not
 bundled. Comparison ignores case, punctuation and apostrophe style. A quote is EXACT if it equals
-the cited range, PARTIAL if it is a contiguous part of it, and MISMATCH otherwise.
+the cited range, PARTIAL if it is a contiguous part of it, ELIDED if it is split at "..." and every
+piece is a contiguous part of the range in order, and MISMATCH otherwise.
 """
 import re, sys
 from pathlib import Path
@@ -46,10 +47,22 @@ def cited(idx, ref):
             out.append(idx[(book, ch, v)])
     return " ".join(out)
 
+def elided_ok(raw, target):
+    """True if each "..."-separated piece occurs in target, in order."""
+    pos = 0
+    for piece in (norm(x) for x in raw.split("...")):
+        if not piece:
+            continue
+        at = target.find(piece, pos)
+        if at < 0:
+            return False
+        pos = at + len(piece)
+    return True
+
 def main():
     idx = index(sys.argv[1])
     files = [a for a in sys.argv[2:] if a != "-v"] or sorted(str(p) for p in (Path(__file__).resolve().parents[1] / "manuscript").glob("[0-9][0-9]-*.md"))
-    stats = {"EXACT": 0, "PARTIAL": 0, "MISMATCH": 0, "UNPARSED": 0}
+    stats = {"EXACT": 0, "PARTIAL": 0, "ELIDED": 0, "MISMATCH": 0, "UNPARSED": 0}
     for f in files:
         lines = Path(f).read_text(encoding="utf-8").splitlines()
         buf = []
@@ -66,10 +79,12 @@ def main():
                     kind = "EXACT"
                 elif quote in norm(text):
                     kind = "PARTIAL"
+                elif "..." in " ".join(buf) and elided_ok(" ".join(buf), norm(text)):
+                    kind = "ELIDED"
                 else:
                     kind = "MISMATCH"
                 stats[kind] += 1
-                if kind in ("MISMATCH", "UNPARSED") or (kind == "PARTIAL" and "-v" in sys.argv):
+                if kind in ("MISMATCH", "UNPARSED") or (kind in ("PARTIAL", "ELIDED") and "-v" in sys.argv):
                     print(f"{kind} {Path(f).name}:{n} {ref}\n  ms : {' '.join(buf)[:300]}\n  kjv: {(text or '')[:300]}")
             buf = [] if not q else buf
     print(stats)
