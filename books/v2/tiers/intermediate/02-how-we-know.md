@@ -101,6 +101,21 @@ A detailed, consistent story about a flat Earth is still false. Coherence is not
 
 The right posture is **disciplined confidence**. Confidence must not outrun its grounds. And justified understanding should not be discounted just because it is incomplete.
 
+## Truth, and how we pursue it
+
+In December 2026 the author clarified what the whole inquiry is for. **Truth** is everything that is true, including what creatures cannot reach. **Reality**, in this book, is the part of truth creatures can meet in some way: by experience, by awareness and by revelation. **Understanding** is our growing, incomplete grasp of it. **Coherence** is the discipline we use to pursue understanding, not a guarantee of truth. In short: *truth is what we are after; coherence is how we go after it.*
+
+Some things are beyond us, and Scripture says so:
+
+> `The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law.`
+> *Deuteronomy 29:29*
+
+But what we cannot reach *yet* is not the same as what we can *never* reach. Nothing should be assumed not to exist just because we can't reach it, or to exist just because it is possible.
+
+The author calls the right attitude **commitment without entrenchment**: commit fully to the framework you have adopted and develop it properly, rather than refusing to commit until some final proof arrives; but stay open, name problems honestly, and change a claim when the evidence requires. The book gives no confidence percentages, because they would pretend that a judgment is a measurement.
+
+**Maturity.** From revision 2.9 the book uses one more label. A claim's **maturity** says how far the author has reviewed it: **author-adopted** (the author has accepted it), **author candidate** (accepted for review), or **proposed** (written up from the author's direction, but its wording not yet reviewed). The book includes all three, each labelled, so that readers can see the whole of the current understanding. Including an idea is not adopting it, and neither label says a claim is true.
+
 ## Chapter recap
 
 - Describing behaviour does not by itself settle what a thing is, and no explanation may stretch to fit whatever turns up.
@@ -108,3 +123,4 @@ The right posture is **disciplined confidence**. Confidence must not outrun its 
 - Plausibility can be compared without numbers; coherence is a guide, not a guarantee of truth.
 - Mathematical proof and strong scientific evidence are different; we know reality from inside it.
 - Evidential symmetry: both sides answer the same questions; "works through" is not "produced by"; not finding something counts only under the right conditions.
+- Truth is what inquiry is after, and coherence is how it goes after it; "not yet known" is not "unknowable"; maturity labels show how settled the author's decision is, and inclusion is not adoption.

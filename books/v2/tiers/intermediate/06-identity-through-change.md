@@ -76,6 +76,8 @@ If change is actualisation, then **time is the ordering of actualisation**: the 
 
 The order has a **direction** from consequence: the bell sounds because it was struck, not the reverse. The book calls this **succession** and holds it as a theological and philosophical premise. To **measure** time is to compare one recurring process with another, such as a pendulum; clocks count succession, they do not create it.
 
+The author refined this in December 2026. Succession did not begin with the first creative act: before and after are prior to every clock, and the book gives no length or measure to anything before creation. Genesis also shows two steps in God's gift of measurable time. On the first day, "the evening and the morning were the first day" (Genesis 1:5). On the fourth, the sun, moon and stars are set "for signs, and for seasons, and for days, and years" (Genesis 1:14). The author reads measurable time as God's provision for creatures, set in place before they needed it. **Maturity:** author-adopted.
+
 ## Two kinds of sameness
 
 > `They shall perish, but thou shalt endure: yea, all of them shall wax old like a garment... But thou art the same, and thy years shall have no end.`

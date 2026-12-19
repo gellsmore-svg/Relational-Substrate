@@ -38,6 +38,8 @@ That shapes how we read the darkness of verse 2. It is not nothing, because the 
 
 If darkness were nothing, then whatever cannot be seen would seem less real than what can. Genesis forbids that. **Visibility is not the measure of reality.**
 
+Revision 2.9 marks the limits of this reading more carefully (Chapter 17). The Ed project's study of the Hebrew word for darkness found that the Bible treats darkness as more than nothing (it is named, given a border, and created, Isaiah 45:7), but never as a substance. So "a real condition" means real, named and bounded, not a thing. And notice that verse 3 uses no word for creating: the author reads it as light being *manifested*, brought out from the first creative act of verse 1, not a new creation. How God did it is left open.
+
 > `Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear.`
 > *Hebrews 11:3*
 
@@ -93,6 +95,8 @@ The book uses four ways of linking categories, and says which it means each time
 | **Representation** | Creation was designed to show something of God: "the invisible things of him... are clearly seen, being understood by the things that are made" (Romans 1:20). |
 | **Causal connection** | Within one person, a lie spoken with the tongue is also a wrong. The two are connected, not the same. |
 | **Ontological identity** | Rejected. Different categories are never the same kind of thing. |
+
+Chapter 17 refines this list to six, adding metaphor and typology, and separates two questions: the direction of *language* (we borrow the word "light" from what we can see) and the direction of *being* (created light may have been made to show a spiritual light that came first).
 
 ## What Scripture leaves open
 
