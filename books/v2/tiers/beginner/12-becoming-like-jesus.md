@@ -50,7 +50,7 @@ Being "born again" is not being born a second time from your mother, and it is n
 
 "From glory to glory" means step by step. God changes a person gradually. And he changes *who they are*, not just how they behave. Copying Jesus is good, but on its own it could be just acting. God does something deeper.
 
-The book calls this **healing from the inside**. It can make a real difference to how people feel, how they get on with others, even how they sleep. But it is **not** a promise that sick people will always get better in this life. Paul himself had a "thorn in the flesh" that God did not take away (2 Corinthians 12:7). And the book does not claim to know how this healing works inside the body. **New idea, still being checked.**
+The book calls this **healing from the inside**. It may make a real difference to how people feel and how they get on with others, though the book does not claim to know how often, or in what way. But it is **not** a promise that sick people will always get better in this life. Paul himself had a "thorn in the flesh" that God did not take away (2 Corinthians 12:7). And the book does not claim to know how this healing works inside the body. **New idea, still being checked.**
 
 ## Seen in ordinary life
 
@@ -64,15 +64,15 @@ The book calls this **healing from the inside**. It can make a real difference t
 The author suggested six ideas about how a changed life helps others believe. All six are **new ideas, still being checked**.
 
 1. **Who you are speaks,** not only what you say.
-2. **People may recognise a good life when they see it,** because God's image in them, though bent, still answers to it. But they can also turn away from it (John 3:20).
+2. **People may recognise a good life when they see it,** and see something true and beautiful in it, because God's image in them, though bent, still answers to it. But recognising is not the same as believing, and they can also turn away from it (John 3:20).
 3. **Becoming like Jesus means really being changed,** not just copying.
 4. **A changed life affects the people around it,** like a pleasant smell filling a room (2 Corinthians 2:14). But no one can make someone else a Christian. Only God can do that (1 Corinthians 3:6).
 5. **A changed life lets people see the Bible's truth at work.** But the Bible is true whether or not Christians live well. The author's picture: the Bible is like the banks of a river, and a changed life is the river flowing between them.
-6. **A changed life is the ground of Christian witness,** alongside telling people the good news, never instead of it. The Bible says "faith cometh by hearing" (Romans 10:17), so the words still matter. The author has still to decide exactly how strongly to put this sixth idea.
+6. **A changed life is itself a witness.** When people see Jesus' life in someone, that says something real, even before a word is spoken. Jesus said people would "see your good works, and glorify your Father which is in heaven" (Matthew 5:16). A changed life also makes the good news believable when it is told. The Bible says "faith cometh by hearing" (Romans 10:17), and the author sees the two working together, not against each other. Only God gives new birth.
 
 ## When life is hard
 
-The author once wrote about a famous passage on suffering:
+The author once wrote a paper about a famous passage on suffering (a copy of it has not been found):
 
 > `And not only so, but we glory in tribulations also: knowing that tribulation worketh patience; And patience, experience; and experience, hope: And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us.`
 > *Romans 5:3-5*
@@ -84,6 +84,18 @@ Three things this passage does **not** say:
 - It does not say suffering is good in itself.
 - It does not say suffering always makes people better. Sometimes people become bitter. Paul is talking about people who already trust God.
 - It does not mean anyone should stay somewhere they are being hurt or are in danger. Paul himself escaped from danger when he could (Acts 9:23-25).
+
+## Hope that grows
+
+The author suggests that hope can grow in two ways. Both are **new ideas, still being checked**.
+
+- **Steadier hope.** When a similar trouble comes again, remembering how God helped last time can make hope steadier. Young David said: "The LORD that delivered me out of the paw of the lion, and out of the paw of the bear, he will deliver me out of the hand of this Philistine" (1 Samuel 17:37).
+- **Wider hope.** Going through something new can stretch what a person is able to face while trusting God.
+
+> `Thou therefore endure hardness, as a good soldier of Jesus Christ.`
+> *2 Timothy 2:3*
+
+A soldier is trained to endure. In the same way, the author thinks, a person who has trusted God through hard times may become better able to receive God's good gifts, to enjoy them and to thank him for them. That never means *earning* them. A gift is still a gift. And none of this happens automatically.
 
 ## What is still to come
 

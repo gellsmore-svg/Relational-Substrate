@@ -4,7 +4,7 @@
 
 *A Scripture-first account of a relational creation*
 
-Intermediate edition, December 2026, drawn from the second edition (revision 2.9). It replaces the earlier GCSE edition. A shorter Beginner's edition and a fuller A-level edition are also available, and the full second edition goes deeper still.
+Intermediate edition, December 2026, drawn from the second edition (revision 2.9.1). It replaces the earlier GCSE edition. A shorter Beginner's edition and a fuller A-level edition are also available, and the full second edition goes deeper still.
 
 ---
 

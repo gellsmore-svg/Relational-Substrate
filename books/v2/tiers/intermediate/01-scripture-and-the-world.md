@@ -38,7 +38,7 @@ That shapes how we read the darkness of verse 2. It is not nothing, because the 
 
 If darkness were nothing, then whatever cannot be seen would seem less real than what can. Genesis forbids that. **Visibility is not the measure of reality.**
 
-Revision 2.9 marks the limits of this reading more carefully (Chapter 17). The Ed project's study of the Hebrew word for darkness found that the Bible treats darkness as more than nothing (it is named, given a border, and created, Isaiah 45:7), but never as a substance. So "a real condition" means real, named and bounded, not a thing. And notice that verse 3 uses no word for creating: the author reads it as light being *manifested*, brought out from the first creative act of verse 1, not a new creation. How God did it is left open.
+Revision 2.9 marks the limits of this reading more carefully (Chapter 17). The Ed project's study of the Hebrew word for darkness found that the Bible treats darkness as more than nothing (it is named, given a border, and created, Isaiah 45:7), but never as a substance. So "a real condition" means real, named and bounded, not a thing. And notice that verse 3 uses no word for creating: the author reads it as light being *manifested*, brought out from the first creative act of verse 1, not a new creation. How God did it is left open. Chapter 17 keeps seven ideas about darkness apart, including the author's own: that physical darkness may be the appearance of a hidden state.
 
 > `Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear.`
 > *Hebrews 11:3*

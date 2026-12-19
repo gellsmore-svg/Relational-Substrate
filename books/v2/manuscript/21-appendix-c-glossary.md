@@ -12,6 +12,8 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Anticipatory coherence.** In the author's definition, "the intentional constitution of present capabilities, constraints and relationships in view of an intended future whole". Applied to creation, the author's premise that God constituted earlier domains from their inception in view of later ones and of creation's culmination, so that coherence belongs to the creative intention and not only to created reality. *Human anticipatory coherence* is its finite, derivative counterpart in persons: conceiving a good end, reasoning back to what it needs, and working toward it accountably; the author proposes it as an expression of the image of God. Not retrocausality, and not creation from nothing. (Ch 1, Ch 4, Ch 12)
 
+**Attenuation (of manifested glory).** The author's open hypothesis that the darkness of divine covering (Exodus 20:21; Psalm 18:11; 1 Kings 8:12) may be an attenuation, withholding or limitation of the manifestation of God's glory to what creatures can perceive and bear. Scripture explicitly records God limiting the manifestation of his glory for a creature's sake (Exodus 33:20–23) and a veil attenuating reflected glory (Exodus 34:29–35). Never a diminution of God's intrinsic glory; mechanism and magnitude not established. Working hypothesis. (Ch 17)
+
 **Attractor.** In the mathematics of changing systems, a state or set of states toward which a system tends from a wide range of starting points and to which it returns when disturbed. A reliable outcome is not by itself evidence of one. (Ch 9)
 
 **B0.** The absence of the created material and perceptual order: the starting reference of the order of realisation. Not the absence of God, spiritual reality or divine intention; not a state, realm or time; not T0. (Ch 1)
@@ -25,6 +27,8 @@ Each term is used in this book in the single sense given here. The chapter in br
 **Cadence.** The ordered pattern or relative spacing of opportunities or events, regular or not. The *opportunity cadence* (when actualisation could occur) and the *actualisation cadence* (when it does) can differ. Measured time compares one cadence with a reference cadence. (Ch 6)
 
 **Capability; repertoire; capability domain.** A capability is a kind of consequential operation available to configurations in a domain: what they can be, receive, integrate and make consequential. It is not a substance. A repertoire is a set of capabilities realised together as an integrated whole, not one indivisible operation. A capability domain is what a creative act introduces, together with everything before it. Distinct from an *order* of organisation, which is a level within the grammar of emergence: orders are climbed within a domain, and domains are not reached by climbing orders. (Ch 8, Ch 10, Ch 11)
+
+**Capacity to receive.** The hypothesis that ontological growth through transformative endurance may increase a person's capacity to receive, appreciate and faithfully respond to God's blessings, with joy and thanksgiving rather than entitlement. The hypothesis's own wording, not Scripture's. Never earning, meriting or causing God's gifts. Working hypothesis. (Ch 16)
 
 **Carrier.** Whatever bears the dependency that preserves a distinction at a given stage: in manifest cases a wave, a current, a fire, a record, a chain of local interactions. Carriers may be substituted without loss, provided the relevant distinction is preserved. At the most primitive level the relation itself may be the carrier. (Ch 7)
 
@@ -52,6 +56,8 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Conformity to Christ.** God's stated purpose for his people: to be "conformed to the image of his Son" (Romans 8:29). Transformation of the person by God, not only imitation of behaviour; the believer is conformed to the Son and does not become the Son. (Ch 16)
 
+**Consolidation of hope.** The proposed process by which hope is strengthened and substantiated when comparable pressures recur and are met again in faith, so that a person meets them with a more stable expectation of God's faithfulness (1 Samuel 17:37; 2 Corinthians 1:8–10). Not a universal psychological law, not mechanically produced by suffering, and distinct from the fulfilment of what is hoped for. Compare *expansion of hope*. Working hypothesis. (Ch 16)
+
 **Constrained stochastic actualisation.** The Relational Substrate hypothesis that what becomes actual is stochastic in the ontic sense: which admissible option occurs is not uniquely determined by the preceding created configuration and its governing relations, though it is weighted by tendency and shaped by constraint. The openness is relative to created determination and does not imply that God lacks knowledge of the outcome. (Ch 5)
 
 **Constraint, explicitly and implicitly intrinsic.** *Explicitly intrinsic* constraints belong to the primitive created order, fixed for creaturely operation. *Implicitly intrinsic* constraints follow necessarily from a configuration once it is actual, even if it arose by chance. (Ch 4)
@@ -66,7 +72,7 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Creaturely accessibility.** The principle that created observers investigate reality from within it, so that empirical access is mediated by consequential relations compatible with their reception (in the book's proposal, T-C-R). Instruments extend reception without giving access to intrinsic constitution. Inference and revelation reach further by other routes. (Ch 2, Ch 7)
 
-**Darkness.** At the physical level, too little light to see by. In Scripture also named, bounded and created (Genesis 1:5; Job 38:19–20; Isaiah 45:7), God's covering (Psalm 18:11), the night given to the beasts (Psalm 104:20), and, at the moral level, chosen concealment (John 3:20–21). Not evil as such and not a substance. Whether a single structural correspondence, non-manifestation, unites the levels is a working hypothesis. (Ch 1, Ch 14, Ch 17)
+**Darkness.** At the physical level, too little light to see by. In Scripture also named, bounded and created (Genesis 1:5; Job 38:19–20; Isaiah 45:7), God's covering (Psalm 18:11), the night given to the beasts (Psalm 104:20), and, at the moral level, chosen concealment (John 3:20–21). Not evil as such and not a substance. Revision 2.9.1 keeps seven concepts apart: (1) optical absence; (2) a definite condition of created order; (3) the author's hypothesis that physical darkness is the manifestation of a definite underlying relational state on the non-manifest side of the manifestation interface; (4) a possible entity; (5) rest as a possible characteristic of that state; (6) non-manifestation as a possible structure across categories, promising but not asserted at every level; (7) the manifestation interface itself. They are not necessarily exclusive and are never conflated. (Ch 1, Ch 14, Ch 17)
 
 **Deductive proof; empirical warrant.** A deductive proof establishes its conclusion within stated axioms, definitions and rules, with a certainty relative to those starting points. Empirical warrant is knowledge constrained by observation; it can become strong enough to stake lives on, as in engineering, without becoming deductive proof or exhaustive knowledge of what things ultimately are. (Ch 2)
 
@@ -82,9 +88,13 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Emergence within matter; emergence of matter.** The first is the rise of higher-order identities from the organisation of existing matter, observed everywhere. The second is the constitution of material individuality within a created order that is not itself material, the book's working hypothesis. The first does not demonstrate the second. Both belong to the physical domain; whether a new capability domain can emerge from an earlier one is a third question (see *non-emergence*). (Ch 6)
 
+**Equivalence (observational, ontological, mechanistic).** Two accounts are *observationally* equivalent if they predict the same observations, *ontologically* equivalent if they describe the same reality, and *mechanistically* equivalent if they involve the same mechanism. Observational equivalence does not establish ontological equivalence, and a lack of direct empirical discrimination justifies neither adopting nor rejecting a hypothesis. Distinct again from the ability to discriminate between accounts and from direct access. Methodological principle. (Ch 2, Ch 17)
+
 **Equivalence class.** All the states that count as "the same" for a given purpose: those that no relevant interaction could tell apart. (Ch 6)
 
 **Evidential symmetry.** The principle that neither emergence nor non-emergence receives a head start because it belongs to a familiar scientific, philosophical or theological framework; each is asked the same questions. Equal scrutiny is not equal weight: accounts examined by one standard may differ greatly in plausibility. (Ch 2, Ch 10)
+
+**Expansion of hope.** The proposed process by which transformative experience extends the range of circumstances a person can face in faith (Philippians 4:11–13; 2 Timothy 2:3). Growth extends capacity; *consolidation* establishes and integrates it. Not mechanically guaranteed, and distinct from fulfilment. Working hypothesis. (Ch 16)
 
 **Formation.** The shaping, dividing, gathering, filling and bringing forth of what exists within a created domain, by ordinary process or by God's formative work, as distinct from the creative introduction of a new capability. Most of Genesis 1 is formation. (Ch 1)
 
@@ -93,6 +103,8 @@ Each term is used in this book in the single sense given here. The chapter in br
 **Gathering.** In the project's models, a time-weighted preference for relation to a reference structure. Distinct from *succession*; neither is gravity. A claim of gathering must name its clock and survive adjustment for density. (Ch 9)
 
 **Handling; perturbation.** Handling relocates or manipulates an identifiable entity while preserving its identity. Perturbation changes the condition, behaviour or configuration of something without relocating a separately identifiable entity. A useful distinction, not a universal classification. (Ch 6)
+
+**Heaven (referents of).** Scripture does not use "heaven" for one referent only. Six are kept apart: the visible heavens; the created physical cosmos; the non-manifest foundation of physical creation (created, not spiritual, and not heaven); heavenly or spiritual realities; the *third heaven* of 2 Corinthians 12:2–4, also called paradise, which the author's developing framework reads as God's heavenly dwelling (an interpretation under investigation); and God's own nature and presence, which no heaven contains (1 Kings 8:27). (Ch 17)
 
 **Higher-order identity.** A configuration that has acquired recognisable, persistent organisation and functions as a distinguishable whole: it outlasts its constituents against a matched comparison, is consequential as a unit, and can be realised in more than one way. The last stage of the working grammar *distinction → relationship → organisation → higher-order identity*, which works within a capability domain and never produces a new kind of capability. (Ch 8)
 
@@ -122,7 +134,7 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Macroscale integrated agency.** The author's name for the repertoire introduced at B2: an integrated, holistically coherent range of animate capabilities, including specialised bodily structures, joints and musculature, locomotion, perception and navigation, coordinated sensing and movement, adaptive behaviour, reproduction and organismic continuity, and a consequential part in ecosystems. Different creatures express different selections of it; it is not a checklist, a single mechanism or a substance. (Ch 11)
 
-**Manifestation.** Created order presenting itself to other things: detectable and encounterable. A physical matter, distinct from anyone's awareness of it. Also used of a capability brought into actual expression: on the author's reading, Genesis 1:3 is the manifestation of the capability for light given in the first creative act. *Non-manifest* always says which category it means: spiritual reality that does not appear, or the hypothesised basis of physical order. (Ch 6, Ch 17)
+**Manifestation.** Created order presenting itself to other things: detectable and encounterable. A physical matter, distinct from anyone's awareness of it. Also used of a capability brought into actual expression: on the author's reading, Genesis 1:3 is the manifestation of the capability for light given in the first creative act. The manifestation *of light itself* (Genesis 1:3) is distinct from the manifestation of other things *by* light. *Non-manifest* always says which category it means: spiritual reality that does not appear, or the hypothesised basis of physical order, which is created and not heaven. (Ch 6, Ch 17)
 
 **Material.** Working definition: exhibiting persistent, spatially individuated identity that can, in principle, be mechanically manipulated or relocated while preserving continuity as an identifiable entity. Narrower than *physical*. Not to be widened to rescue a proposition. (Ch 3)
 
@@ -142,7 +154,7 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Non-emergence (principle).** The author's theological and metaphysical premise that emergence is permitted within each domain, but the defining capabilities of a later creative domain do not emerge from the earlier ones: a distinct creative act introduces what was not already generable. Stated with *ontological discontinuity within teleological unity* and *distinct in origin, irreducible in capability, inseparable in intended function*. It concerns origin, not operation or formation, and it is a premise reasoned from, not a conclusion awaiting proof that every alternative is impossible. (Ch 10)
 
-**Ontological healing.** Working definition: the progressive transformation of the person, by God, toward conformity to Christ. It concerns the whole embodied person; it is not a promise of physical healing in mortal life and names no physical mechanism. (Ch 16)
+**Ontological healing.** Working definition: the progressive transformation of the person, by God, toward conformity to Christ. It concerns the whole embodied person, so emotional, relational and bodily consequences are possible, but no empirical generalisation about them is made; it is not a promise of physical healing in mortal life and names no biological or physical mechanism. (Ch 16)
 
 **Ontology.** An account of what must be there for described behaviour to be possible. Distinct from description. (Ch 2)
 
@@ -177,6 +189,8 @@ Each term is used in this book in the single sense given here. The chapter in br
 **Reception.** Another state changed, or constrained in what it can become, because of the source distinction. Reception is consequence, not mere arrival. How a receiver treats repeated or continuing arrivals (once, continuously, cumulatively, or harmlessly repeated) is a property of the receiver. (Ch 7)
 
 **Receiver compatibility.** What a receiver can register, and how it responds, as set by its own admissibility. Consequential reception depends on compatibility between the organisation in which a distinction is preserved and the organisation of the receiver. (Ch 7)
+
+**Recognition (ontological).** The working hypothesis that a person who meets a life more fully what a human life was meant to be may recognise something of its truth, beauty and rightness through what remains of the image in their own created constitution, possibly before any teaching (2 Corinthians 4:2; Romans 2:14–15). Recognition is not acceptance, not saving faith, and not the Spirit's conviction; it can be blocked or refused (John 3:19–20). (Ch 16)
 
 **Relation.** A real standing-between in which each relatum is conditioned by the other. *Interactional* relation holds between things already fully what they are. *Constitutive* relation partly makes things what they are. The Relational Substrate proposal concerns the second. (Ch 3)
 
@@ -224,6 +238,6 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Universal interoperability.** The observed fact that independently located physical things share one grammar of interaction: they can affect one another, have compatible receptivity and commensurable quantities, and compose into stable structures. Every ontology must account for it. (Ch 3)
 
-**Witness (ontological foundation of).** The proposal that the manifestation of Christ in mortal existence underlies Christian witness, as the ground of its integrity and credibility, beside proclamation and never replacing it ("faith cometh by hearing", Romans 10:17). Proposed; dissonance recorded. (Ch 16)
+**Witness (ontological foundation of).** The proposal that the manifestation of the life of Christ in a person is itself a substantive ontological witness, independently of deliberate speech, potentially consequential through encounter and recognition before any proclamation, and also the ground of the integrity and credibility of what is proclaimed. Seven processes are kept apart: transformation, embodied manifestation, relational encounter, ontological recognition, proclamation, faith through hearing (Romans 10:17) and regeneration by God. They are complementary; the author records no dissonance with Romans 10:17 (revision 2.9.1). Proposed. (Ch 16)
 
 **Wonder.** A creaturely response to coherence that is intelligible and yet exceeds present comprehension. It invites inquiry rather than ending it. (Ch 18)

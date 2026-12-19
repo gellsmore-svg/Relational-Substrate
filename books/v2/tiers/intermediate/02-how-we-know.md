@@ -110,7 +110,7 @@ Some things are beyond us, and Scripture says so:
 > `The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law.`
 > *Deuteronomy 29:29*
 
-But what we cannot reach *yet* is not the same as what we can *never* reach. Nothing should be assumed not to exist just because we can't reach it, or to exist just because it is possible.
+But what we cannot reach *yet* is not the same as what we can *never* reach. And two explanations that predict the same observations are not thereby the same explanation (Chapter 17). Nothing should be assumed not to exist just because we can't reach it, or to exist just because it is possible.
 
 The author calls the right attitude **commitment without entrenchment**: commit fully to the framework you have adopted and develop it properly, rather than refusing to commit until some final proof arrives; but stay open, name problems honestly, and change a claim when the evidence requires. The book gives no confidence percentages, because they would pretend that a judgment is a measurement.
 

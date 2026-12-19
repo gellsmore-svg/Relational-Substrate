@@ -4,7 +4,7 @@
 
 *The world God made, and what it really is*
 
-Beginner's edition, December 2026, drawn from the second edition (revision 2.9). Fuller versions of this book exist at Intermediate and A-level, and the full second edition goes deeper still.
+Beginner's edition, December 2026, drawn from the second edition (revision 2.9.1). Fuller versions of this book exist at Intermediate and A-level, and the full second edition goes deeper still.
 
 ---
 
@@ -809,7 +809,7 @@ Being "born again" is not being born a second time from your mother, and it is n
 
 "From glory to glory" means step by step. God changes a person gradually. And he changes *who they are*, not just how they behave. Copying Jesus is good, but on its own it could be just acting. God does something deeper.
 
-The book calls this **healing from the inside**. It can make a real difference to how people feel, how they get on with others, even how they sleep. But it is **not** a promise that sick people will always get better in this life. Paul himself had a "thorn in the flesh" that God did not take away (2 Corinthians 12:7). And the book does not claim to know how this healing works inside the body. **New idea, still being checked.**
+The book calls this **healing from the inside**. It may make a real difference to how people feel and how they get on with others, though the book does not claim to know how often, or in what way. But it is **not** a promise that sick people will always get better in this life. Paul himself had a "thorn in the flesh" that God did not take away (2 Corinthians 12:7). And the book does not claim to know how this healing works inside the body. **New idea, still being checked.**
 
 ## Seen in ordinary life
 
@@ -823,15 +823,15 @@ The book calls this **healing from the inside**. It can make a real difference t
 The author suggested six ideas about how a changed life helps others believe. All six are **new ideas, still being checked**.
 
 1. **Who you are speaks,** not only what you say.
-2. **People may recognise a good life when they see it,** because God's image in them, though bent, still answers to it. But they can also turn away from it (John 3:20).
+2. **People may recognise a good life when they see it,** and see something true and beautiful in it, because God's image in them, though bent, still answers to it. But recognising is not the same as believing, and they can also turn away from it (John 3:20).
 3. **Becoming like Jesus means really being changed,** not just copying.
 4. **A changed life affects the people around it,** like a pleasant smell filling a room (2 Corinthians 2:14). But no one can make someone else a Christian. Only God can do that (1 Corinthians 3:6).
 5. **A changed life lets people see the Bible's truth at work.** But the Bible is true whether or not Christians live well. The author's picture: the Bible is like the banks of a river, and a changed life is the river flowing between them.
-6. **A changed life is the ground of Christian witness,** alongside telling people the good news, never instead of it. The Bible says "faith cometh by hearing" (Romans 10:17), so the words still matter. The author has still to decide exactly how strongly to put this sixth idea.
+6. **A changed life is itself a witness.** When people see Jesus' life in someone, that says something real, even before a word is spoken. Jesus said people would "see your good works, and glorify your Father which is in heaven" (Matthew 5:16). A changed life also makes the good news believable when it is told. The Bible says "faith cometh by hearing" (Romans 10:17), and the author sees the two working together, not against each other. Only God gives new birth.
 
 ## When life is hard
 
-The author once wrote about a famous passage on suffering:
+The author once wrote a paper about a famous passage on suffering (a copy of it has not been found):
 
 > `And not only so, but we glory in tribulations also: knowing that tribulation worketh patience; And patience, experience; and experience, hope: And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us.`
 > *Romans 5:3-5*
@@ -843,6 +843,18 @@ Three things this passage does **not** say:
 - It does not say suffering is good in itself.
 - It does not say suffering always makes people better. Sometimes people become bitter. Paul is talking about people who already trust God.
 - It does not mean anyone should stay somewhere they are being hurt or are in danger. Paul himself escaped from danger when he could (Acts 9:23-25).
+
+## Hope that grows
+
+The author suggests that hope can grow in two ways. Both are **new ideas, still being checked**.
+
+- **Steadier hope.** When a similar trouble comes again, remembering how God helped last time can make hope steadier. Young David said: "The LORD that delivered me out of the paw of the lion, and out of the paw of the bear, he will deliver me out of the hand of this Philistine" (1 Samuel 17:37).
+- **Wider hope.** Going through something new can stretch what a person is able to face while trusting God.
+
+> `Thou therefore endure hardness, as a good soldier of Jesus Christ.`
+> *2 Timothy 2:3*
+
+A soldier is trained to endure. In the same way, the author thinks, a person who has trusted God through hard times may become better able to receive God's good gifts, to enjoy them and to thank him for them. That never means *earning* them. A gift is still a gift. And none of this happens automatically.
 
 ## What is still to come
 
@@ -922,7 +934,7 @@ Here are two verses that seem to disagree:
 > `This then is the message which we have heard of him, and declare unto you, that God is light, and in him is no darkness at all.`
 > *1 John 1:5*
 
-(A pavilion is a tent.) How can God both live in darkness and have no darkness in him? Use the four kinds. In 1 John, the darkness means wrongdoing: there is no evil in God at all. In Psalm 18, the darkness is *around* God, like a curtain, hiding him from our eyes. Both are true.
+(A pavilion is a tent.) Do these really disagree? Not when you look closely. Darkness *around* God is not the same as darkness *in* God, just as a tent around you is not part of you. The four kinds make it clearer still. In 1 John, the darkness means wrongdoing: there is no evil in God at all. In Psalm 18, the darkness is *around* God, like a curtain, hiding him from our eyes. Both are true.
 
 And here is a wonderful verse:
 
@@ -940,9 +952,18 @@ The author has several ideas about this. The one that fits the Bible best is sim
 - In right and wrong, it is hiding: Jesus said people who do wrong avoid the light "lest his deeds should be reproved" (John 3:20).
 - With God, it is the curtain that hides him from us, though not us from him.
 
-That idea is the author's best guess, not something proved. There is even one story it doesn't fit well: the plague of "darkness which may be felt" in Egypt (Exodus 10:21). The book does not hide that. **New idea, still being checked.**
+That idea is the author's best guess so far, not something proved, and the book does not say it must fit every case. There is even one story it doesn't fit well: the plague of "darkness which may be felt" in Egypt (Exodus 10:21). The book does not hide that. **New idea, still being checked.**
 
-The author also wondered whether darkness might mean that the deep order underneath the world is "resting". The book is careful here. A dark room still has moving air and gravity pulling on everything, so "nothing is happening in the dark" is not true. The book does not rely on that idea.
+The author also has an idea about physical darkness. Perhaps darkness is how something *hidden* shows itself: a real state in the deep order underneath the world, which we can't see directly, and which darkness is the sign of. Perhaps that hidden state is a kind of rest. The author does **not** mean that nothing happens in the dark: a dark room still has moving air and gravity pulling on everything. The idea is about something deeper and hidden. We may not be able to test that directly, but that doesn't make it wrong, or right. It is undecided. **New idea, still being checked.**
+
+## God's glory, veiled
+
+The author asks one more question. When God covers himself in thick darkness, might that be his glory *held back*, so that people can bear to be near him? The Bible shows God doing something like that. When Moses asked to see God's glory, God said:
+
+> `And it shall come to pass, while my glory passeth by, that I will put thee in a clift of the rock, and will cover thee with my hand while I pass by:`
+> *Exodus 33:22*
+
+God covered Moses to protect him, because no one could see God's face and live (Exodus 33:20). That does not make God's glory any less. It shows his care. Whether the darkness around God is like that is a **new idea, still being checked**.
 
 ## Darkness is not evil
 
@@ -950,7 +971,7 @@ The night is a gift: "Thou makest darkness, and it is night: wherein all the bea
 
 ## Things we cannot see
 
-The Bible says there is much more than we can see: "the things which are seen are temporal; but the things which are not seen are eternal" (2 Corinthians 4:18). Careful, though. "Unseen" can mean two different things. It can mean God's eternal kingdom. Or, in this book's big idea, it can mean the deep order beneath the physical world, which God made and which is not spiritual. The book always says which one it means.
+The Bible says there is much more than we can see: "the things which are seen are temporal; but the things which are not seen are eternal" (2 Corinthians 4:18). Careful, though. "Unseen" can mean two different things. It can mean God's eternal kingdom. Or, in this book's big idea, it can mean the deep order beneath the physical world, which God made and which is not spiritual, and not heaven. The book always says which one it means. Even "heaven" has more than one meaning in the Bible: the sky, and also God's own home, which Paul calls "the third heaven" and "paradise" (2 Corinthians 12:2-4). And no heaven can hold God himself (1 Kings 8:27).
 
 Might there be things about the world that creatures can never find out? The author thinks there may be, somewhere at the very deepest level of creation. But people once thought atoms could never be split, and they were wrong. So the book doesn't say anything is unknowable too quickly.
 
@@ -958,7 +979,7 @@ Might there be things about the world that creatures can never find out? The aut
 
 - Light *shows* what is there. God, who made light on the first day, also shines in people's hearts.
 - Whether ordinary light was made *on purpose* as a picture of God's light is the author's idea, still being checked.
-- Darkness is not nothing, and it is not evil in itself. The best idea so far is that darkness is what we can't reach or see.
+- Darkness is not nothing, and it is not evil in itself. The best idea so far is that darkness is what we can't reach or see. The author also wonders whether darkness is the sign of something hidden, and whether God's darkness is his glory held back for our sake.
 - Darkness hides nothing from God.
 
 ---
@@ -985,7 +1006,7 @@ Remember the four kinds of claim from the start. Here they are again, with what 
 - **We can see and measure it**: stones fall, light bends, and science describes the world with amazing accuracy. The book does not argue with any of that.
 - **The book's best idea**: that the physical world is made of relationships; that chance works within rules; that *transmit, carry, receive* is how one thing makes a difference to another; and that matter is a steady pattern. These are ideas. The book's computer models show they are possible and workable. They do not show that the world really works this way.
 - **The author's reading of the Bible**: that Genesis shows three great acts of creation, that God made the world ready for what came later, and that animals and people were new acts of God, not products of nature alone. When both sides are asked the same questions, nobody can watch how animals or people first came to be, so this question is still argued, not proved.
-- **New ideas, still being checked**: the author's newest thoughts, such as the six ideas about how a changed life is seen, and the idea that darkness is what we can't reach or see. They are in the book so you can see the whole picture, not because they are settled.
+- **New ideas, still being checked**: the author's newest thoughts, such as the six ideas about how a changed life is seen, the two ways hope can grow, the idea that darkness is what we can't reach or see, and the idea that darkness may be the sign of something hidden. They are in the book so you can see the whole picture, not because they are settled.
 - **Nobody knows yet**: how matter could arise from something that is not matter; what gravity really is; how seeing becomes experience; how the fossil record fits the author's view of animal death.
 
 ## What could prove it wrong?

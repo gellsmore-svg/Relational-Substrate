@@ -124,6 +124,13 @@ Scripture is quoted from the King James Version throughout.
 - On Genesis 1:3, an avenue noted by the author and not examined in this revision: the Vilna Gaon, *Aderet Eliyahu* on Genesis 1:3.
 - The privative account of darkness, as the absence of light, has a long history in Christian thought, associated especially with Augustine. Its relation to Ed's finding that the text treats darkness as more than a lack is not examined in this revision and is recorded as further work.
 
+**Chapters 16 to 18 and Appendix E.14 (revision 2.9.1).**
+
+- The author's written direction of 19 December 2026, after reviewing revision 2.9, is reproduced verbatim in the project's model sources (`meta/iomr-inputs/rs/author-ontological-refinement-2026-12-19.md`). Unlike the earlier directions, it is the author's own text.
+- The extension of the Ed project's mandate to the questions of this revision (hope, capacity to receive, divine covering, heavenly referents, designed representation and the relations between referents) is Ed revision `f361342`. None of that research had been done at the time of writing.
+- The traditional enumeration of three heavens (the air, the stars, God's dwelling), against which the author's reading of 2 Corinthians 12:2–4 is to be compared, is an interpretive tradition, not a statement of Paul's; its history is not examined in this revision.
+- The author's earlier paper *From Tribulation to Hope* (December 2026): a verbatim copy has not been located, and the book relies on the author's account of it.
+
 ## Intellectual debts
 
 The book stands within a long Christian intellectual tradition, and the following debts are the most direct.

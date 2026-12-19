@@ -4,7 +4,7 @@ Many Christians can name a person who made the gospel believable to them before 
 
 That ordinary experience raises a question this book has not yet asked directly. Chapter 15 described restoration as God's act, and showed that what is restored in persons is the image itself. But restoration toward *what*? What is God doing in a person between the day of their new birth and the day of their resurrection? And why should what he does in them be visible to anyone else?
 
-This chapter answers from Scripture first. Scripture states the purpose plainly, and the purpose has an exact object: not a better version of ourselves, and not a return to Eden, but conformity to the image of the Son. From that purpose the chapter traces a single line. It begins with the image given in creation and turned in the Fall. It follows the image made visible in Christ, and then spiritual birth and present transformation in mortal life. It ends with the witness that transformed lives bear, and with the glory still to come. On the way it examines six principles the author has proposed about how transformed being bears witness, and an earlier inquiry of the author's, *From Tribulation to Hope*, about how endurance and hope belong together.
+This chapter answers from Scripture first. Scripture states the purpose plainly, and the purpose has an exact object: not a better version of ourselves, and not a return to Eden, but conformity to the image of the Son. From that purpose the chapter traces a single line. It begins with the image given in creation and turned in the Fall. It follows the image made visible in Christ, and then spiritual birth and present transformation in mortal life. It ends with the witness that transformed lives bear, and with the glory still to come. On the way it examines six principles the author has proposed about how transformed being bears witness, and an earlier inquiry of the author's, *From Tribulation to Hope*, about how endurance and hope belong together, and how hope is consolidated and enlarged.
 
 A word about status before beginning. Most of what follows is either stated in Scripture or inferred from it, and the chapter says which. Some of it is newer: proposals the author made in December 2026, recorded in the project's model and not yet reviewed in their exact wording. Under the author's living publication policy the book includes them, with their status and maturity visible (Chapter 2; Appendix E.13). Including a proposal is not adopting it. The reader is invited to examine these proposals, not to take them on trust.
 
@@ -134,7 +134,7 @@ Third, the change is **God's**: "even as by the Spirit of the Lord". The person 
 
 The book gives this progressive transformation a working name. **Ontological healing** is the progressive transformation of the person, by God, toward conformity to Christ. "Ontological" says that what is healed is what the person *is*, not only what they do or feel. "Healing" says that what is being undone is a real wound, the turning of Chapter 14.
 
-The term needs its limits stated as clearly as its meaning. Transformation concerns the whole embodied person, so it may have emotional, relational, cognitive and bodily consequences. People who are being made new often sleep better, quarrel less, and carry old griefs differently. But the term is not a promise of physical healing in this life. Many deeply transformed believers remain ill, and Paul himself kept his "thorn in the flesh" (2 Corinthians 12:7–9). Nor does the book identify any mechanism of the change in the nervous system or in the substrate. Spiritual reality is real, not a figure of speech, and it is not a configuration of matter. Its connection with embodied life is causal and consequential, in the sense of Chapter 1, and how that connection works is open. **Status:** working definition. **Maturity:** proposed.
+The term needs its limits stated as clearly as its meaning. Transformation concerns the whole embodied person, so emotional, relational, cognitive and bodily consequences are possible: a person being made new may come to carry an old grief differently, or to meet a familiar provocation without the old reaction. The book makes no general claim about how often such consequences occur or what form they take; that would be an empirical generalisation it has no data for. And the term is not a promise of physical healing in this life. Many deeply transformed believers remain ill, and Paul himself kept his "thorn in the flesh" (2 Corinthians 12:7–9). Nor does the book identify any biological mechanism of the change, in the nervous system or anywhere else, or any mechanism in the substrate. Spiritual reality is real, not a figure of speech, and it is not a configuration of matter. Its connection with embodied life is causal and consequential, in the sense of Chapter 1, and how that connection works is open. **Status:** working definition. **Maturity:** proposed.
 
 ## The life of Jesus made manifest in mortal flesh
 
@@ -166,7 +166,7 @@ What the principle does not claim is a quantified supernatural mechanism. Ordina
 
 ### 2. Recognition through what remains of the image
 
-When someone meets a greater coherence, a life more fully what a human life was meant to be, they may recognise it. They may recognise it before anyone has explained it to them, because something in their own created constitution corresponds to it. Scripture names what that something might be. Paul, a few verses before the verse on which Chapter 17 will turn, describes his own ministry this way:
+When someone meets a greater coherence, a life more fully what a human life was meant to be, they may recognise something of its truth, its beauty and its rightness: that this is how a human being ought to be. They may recognise it before anyone has explained it to them, because something in their own created constitution corresponds to it. Scripture names what that something might be. Paul, a few verses before the verse on which Chapter 17 will turn, describes his own ministry this way:
 
 > `But have renounced the hidden things of dishonesty, not walking in craftiness, nor handling the word of God deceitfully; but by manifestation of the truth commending ourselves to every man's conscience in the sight of God. But if our gospel be hid, it is hid to them that are lost: In whom the god of this world hath blinded the minds of them which believe not, lest the light of the glorious gospel of Christ, who is the image of God, should shine unto them.`
 > *2 Corinthians 4:2-4*
@@ -188,7 +188,7 @@ A person who hates the light has recognised it well enough to avoid it. Recognit
 > `And when he is come, he will reprove the world of sin, and of righteousness, and of judgment:`
 > *John 16:8*
 
-The principle does not say that recognition is the Spirit's conviction, or that it produces new birth. It says that created constitution may answer to coherence when it meets it. This is a working hypothesis in the book's sense (Chapter 2). It is not a proved psychological process, and nothing in it measures or predicts who will recognise what. **Status:** RS working hypothesis (theological, not a claim about the substrate). **Maturity:** proposed.
+The principle does not say that recognition is the Spirit's conviction, that it is saving faith, or that it produces new birth. It says that created constitution may answer to coherence when it meets it. This is a working hypothesis in the book's sense (Chapter 2). It is not a proved psychological process, and nothing in it measures or predicts who will recognise what. **Status:** RS working hypothesis (theological, not a claim about the substrate). **Maturity:** proposed.
 
 ### 3. Conformity as transformation
 
@@ -230,40 +230,61 @@ The author offers an image for this. Scripture is like the banks of a river. It 
 
 ### 6. The ground of witness
 
-The sixth principle gathers the others. The manifestation of Christ in mortal existence underlies Christian witness. Deliberate proclamation and good works articulate it and extend it; they do not replace it, and it does not replace them. Persons are light in the world, and so are churches:
+The sixth principle gathers the others, and it says more than any of them. The manifestation of the life of Christ in a person is itself a witness. It is not a preparation for witness, and not an illustration attached to a message. It is a substantive ontological witness in its own right, independently of anything the person deliberately says. A person increasingly conformed to Christ may manifest something of the coherence of humanity as God intended it to be. Another person who meets that manifestation may recognise something of its truth, beauty and rightness through their own created constitution. And that meeting may be consequential before any explicit proclamation has taken place. **Status:** ontological inference (theological). **Maturity:** proposed (the author's stated position, refined in revision 2.9.1).
+
+It is worth pausing on what this claims, because it is easy to make it smaller than it is. Scripture says that humanity as God intended it has been seen fully in one life only, Christ's. Everywhere else the image is turned. Sometimes something of the intended coherence appears in an ordinary mortal life: patience that is not gritted teeth, truthfulness that is not bravado, love that does not calculate. What appears then is the truth about what a human being is for, *shown* rather than described. Truth shown has a weight of its own. It does not wait for words in order to be real, and it is not merely evidence that some other statement is true. The grandmother at the start of this chapter was not an advertisement for a message. She was, in her measure, the thing the message is about.
+
+Jesus speaks of it in exactly these terms. What people *see* leads them to glorify God:
 
 > `Ye are the light of the world. A city that is set on an hill cannot be hid. Neither do men light a candle, and put it under a bushel, but on a candlestick; and it giveth light unto all that are in the house. Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.`
 > *Matthew 5:14-16*
 
-A city on a hill is collective. Jesus prays that the visible unity of his people will itself bear witness:
+And he names a mark by which "all men" will know his disciples, which is a thing seen, not a thing said:
+
+> `By this shall all men know that ye are my disciples, if ye have love one to another.`
+> *John 13:35*
+
+A city on a hill is collective, and so is love "one to another". Persons are light in the world, and so are churches. Jesus prays that the visible unity of his people will itself bear witness:
 
 > `Neither pray I for these alone, but for them also which shall believe on me through their word; That they all may be one; as thou, Father, art in me, and I in thee, that they also may be one in us: that the world may believe that thou hast sent me. And the glory which thou gavest me I have given them; that they may be one, even as we are one: I in them, and thou in me, that they may be made perfect in one; and that the world may know that thou hast sent me, and hast loved them, as thou hast loved me.`
 > *John 17:20-23*
 
-Notice that the same prayer speaks of those "which shall believe on me through their word". Word and unity stand together. The commission Christ gave his followers holds them together too:
+The same prayer speaks of those "which shall believe on me through their word". Unity seen and word heard stand side by side in one sentence, and neither is made to wait for the other. Peter's counsel at the start of the principles goes furthest: a husband who will not obey the word may be won "without the word", by what he beholds (1 Peter 3:1–2).
 
-> `And Jesus came and spake unto them, saying, All power is given unto me in heaven and in earth. Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen.`
-> *Matthew 28:18-20*
+**Seven things, not one.** Because so much is happening here, the author asks that seven processes be kept apart. They are complementary, not rival explanations of the same event, and none of them brings another about automatically:
 
-The commission is to "teach all nations", which the Greek gives as "make disciples", and to teach them "to observe all things". That is more than the distribution of information. Disciples are formed, and forming is a matter of life as well as of words.
+1. **Ontological transformation**: God transforms the person toward conformity to Christ.
+2. **Embodied manifestation**: the life of Jesus is made manifest in their mortal flesh (2 Corinthians 4:11).
+3. **Relational encounter**: someone else meets that manifestation, in the ordinary texture of shared life.
+4. **Ontological recognition**: the other may recognise something of its truth and beauty, through what remains of the image in them (principle 2).
+5. **Verbal proclamation**: the gospel is spoken.
+6. **Faith through hearing**: faith comes "by hearing, and hearing by the word of God".
+7. **Spiritual regeneration**: new birth, which is God's work alone (John 3:5–8; 1 Corinthians 3:6–7).
 
-There is a real tension here, and the book records it rather than smoothing it away. Paul says plainly that faith comes through what is heard:
+**Witness and the word heard.** Paul says plainly that faith comes through what is heard:
 
 > `How then shall they call on him in whom they have not believed? and how shall they believe in him of whom they have not heard? and how shall they hear without a preacher? And how shall they preach, except they be sent? as it is written, How beautiful are the feet of them that preach the gospel of peace, and bring glad tidings of good things! But they have not all obeyed the gospel. For Esaias saith, Lord, who hath believed our report? So then faith cometh by hearing, and hearing by the word of God.`
 > *Romans 10:14-17*
 
-If "foundation" meant that faith ordinarily comes by watching lives rather than hearing the word, the sixth principle would contradict Romans 10. The coherence assessment for this revision concluded that "foundation" can be read consistently with Romans 10 in one way. Transformed existence is the ground of the *integrity and credibility* of the witness, the reason the words are not hollow. It is not a rival route by which faith arises. Paul's own summary of his ministry in Thessalonica holds the two together exactly:
+Revision 2.9 of this book recorded a dissonance between this passage and the sixth principle. It read the principle as a claim about how faith arises, and concluded that "foundation" could mean only the ground of the credibility of the words. The author's refinement shows that this misread the principle. Once the seven processes are kept apart, there is nothing to reconcile. Romans 10 describes the sixth process, faith through hearing. The sixth principle concerns the second, third and fourth: what is manifested, met and recognised. The principle never claimed that faith arises without hearing, and Romans 10 never claimed that nothing is witnessed except by speech. The author does not consider them to be in dissonance, and on this analysis they are not. (Appendix E.14 keeps the 2.9 reading as history.)
+
+What the 2.9 reading saw remains true as *part* of the principle. Transformed existence is also the ground of the integrity and credibility of proclamation, the reason the words are not hollow. Paul's summary of his ministry in Thessalonica holds everything together:
 
 > `For our gospel came not unto you in word only, but also in power, and in the Holy Ghost, and in much assurance; as ye know what manner of men we were among you for your sake.`
 > *1 Thessalonians 1:5*
 
-The gospel came in word, and not in word only. It came in power and in the Holy Ghost. And it came as they knew "what manner of men we were". Whether this reading of "foundation" is what the author intends is a question left for the author. **Status:** ontological inference (theological). **Maturity:** proposed, with the dissonance with Romans 10:17 recorded.
+The gospel came in word, and not in word only. It came in power and in the Holy Ghost. And it came as they knew "what manner of men we were". The commission holds word and life together in the same way. Christ sends his followers to "teach all nations", which the Greek gives as "make disciples", and to teach them "to observe all things":
 
-Two further boundaries belong to this principle. Spiritual birth remains God's work, whatever the quality of the witness. And the church's present witness, shining within a fallen creation, is not the same thing as the future renewal of creation that Chapter 15 described. The light shines in the darkness now; the darkness is not yet gone.
+> `And Jesus came and spake unto them, saying, All power is given unto me in heaven and in earth. Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen.`
+> *Matthew 28:18-20*
+
+Disciples are formed, and forming is a matter of life as well as of words.
+
+**Boundaries.** Three remain. Spiritual regeneration remains God's work, whatever the quality of the witness. Recognition is not saving faith and not acceptance: the one who hates the light has recognised it well enough to avoid it (John 3:20). And the church's present witness, shining within a fallen creation, is not the future renewal of creation that Chapter 15 described. The light shines in the darkness now; the darkness is not yet gone.
 
 ### What the six principles add up to
 
-Taken together, the principles describe a sequence of a familiar shape: something real is formed, manifested, carried and received. God forms Christ in a person. The formation becomes manifest in mortal flesh. It reaches others as influence and as a setting for recognition. It is received, or refused, by conscience. And deliberate proclamation names what has been seen, so that it can be believed.
+Taken together, the principles describe something real that is formed, manifested, carried and received. God forms Christ in a person. The formation becomes manifest in mortal flesh. Others meet it, in the ordinary encounters of shared life, and it shapes the setting in which they meet the truth. It may be recognised, or refused. And the word, spoken and heard, names what has been seen, so that faith may come by hearing. Each of these is real in its own right, and none replaces another.
 
 That is the grammar of transmission and reception that this book has traced through physics, life and persons. Here it appears again as a structural analogy, in the sense of Chapter 1. It is not a claim that grace is a physical process, that holiness travels through the substrate, or that witness can be engineered. The pattern recurs because the One who made the physical world is the One who redeems persons, and his works share a form. The reality in each case is of a different kind.
 
@@ -276,7 +297,7 @@ Whatever is manifested was received first.
 
 ## From tribulation to hope
 
-The author's earlier paper, *From Tribulation to Hope*, examined one of Scripture's most quoted and most misused sequences. No verbatim copy of the paper survives; its substance was reconstructed from the author's account on 19 December 2026, and its proposals are held as such. Chapter 15 quoted the first two verses of the passage, in a reflection on restored alignment. Here the passage is quoted whole, because its last verse changes how the rest should be read:
+The author's earlier paper, *From Tribulation to Hope*, examined one of Scripture's most quoted and most misused sequences. A verbatim copy of the paper has not been located; its substance was reconstructed from the author's account on 19 December 2026, and its proposals are held as such. Chapter 15 quoted the first two verses of the passage, in a reflection on restored alignment. Here the passage is quoted whole, because its last verse changes how the rest should be read:
 
 > `Therefore being justified by faith, we have peace with God through our Lord Jesus Christ: By whom also we have access by faith into this grace wherein we stand, and rejoice in hope of the glory of God. And not only so, but we glory in tribulations also: knowing that tribulation worketh patience; And patience, experience; and experience, hope: And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us.`
 > *Romans 5:1-5*
@@ -299,6 +320,17 @@ Three features of the passage are easy to miss.
 
 **The ground of hope is not the sequence.** Verse 5 says why hope does not disappoint: "*because* the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us." The love has been poured out already, and the Spirit has been given already. The causal direction runs from God's gift to hope's security, not from the believer's endurance to God's love. Endurance does not earn the love. It is the love, already poured out, that keeps hope from shame. This is the most important single point in the passage, and any account that reverses it has gone wrong. **Status:** scriptural/theological constraint (the sequence, its scope and its ground). **Maturity:** proposed.
 
+So six things are present in the passage, and they should be kept apart:
+
+1. **Hope already held through faith**: "we… rejoice in hope of the glory of God" (verse 2).
+2. **The circumstances in which that hope is tested**: tribulation.
+3. **Steadfast endurance** through those circumstances: patience.
+4. **Tested character**: experience.
+5. **The subsequent development of hope**: "and experience, hope".
+6. **Divine love as the ground** of hope's not putting to shame (verse 5).
+
+Hope stands at both ends. It is held before the testing and it is there after it, but it is not simply the same after as before: it has been through something.
+
 ### What the sequence does not say
 
 Because Romans 5 is so often quoted to people who are suffering, its limits need stating plainly.
@@ -317,6 +349,38 @@ Scripture also distinguishes kinds of difficulty that are easily run together:
 They are not one thing, and what Scripture says of one does not automatically apply to another.
 
 One misuse must be ruled out absolutely. Nothing in Romans 5, or anywhere in this chapter, implies a duty to remain in abusive or dangerous circumstances. Paul himself escaped danger when he could (Acts 9:23–25). Endurance in faith is not the same as submission to harm, and to use this passage to keep someone in harm's way is to misuse it.
+
+### Consolidation and expansion of hope
+
+What happens to hope as it goes through the sequence? The author proposes two processes, complementary to each other, as descriptions of ontological transformation. They are not universal psychological laws.
+
+The first is **consolidation**. When comparable pressures recur, a person who has already endured them in faith does not meet them with exactly the same constitution as before. The earlier experience of God's faithfulness may strengthen and substantiate their hope, giving a more stable expectation that he will be faithful again. Scripture gives this reasoning in so many words. David, offering to face Goliath, argues from what has already happened:
+
+> `David said moreover, The LORD that delivered me out of the paw of the lion, and out of the paw of the bear, he will deliver me out of the hand of this Philistine. And Saul said unto David, Go, and the LORD be with thee.`
+> *1 Samuel 17:37*
+
+The lion and the bear were not the same as the Philistine, but they were comparable, and David's hope in the face of the third rested on God's faithfulness in the first two. Paul's account of his despair in Asia moves through all three tenses in a single breath:
+
+> `For we would not, brethren, have you ignorant of our trouble which came to us in Asia, that we were pressed out of measure, above strength, insomuch that we despaired even of life: But we had the sentence of death in ourselves, that we should not trust in ourselves, but in God which raiseth the dead: Who delivered us from so great a death, and doth deliver: in whom we trust that he will yet deliver us:`
+> *2 Corinthians 1:8-10*
+
+"Delivered… doth deliver… will yet deliver." That is consolidation in a sentence. Notice also what it is not: Paul did not trust in his own resilience, which had failed ("we despaired even of life"), but "in God which raiseth the dead". What is consolidated is hope in God, not confidence in oneself.
+
+The second is **expansion**. Through transformative experience a person may develop a greater capacity to hope in circumstances beyond any they have met before: the boundaries of what they are able to face in faith may be extended. Paul describes a capacity learned across a widening range of states:
+
+> `Not that I speak in respect of want: for I have learned, in whatsoever state I am, therewith to be content. I know both how to be abased, and I know how to abound: every where and in all things I am instructed both to be full and to be hungry, both to abound and to suffer need. I can do all things through Christ which strengtheneth me.`
+> *Philippians 4:11-13*
+
+"I have learned… I am instructed." And he tells Timothy that endurance is a formed capacity, the kind a soldier has:
+
+> `Thou therefore endure hardness, as a good soldier of Jesus Christ.`
+> *2 Timothy 2:3*
+
+A soldier is not someone to whom hardness merely happens. Endurance has been trained into him, so that he can face what an untrained person could not. That is the shape of expansion, though the texts imply the widening of range rather than stating it.
+
+**How the two relate.** Growth extends a person's capacity; consolidation establishes, strengthens and integrates what has been developed. Repeated experience of comparable things may contribute chiefly to consolidation, and new, qualitatively different experience chiefly to expansion. The two need each other: an expansion never consolidated would be brittle, and consolidation without any expansion would hold a person within the range they already know. How exactly they relate is an open question the author has asked to be investigated.
+
+Four boundaries apply to both. Neither is mechanically guaranteed by suffering: tribulation can also break or embitter. Neither is a law of psychology that would hold for anyone; the passage speaks of "we", the justified. The growth of hope *in the person* is distinct from the fulfilment of what is hoped for, which is God's to give and is often still future. And God's faithfulness, love and agency remain the foundation throughout: what consolidates is hope in *him*, and the love that keeps hope from shame was "shed abroad" before any of it began. **Status:** RS working hypotheses (theological, not claims about the substrate). **Maturity:** proposed (the author's stated direction).
 
 ### Endurance and receiving
 
@@ -356,11 +420,15 @@ Jesus ties the fullness of joy to receiving what is asked in his name, not to en
 > `And ye now therefore have sorrow: but I will see you again, and your heart shall rejoice, and your joy no man taketh from you. And in that day ye shall ask me nothing. Verily, verily, I say unto you, Whatsoever ye shall ask the Father in my name, he will give it you. Hitherto have ye asked nothing in my name: ask, and ye shall receive, that your joy may be full.`
 > *John 16:22-24*
 
-The author's proposal adds something the texts suggest without stating it outright: that endurance changes the *receiver*, enlarging a person's capacity to receive what God gives, and to receive it with joy and thanksgiving rather than with entitlement or indifference. Hebrews 12:10–11 gives that proposal its best footing, since there chastening makes a person a partaker of God's holiness, a change in the one who receives. But "capacity to receive" is the hypothesis's own wording, not Scripture's. The book holds it as a hypothesis worth investigating, together with the open question of which links in the sequence are explicit, which contextual, and which inferred. **Status:** RS working hypothesis (theological, not a claim about the substrate). **Maturity:** proposed.
+The author's proposal adds something the texts suggest without stating it outright: that endurance changes the *receiver*, enlarging a person's capacity to receive what God gives, and to receive it with joy and thanksgiving rather than with entitlement or indifference. Hebrews 12:10–11 gives that proposal its best footing, since there chastening makes a person a partaker of God's holiness, a change in the one who receives. But "capacity to receive" is the hypothesis's own wording, not Scripture's.
+
+The author develops the proposal in one more direction. Ontological growth may increase a person's capacity not only to receive God's blessings but to *appreciate* them and to *respond faithfully* to them. That means receiving a gift as a gift, with thanksgiving rather than entitlement, and using it as the giver intends rather than squandering it. On this view the links run through the whole of this chapter. Transformative endurance forms tested character. Tested character carries hope that is consolidated and expanded. A person so formed may be more able to receive, appreciate and answer God's blessing with joy and thanksgiving. And that received and answered blessing is part of what is manifested in their life, which is the embodied witness of the six principles. Each link is proposed, not established, and the order is not a mechanism.
+
+One thing must not be confused with any of this. Capacity to receive is not earning, meriting or causing God's gifts. A child who has grown able to appreciate a gift has not paid for it, and a gift that could be bought would not be a gift (James 1:17; Romans 6:23). Nor does any of this imply that suffering is good in itself, or that it is necessary for everyone's spiritual growth. **Status:** RS working hypothesis (theological, not a claim about the substrate); which links are explicit, contextual or inferred is an open question. **Maturity:** proposed (the author's stated direction).
 
 ### Endurance and witness
 
-The proposal connects the endurance sequence with the witness of the earlier sections in one specific way. A person who has been through tribulation in faith, and whose hope has been proved and found not to shame them, may manifest *received love*, the love "shed abroad in our hearts", in the ordinary texture of their existence. That is what the grandmother at the beginning of the chapter was doing. Her patience was not her achievement displayed. It was something given, received and now visible. Romans 12:12 holds the three together in one line: "Rejoicing in hope; patient in tribulation; continuing instant in prayer." Blessing, hope, joy and eternal fulfilment remain distinct from each other, and none of them is a guarantee of a better week.
+The proposal connects the endurance sequence with the witness of the earlier sections in one specific way. A person who has been through tribulation in faith, and whose hope has been proved, consolidated and enlarged and found not to shame them, may manifest *received love*, the love "shed abroad in our hearts", in the ordinary texture of their existence. That is what the grandmother at the beginning of the chapter was doing. Her patience was not her achievement displayed. It was something given, received and now visible. Romans 12:12 holds the three together in one line: "Rejoicing in hope; patient in tribulation; continuing instant in prayer." Blessing, hope, joy and eternal fulfilment remain distinct from each other, and none of them is a guarantee of a better week.
 
 ## Healing within the conditions we live in
 
@@ -397,6 +465,6 @@ To close, the chapter's content can be placed within the book's framework, so th
 - **The three creative acts.** Conformity to Christ concerns B3, the domain of personal, relational, spiritual and morally accountable agency introduced in Genesis 1:27. The Fall corrupted the orientation of B3 capabilities without removing them (Chapter 14). Transformation is God's re-orientation of those capabilities toward their original pattern. It is not a fourth creative domain, and it is not B3 repairing itself.
 - **The spiritual order and the substrate.** Spiritual birth and transformation belong to the spiritual order, which is prior in being and purpose. They are not configurations of the relational substrate, which is created, non-conscious and not spiritual (Chapter 3; Appendix E.10). The connection between spiritual transformation and embodied life is causal and consequential, and its mechanism is open.
 - **The grammar of transmission.** The pattern of forming, manifesting, carrying and receiving recurs in witness as a structural analogy. It is not an identity, and it is not an explanation of grace.
-- **Status.** The purpose of Romans 8:29 and the sequence of Romans 5:3–5 are stated in Scripture. The connected framework, the Incarnation as embodied revelation, and transformative conformity are inferences from Scripture. Principles 2 and 4 and the link between endurance and reception are RS working hypotheses, theological rather than claims about the substrate. Principles 1, 5 and 6 are inferences, with a dissonance recorded for 6. Ontological healing is a working definition. All of the December 2026 proposals are of *proposed* maturity: included here so that the whole current understanding is visible, and awaiting the author's review. Appendix E.13 gives each entry's status and maturity, and `analysis/v2.9-model-to-manuscript-register.md` traces each to its record in the project's model.
+- **Status.** The purpose of Romans 8:29 and the sequence of Romans 5:3–5 are stated in Scripture. The connected framework, the Incarnation as embodied revelation, and transformative conformity are inferences from Scripture. Principles 2 and 4, the consolidation and expansion of hope, and the link between endurance and capacity to receive are RS working hypotheses, theological rather than claims about the substrate. Principles 1, 5 and 6 are inferences; revision 2.9.1 records the author's position that the sixth is complementary to Romans 10:17, not in dissonance with it. Ontological healing is a working definition. All of the December 2026 proposals are of *proposed* maturity, including those refined in revision 2.9.1 from the author's own written direction. They are included here so that the whole current understanding is visible, and awaiting the author's review. Appendix E.13 gives each entry's status and maturity, and `analysis/v2.9.1-model-to-manuscript-register.md` traces each to its record in the project's model.
 
 The chapter began with someone in whom the gospel could be seen before it could be explained. Its conclusion is that what could be seen was real, and that it was not theirs. It was the life of Jesus, made manifest in mortal flesh, by the God whose stated purpose is that his people be conformed to the image of his Son. The next chapter asks about the light in which such a life is seen, and about the darkness it shines in.

@@ -4,7 +4,7 @@
 
 *A Scripture-first account of a relational creation*
 
-Intermediate edition, December 2026, drawn from the second edition (revision 2.9). It replaces the earlier GCSE edition. A shorter Beginner's edition and a fuller A-level edition are also available, and the full second edition goes deeper still.
+Intermediate edition, December 2026, drawn from the second edition (revision 2.9.1). It replaces the earlier GCSE edition. A shorter Beginner's edition and a fuller A-level edition are also available, and the full second edition goes deeper still.
 
 ---
 
@@ -88,7 +88,7 @@ That shapes how we read the darkness of verse 2. It is not nothing, because the 
 
 If darkness were nothing, then whatever cannot be seen would seem less real than what can. Genesis forbids that. **Visibility is not the measure of reality.**
 
-Revision 2.9 marks the limits of this reading more carefully (Chapter 17). The Ed project's study of the Hebrew word for darkness found that the Bible treats darkness as more than nothing (it is named, given a border, and created, Isaiah 45:7), but never as a substance. So "a real condition" means real, named and bounded, not a thing. And notice that verse 3 uses no word for creating: the author reads it as light being *manifested*, brought out from the first creative act of verse 1, not a new creation. How God did it is left open.
+Revision 2.9 marks the limits of this reading more carefully (Chapter 17). The Ed project's study of the Hebrew word for darkness found that the Bible treats darkness as more than nothing (it is named, given a border, and created, Isaiah 45:7), but never as a substance. So "a real condition" means real, named and bounded, not a thing. And notice that verse 3 uses no word for creating: the author reads it as light being *manifested*, brought out from the first creative act of verse 1, not a new creation. How God did it is left open. Chapter 17 keeps seven ideas about darkness apart, including the author's own: that physical darkness may be the appearance of a hidden state.
 
 > `Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear.`
 > *Hebrews 11:3*
@@ -277,7 +277,7 @@ Some things are beyond us, and Scripture says so:
 > `The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law.`
 > *Deuteronomy 29:29*
 
-But what we cannot reach *yet* is not the same as what we can *never* reach. Nothing should be assumed not to exist just because we can't reach it, or to exist just because it is possible.
+But what we cannot reach *yet* is not the same as what we can *never* reach. And two explanations that predict the same observations are not thereby the same explanation (Chapter 17). Nothing should be assumed not to exist just because we can't reach it, or to exist just because it is possible.
 
 The author calls the right attitude **commitment without entrenchment**: commit fully to the framework you have adopted and develop it properly, rather than refusing to commit until some final proof arrives; but stay open, name problems honestly, and change a claim when the evidence requires. The book gives no confidence percentages, because they would pretend that a judgment is a measurement.
 
@@ -1487,7 +1487,7 @@ Scripture describes what begins at that birth in three ways: **restoration** of 
 
 The change has three features. It is **gradual**: "from glory to glory", which fits Chapter 6's picture of a person who carries their history. It is a change **of the person**, not only of behaviour: Paul writes of labouring "until Christ be formed in you" (Galatians 4:19). Copying Jesus is right and commanded, but copying alone could be acting. And the change is **God's**, "by the Spirit of the Lord", though the person takes part willingly.
 
-The book gives this change a name: **ontological healing**, the gradual transformation of the whole person, by God, toward being like Christ. "Ontological" means it changes what a person *is*, not only what they do. "Healing" means it undoes a real wound. It may affect emotions, relationships and even the body. But it is **not** a promise of physical cure in this life (Paul kept his "thorn in the flesh", 2 Corinthians 12:7), and the book does **not** say how it works in the brain or the substrate. **Status:** working definition. **Maturity:** proposed.
+The book gives this change a name: **ontological healing**, the gradual transformation of the whole person, by God, toward being like Christ. "Ontological" means it changes what a person *is*, not only what they do. "Healing" means it undoes a real wound. It may affect emotions, relationships and even the body. The book does not claim to know how often that happens. And it is **not** a promise of physical cure in this life (Paul kept his "thorn in the flesh", 2 Corinthians 12:7), and the book does **not** say how it works in the brain or the substrate. **Status:** working definition. **Maturity:** proposed.
 
 ## Made manifest in mortal flesh
 
@@ -1501,24 +1501,29 @@ This is the centre of the chapter. The ordinary life of a Christian, in a body, 
 The author proposed six principles about how a changed life bears witness. All six are **proposed**, and each comes with what it does *not* claim.
 
 1. **Influence comes from who you are,** not only from what you intend or achieve. Peter expects husbands who "obey not the word" to be won "without the word" by the way their wives live (1 Peter 3:1-2). *Not claimed:* a measurable supernatural force.
-2. **People may recognise a life that is more whole,** because the image of God in them, bent but not removed, answers to it. Paul commends the truth "to every man's conscience" (2 Corinthians 4:2). *Not claimed:* that recognising is accepting (people can recognise the light and hate it, John 3:19-20), that it cannot be blocked, or that it is the Holy Spirit's own work. **Status:** working hypothesis.
+2. **People may recognise a life that is more whole,** seeing something of its truth and beauty, because the image of God in them, bent but not removed, answers to it. Paul commends the truth "to every man's conscience" (2 Corinthians 4:2). *Not claimed:* that recognising is accepting or saving faith (people can recognise the light and hate it, John 3:19-20), that it cannot be blocked, or that it is the Holy Spirit's own work. **Status:** working hypothesis.
 3. **Becoming like Christ is transformation,** not only copying behaviour (above).
 4. **A changed life affects the setting others live in,** like a fragrance that reaches everyone nearby (2 Corinthians 2:14-16). *Not claimed:* that one person can pass on salvation or new birth to another. "God gave the increase" (1 Corinthians 3:6). **Status:** working hypothesis.
 5. **A changed life lets people see the Bible's truth at work,** like a letter "known and read of all men" (2 Corinthians 3:2). *Not claimed:* that the Bible's truth depends on anyone's life. A believer's failure does not make Scripture false. The author's picture: Scripture is the riverbanks; a changed life is the river flowing between them. Seeing the river does not make the banks.
-6. **A changed life is the ground of Christian witness,** with preaching and good works expressing it, not replacing it. "Ye are the light of the world. A city that is set on an hill cannot be hid" (Matthew 5:14).
+6. **A changed life is itself a witness.** When the life of Jesus is seen in someone, that is a real witness in its own right, even before anything is said. Others may see in it something of what a human being was always meant to be, and recognise its truth and beauty. A changed life also makes the spoken message believable. Jesus says that what people *see* leads them to praise God:
 
-The sixth principle has a tension, and the book records it rather than hiding it:
+> `Ye are the light of the world. A city that is set on an hill cannot be hid. Neither do men light a candle, and put it under a bushel, but on a candlestick; and it giveth light unto all that are in the house. Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.`
+> *Matthew 5:14-16*
+
+"By this shall all men know that ye are my disciples, if ye have love one to another" (John 13:35).
+
+The author asks that seven things be kept apart: God *changing* a person; that change being *seen* in their life; someone else *meeting* it; that person *recognising* something true in it; the gospel being *spoken*; faith coming by *hearing*; and new birth, which is *God's work* alone. They work together. None of them replaces another, and none happens automatically.
 
 > `So then faith cometh by hearing, and hearing by the word of God.`
 > *Romans 10:17*
 
-If the sixth principle meant that faith usually comes from watching lives instead of hearing the message, it would contradict this verse. The book reads it another way: a changed life is what makes the spoken message believable, not a replacement for it. Paul holds the two together: "our gospel came not unto you in word only, but also in power… as ye know what manner of men we were among you" (1 Thessalonians 1:5). Whether that is what the author means is left for the author to decide.
+Revision 2.9 of this book thought this verse was in tension with the sixth principle. But the principle never said that faith comes from watching lives. Romans 10 is about how faith comes; the sixth principle is about what is seen and recognised. Both are true, and the author sees no tension between them. Paul holds them together: "our gospel came not unto you in word only, but also in power… as ye know what manner of men we were among you" (1 Thessalonians 1:5). **Maturity:** proposed.
 
 Taken together, the principles describe a familiar shape: something is formed, shown, carried and received. That is Chapter 7's *transmit, carry, receive* again, as a **structural analogy**. It does not mean grace is a physical process or that witness can be engineered. "What hast thou that thou didst not receive?" (1 Corinthians 4:7).
 
 ## From tribulation to hope
 
-The author once wrote a paper called *From Tribulation to Hope*. Here is the passage it studied, in full, because its last verse changes how the rest should be read:
+The author once wrote a paper called *From Tribulation to Hope* (a copy of it has not been found). Here is the passage it studied, in full, because its last verse changes how the rest should be read:
 
 > `Therefore being justified by faith, we have peace with God through our Lord Jesus Christ: By whom also we have access by faith into this grace wherein we stand, and rejoice in hope of the glory of God. And not only so, but we glory in tribulations also: knowing that tribulation worketh patience; And patience, experience; and experience, hope: And hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us.`
 > *Romans 5:1-5*
@@ -1533,7 +1538,17 @@ Three points are easy to miss:
 
 The book is just as clear about what the passage does **not** say. Suffering is not good in itself. It does not automatically make anyone better. God's gifts are not payment for pain. And nothing here means anyone should stay in an abusive or dangerous situation: Paul himself escaped danger when he could (Acts 9:23-25). Enduring in faith is not the same as putting up with harm.
 
-The author's paper also proposed that endurance may enlarge a person's **capacity to receive** God's gifts with joy and thanks rather than entitlement. Some verses set endurance before receiving ("ye have need of patience, that, after ye have done the will of God, ye might receive the promise", Hebrews 10:36), but "capacity to receive" is the author's phrase, not the Bible's, and gifts remain gifts (James 1:17). **Status:** working hypothesis. **Maturity:** proposed.
+Notice that hope is there before the testing and after it, but it is not quite the same afterwards. The author suggests two ways hope can grow, both **proposed**, and neither automatic:
+
+- **Consolidation:** when a similar trouble comes again, remembering how God was faithful last time can make hope steadier. David said: "The LORD that delivered me out of the paw of the lion, and out of the paw of the bear, he will deliver me out of the hand of this Philistine" (1 Samuel 17:37).
+- **Expansion:** going through something new can stretch what a person is able to face in faith. Paul said, "I have learned, in whatsoever state I am, therewith to be content" (Philippians 4:11).
+
+> `Thou therefore endure hardness, as a good soldier of Jesus Christ.`
+> *2 Timothy 2:3*
+
+A soldier's endurance is trained into him. Neither kind of growth is guaranteed, hope growing in a person is not the same as getting what is hoped for, and what grows is hope in *God*, not confidence in ourselves.
+
+The author's paper also proposed that endurance may enlarge a person's **capacity to receive** God's gifts, and to appreciate them and respond to them well, with joy and thanks rather than entitlement. Some verses set endurance before receiving ("ye have need of patience, that, after ye have done the will of God, ye might receive the promise", Hebrews 10:36), but "capacity to receive" is the author's phrase, not the Bible's, and gifts remain gifts (James 1:17). Being able to receive a gift is not the same as earning it. **Status:** working hypothesis. **Maturity:** proposed.
 
 ## Healing now, and glory to come
 
@@ -1560,7 +1575,7 @@ Its completion is still to come:
 - God's stated purpose is that his people become like his Son. How predestination works is left open.
 - The image of God remains after the Fall; Christ *is* the image; becoming like him never means becoming God.
 - Ontological healing is God's gradual change of the whole person. It promises no physical cure and claims no mechanism.
-- Six proposed principles describe how changed lives bear witness. The sixth has a recorded tension with Romans 10:17.
+- Six proposed principles describe how changed lives bear witness. A changed life is a real witness in its own right, and works together with the spoken message (Romans 10:17), not against it.
 - In Romans 5, hope rests on God's love, not on endurance. Suffering is not good in itself, and endurance never means staying in harm.
 
 ---
@@ -1589,7 +1604,7 @@ The levels are connected, which is why one set of words serves them all. But the
 > `For God, who commanded the light to shine out of darkness, hath shined in our hearts, to give the light of the knowledge of the glory of God in the face of Jesus Christ.`
 > *2 Corinthians 4:6*
 
-Paul puts two acts of God side by side. The first is "Let there be light" in Genesis 1:3. The second is God shining "in our hearts" so that people come to know him in Christ. The same God does both, the same word names both, and in both, light comes where there was darkness and makes something visible. That link is in the text itself. **Status:** Scripture teaches it.
+Paul puts two acts of God side by side. The first is "Let there be light" in Genesis 1:3. The second is God shining "in our hearts" so that people come to know him in Christ. The same God does both, the same word names both, and in both, light comes where there was darkness and makes something visible. That link is in the text itself. **Status:** Scripture teaches it. But the verse only states the link. It does not say that created light was *designed* to picture God's light; that is the author's idea, below.
 
 "Heart" here does not mean only feelings. Ed studied all 853 uses of the Hebrew words for "heart" and found they mean the inner person, "where one understands, wills and feels". So God's light in the heart is about understanding as much as emotion.
 
@@ -1605,7 +1620,7 @@ These two directions are different, and one does not prove the other. A metaphor
 
 If God made human minds to understand the things they were meant to grasp, it is no accident that "light" is our natural word for understanding. But a purely linguistic explanation says the same: creatures who see with their eyes naturally talk about knowing as seeing. Both explanations predict the same words, so the words can't decide between them.
 
-What could? One clue is the word "true". John calls Jesus "the true Light" (John 1:9). The letter to the Hebrews uses the same Greek word for the heavenly original that the earthly tabernacle copied: "the true tabernacle, which the Lord pitched, and not man" (Hebrews 8:2). If the Bible regularly calls the original "true" and the earthly thing its copy, then John's phrase suggests created light is the copy. That has not yet been tested, because Ed has not yet studied the Greek.
+What could? One clue is the word "true". Hebrews uses it for the heavenly original that the earthly tabernacle copied: "the true tabernacle, which the Lord pitched, and not man" (Hebrews 8:2). Jesus uses it the same way of the manna: "Moses gave you not that bread from heaven; but my Father giveth you the true bread from heaven" (John 6:32). This book once hoped John's "true Light" (John 1:9) showed the same pattern for light. But read in context, John is comparing Jesus with John the Baptist ("He was not that Light", 1:8), not with ordinary light. And "true" can simply mean genuine, as in "the living and true God" set against idols (1 Thessalonians 1:9). So the word is a weaker clue than it first looked. Ed has not yet studied the Greek.
 
 ## A pattern shown on the mountain
 
@@ -1631,6 +1646,17 @@ Chapter 1 listed four ways different kinds of thing can be linked. This chapter 
 
 More than one can apply at once: the tabernacle is both typology and designed representation. But you can't jump from one to another. A similar pattern does not show that two things are the same. A likeness does not prove design. **Maturity:** proposed.
 
+## Which heaven?
+
+"Heavenly things" needs a precise meaning, because the Bible uses "heaven" for several things. The book keeps six apart: the sky we see; the whole created universe; the hidden basis of the physical world (the substrate, which is created and is *not* heaven); heavenly or spiritual realities; the "third heaven"; and God himself, whom no heaven can hold.
+
+> `I knew a man in Christ above fourteen years ago, (whether in the body, I cannot tell; or whether out of the body, I cannot tell: God knoweth;) such an one caught up to the third heaven. And I knew such a man, (whether in the body, or out of the body, I cannot tell: God knoweth;) How that he was caught up into paradise, and heard unspeakable words, which it is not lawful for a man to utter.`
+> *2 Corinthians 12:2-4*
+
+The author reads the third heaven, which Paul also calls "paradise", as God's heavenly dwelling. That is an interpretation still being checked: Paul does not number the heavens. And God is never confined to a place: "the heaven and heaven of heavens cannot contain thee" (1 Kings 8:27).
+
+The author also thinks light and the tabernacle may be two examples of something much wider: earthly things made to correspond to heavenly ones, so that the Bible can use the earthly thing to speak of the heavenly. The book treats this as a **research programme**, checked one case at a time, not a rule for everything. Two cases the Bible itself suggests are the bread from heaven (John 6:32) and marriage, which Paul calls "a great mystery… concerning Christ and the church" (Ephesians 5:32). **Maturity:** proposed.
+
 ## Ezekiel's careful words
 
 > `And above the firmament that was over their heads was the likeness of a throne, as the appearance of a sapphire stone: and upon the likeness of the throne was the likeness as the appearance of a man above upon it. And I saw as the colour of amber, as the appearance of fire round about within it, from the appearance of his loins even upward, and from the appearance of his loins even downward, I saw as it were the appearance of fire, and it had brightness round about. As the appearance of the bow that is in the cloud in the day of rain, so was the appearance of the brightness round about. This was the appearance of the likeness of the glory of the LORD. And when I saw it, I fell upon my face, and I heard a voice of one that spake.`
@@ -1643,7 +1669,7 @@ Ezekiel does not say "This was the LORD". He says "the *appearance* of the *like
 > `And God said, Let there be light: and there was light.`
 > *Genesis 1:3*
 
-Genesis uses its special word for creating, *bara*, at three points: verses 1, 21 and 27 (B1, B2 and B3; Chapter 1). There is no *bara* in verse 3, and Ed confirms that none of the Bible's making-words is used there. So the author reads the ability for light as part of the first creative act (B1), and verse 3 as light being **manifested**, brought into actual expression, not a new act of creation. That is the author's reading, not something the Hebrew proves. **Maturity:** author-adopted. *How* God did it is an open question; the picture of switching on a bulb is only an illustration.
+Genesis uses its special word for creating, *bara*, at three points: verses 1, 21 and 27 (B1, B2 and B3; Chapter 1). There is no *bara* in verse 3, and Ed confirms that none of the Bible's making-words is used there. So the author reads the ability for light as part of the first creative act (B1), and verse 3 as light being **manifested**, brought into actual expression, not a new act of creation. That is the author's reading, not something the Hebrew proves. **Maturity:** author-adopted. *How* God did it is an open question; the picture of switching on a bulb is only an illustration. Notice the difference between light itself being *manifested* on the first day, and other things being made manifest *by* light, like the chair in the dark room.
 
 On the fourth day God makes the "lights", which Ed reads as the *givers of light*. Light comes first, its bearers later, appointed "for signs, and for seasons, and for days, and years" (Genesis 1:14). The author sees measurable time as God's provision for creatures, set in place before they needed it (Chapter 6).
 
@@ -1662,14 +1688,19 @@ Ed also found what the verses do **not** say: that darkness was never made, that
 
 **How the book changed its own mind.** The book's earlier reading called the darkness of Genesis 1:2 "a real condition of a real world". Ed's findings supported "more than nothing" but not "a thing". So the reading was kept, but more carefully bounded: darkness is real, named, bounded and created, and the book no longer lets that be read as "darkness is a substance". This is the book's method in miniature: a new fact arrives, the tension is named, and the claim is refined, not defended at all costs and not dropped.
 
-## Six ideas about darkness
+## Seven ideas about darkness
 
-1. **Too little light to see by.** True at the physical level; every bigger idea must beat it.
-2. **A real, bounded condition of creation.** The book's reading, now more carefully limited. **Maturity:** author-adopted.
-3. **A thing in its own right.** The Bible speaks of "the power of darkness" (Colossians 1:13), but that means a realm of rebellion against God, not a substance. And if darkness were a thing, Isaiah 45:7 would make it created, never God's equal. No verse supports it. **Status:** open question.
-4. **Rest or stillness deep in the substrate.** If it means "nothing happens where there is no light", physics contradicts it: a dark room still has moving air and gravity. If it means only "the light-making part is not active", it just repeats idea 1. **Status:** a candidate, not relied on.
-5. **What is not available to be met.** Darkness at every level is something real that you can't reach or see. This fits the hardest verses best (below). Its risk is that a very broad idea can explain anything, and so explains nothing; Ed has a test for it still to run. **Status:** working hypothesis.
-6. **The edge between what appears and what does not.** "Things which are seen were not made of things which do appear" (Hebrews 11:3). Is darkness linked to the hidden side of that edge? **Status:** working hypothesis; open.
+The author asks that seven ideas be kept apart. More than one can be true at once, but none should be confused with another. (The 2.9 edition listed six, and mixed the third into the second.)
+
+1. **Too little light to see by.** True at the physical level. It describes what we see, and says nothing about what, if anything, lies beneath it.
+2. **A real, bounded condition of creation.** The darkness of Genesis 1:2 is real, named and bounded in the world as we meet it. **Maturity:** author-adopted.
+3. **The appearance of a hidden state.** The author's own idea: physical darkness may be how a definite state, on the hidden side of the edge between what appears and what doesn't (idea 7), shows itself to creatures. No verse places darkness in the substrate, but Job 38:19-20 ("where is the place thereof?") and Hebrews 11:3 invite the question. One question it still has to answer: darkness depends on who is looking (a room dark to us may be bright to a snake that sees heat), so *whose* darkness is it? **Status:** working hypothesis. **Maturity:** proposed.
+4. **A thing in its own right.** The Bible speaks of "the power of darkness" (Colossians 1:13), but that means a realm of rebellion against God, not a substance. If darkness were a thing, Isaiah 45:7 would make it created, never God's equal. No verse supports it. **Status:** open question.
+5. **Rest as the character of that hidden state.** The author does *not* say that nothing happens where it is dark (a dark room still has moving air and gravity). The idea is that the hidden state in idea 3 might be a kind of rest, with darkness as how it shows. The 2.9 edition argued against a different idea, "nothing happens in the dark", and that argument does not touch this one. **Status:** undecided, not rejected; not relied on.
+6. **What is not available to be met.** At many levels, darkness is something real that you can't reach or see. This fits the hardest verses well (below), but the book does not claim it must hold at every level. A very broad idea can explain anything, so Ed has a test for it still to run. **Status:** working hypothesis.
+7. **The edge between what appears and what does not.** "Things which are seen were not made of things which do appear" (Hebrews 11:3). **Status:** working hypothesis; open.
+
+**Same results, same reality?** Two explanations that predict the same observations are not thereby the same explanation. If idea 3 made no measurable difference from idea 1, that would show what our instruments cannot tell apart, not that the hidden state is unreal. Not being able to test something directly is no reason to accept it, and no reason to reject it. An idea can still gain or lose support from how well it fits everything else, and from Scripture. **Maturity:** proposed.
 
 ## Darkness around God, and no darkness in him
 
@@ -1678,37 +1709,44 @@ The hardest verses are the most important evidence. God dwells in darkness:
 > `He made darkness his secret place; his pavilion round about him were dark waters and thick clouds of the skies.`
 > *Psalm 18:11*
 
-That darkness can't be evil, and can't be absence: God is *there*. It is a covering, a presence not shown to sight.
+That darkness can't be evil: God is *there*. But God being there does not mean light is there. It is a covering, a presence not shown to sight.
 
 Yet John writes:
 
 > `This then is the message which we have heard of him, and declare unto you, that God is light, and in him is no darkness at all.`
 > *1 John 1:5*
 
-If darkness had only one meaning, these two verses would contradict each other. Keep the levels apart and they don't. In 1 John the darkness is moral: there is no evil *in* God. In Psalm 18 the darkness is *around* God, covering him from creatures.
+Do these two verses contradict each other? Not even at first sight. Darkness *around* God and darkness *in* God are different things: being covered by something is not being made of it. Keeping the levels apart makes it clearer still. In 1 John the darkness is moral: there is no evil *in* God. In Psalm 18 the darkness is *around* God, covering him from creatures.
 
 > `Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.`
 > *Psalm 139:12*
 
 For God, darkness hides nothing. Darkness is darkness *for creatures*. Ordinary night is a gift too: "Thou makest darkness, and it is night: wherein all the beasts of the forest do creep forth" (Psalm 104:20). And moral darkness, Jesus says, is hiding: the one who does evil "hateth the light, neither cometh to the light, lest his deeds should be reproved" (John 3:20).
 
-One case fits idea 5 poorly: the plague of "darkness which may be felt" in Egypt (Exodus 10:21). The book records that honestly rather than explaining it away.
+One case fits idea 6 poorly: the plague of "darkness which may be felt" in Egypt (Exodus 10:21). The book records that honestly rather than explaining it away.
 
-The pattern: darkness is not evil in itself, and it is not nothing. At every level where it can be tested, it is what is not available to be met. That is a working hypothesis, not a proof. **Maturity:** proposed.
+The pattern: darkness is not evil in itself, and it is not nothing. Wherever it can be tested, it goes with what is not available to be met. That is a working hypothesis, not a proof, and not a rule for every case. **Maturity:** proposed.
+
+**Is God's darkness his glory veiled?** The author asks a further question. When God covers himself in thick darkness, might that be his glory *held back* to what creatures can bear? The Bible shows God doing exactly that, in other words:
+
+> `And he said, Thou canst not see my face: for there shall no man see me, and live. And the LORD said, Behold, there is a place by me, and thou shalt stand upon a rock: And it shall come to pass, while my glory passeth by, that I will put thee in a clift of the rock, and will cover thee with my hand while I pass by: And I will take away mine hand, and thou shalt see my back parts: but my face shall not be seen.`
+> *Exodus 33:20-23*
+
+Later Moses' face shone so brightly that he wore a veil (Exodus 34:29-35). And Paul says God dwells "in the light which no man can approach unto" (1 Timothy 6:16), while Solomon says he dwells "in the thick darkness" (1 Kings 8:12). On the author's idea, the light is where God dwells, and the darkness is how that light is met by creatures who could not bear it. This would never make God's glory less. It is an idea to test, not a fact: Exodus 33 speaks of God's hand, not of darkness. **Status:** working hypothesis. **Maturity:** proposed.
 
 ## Two kinds of "unseen"
 
 "The things which are seen are temporal; but the things which are not seen are eternal" (2 Corinthians 4:18). Careful: "unseen" can mean two very different things. Paul means God's eternal kingdom. The book's hypothesis also has an unseen basis for physical things, the substrate, but that is created and not spiritual. So the book follows a rule: **whenever it says "hidden" or "non-manifest", it says which kind it means.**
 
-The author's candidate idea (Chapter 18) is that there may be a limit to what creatures can ever know about the physical world, somewhere in the deepest structure of creation. But the history of the atom, once thought uncuttable and then split, warns against calling anything unknowable too soon. The book does not claim a hidden "material darkness", or that darkness lives at some tiny scale.
+The author's candidate idea (Chapter 18) is that there may be a limit to what creatures can ever know about the physical world, somewhere in the deepest structure of creation. But the history of the atom, once thought uncuttable and then split, warns against calling anything unknowable too soon. And the opposite mistake is ruled out too: an idea is not false just because its mechanism can't be shown yet. The book does not claim a hidden "material darkness", or that darkness lives at some tiny scale.
 
 ## What this chapter has shown
 
 - 2 Corinthians 4:6 links the light of creation with God's light in the heart. Whether created light was *designed* to show spiritual light is a hypothesis words alone can't settle.
 - Hebrews 8:5 shows designed representation is real, but not that everything is designed that way.
-- Six relations are kept apart, and none can be assumed from another.
+- Six relations are kept apart, and none can be assumed from another. "Heaven" has several meanings; the third heaven is, on the author's reading, God's dwelling, and no heaven contains God.
 - Genesis 1:3 is light manifested, not newly created (the author's reading); how is open.
-- Darkness is not evil in itself and not nothing. The best-fitting idea is that darkness is what is not available to be met, and that is still a hypothesis to test.
+- Darkness is not evil in itself and not nothing. Seven ideas are kept apart. The author's idea that darkness is the appearance of a hidden state is undecided, not rejected; the idea that darkness is what can't be met fits best so far; and God's darkness may be his glory veiled for our sake. All are hypotheses to test.
 
 ---
 
@@ -1726,7 +1764,7 @@ God creates and upholds reality. The book's deepest proposal is that created phy
 
 Because the physical world is relational from its foundation, life, persons, morality, corruption and restoration need not be bolted onto a world of a different kind. Yet the categories stay distinct. The substrate is not the soul. A law of physics is not a commandment. Creation is not God.
 
-Restoration has a goal, and Scripture names it: becoming like God's Son (Romans 8:29). The image given in creation, bent in the Fall and shown perfectly in Christ is renewed in people by God, from new birth to glory. That change is seen in ordinary, mortal lives, and it is what makes Christian witness believable, alongside the spoken message and not instead of it (Chapter 16). Light, at every level, is what makes the real visible; darkness, wherever it can be tested, is what is not available to be met. Whether created light was made in order to show God's glory in Christ remains a hypothesis (Chapter 17).
+Restoration has a goal, and Scripture names it: becoming like God's Son (Romans 8:29). The image given in creation, bent in the Fall and shown perfectly in Christ is renewed in people by God, from new birth to glory. That change is seen in ordinary, mortal lives. Being seen, it is a real witness in its own right, and it makes the spoken message believable, working with it and never instead of it (Chapter 16). Hope can grow steadier and wider, and it rests on God's love. Light, at every level, is what makes the real visible; darkness, wherever it can be tested, goes with what is not available to be met. The author asks whether physical darkness is the appearance of something hidden, and whether God's darkness is his glory veiled for our sake (Chapter 17). Whether created light was made in order to show God's glory in Christ remains a hypothesis (Chapter 17).
 
 ## What kind of confidence this deserves
 
@@ -1752,7 +1790,7 @@ The three creative acts, anticipatory coherence and non-emergence are the author
 
 We know from inside creation, learning its behaviour well without its inner nature being fixed by what we learn. But Job's question is no rebuke to inquiry. Partial knowledge is still knowledge, and searching out creation is one of the honours God gives to those made in his image.
 
-The author has also suggested, for review, that inquiry may help us find *where* the limits of creaturely knowledge lie, and that finding a limit is a real result. Two mistakes are ruled out: assuming everything is knowable, and calling something unknowable too soon. The author's leading candidate for such a limit is the deepest level of the physical creation itself. It is a candidate, not a settled boundary, and the atom, once thought impossible to split, is a warning. **Status:** that limits exist is the author's belief from Scripture; where they lie is open. **Maturity:** author candidate.
+The author has also suggested, for review, that inquiry may help us find *where* the limits of creaturely knowledge lie, and that finding a limit is a real result. Two mistakes are ruled out: assuming everything is knowable, and calling something unknowable too soon. The author's leading candidate for such a limit is the deepest level of the physical creation itself. It is a candidate, not a settled boundary, and the atom, once thought impossible to split, is a warning. Equally, an idea is not false just because its mechanism can't yet be shown. **Status:** that limits exist is the author's belief from Scripture; where they lie is open. **Maturity:** author candidate.
 
 The author reads Christ's words "I am the way, the truth, and the life" (John 14:6) with this in mind: the way as a road walked, the truth as what grounds it, the life as sharing in it. That is a theological reading, offered as one. Truth is what is so. The way towards it is walked by creatures, and is not the same as the truth it seeks.
 

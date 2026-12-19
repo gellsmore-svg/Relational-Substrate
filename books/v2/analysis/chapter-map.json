@@ -972,6 +972,42 @@
    "reactivate": [
     "Ch 18"
    ]
+  },
+  "darkness-hidden-state": {
+   "first": "Ch 17",
+   "reactivate": [
+    "Ch 1",
+    "Ch 18"
+   ]
+  },
+  "equivalence-access": {
+   "first": "Ch 2",
+   "reactivate": [
+    "Ch 17",
+    "Ch 18"
+   ]
+  },
+  "covering-attenuation": {
+   "first": "Ch 17",
+   "reactivate": [
+    "Ch 18"
+   ]
+  },
+  "hope-growth": {
+   "first": "Ch 16",
+   "reactivate": [
+    "Ch 18"
+   ]
+  },
+  "heavenly-referents": {
+   "first": "Ch 17",
+   "reactivate": [
+    "Ch 18"
+   ]
+  },
+  "representation-programme": {
+   "first": "Ch 17",
+   "reactivate": []
   }
  }
 }

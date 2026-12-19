@@ -28,7 +28,7 @@ The verse on which this chapter turns is in Paul's second letter to the Corinthi
 
 Paul sets two acts of God side by side. The first is the command of Genesis 1:3: "Let there be light". The second is God's shining "in our hearts", which gives the knowledge of his glory as it is seen in Christ's face. The same God does both. The same word, light, names both. And the structure of the two is the same: in each, light comes where there was darkness, by God's command, and makes something manifest that was not manifest before.
 
-That much is in the text. **Status:** scriptural/theological constraint. The correspondence between creation and illumination is explicit, and the book does not need to infer it.
+That much is in the text. **Status:** scriptural/theological constraint. The correspondence between creation and illumination is explicit, and the book does not need to infer it. But the verse states the correspondence, and only that. It does not say that created light was designed to represent the inner illumination, or which way being runs between them. Those are features of a hypothesis the book is about to examine, and they should not be read back into the verse.
 
 The "heart" in which God shines deserves a word, because English hears it as the seat of feeling. The Ed project read all 853 occurrences of the Hebrew words for the heart, לב and לבב, and concluded that they name "what is inside: of a person, where one understands, wills and feels". Thinking is as much the heart's work as feeling. So when Paul, writing in Greek with this Hebrew background, speaks of light shining "in our hearts" to give *knowledge*, he is not describing an emotion. He is describing an illumination of the whole inner person, understanding included. (Ed has not yet studied the Greek *kardia*; this note relies on its Hebrew findings.)
 
@@ -55,10 +55,10 @@ The difficulty is that a purely linguistic account says the same thing about the
 What could decide between them must therefore come from elsewhere. The book sees three possibilities:
 
 - **Explicit texts.** Scripture says in some places that created things were made to disclose God (Romans 1:20; Psalm 19:1–4), and in one place that a particular earthly thing was made after a heavenly pattern (Hebrews 8:5, below). Whether it says anything comparable about light is the question.
-- **The language of "true".** John calls Christ "the true Light" (John 1:9). Hebrews uses the same Greek adjective for the heavenly original of which the earthly tabernacle was a figure: "the true tabernacle, which the Lord pitched, and not man" (Hebrews 8:2), and "the holy places made with hands, which are the figures of the true" (Hebrews 9:24). If Scripture consistently calls the prior, heavenly reality "true", and the earthly one its figure, then John's "true Light" would suggest that created light is the figure. This is a real discriminator, and it is not yet tested. Ed's study of the Greek words for light has not been done, and the book records the suggestion as a hypothesis awaiting that study.
+- **The language of "true".** Hebrews uses the Greek adjective *alēthinos*, "true", for the heavenly original of which the earthly tabernacle was a figure: "the true tabernacle, which the Lord pitched, and not man" (Hebrews 8:2), and "the holy places made with hands, which are the figures of the true" (Hebrews 9:24). Jesus uses the same word in exactly that pattern of the manna: "Moses gave you not that bread from heaven; but my Father giveth you the true bread from heaven" (John 6:32). Revision 2.9 of this book hoped that John's "true Light" (John 1:9) would show the same pattern for light. Read in its context, it does not. John's contrast is with John the Baptist: "He was not that Light, but was sent to bear witness of that Light. That was the true Light" (John 1:8–9). The figure set beside the true Light is a witness to it, not the light of the first day. And elsewhere the adjective simply means genuine as against false, as in "the living and true God" set against idols (1 Thessalonians 1:9). So "true" does not reliably mark ontological priority. Where a passage sets an earthly provision beside a heavenly one, as with the bread and the tabernacle, it may. That makes it a narrower discriminator than 2.9 suggested, and it cannot carry the light hypothesis by itself. Ed's study of the Greek has not yet been done.
 - **Several relations at once.** Light in Scripture discloses, gives life, guides, exposes and glorifies. If the correspondence between physical and spiritual light carries many independent relations at once, more than a single metaphor would need, that raises its plausibility as a designed correspondence. It does not prove it, because a rich metaphor can also carry many relations.
 
-**Status:** the discriminators are a methodological proposal; none has yet been applied.
+**Status:** the discriminators are a methodological proposal. The second was partly applied in revision 2.9.1, and weakened as a test for light.
 
 ## A pattern shown in the mount
 
@@ -101,6 +101,47 @@ Chapter 1 kept four relations apart: structural analogy, representation, causal 
 6. **Ontological identity.** The claim that two things across categories are the same kind of thing. The book rejects it.
 
 These relations are not exclusive. The tabernacle is both a typology and a designed representation. Light may be a metaphor, a structural analogy and a designed representation all at once. What matters is that each claim says which relation it means, and that no relation is inferred from another. A shared structure does not show identity. A resemblance does not show design. A designed representation does not show that the two things work by a common mechanism. **Status:** ontological inference (refines E.10). **Maturity:** proposed.
+
+## Which heaven?
+
+Hebrews 8:5 speaks of "heavenly things", and the author has asked for more precision about what that means. Scripture does not use "heaven" for one referent only. It speaks of the visible heavens, where the lights were set "in the firmament of the heaven" (Genesis 1:17). It speaks of "the heaven and the heaven of heavens" (Deuteronomy 10:14). And Paul speaks of a third heaven:
+
+> `I knew a man in Christ above fourteen years ago, (whether in the body, I cannot tell; or whether out of the body, I cannot tell: God knoweth;) such an one caught up to the third heaven. And I knew such a man, (whether in the body, or out of the body, I cannot tell: God knoweth;) How that he was caught up into paradise, and heard unspeakable words, which it is not lawful for a man to utter.`
+> *2 Corinthians 12:2-4*
+
+In the author's developing framework, the third heaven is God's heavenly dwelling, the "heaven itself" into which Christ entered "now to appear in the presence of God for us":
+
+> `It was therefore necessary that the patterns of things in the heavens should be purified with these; but the heavenly things themselves with better sacrifices than these. For Christ is not entered into the holy places made with hands, which are the figures of the true; but into heaven itself, now to appear in the presence of God for us:`
+> *Hebrews 9:23-24*
+
+Paul calls the third heaven "paradise", and Hebrews places "heaven itself" in the presence of God, so the reading has real support. But Paul does not number the heavens, and the familiar count (the sky, the stars, God's presence) is a later interpretation. The book holds the identification as an interpretation under investigation. **Maturity:** proposed (the author's stated direction).
+
+Six referents are therefore kept apart:
+
+1. **the visible heavens**, the sky and its lights;
+2. **the created physical cosmos** as a whole;
+3. **the non-manifest foundation of physical creation**, the relational substrate of this book's hypothesis, which is created and not spiritual;
+4. **heavenly or spiritual realities**, the "heavenly things" of which earthly things may be figures;
+5. **the third heaven**, on the author's reading God's heavenly dwelling;
+6. **God's own nature and presence**, which no heaven contains.
+
+Solomon's prayer guards the last distinction for good:
+
+> `But will God indeed dwell on the earth? behold, the heaven and heaven of heavens cannot contain thee; how much less this house that I have builded?`
+> *1 Kings 8:27*
+
+Two errors are excluded. The invisible substrate of this book's hypothesis is never to be identified with heaven or with the spiritual order. Both are "unseen", but one is part of creation and the other is not, and the next sections return to that danger. And God is not ontologically confined to any place, not even to the third heaven. **Status:** working definition (the distinctions); interpretation (the third heaven as God's dwelling).
+
+### A wider programme
+
+The author considers that light and the tabernacle may be two examples of a much wider relationship between realities within physical creation and prior heavenly realities. The language of Scripture may use an earthly thing to communicate a heavenly reality precisely *because* the earthly thing was constituted to correspond to it. That is the ontological direction of the previous sections, and it stays distinct from the ordinary direction of metaphor.
+
+The book holds this as an open research programme, not a universal claim, for the reason Hebrews 8:5 already gave: one case explicitly so described does not make every case so. Each candidate has to be examined on its own, for its direction, its nature (typology, designed representation, or both), its purpose, its warrant in Scripture and its precise heavenly referent. Scripture itself offers candidates. One is the bread: "my Father giveth you the true bread from heaven" (John 6:32). Another is marriage, which Paul reads as a figure of Christ and the church:
+
+> `For this cause shall a man leave his father and mother, and shall be joined unto his wife, and they two shall be one flesh. This is a great mystery: but I speak concerning Christ and the church.`
+> *Ephesians 5:31-32*
+
+Whether marriage was *constituted* to represent that union, or is read as a figure of it after the fact, is exactly the kind of question the programme asks. **Status:** RS working hypothesis (a research programme). **Maturity:** proposed.
 
 ## The appearance of the likeness of the glory
 
@@ -155,7 +196,7 @@ Genesis then distinguishes the light of the first day from the lights of the fou
 
 Ed's reading of the Hebrew draws out the distinction: what is made on the fourth day are the מאורות, the *givers of light*. Light itself comes first; its bearers come later and are appointed to it. The author connects this with the order of time (Chapter 6). The first day expresses the sequence of day and night; the fourth appoints the lights to a recurring role, "for signs, and for seasons, and for days, and years". Measurable time, on the author's reading, is a provision of God for finite creatures, set in place before the creatures who would need it, which is anticipatory coherence again. **Status:** the author's interpretation (author-adopted, 9 December 2026).
 
-This is where the chapter's two inquiries meet. Light in Genesis 1:3 is *manifested*. The room in the opening paragraph was made manifest by light. The idea of manifestation, of something real coming into appearance, recurs. The rest of the chapter asks what lies on the other side of it.
+This is where the chapter's two inquiries meet, and a distinction needs to be kept as they do. In Genesis 1:3 it is light *itself* that is manifested: a capability belonging to the first creative act is brought into actual expression. In the room at the start of the chapter, light manifests *something else*: the chair, which was there all along, becomes visible *by* light. Scripture uses both. Light is made manifest on the first day, and deeds are "made manifest" by coming to the light (John 3:21). The two are related and not the same, and the book does not let one stand in for the other. Both, though, concern something real coming into appearance. The rest of the chapter asks what lies on the other side of appearance.
 
 ## What Scripture says about darkness
 
@@ -206,19 +247,29 @@ The author asked, in December 2026, that readers be able to see how the book's m
 
 That is how a coherence factor is meant to work in this book. A new factor arrived, a dissonance was named and traced to the exact claim it touched, and the claim was refined rather than either defended at all costs or dropped.
 
-## Six candidates for darkness
+## Seven concepts of darkness
 
-The author's direction of 19 December proposed several ways of understanding darkness. They are different hypotheses, not one hypothesis in several words, and the book examines each on its own. Where the coherence assessment reached a verdict, it is given.
+The author's direction of 19 December proposed several ways of understanding darkness, and the author's refinement of the same day asked that seven concepts be kept apart. They are not necessarily mutually exclusive: one can be true of a dark room while another is true of what underlies it. But none may be conflated with another, and the warrant for one may not be borrowed for another. Revision 2.9 of this book listed six candidates and, in doing so, folded the author's central hypothesis (concept 3 below) into a different one (concept 2). That is corrected here.
 
 ### 1. Optical absence
 
-Physical darkness is the condition in which there is too little light to see by. This is what a physicist would say, and it is what the Hebrew word ordinarily means. At the physical level it is not in doubt, and it remains the alternative against which every stronger proposal must be measured. **Status:** empirical observation (physical level).
+Physical darkness is the observable absence or insufficiency of illumination: too little light to see by. This is what a physicist would say, and it is what the Hebrew word ordinarily means. At the physical level it is not in doubt. It describes what is observed. Whether anything further underlies what is observed is a separate question, which this concept neither asks nor answers. **Status:** empirical observation (physical level).
 
 ### 2. A definite condition of created order
 
-Darkness, at least in Genesis 1:2, is a real, nameable, bounded condition of the created world, not nothing. This is Chapter 1's reading, refined as above. It is supported by the text's naming, dividing and bounding of darkness, and by Isaiah 45:7's statement that the LORD creates it. Its limit is that naming and bounding do not distinguish a state from a condition. **Status:** ontological inference. **Maturity:** author-adopted (2.8.2); grounds-mapping requested.
+Darkness, at least in Genesis 1:2, is a real, nameable, bounded condition of the created world, not nothing. This is Chapter 1's reading, refined as above. It is supported by the text's naming, dividing and bounding of darkness, and by Isaiah 45:7's statement that the LORD creates it. Its limit is that naming and bounding do not distinguish a state from a condition, as night is a condition of a region. It concerns the manifest world: darkness as it is part of creation as creatures meet it. **Status:** ontological inference. **Maturity:** author-adopted (2.8.2); grounds-mapping requested.
 
-### 3. An independent entity
+### 3. An underlying non-manifest relational state
+
+This is the author's own hypothesis, and the most important of the seven: physical darkness may correspond to a particular, definite relational state on the invisible side of the manifestation interface (concept 7). Darkness, on this view, is the manifestation or perceptible consequence of that state. It is not merely a condition of the manifest world, as in concept 2. It is the way a definite underlying reality appears to creatures who cannot see it directly.
+
+It differs from each of the others. Unlike concept 1, it says something about what underlies what is observed. Unlike concept 2, it locates the definite reality on the non-manifest side of the interface, not in the manifest world. Unlike concept 4, it does not make darkness an entity. Unlike concept 5, it does not yet say what the underlying state is like. And unlike concept 6, it concerns physical darkness, not a pattern across categories.
+
+What could support it? No text locates darkness in the relational substrate, and the book will not pretend otherwise. But several texts motivate the inquiry. Darkness has a place and a bound (Job 38:19–20). It is created (Isaiah 45:7). It is named and divided as though it were something definite (Genesis 1:4–5). And what is seen was not made of what appears (Hebrews 11:3). The book's hypothesis is that physical things are constituted within a created relational order that does not itself appear (Chapter 3). On that hypothesis the question is a natural one to ask: does the darkness that creatures observe correspond to something definite in that order?
+
+The hypothesis also faces a question of precision, which the coherence reassessment for revision 2.9.1 raised. Physical darkness is relative to a receiver. A room that is dark to human eyes may be bright in the infrared to a creature that sees heat. So the hypothesis must eventually say *for which receiver* darkness is the manifestation of the underlying state: human perception, the band of light human eyes receive, or the absence of all radiation. Scripture's darkness is ordinarily darkness as creatures experience it ("too little light to see by"), which suggests where an answer might begin. This is a question the hypothesis must answer, not a reason to dismiss it. **Status:** RS working hypothesis (the author's). **Maturity:** proposed (the author's stated hypothesis).
+
+### 4. A possible entity
 
 Darkness might be an entity in its own right. Scripture sometimes speaks of darkness in ways that sound like agency: God sends it, it covers, it has a place. Paul even speaks of "the power of darkness":
 
@@ -227,34 +278,48 @@ Darkness might be an entity in its own right. Scripture sometimes speaks of dark
 
 But grammatical agency is not evidence of an entity. Famine is sent too. And Paul's phrase sets two *realms of authority* side by side, the power of darkness and the kingdom of the Son. It describes the domain of rebellion against God, at the moral and spiritual level, not a substance called darkness. If darkness were an entity, Isaiah 45:7 would make it a created one, never co-eternal with God: the book rejects every dualism of light and darkness as rival first principles (Appendix A). The coherence assessment found no textual anchor for the entity reading. It is kept as an open question, with that finding attached. **Status:** open question. **Maturity:** proposed.
 
-### 4. Rest or inactivity at substrate depth
+### 5. Rest or inactivity as a characteristic of the underlying state
 
-The author asked whether physical darkness might correspond to a state of rest or inactivity at the depth of the relational substrate, on the invisible side of what appears. This is the most specific of the proposals, and so it can be tested most sharply.
+The author asked whether the underlying state of concept 3 might be characterised by rest or inactivity. The hypothesis has to be stated on its own terms before it is challenged, because revision 2.9 of this book did not do so.
 
-Take it in its strong form: where there is no light, the underlying order is inactive. Then it conflicts with what physics describes. A dark region of space is not physically inactive. Gravitation acts in it, fields pervade it, and matter moves through it. A sealed, unlit room still has air in motion, walls under stress and atoms in their ordinary agitation. The absence of visible light is the absence of one kind of activity, not of all activity.
+It does **not** propose that all activity in the substrate ceases wherever it is dark. It does **not** propose that dark physical environments contain no physical activity. And it is **not** merely the claim that a conventional light-bearing mode is not excited. The question is whether a particular underlying relational state, perhaps characterised by rest, has darkness as its manifestation or perceptible consequence.
 
-Take it in a weak form instead: where there is no light, the particular mode of the underlying order that bears light is not excited. That is consistent with physics, but it is a restatement of optical absence in other words. It adds nothing that the first candidate did not already say.
+Revision 2.9 tested a different claim: that wherever it is dark, the underlying order is inactive. It pointed out, correctly, that a dark region of space still has gravitation, fields and moving matter, and that a sealed, unlit room still has air in motion and atoms in their ordinary agitation. But that refutes only the claim it tested, which the author never made. Physical activity in a dark place no more contradicts a particular underlying state than activity on the surface of the sea contradicts a stillness in its depths. The 2.9 verdict ("the strong form conflicts with physical description") is withdrawn as a verdict on the author's hypothesis, and kept in Appendix E.14 as history.
 
-That dilemma does not refute every version of the idea. It shows what a surviving version would need. It would have to say what it adds beyond optical absence, and how that addition could in principle be distinguished from optical absence. Until it can, the book keeps it as a candidate mechanism, not relied on, and asserts nothing about rest, inactivity, scale or mechanism at substrate depth. **Status:** mechanism candidate (not relied on); the strong form conflicts with physical description. **Maturity:** proposed.
+So the hypothesis is **unresolved, not rejected**. Neither the state nor rest as its character is established, no scale is asserted, and the book does not rely on it. **Status:** mechanism candidate (not relied on). **Maturity:** proposed (the author's stated hypothesis).
 
-### 5. Non-manifestation, or limited access
+### Equivalence, discrimination and access
 
-Darkness might correspond, across levels, to *non-manifestation*: what does not appear, or what is not accessible to a creature. On this proposal, what unites the physical, epistemic, moral and divine uses of darkness is not a substance or an absence but a relation: something real that is not available to be met.
+Concepts 3 and 5 raise a question of method that the author has asked the book to state carefully, because it governs every hypothesis about what does not appear. Five things are distinct:
 
-The room at the start of the chapter fits. So does the epistemic level: to be "in the dark" about something is to lack access to it. The test cases come at the other two levels, and the next section takes them in turn. The coherence assessment found that this candidate performs best of the cross-level proposals, because it accommodates the hardest counterexamples without strain. It also found its chief risk: a notion as broad as "non-manifestation" can be stretched to explain anything, and an account that explains everything explains nothing. The test proposed for it is specific. If it is right, Scripture's darkness language should pair with the vocabulary of hiding, covering and revealing more consistently than with the vocabulary of destruction. That test belongs to Ed and has not yet been run. **Status:** RS working hypothesis (a structural correspondence, not an identity and not a mechanism). **Maturity:** proposed.
+- **Observational equivalence**: two accounts predict the same observations.
+- **Ontological equivalence**: two accounts describe the same reality.
+- **Mechanistic equivalence**: two accounts involve the same mechanism.
+- **Discrimination**: the ability to tell competing accounts apart.
+- **Direct access**: the ability to examine an underlying reality directly.
 
-### 6. An interface between what appears and what does not
+Observational equivalence does not establish ontological equivalence. Suppose concept 3 made no observable difference beyond concept 1: everything we could measure about a dark room came out the same on either account. That would show that our observations cannot separate the two accounts. It would not show that they are the same account, or that the underlying state is unreal.
+
+It may be that creatures cannot directly investigate or experimentally demonstrate some aspects of the non-manifest order. That is a possibility to investigate, not an established boundary (Chapter 18). And the absence of direct empirical discrimination justifies neither adopting a hypothesis nor rejecting it. An inferred account can still acquire warrant in other ways: through its coherence with everything else that is known, through the constraints it places on other claims and they on it, through indirect consequences, and through Scripture. Much of this book's ontology is of that kind. An unresolved question should not be turned into a negative verdict merely because its mechanism cannot yet be shown, any more than it should be adopted merely because it is coherent. **Status:** methodological principle. **Maturity:** proposed (the author's stated direction).
+
+### 6. Non-manifestation as a structure across categories
+
+Darkness might correspond, across levels, to *non-manifestation*: what does not appear, or what is not accessible to a creature. On this proposal, what links the physical, epistemic, moral and divine uses of darkness is not a substance or an absence but a relation: something real that is not available to be met.
+
+The room at the start of the chapter fits. So does the epistemic level: to be "in the dark" about something is to lack access to it. The test cases come at the other two levels, and the next section takes them in turn. The coherence assessment found that this candidate performs best of the cross-level proposals. It also found its chief risk: a notion as broad as "non-manifestation" can be stretched to explain anything, and an account that explains everything explains nothing. The book therefore holds it as a promising but provisional correspondence, and does not assert that darkness *necessarily* is non-manifestation at every level. The test proposed for it is specific. If it is right, Scripture's darkness language should pair with the vocabulary of hiding, covering and revealing more consistently than with the vocabulary of destruction. That test belongs to Ed and has not yet been run. **Status:** RS working hypothesis (a structural correspondence, not an identity and not a mechanism). **Maturity:** proposed.
+
+### 7. The manifestation interface
 
 Finally, the author proposed a conceptual distinction: between the manifest order, what is given to creatures to perceive, and an underlying basis that does not itself appear. The idea of such an interface is not new to the book. Hebrews says it outright:
 
 > `Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear.`
 > *Hebrews 11:3*
 
-Chapter 1 drew from this verse that visibility is not the measure of reality, and Appendix E's map already places a "consequence-preserving relation between substrate and manifest world", with its architecture unknown. What the author's December direction adds is a question: whether darkness might be associated with the non-manifest side of that interface. The last section of the chapter takes up the interface itself. **Status:** RS working hypothesis (conceptual); its architecture is an open question. **Maturity:** author candidate (12 December); proposed (19 December).
+Chapter 1 drew from this verse that visibility is not the measure of reality, and Appendix E's map already places a "consequence-preserving relation between substrate and manifest world", with its architecture unknown. What the author's December direction adds is a question: whether darkness might be associated with the non-manifest side of that interface, which is concept 3. The last section of the chapter takes up the interface itself. **Status:** RS working hypothesis (conceptual); its architecture is an open question. **Maturity:** author candidate (12 December); proposed (19 December).
 
 ## Darkness around God, and no darkness in him
 
-The test cases for the fifth candidate are the ones that any account of darkness must meet. They are not inconveniences to be explained away. They are the most important evidence.
+The test cases for concept 6, non-manifestation across categories, are the ones that any account of darkness must meet. They are not inconveniences to be explained away. They are the most important evidence.
 
 The first is the darkness in which God dwells:
 
@@ -272,21 +337,21 @@ The first is the darkness in which God dwells:
 
 (Psalm 18:11 in the King James Version is 18:12 in the Hebrew numbering that Ed uses.)
 
-These verses cannot be about evil. God surrounds himself with darkness, dwells in it, and is met in it. Nor can they be about absence: the point of each is that God is *there*, in the darkness, fully present. What they describe is **covering**: a presence that does not make itself available to sight. Moses draws near "unto the thick darkness *where God was*". That is non-manifestation in its purest form.
+These verses cannot be about evil. God surrounds himself with darkness, dwells in it, and is met in it. The point of each is that God is *there*, in the darkness, fully present. That does not mean the darkness is not physical darkness: God's presence within it does not exclude the absence of light to see by, and the people at Sinai saw a mountain covered in cloud and thick darkness. Revision 2.9 of this book said these verses "cannot be about absence", and that did not follow. What they certainly describe is **covering**: a presence that does not make itself available to sight. Moses draws near "unto the thick darkness *where God was*". That is non-manifestation in its purest form.
 
 The second test case is a verse that seems to say the opposite:
 
 > `This then is the message which we have heard of him, and declare unto you, that God is light, and in him is no darkness at all.`
 > *1 John 1:5*
 
-If darkness has one meaning, Psalm 18 and 1 John 1 contradict each other: God both makes darkness his secret place and has no darkness in him. The contradiction dissolves the moment the levels are kept apart. In 1 John, the context is moral: "if we say that we have fellowship with him, and walk in darkness, we lie, and do not the truth" (1 John 1:6). There is no moral darkness *in* God. In Psalm 18 the darkness is *around* God, a covering from creatures. Both are true. This is the plainest demonstration in Scripture of why the four levels must be kept distinct.
+Do Psalm 18 and 1 John 1 contradict each other? Revision 2.9 of this book said they would, unless the levels were kept apart. That overstated it. Even before any difference of sense is noticed, darkness *around* God and darkness *in* God are different relations. The first concerns what surrounds him and how he is met; the second concerns what he is. To be covered by something is not to be made of it. So the two verses are not contradictory even on a first reading. Keeping the levels apart adds clarity, because the context of 1 John is moral: "if we say that we have fellowship with him, and walk in darkness, we lie, and do not the truth" (1 John 1:6). There is no moral darkness *in* God, and darkness *around* God is a covering from creatures.
 
 The third test case settles a further question, and it is perhaps the most remarkable verse on darkness in the Bible:
 
 > `If I say, Surely the darkness shall cover me; even the night shall be light about me. Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.`
 > *Psalm 139:11-12*
 
-"The darkness hideth not from thee." For God, darkness conceals nothing. "The darkness and the light are both alike to thee." Darkness is darkness *for creatures*. It is a limit on what creatures can see and reach, not a limit on God. This fits the fifth candidate closely: darkness as limited access is a feature of the creature's position, which is exactly why it does not apply to the Creator. It also fits the author's direction on the limits of creaturely knowing (Chapter 18). **Status:** scriptural/theological constraint (the text); its bearing on the candidates is interpretation.
+"The darkness hideth not from thee." For God, darkness conceals nothing. "The darkness and the light are both alike to thee." Darkness is darkness *for creatures*. It is a limit on what creatures can see and reach, not a limit on God. This fits concept 6 closely: darkness as limited access is a feature of the creature's position, which is exactly why it does not apply to the Creator. It also fits the author's direction on the limits of creaturely knowing (Chapter 18). **Status:** scriptural/theological constraint (the text); its bearing on the candidates is interpretation.
 
 The fourth test case is ordinary night:
 
@@ -300,21 +365,56 @@ The fifth is moral darkness. Jesus describes it, and the words he uses are words
 > `And this is the condemnation, that light is come into the world, and men loved darkness rather than light, because their deeds were evil. For every one that doeth evil hateth the light, neither cometh to the light, lest his deeds should be reproved. But he that doeth truth cometh to the light, that his deeds may be made manifest, that they are wrought in God.`
 > *John 3:19-21*
 
-The one who does evil avoids the light "lest his deeds should be reproved", that is, exposed. The one who does truth comes to the light "that his deeds may be *made manifest*". On the text's own terms, moral darkness is chosen concealment. That is the fifth candidate again, now at the moral level, and it agrees with what Chapter 14 already said: moral darkness is hiddenness turned to disorder. Paul can therefore say that persons themselves were darkness and are now light:
+The one who does evil avoids the light "lest his deeds should be reproved", that is, exposed. The one who does truth comes to the light "that his deeds may be *made manifest*". On the text's own terms, moral darkness is chosen concealment. That is concept 6 again, now at the moral level, and it agrees with what Chapter 14 already said: moral darkness is hiddenness turned to disorder. Paul can therefore say that persons themselves were darkness and are now light:
 
 > `For ye were sometimes darkness, but now are ye light in the Lord: walk as children of light:`
 > *Ephesians 5:8*
 
 That is the transformation of Chapter 16, described in the vocabulary of this chapter.
 
-One case fits the fifth candidate poorly:
+One case fits concept 6 poorly:
 
 > `And the LORD said unto Moses, Stretch out thine hand toward heaven, that there may be darkness over the land of Egypt, even darkness which may be felt. And Moses stretched forth his hand toward heaven; and there was a thick darkness in all the land of Egypt three days: They saw not one another, neither rose any from his place for three days: but all the children of Israel had light in their dwellings.`
 > *Exodus 10:21-23*
 
-"Darkness which may be felt" is not easily described as mere non-manifestation. It may be a plague of physical darkness so dense that it pressed on the body, and the Ed project lists the exact force of the Hebrew phrase as an open question. The book records it as the hardest case for the fifth candidate, and it does not explain it away.
+"Darkness which may be felt" is not easily described as mere non-manifestation. It may be a plague of physical darkness so dense that it pressed on the body, and the Ed project lists the exact force of the Hebrew phrase as an open question. The book records it as the hardest case for concept 6, and it does not explain it away.
 
-What these cases show, together, is a pattern. Darkness is not evil as such: God dwells in it and gives it to the beasts. It is not nothing: it is named, bounded and created. At every level where it can be tested, it is associated with what is not available to be met: God's covering from creatures, the night in which the world is hidden from sight, the deeds hidden from reproof, the ignorance of the one who does not know. That pattern is the fifth candidate. It is a structural correspondence across levels, not an identity of the levels, and not a mechanism. **Status:** RS working hypothesis. **Maturity:** proposed.
+What these cases show, together, is a pattern. Darkness is not evil as such: God dwells in it and gives it to the beasts. It is not nothing: it is named, bounded and created. And wherever it can be tested, it is associated with what is not available to be met: God's covering from creatures, the night in which the world is hidden from sight, the deeds hidden from reproof, the ignorance of the one who does not know. That pattern is concept 6. It is a promising structural correspondence across levels, not an identity of the levels, not a mechanism, and not a claim that darkness *must* be non-manifestation at every level. Exodus 10:21 is a reminder that it may not be. **Status:** RS working hypothesis. **Maturity:** proposed.
+
+### Covering as the attenuation of glory
+
+The author has raised a further question about the darkness around God, and it is put here as an open hypothesis. Might the darkness of divine covering represent an attenuation, a withholding or a limitation of the manifestation of God's glory to what creatures can perceive and bear? Perhaps an extreme one?
+
+Six things must be kept apart to ask it properly:
+
+1. **divine reality itself**, what God is;
+2. **divine glory as manifested**, God's glory as it is shown;
+3. **the capacity of a creature to receive** that manifestation;
+4. **deliberate divine concealment or limitation** of the manifestation;
+5. **physical darkness**;
+6. **moral darkness**.
+
+The hypothesis concerns the second, third and fourth, and asks whether the fifth, at Sinai and in the Temple, is how the fourth appears to creatures. It never concerns the first. Covering would be no diminution of God's intrinsic glory or nature, any more than a veil diminishes a face.
+
+Scripture gives the pattern itself explicitly, though not in the vocabulary of darkness. When Moses asks to see God's glory, God limits what Moses is shown, for Moses' sake:
+
+> `And he said, I beseech thee, shew me thy glory. And he said, I will make all my goodness pass before thee, and I will proclaim the name of the LORD before thee; and will be gracious to whom I will be gracious, and will shew mercy on whom I will shew mercy. And he said, Thou canst not see my face: for there shall no man see me, and live. And the LORD said, Behold, there is a place by me, and thou shalt stand upon a rock: And it shall come to pass, while my glory passeth by, that I will put thee in a clift of the rock, and will cover thee with my hand while I pass by: And I will take away mine hand, and thou shalt see my back parts: but my face shall not be seen.`
+> *Exodus 33:18-23*
+
+"I will cover thee with my hand while I pass by." The covering is deliberate, it is a mercy, and its purpose is that a creature should live. When Moses comes down from the mountain, even the glory *reflected* in his face is more than the people can bear, and it is attenuated by a veil:
+
+> `And it came to pass, when Moses came down from mount Sinai with the two tables of testimony in Moses' hand, when he came down from the mount, that Moses wist not that the skin of his face shone while he talked with him. And when Aaron and all the children of Israel saw Moses, behold, the skin of his face shone; and they were afraid to come nigh him. And Moses called unto them; and Aaron and all the rulers of the congregation returned unto him: and Moses talked with them. And afterward all the children of Israel came nigh: and he gave them in commandment all that the LORD had spoken with him in mount Sinai. And till Moses had done speaking with them, he put a vail on his face. But when Moses went in before the LORD to speak with him, he took the vail off, until he came out. And he came out, and spake unto the children of Israel that which he was commanded. And the children of Israel saw the face of Moses, that the skin of Moses' face shone: and Moses put the vail upon his face again, until he went in to speak with him.`
+> *Exodus 34:29-35*
+
+And Paul describes God in terms that seem at first to be the opposite of thick darkness:
+
+> `Who only hath immortality, dwelling in the light which no man can approach unto; whom no man hath seen, nor can see: to whom be honour and power everlasting. Amen.`
+> *1 Timothy 6:16*
+
+God dwells in "light which no man can approach unto"; Solomon says he dwells "in the thick darkness" (1 Kings 8:12). The hypothesis suggests how both can be true. The light is what God dwells in. The darkness is how that light is met by creatures who could not bear it unveiled: a manifestation limited, perhaps to the extreme, for their sake. That would make the cloud and thick darkness at Sinai a mercy of the same kind as the hand in the cleft of the rock.
+
+The book holds this as a coherent and textually motivated hypothesis, and as no more. That God limits the manifestation of his glory is stated in Exodus 33. That the *darkness* of Psalm 18:11 and Exodus 20:21 is an instance of that limitation is an inference, since Exodus 33 speaks of a hand, not of darkness. Nothing is established about the mechanism, the magnitude or the constitution of such a covering. **Status:** RS working hypothesis (theological; not a claim about the substrate). **Maturity:** proposed (the author's exploratory question).
+
 
 ## At the edge of what appears
 
@@ -331,31 +431,39 @@ But here a careful reader will notice a danger. "What is not seen" names two qui
 
 With that rule in place, the author's question can be put precisely. Within the physical order, is there a boundary between what becomes manifest to creatures and an underlying basis that does not, and is it a boundary of inquiry as well as of sight? The author's direction of 12 December takes this up as a question about the limits of knowing. Scripture affirms that creaturely knowledge has limits, and inquiry may help to find where they lie. The B1 order, the physical creation, is the primary candidate region in which such a limit might lie. It is not an established cut-off, it may be a grey zone rather than a line, and the history of the discovery of the atom is a warning against declaring anything permanently inaccessible merely because it is not yet known. Chapter 18 returns to this. **Status:** the existence of limits is the author's premise; their location is an open question. **Maturity:** author candidate.
 
-The author's further suggestion, that darkness may be associated with the non-manifest side of such a boundary, is now easier to state and to test. On the fifth candidate, darkness is non-manifestation at every level. On the sixth, there is a boundary between the manifest and the non-manifest within physical order. Put together, darkness would be the creaturely experience of the edge of manifestation. That is a coherent picture. It is also, the book must say plainly, a picture that no observation yet distinguishes from the ordinary account. What would distinguish an inaccessible underlying condition from ordinary optical absence? The book does not know, and the question is recorded as open. It may be answerable. It may itself mark a limit of creaturely access. Either answer would be a real result of inquiry.
+The author's further suggestion, that darkness may be associated with the non-manifest side of such a boundary, is now easier to state. On concept 7, there is a boundary between the manifest and the non-manifest within physical order. On concept 3, physical darkness is the manifestation of a definite state on the far side of it. On concept 6, darkness at other levels shares the structure of non-manifestation. Put together, darkness would be the creaturely experience of the edge of manifestation. That is a coherent picture. No observation yet distinguishes it from the ordinary account, and the book says so plainly. But by the principle set out above, that tells us what observation cannot yet do; it does not tell us that the picture is false, or that it is true. If the underlying state were observationally equivalent to optical absence, what could still bear on it? Its coherence with the rest of the book's account, the constraints it places on other claims and they on it, any indirect consequences, and what Scripture says. The question is recorded as open. It may be answerable. It may itself mark a limit of creaturely access. Either answer would be a real result of inquiry.
 
-Nothing in the chapter asserts a hidden material darkness, a subatomic scale at which darkness lives, a mechanism of rest in the substrate, or that the absence of light reveals hidden structure. Job's questions about the place of darkness are an invitation to inquire, and the author takes them as such. They do not locate darkness in the substrate.
+Nothing in the chapter *asserts* a hidden material darkness, a subatomic scale at which darkness lives, a mechanism of rest in the substrate, or that the absence of light reveals hidden structure. Concepts 3 and 5 are asked as hypotheses, not asserted, and they are not rejected either. Job's questions about the place of darkness are an invitation to inquire, and the author takes them as such. They do not locate darkness in the substrate.
 
 ## What is held, and what is open
 
 | Claim | Status | Maturity |
 | --- | --- | --- |
-| 2 Corinthians 4:6 sets the creative command beside God's shining in hearts | Scriptural/theological constraint | Proposed |
+| 2 Corinthians 4:6 sets the creative command beside God's shining in hearts (the verse states the correspondence, not its kind) | Scriptural/theological constraint | Proposed |
 | The linguistic and ontological directions of light-language are distinct, and may coincide | Ontological inference | Proposed |
 | Physical light is a designed representation of a prior spiritual reality | RS working hypothesis | Proposed |
+| "True" (*alēthinos*) always marks ontological priority | Rejected (John 1:8–9; 1 Thessalonians 1:9); where it does is open | — |
 | Hebrews 8:5 shows that specific designed representation exists | Scriptural/theological constraint | Proposed |
 | Hebrews 8:5 proves universal design | Rejected (change of scope) | — |
+| Designed representation as a research programme beyond light and the tabernacle | RS working hypothesis | Proposed |
+| Six heavenly referents kept apart; no heaven contains God | Working definition | Proposed |
+| The third heaven as God's heavenly dwelling | Interpretation under investigation | Proposed |
 | Six relations across categories, kept apart | Ontological inference | Proposed |
 | Ezekiel reports real encounters through marked likeness | Scriptural/theological constraint | Proposed |
-| The capability for light belongs to B1; Genesis 1:3 is its manifestation | The author's interpretation | Author-adopted |
+| The capability for light belongs to B1; Genesis 1:3 is its manifestation; light manifested is distinct from things manifested by light | The author's interpretation | Author-adopted |
 | How the first light was manifested | Open question | — |
-| Darkness as optical absence (physical level) | Empirical observation | — |
-| Darkness as a definite condition of created order | Ontological inference | Author-adopted (2.8.2); grounds being mapped |
-| Darkness as an independent entity | Open question; no textual anchor found | Proposed |
-| Darkness as rest at substrate depth | Mechanism candidate, not relied on | Proposed |
-| Darkness as non-manifestation across levels | RS working hypothesis | Proposed |
-| An interface between manifest and non-manifest | RS working hypothesis (conceptual); architecture open | Author candidate; proposed |
+| (1) Darkness as optical absence | Empirical observation (physical level) | — |
+| (2) Darkness as a definite condition of created order | Ontological inference | Author-adopted (2.8.2); grounds being mapped |
+| (3) Darkness as the manifestation of an underlying non-manifest relational state | RS working hypothesis (the author's) | Proposed |
+| (4) Darkness as a possible entity | Open question; no textual anchor found | Proposed |
+| (5) Rest as a characteristic of the underlying state | Mechanism candidate, not relied on; unresolved, not rejected | Proposed |
+| (6) Non-manifestation as a structure across categories | RS working hypothesis; not asserted at every level | Proposed |
+| (7) The manifestation interface | RS working hypothesis (conceptual); architecture open | Author candidate; proposed |
+| Observational, ontological and mechanistic equivalence are distinct; lack of direct discrimination settles nothing either way | Methodological principle | Proposed |
+| Darkness around God and none in God are not contradictory | Scriptural/theological constraint (inference) | Proposed |
+| Divine covering as attenuation of manifested glory to creatures | RS working hypothesis | Proposed |
 | Darkness is evil as such | Rejected | — |
 
 The Ed project's study of the Greek words for light and darkness, of their Septuagint correspondences, and of the kinds of relation Scripture draws between domains, has not yet been done. Each claim above that depends on it is held as a hypothesis until it is, and the results may strengthen or remove the most promising discriminators in this chapter.
 
-The chapter began with a dark room and a chair that was there all along. Its conclusion is modest and, the book hopes, worth having. Light, in Scripture, is what makes the real manifest, at every level: the chair, the truth, the deeds that are wrought in God, the glory of God in the face of Jesus Christ. Darkness is not nothing, and it is not evil as such. At every level where it can be tested, it is what is not available to be met. For creatures that is a real limit. For God it is no limit at all: "the darkness and the light are both alike to thee". The God who commanded light to shine out of darkness has shone in human hearts. Whether the light of the first day was made in order to show that, the book holds as a hypothesis worth testing. That it does show it, Scripture says plainly.
+The chapter began with a dark room and a chair that was there all along. Its conclusion is modest and, the book hopes, worth having. Light, in Scripture, is what makes the real manifest, at every level: the chair, the truth, the deeds that are wrought in God, the glory of God in the face of Jesus Christ. Darkness is not nothing, and it is not evil as such. Wherever it can be tested, it is associated with what is not available to be met, and the author asks whether, at the physical level, it is the appearance of something definite that does not itself appear. For creatures that is a real limit. For God it is no limit at all: "the darkness and the light are both alike to thee". The God who commanded light to shine out of darkness has shone in human hearts. Whether the light of the first day was made in order to show that, the book holds as a hypothesis worth testing. That the two acts belong together, Scripture says plainly.

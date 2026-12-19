@@ -95,7 +95,7 @@ Some truth is accessible to creatures and some is not. Revelation extends creatu
 > `The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law.`
 > *Deuteronomy 29:29*
 
-What is *currently* inaccessible is not thereby *intrinsically* inaccessible. Nothing should be inferred to be non-existent merely because it cannot be reached, or to exist merely because it is possible. **Status:** scriptural/theological constraint (author's premise).
+What is *currently* inaccessible is not thereby *intrinsically* inaccessible. Likewise, two accounts that predict the same observations are *observationally* equivalent without being *ontologically* equivalent; when observation cannot tell them apart, that settles nothing either way (Chapter 17). Nothing should be inferred to be non-existent merely because it cannot be reached, or to exist merely because it is possible. **Status:** scriptural/theological constraint (author's premise).
 
 The stance this asks for the author calls **commitment without entrenchment**: inhabit the coherence constraints one has adopted wholeheartedly and develop them in depth, rather than withholding commitment until a proof arrives that no account will have; and stay open, exposing dissonance, tracing it to the exact claim it touches, and revising the claim, its scope or the inference when the grounds require. Disciplined confidence says how far to trust a claim; commitment without entrenchment says how to live inside the claims one trusts. The book gives no numerical confidence scores, which would disguise judgment as measurement. **Status:** methodological principle.
 

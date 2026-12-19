@@ -60,7 +60,7 @@ Here are two verses that seem to disagree:
 > `This then is the message which we have heard of him, and declare unto you, that God is light, and in him is no darkness at all.`
 > *1 John 1:5*
 
-(A pavilion is a tent.) How can God both live in darkness and have no darkness in him? Use the four kinds. In 1 John, the darkness means wrongdoing: there is no evil in God at all. In Psalm 18, the darkness is *around* God, like a curtain, hiding him from our eyes. Both are true.
+(A pavilion is a tent.) Do these really disagree? Not when you look closely. Darkness *around* God is not the same as darkness *in* God, just as a tent around you is not part of you. The four kinds make it clearer still. In 1 John, the darkness means wrongdoing: there is no evil in God at all. In Psalm 18, the darkness is *around* God, like a curtain, hiding him from our eyes. Both are true.
 
 And here is a wonderful verse:
 
@@ -78,9 +78,18 @@ The author has several ideas about this. The one that fits the Bible best is sim
 - In right and wrong, it is hiding: Jesus said people who do wrong avoid the light "lest his deeds should be reproved" (John 3:20).
 - With God, it is the curtain that hides him from us, though not us from him.
 
-That idea is the author's best guess, not something proved. There is even one story it doesn't fit well: the plague of "darkness which may be felt" in Egypt (Exodus 10:21). The book does not hide that. **New idea, still being checked.**
+That idea is the author's best guess so far, not something proved, and the book does not say it must fit every case. There is even one story it doesn't fit well: the plague of "darkness which may be felt" in Egypt (Exodus 10:21). The book does not hide that. **New idea, still being checked.**
 
-The author also wondered whether darkness might mean that the deep order underneath the world is "resting". The book is careful here. A dark room still has moving air and gravity pulling on everything, so "nothing is happening in the dark" is not true. The book does not rely on that idea.
+The author also has an idea about physical darkness. Perhaps darkness is how something *hidden* shows itself: a real state in the deep order underneath the world, which we can't see directly, and which darkness is the sign of. Perhaps that hidden state is a kind of rest. The author does **not** mean that nothing happens in the dark: a dark room still has moving air and gravity pulling on everything. The idea is about something deeper and hidden. We may not be able to test that directly, but that doesn't make it wrong, or right. It is undecided. **New idea, still being checked.**
+
+## God's glory, veiled
+
+The author asks one more question. When God covers himself in thick darkness, might that be his glory *held back*, so that people can bear to be near him? The Bible shows God doing something like that. When Moses asked to see God's glory, God said:
+
+> `And it shall come to pass, while my glory passeth by, that I will put thee in a clift of the rock, and will cover thee with my hand while I pass by:`
+> *Exodus 33:22*
+
+God covered Moses to protect him, because no one could see God's face and live (Exodus 33:20). That does not make God's glory any less. It shows his care. Whether the darkness around God is like that is a **new idea, still being checked**.
 
 ## Darkness is not evil
 
@@ -88,7 +97,7 @@ The night is a gift: "Thou makest darkness, and it is night: wherein all the bea
 
 ## Things we cannot see
 
-The Bible says there is much more than we can see: "the things which are seen are temporal; but the things which are not seen are eternal" (2 Corinthians 4:18). Careful, though. "Unseen" can mean two different things. It can mean God's eternal kingdom. Or, in this book's big idea, it can mean the deep order beneath the physical world, which God made and which is not spiritual. The book always says which one it means.
+The Bible says there is much more than we can see: "the things which are seen are temporal; but the things which are not seen are eternal" (2 Corinthians 4:18). Careful, though. "Unseen" can mean two different things. It can mean God's eternal kingdom. Or, in this book's big idea, it can mean the deep order beneath the physical world, which God made and which is not spiritual, and not heaven. The book always says which one it means. Even "heaven" has more than one meaning in the Bible: the sky, and also God's own home, which Paul calls "the third heaven" and "paradise" (2 Corinthians 12:2-4). And no heaven can hold God himself (1 Kings 8:27).
 
 Might there be things about the world that creatures can never find out? The author thinks there may be, somewhere at the very deepest level of creation. But people once thought atoms could never be split, and they were wrong. So the book doesn't say anything is unknowable too quickly.
 
@@ -96,5 +105,5 @@ Might there be things about the world that creatures can never find out? The aut
 
 - Light *shows* what is there. God, who made light on the first day, also shines in people's hearts.
 - Whether ordinary light was made *on purpose* as a picture of God's light is the author's idea, still being checked.
-- Darkness is not nothing, and it is not evil in itself. The best idea so far is that darkness is what we can't reach or see.
+- Darkness is not nothing, and it is not evil in itself. The best idea so far is that darkness is what we can't reach or see. The author also wonders whether darkness is the sign of something hidden, and whether God's darkness is his glory held back for our sake.
 - Darkness hides nothing from God.
