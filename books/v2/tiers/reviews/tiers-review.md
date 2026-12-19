@@ -113,3 +113,75 @@ Because most dimensions scored high, a red-team pass asked where a hostile but f
 | 4 | Over-long A-level sentences in Ch 6, 9, 14 | Done |
 | 5 | Intermediate Ch 2 and 3 peak load (red-team 4) | Open: author's call on adding a toolkit chapter |
 | 6 | Beginner retention of "matter as steady pattern" without its label (red-team 2) | Open: author's call |
+
+---
+
+# Revision 2.9 update (19 December 2026)
+
+Method as above: `narrative-arc` for scoping each new chapter to its tier's reader, the integrity rule for what may not be dropped, and `human-book-readability` (with `scripts/book_metrics.py`) for this review. Source: second-edition Chapters 16 and 17 (new in 2.9), the 2.9 changes to Chapters 1, 2, 6, 12, 14, 15 and 18, and Appendix E.13.
+
+## Scope
+
+| Tier | New chapters | Integration edits | Words, 2.8.2 → 2.9 |
+| --- | --- | --- | --- |
+| Beginner | 12 *Becoming Like Jesus*, 13 *Light and Darkness* (old 12 → 14) | Front; Ch 1, 2, 8, 11, 14 | 10,969 → 14,322 |
+| Intermediate | 16, 17 (old 16 → 18) | Front; Ch 1, 2, 6, 12, 14, 15, 18 | 20,355 → 26,774 |
+| A-level | 16, 17 (old 16 → 18; status table 17 → 19, with a 2.9 section and maturity column) | Front; Ch 1, 2, 6, 7, 12, 14, 15, 18 | 28,015 → 37,630 |
+
+Also corrected in passing: the James 1:15 misquotation (Intermediate and A-level Ch 14), the same error fixed in the full edition in 2.9; and A-level Ch 7's pointer for the "represent" question, now Chapters 17 and 18.
+
+## Integrity
+
+Items I23 to I31 were added to the integrity set (tiers README). Each was checked by reading the new chapters against the list. One gap was found and fixed: Beginner Ch 12 did not say that new birth is not a change in the "deep order" (I25), so a sentence now says so and points to Ch 3. Two items are carried at Beginner in consequence only: I28's six relations are not named (the chapter keeps "one tent being a picture does not prove that everything is"), and I31's Greek gap appears as "still being checked".
+
+## Scripture
+
+`books/v2/tools/check_kjv_quotes.py` now recognises marked elisions ("..."): an elided quotation passes only if every piece is exact KJV text in order. Across the tiers: 140 exact, 35 partial, 10 elided, 0 mismatches. Every block quotation in the six new chapters is exact. The full edition is unchanged at 185 exact, 11 partial, 0 mismatches.
+
+## Metric summary (indicators, not verdicts)
+
+| Chapter | Words | Mean sentence | p90 | Long sentences | Flesch | Neighbour (Ch 11/15) mean sentence |
+| --- | --- | --- | --- | --- | --- | --- |
+| Beginner 12 | 1,465 | 12.9 | 22 | 0 | 78.5 | 13.4 |
+| Beginner 13 | 1,358 | 12.1 | 22 | 0 | 83.9 | 13.4 |
+| Intermediate 16 | 2,666 | 14.9 | 24 | 3 | 67.7 | 14.5 |
+| Intermediate 17 | 2,516 | 13.4 | 24 | 1 | 72.1 | 14.5 |
+| A-level 16 | 3,526 | 18.1 | 33 | 3 | 51.3 | 20.3 |
+| A-level 17 | 3,527 | 15.8 | 27 | 5 | 54.4 | 20.3 |
+
+The surface gradient between tiers is preserved, and each new chapter sits at or below its neighbour. KJV blockquotes inflate the A-level long-sentence count.
+
+## Conceptual load (HCL)
+
+| Passage | Tier | Novel interacting ideas | Risk | Mitigation |
+| --- | --- | --- | --- | --- |
+| Six principles of witness | Beginner 12; Intermediate 16 | 6 | High against the Beginner (2) and Intermediate (3) limits | One-line numbered items, each built on ideas already active (image, changed life, *transmit, carry, receive*), each with its boundary. Kept deliberately: dropping principles would drop boundaries the integrity rule protects (I26). |
+| Six relations | Intermediate 17 | 6 (2 new: metaphor, typology) | Medium | Four were taught in Ch 1; only two are new. |
+| Six candidates for darkness | Intermediate 17 | 6 | Medium to high | Each is a one-line verdict; the room scene from the opening anchors candidate 5. |
+| Direction of language vs direction of being | All | 2 | Medium | The bedroom/room scene and "I see what you mean" precede it at every tier. |
+| Romans 5 sequence | All | 4 links + ground | Medium | Modern glosses first; the single most important point (hope's ground) stated last and bolded. |
+
+## Adversarial reader passes
+
+- **Beginner (about 12):** would have stumbled on "predestinate" (Romans 8:29) and "pavilion" (Psalm 18:11). Both are now glossed. "Earthen vessels" and "tribulations" were already glossed. Six numbered ideas in one section are the heaviest point (above).
+- **Reader who is suffering:** every tier states that suffering is not good in itself, that it does not automatically improve anyone, and that endurance never means remaining in harm, with Acts 9:23-25. The Beginner and Intermediate tiers put these in a separate list so they cannot be skimmed past.
+- **Intermediate (14 to 16):** "ontological", "typology" and "manifest" are defined at first use. The risk is the density of the darkness section (above).
+- **A-level:** the chapters assume B1/B3, T-C-R and the status vocabulary from earlier chapters, all of which are in place. *Theosis* is defined in the sentence that uses it.
+
+## Red-team pass
+
+1. **"The short editions make proposals sound adopted."** Checked: every 2.9 proposal is labelled *proposed* (Intermediate, A-level) or "new idea, still being checked" (Beginner) where it appears, and the front matter of each tier explains the label. Not upheld.
+2. **"A young reader will keep 'ordinary light was made on purpose as a picture of God's light' as fact."** Partly upheld, the same kind of risk as rank 6 above. The chapter labels it twice and closes on "the author's idea, still being checked". Left to the author's judgment.
+3. **"The six principles at Beginner level read as teaching on evangelism."** Partly upheld. The sixth carries Romans 10:17 and the author's open decision in plain words, but a young reader may retain "your life is the ground of witness" without "never instead of telling". Linked to the open author decision on Principle 6.
+4. **"Ed is cited as an authority."** Not upheld. Every tier presents Ed as independent research whose findings constrain the book, and states what Ed has not yet studied.
+
+## Ranked revisions (2.9)
+
+| Rank | Item | State |
+| --- | --- | --- |
+| 7 | Beginner glosses for "predestinate" and "pavilion" | Done |
+| 8 | Beginner I25 gap (new birth is not a change in the deep order) | Done |
+| 9 | Six-item sections at Beginner and Intermediate exceed the per-section limit | Open: kept for integrity; author's call whether to trim Beginner to the three principles with the clearest boundaries |
+| 10 | Beginner retention of "designed picture" and of Principle 6 without their labels (red-team 2, 3) | Open: author's call; tied to the Principle 6 decision |
+| 11 | The tier EPUBs show their revision only through content, because the front-matter edition line does not survive into the EPUB (true in 2.8.2 also) | Open: build question, not a text question |
+| 12 | No human read-through of the six new tier chapters | Open |

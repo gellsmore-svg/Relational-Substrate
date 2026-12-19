@@ -1,6 +1,6 @@
 # Tiered editions of *Coherent Biblical Ontology*
 
-Three shorter editions derived from the second edition. They were first written from revision 2.7 (October 2026) and brought up to revision 2.8.2 in December 2026. The source of truth is `books/v2/manuscript/` together with its governance record, Appendix E (`23-appendix-e-ontology.md`). Revision 2.7 itself serves as the bachelor's tier. Nothing in a tier may claim more, or claim it more firmly, than the source does. If a tier and the source disagree, the source wins and the tier is regenerated.
+Three shorter editions derived from the second edition. They were first written from revision 2.7 (October 2026), brought up to revision 2.8.2 in December 2026, and then to revision 2.9 (19 December 2026). The source of truth is `books/v2/manuscript/` together with its governance record, Appendix E (`23-appendix-e-ontology.md`). Revision 2.7 itself serves as the bachelor's tier. Nothing in a tier may claim more, or claim it more firmly, than the source does. If a tier and the source disagree, the source wins and the tier is regenerated.
 
 These replace the May 2026 tier files in `~/RS-claude/` (Beginner v1, GCSE v2, A-level v2, Bachelor's v2). Those were built on the first-edition framework: the ontological stack, the transformation tier, matter as settled "knots" and the vorton taught as fact. None of that framework is carried over.
 
@@ -18,6 +18,8 @@ Budgets allow ±10%. Read-time is at 200 words a minute.
 
 **Update for revision 2.8.2.** The author's "Readability Over Compression" direction (`../prompts/v2.8.2-readability-direction.md`) sets aside length budgets as measures of success. For the tiers, the budgets above are kept as *guidance on depth*: each tier stays shorter and simpler than the one above it, but none is cut to meet a number. After the 2.8.2 update the tiers are about 11,000 (Beginner), 20,400 (Intermediate) and 28,000 (A-level) words.
 
+**Update for revision 2.9.** Revision 2.9 added two chapters to the second edition: Chapter 16, *Conformed to the Image of His Son* (divine ontological intent), and Chapter 17, *Light Out of Darkness* (light, representation and darkness). The old closing chapter became Chapter 18. Each tier gains two matching chapters: Intermediate and A-level as 16 and 17, keeping the source's numbering, and Beginner as 12 (*Becoming Like Jesus*) and 13 (*Light and Darkness*), with *Putting It Together* now 14. The 2.9 changes to source Chapters 1, 2, 6, 12, 14, 15 and 18 are carried into the corresponding tier chapters at each tier's depth, and the A-level status table gains a 2.9 section with a maturity column. Revision 2.9 also introduced **maturity** beside status (author-adopted, author candidate, proposed). Intermediate and A-level use those terms; Beginner says "new idea, still being checked". After the 2.9 update the tiers are about 14,300 (Beginner), 26,800 (Intermediate) and 37,600 (A-level, including a 2,000-word status table) words. The 2.9 review is the last section of [`reviews/tiers-review.md`](reviews/tiers-review.md).
+
 ## Integrity set
 
 Every tier must carry each item below, in its own reader's language. Scoping may simplify or omit illustrations and secondary terms. It may not drop any of these, because each is a risk, assumption, uncertainty or constraint the reader owns. The column shows where each lands.
@@ -28,7 +30,7 @@ Every tier must carry each item below, in its own reader's language. Scoping may
 | I2 | Creator and creature: the substrate, if it exists, is a creature; not God, not a mind, not a soul | Ch 1, 3 | Ch 1, 3 | Ch 1, 3 |
 | I3 | Categories are distinct; likeness of form is not sameness of kind; an act and its moral reality are connected, not identical | Ch 1, 8 | Ch 1, 10, 12 | Ch 1, 10, 12 |
 | I4 | Describing behaviour is not knowing what a thing is; mathematics describes reality without being it | Ch 2, 5 | Ch 2, 9 | Ch 2, 9 |
-| I5 | Kinds of claim are labelled; the Relational Substrate is a hypothesis; models show what is possible, not what nature does; coherence is not truth | Before you begin, Ch 2, 12 | Ch 2, 16 | Ch 2, 16, status table |
+| I5 | Kinds of claim are labelled; the Relational Substrate is a hypothesis; models show what is possible, not what nature does; coherence is not truth | Before you begin, Ch 2, 14 | Ch 2, 18 | Ch 2, 18, status table |
 | I6 | *That* matter has a non-material foundation is the author's theological premise; *how* is a hypothesis, and no mechanism has been shown | Ch 3 | Ch 3, 6 | Ch 3, 6 |
 | I7 | Chance is constrained, not lawless; whether nature is chancy at bottom is contested; the openness concerns created determination, not God's knowledge; constrained chance is not freedom | Ch 5, 9 | Ch 5, 13 | Ch 5, 13 |
 | I8 | Purpose belongs to the Creator; the substrate intends nothing; God is not confined to it | Ch 4 | Ch 4 | Ch 4 |
@@ -36,22 +38,31 @@ Every tier must carry each item below, in its own reader's language. Scoping may
 | I10 | Physically possible, within one's power, and right are three different questions | Ch 9 | Ch 13 | Ch 13 |
 | I11 | Corruption is parasitic; limitation is not corruption; the subjection of creation is God's act; the realignment reading and post-Fall animal death are the author's interpretation; the fossil-record conflict is named and left open | Ch 10 | Ch 14 | Ch 14, 15 |
 | I12 | Restoration is God's act; evil was not necessary | Ch 11 | Ch 15 | Ch 15 |
-| I13 | What would count against the proposal, and where it is hardest pressed (entanglement, gravity's clocks, matter's emergence unexplained, stochasticity hard to test) | Ch 12 | Ch 9 | Ch 9 |
+| I13 | What would count against the proposal, and where it is hardest pressed (entanglement, gravity's clocks, matter's emergence unexplained, stochasticity hard to test) | Ch 14 | Ch 9 | Ch 9 |
 | I14 | The Relational Substrate does not explain consciousness | Ch 8 | Ch 12 | Ch 12 |
 | I15 | Earlier mechanisms (knots, the vorton) are candidates only and are not relied on | Before you begin | About this edition | About this edition, status table |
 | I16 | Coherence is tested both ways: the familiar metaphysics of physics is a proposal too | Ch 2 | Ch 2 | Ch 2 |
 | I17 | (2.8) *Bara* marks three creative acts on the author's reading; the Hebrew is consistent with it and does not entail it; anticipatory coherence is the author's premise, not retrocausal | Ch 1 | Ch 1 | Ch 1, 4 |
 | I18 | (2.8) Non-emergence: emergence is welcomed within domains; the defining capabilities of later domains were introduced, on the author's premise; operation and formation are not origin | Ch 4, 8 | Ch 4, 10 | Ch 4, 10 |
 | I19 | (2.8.1–2.8.2) Knowing from inside creation; proof is not strong evidence; evidential symmetry; absence counts only under three conditions | Ch 2 | Ch 2 | Ch 2 |
-| I20 | (2.8.2) Laboratory organisational novelty is uncomfortable for the author's position and shows no agency; no account observes sufficiency | Ch 8 | Ch 10, 11 | Ch 10, 11, 16 |
+| I20 | (2.8.2) Laboratory organisational novelty is uncomfortable for the author's position and shows no agency; no account observes sufficiency | Ch 8 | Ch 10, 11 | Ch 10, 11, 18 |
 | I21 | (2.8.2) Propagation, retention, transduction; stopped light shows a pattern surviving a change of carrier without establishing RS or information without embodiment | Ch 7 | Ch 7 | Ch 7 |
 | I22 | (2.8.2) Personhood is never a test of performance | Ch 8 | Ch 12 | Ch 12 |
+| I23 | (2.9) Maturity is labelled separately from status, and inclusion is not adoption; truth governs the purpose of inquiry and coherence its pursuit; what is currently inaccessible is not thereby intrinsically inaccessible | Front, Ch 2, 12, 13, 14 | Front, Ch 2 | Front, Ch 2, status table |
+| I24 | (2.9) God's stated purpose is conformity to the image of his Son; how predestination operates is left open; humanity is made *in* the image and Christ *is* the image, so the creature never becomes God | Ch 12 | Ch 16 | Ch 16 |
+| I25 | (2.9) New birth and transformation belong to the spiritual order, not the substrate; ontological healing promises no physical cure and claims no mechanism | Ch 12 | Ch 16 | Ch 16 |
+| I26 | (2.9) The six principles of witness are proposed; transformation never transmits regeneration; Scripture's truth does not depend on anyone's witness; the dissonance with Romans 10:17 is recorded, and the word is never replaced | Ch 12 | Ch 16 | Ch 16 |
+| I27 | (2.9) In Romans 5 hope rests on God's love already given, not on endurance; suffering is not good in itself; endurance never means remaining in harm | Ch 12 | Ch 16 | Ch 16 |
+| I28 | (2.9) 2 Corinthians 4:6's correspondence is explicit; light as a *designed* representation is a hypothesis language cannot settle; Hebrews 8:5 is a precedent, not a proof of universal design; relations across categories are kept apart and none is inferred from another | Ch 13 (six relations not named) | Ch 17 | Ch 17 |
+| I29 | (2.9) Darkness is not evil as such, not nothing and not a substance; non-manifestation is the best-fitting hypothesis, not proved, with a hard case (Exodus 10:21); "rest at substrate depth" is not relied on; "non-manifest" always names its category | Ch 13 | Ch 17 | Ch 17 |
+| I30 | (2.9) Genesis 1:3 is the manifestation of light belonging to B1 (author's reading), and how is open; limits of creaturely knowledge may be located, B1 the candidate region, with the atom as a warning | Ch 13, 14 | Ch 1, 17, 18 | Ch 1, 17, 18 |
+| I31 | (2.9) Ed's Hebrew findings constrain the book and not the reverse; Ed's Greek study has not been done, so claims depending on it stay hypotheses | Ch 13 (consequence only: "still being checked") | Ch 17 | Ch 17 |
 
 ## Chapter map
 
-Each tier follows the source's own order. The intermediate and A-level tiers keep its sixteen chapters, so a reader moving up a tier finds the same arc at greater depth. The beginner tier merges them into twelve.
+Each tier follows the source's own order. The intermediate and A-level tiers keep its eighteen chapters, so a reader moving up a tier finds the same arc at greater depth. The beginner tier merges them into fourteen.
 
-| Source (2.7; 2.8.2 additions placed in the same chapters) | Beginner | Intermediate | A-level |
+| Source (2.7; 2.8.2 and 2.9 additions placed in the same chapters; numbering from 2.9) | Beginner | Intermediate | A-level |
 | --- | --- | --- | --- |
 | Preface | Before you begin | Before you begin | Preface |
 | 1 Scripture and the world | 1 | 1 | 1 |
@@ -63,14 +74,16 @@ Each tier follows the source's own order. The intermediate and A-level tiers kee
 | 7 Transmit, carry, receive | 7 (with 8's music and dodo) | 7 | 7 |
 | 8 Organised identity | 7 | 8 | 8 |
 | 9 Regularity and mathematics | 5 | 9 | 9 |
-| 10 Why relation matters | 9 (promise), 12 | 10 | 10 |
+| 10 Why relation matters | 9 (promise), 14 | 10 | 10 |
 | 11 Life | 8 | 11 | 11 |
 | 12 Dust, breath, person | 8 | 12 | 12 |
 | 13 What is allowed | 9 | 13 | 13 |
 | 14 Corruption | 10 | 14 | 14 |
 | 15 Restoration | 11 | 15 | 15 |
-| 16 One world, many kinds | 12 | 16 | 16 |
-| Appendix E | (folded into Ch 12) | (folded into Ch 16) | Status of the main claims |
+| 16 Conformed to the image of his Son (2.9) | 12 | 16 | 16 |
+| 17 Light out of darkness (2.9) | 13 | 17 | 17 |
+| 18 One world, many kinds | 14 | 18 | 18 |
+| Appendix E | (folded into Ch 14) | (folded into Ch 18) | Status of the main claims |
 
 ## What each tier leaves out, and why
 
@@ -80,20 +93,4 @@ Each tier follows the source's own order. The intermediate and A-level tiers kee
 
 **A-level.** Keeps every named distinction the argument needs. Omits research-history detail (dates of model generations, the metal-fatigue study's specifics beyond its lesson), most literary illustration, and Appendices A to D, to which it points.
 
-## Build
-
-- Chapters: `books/v2/tiers/<tier>/NN-*.md`.
-- Assemble: `python3 books/v2/tools/assemble_tiers.py` writes `books/coherent-biblical-ontology-<tier>.md`; `--check` fails if any is stale.
-- Covers: `books/v2/tools/build_tier_covers.py` writes `books/v2/tiers/covers/<tier>-front.{svg,png}`.
-- EPUBs: `npm run books:epub:tiers` builds and checks `books/epub/coherent-biblical-ontology-<tier>.epub`.
-- Review: [`reviews/tiers-review.md`](reviews/tiers-review.md).
-
-## Outcome
-
-| Tier | Main path | Read-time | Status |
-| --- | --- | --- | --- |
-| Beginner | 9,798 words | 49 min | within budget (+8.9%) |
-| Intermediate | 17,598 words | 88 min | within budget (+10.0%, at the ceiling) |
-| A-level | 22,829 words, plus 782-word status table | 114 min | within budget (+3.8%) |
-
-All sixteen integrity items are present in every tier, and all three EPUBs pass epubcheck with no messages. Two judgments are left open for the author (review ranks 5 and 6).
+**Revision 2.9, all tiers.** *Beginner* keeps the arc of both new chapters but omits the Greek glosses, the restoration/new creation/adoption question by name, *theosis*, the hidden-years discussion beyond one sentence, Malachi 4:2, the six relations by name, Ezekiel, the fourth-day "givers of light", the interface candidate as a named hypothesis, and the four marks of maturing understanding. Each consequence it needs is kept in plain words (for example "darkness hides things from us, but nothing from God"). *Intermediate* keeps every principle, candidate and relation, with fewer texts quoted in full, and omits the Greek glosses, *theosis* by name, the Vilna Gaon and the four marks. *A-level* keeps everything the argument needs, including the "true" discriminator, both strengths of designed representation and the full status apparatus, and leaves the record-level detail (model record identifiers and the traceability register) to Appendix E.13 of the full edition.

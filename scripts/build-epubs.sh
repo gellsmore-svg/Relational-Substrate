@@ -101,7 +101,7 @@ build_tier() {
     --metadata 'lang=en-GB' \
     --metadata "rights=$rights" \
     --metadata "identifier=https://github.com/gellsmore-svg/Relational-Substrate#coherent-biblical-ontology-$tier" \
-    --metadata 'date=2026-10' \
+    --metadata 'date=2026-12' \
     --metadata "description=$description" \
     --output "$output"
 
