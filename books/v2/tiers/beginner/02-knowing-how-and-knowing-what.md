@@ -48,9 +48,16 @@ One warning before we go on. A story can hang together perfectly and still be fa
 
 That is why this book tries to say plainly what it thinks, why it thinks it, what supports it, what would count against it, and what is still unknown.
 
+The author puts it like this: *truth is what we are after; coherence is how we go after it.* Some things only God knows:
+
+> `The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law.`
+> *Deuteronomy 29:29*
+
+But something we can't find out *yet* is not the same as something we can *never* find out. So a good thinker commits fully to the best picture they have, and still stays ready to change it if the evidence says so.
+
 ## What this chapter has shown
 
 - Knowing how something behaves is not knowing what it is.
 - Every picture has starting points, and no explanation may grow new powers to escape a problem.
-- The best picture makes everything fit together, but fitting together is not the same as being true.
+- The best picture makes everything fit together, but fitting together is not the same as being true. Truth is what we are after; coherence is how we go after it.
 - A fair argument asks both sides the same questions. How something works is different from how it came to be, and not finding something only counts if someone really looked.

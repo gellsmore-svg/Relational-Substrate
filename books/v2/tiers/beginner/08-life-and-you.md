@@ -62,6 +62,8 @@ Above everything else, humans are made in God's image (Genesis 1:27). That is no
 > `Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine.`
 > *Isaiah 43:1*
 
+And God's image has a goal. God's plan is for his people to become like Jesus, who *is* "the image of the invisible God" (Colossians 1:15). Chapter 12 follows that story.
+
 ## Every person counts
 
 A baby cannot yet think about right and wrong. Some people lose the ability to remember, and some never have the ability to speak. Each of them is fully a person. Being a person does not depend on what you can do. It depends on God, who knows each person and calls them by name.

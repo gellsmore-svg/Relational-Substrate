@@ -1,4 +1,4 @@
-# Chapter 12: Putting It Together
+# Chapter 14: Putting It Together
 
 The stone is still on the path. Nothing about it has changed since the start of the book. What has changed, hopefully, is how much you can see in it.
 
@@ -10,6 +10,8 @@ On the book's big idea, it is a steady pattern within a deep order of relationsh
 
 And you, who see it, are made from the same dust, alive by the same gift that keeps the woodlouse alive, and yet a person: known and called by God, able to keep or break a promise, hurt by what has gone wrong and offered healing. You belong to the same world as the stone. You are not the same kind of thing.
 
+And God has a goal for you: to make you like Jesus, step by step, from the inside (Chapter 12). Even the light you see the stone by tells a story. It *shows* what is there, and the God who made it also shines in people's hearts. The dark hides things from you, but nothing from him (Chapter 13).
+
 ## How sure is the book?
 
 Remember the four kinds of claim from the start. Here they are again, with what belongs to each.
@@ -18,6 +20,7 @@ Remember the four kinds of claim from the start. Here they are again, with what 
 - **We can see and measure it**: stones fall, light bends, and science describes the world with amazing accuracy. The book does not argue with any of that.
 - **The book's best idea**: that the physical world is made of relationships; that chance works within rules; that *transmit, carry, receive* is how one thing makes a difference to another; and that matter is a steady pattern. These are ideas. The book's computer models show they are possible and workable. They do not show that the world really works this way.
 - **The author's reading of the Bible**: that Genesis shows three great acts of creation, that God made the world ready for what came later, and that animals and people were new acts of God, not products of nature alone. When both sides are asked the same questions, nobody can watch how animals or people first came to be, so this question is still argued, not proved.
+- **New ideas, still being checked**: the author's newest thoughts, such as the six ideas about how a changed life is seen, and the idea that darkness is what we can't reach or see. They are in the book so you can see the whole picture, not because they are settled.
 - **Nobody knows yet**: how matter could arise from something that is not matter; what gravity really is; how seeing becomes experience; how the fossil record fits the author's view of animal death.
 
 ## What could prove it wrong?
@@ -41,6 +44,8 @@ We know the world from the inside and cannot see its foundations as God does. Bu
 
 > `It is the glory of God to conceal a thing: but the honour of kings is to search out a matter.`
 > *Proverbs 25:2*
+
+There may even be things about the world that creatures can never find out. But people once said atoms could never be split, so the book is slow to call anything unknowable.
 
 The right response to a world like this is **wonder**: being amazed by something you can partly understand and that is still bigger than you.
 
