@@ -1,0 +1,33 @@
+missing cbo-e-001
+missing cbo-e-012
+missing cbo-e-015
+missing cbo-e-060
+missing cbo-e-063
+ 39 Ontological inference                                qualified:10 {('inference', 'provisional'): 39}
+ 29 Scriptural/theological constraint                    qualified:22 {('premise', 'adopted'): 29}
+ 17 RS working hypothesis                                qualified:12 {('hypothesis', 'provisional'): 17}
+ 13 Methodological principle                             qualified: 0 {('premise', 'adopted'): 13}
+ 12 Open question                                        qualified: 7 {('unknown', 'undetermined'): 12}
+ 12 Working definition                                   qualified: 5 {('definition', 'adopted'): 12}
+  8 Empirical observation                                qualified: 4 {('observation', 'adopted'): 8}
+  6 Working definitions                                  qualified: 2 {('definition', 'adopted'): 6}
+  3 Mechanism candidate                                  qualified: 3 {('hypothesis', 'provisional'): 3}
+  3 Mathematical result in models                        qualified: 3 {('observation', 'provisional'): 3}
+  2 Mathematical/physical constraint                     qualified: 0 {('observation', 'provisional'): 2}
+  2 Mechanism candidate, model-scoped                    qualified: 2 {('hypothesis', 'provisional'): 2}
+  2 Rejected                                             qualified: 2 {('premise', 'rejected'): 2}
+  1 Empirical observation and mathematical/physical cons qualified: 0 {('observation', 'adopted'): 1}
+  1 RS working hypothesis, with model support            qualified: 0 {('hypothesis', 'provisional'): 1}
+  1 Ontological inference; a useful distinction, not a u qualified: 1 {('inference', 'provisional'): 1}
+  1 Excluded at the level of the theological premise     qualified: 1 {('premise', 'rejected'): 1}
+  1 Rejected reification or category error               qualified: 1 {('premise', 'rejected'): 1}
+  1 Ontological inference, supported by the mathematics  qualified: 1 {('inference', 'provisional'): 1}
+  1 Mathematical/physical constraint in established phys qualified: 1 {('observation', 'provisional'): 1}
+  1 Open question; a mathematical connection, not adopte qualified: 1 {('unknown', 'undetermined'): 1}
+  1 Mathematical result in models; RS working hypothesis qualified: 1 {('observation', 'provisional'): 1}
+  1 Open question for created order                      qualified: 1 {('unknown', 'undetermined'): 1}
+  1 Open question; the models' rules do not supply it    qualified: 1 {('unknown', 'undetermined'): 1}
+  1 Scriptural/theological constraint and ontological in qualified: 1 {('premise', 'adopted'): 1}
+  1 Outside the status vocabulary: a theological reflect qualified: 0 {('unknown', 'undetermined'): 1}
+  1 Working definitions; the denial of sufficiency is th qualified: 1 {('definition', 'adopted'): 1}
+  1 Candidate coherence factor                           qualified: 1 {('hypothesis', 'provisional'): 1}

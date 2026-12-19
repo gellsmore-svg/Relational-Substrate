@@ -1,0 +1,67 @@
+{
+ "1_base": {
+  "model_revision": "d87884ca725bfaa345dd0376e09ef373e3beb95a7c692e2b1d24a81f005e6bcf",
+  "metamodel_sha256": "49664fe1bcedb5760a908da4e293c3bed2f4b98ff22552dbb8ce6c3cebe8c0b5",
+  "validate_model": [
+   [
+    "projection.missing",
+    "metamodel.json has no usable semantic_projection, so foundation meaning cannot be revisioned. Use plan_metamodel_migrati"
+   ]
+  ]
+ },
+ "4_pins_before": [
+  {
+   "id": "realisation-book-references-foundation-relational-substrate",
+   "pin": {
+    "revision": "b44a19a995b9f783e5c9359477151b6be8c7576fbba195a8b9ba12e5274f1334",
+    "compatibility": "compatible"
+   }
+  },
+  {
+   "id": "realisation-research-references-foundation-relational-substrate",
+   "pin": {
+    "revision": "d71d549807703d1052271b6bb3689ee200f55d5a2c67fa17fe9b511eb7f95726",
+    "compatibility": "exact"
+   }
+  },
+  {
+   "id": "realisation-verification-references-foundation-relational-substrate",
+   "pin": {
+    "revision": "b44a19a995b9f783e5c9359477151b6be8c7576fbba195a8b9ba12e5274f1334",
+    "compatibility": "exact"
+   }
+  },
+  {
+   "id": "realisation-delivery-references-foundation-relational-substrate",
+   "pin": {
+    "revision": "b44a19a995b9f783e5c9359477151b6be8c7576fbba195a8b9ba12e5274f1334",
+    "compatibility": "exact"
+   }
+  }
+ ],
+ "2_planner": {
+  "status": "ok",
+  "steps": [
+   "This operation does not write. metamodel.json and imk.json are inside the signed snapshot.",
+   "Propose migration_change on its own with propose_change, then preview, approve and commit it like any change. It installs the shipped metamodel and sets the version (and model_id) in imk.json together, with a receipt and journal entry that trusted replay verifies. Do not edit either file by hand.",
+   "Record arrays are not rewritten. 2.0.0 records stay valid at 2.1.0.",
+   "Rebase any open proposal with update_proposal after the migration commits, and review it again.",
+   "Add model_id to migration_change: a stable, unique identity for this model. It cannot change later.",
+   "metadata.statement equal to description is redundant: alias_migration.changes removes it in an ordinary proposal. A divergent statement is listed under review and is never chosen automatically.",
+   "metamodel.json has no semantic_projection, so it differs from the shipped 2.1.0 metamodel and migrate_metamodel will not replace it. Review projection_patch for an add-only amendment and any compatibility findings."
+  ],
+  "projection_patch": {
+   "change": null,
+   "findings": [
+    {
+     "rule": "metamodel.pin_semantics",
+     "message": "Without the current projection, the model cannot establish that a compatible pin keeps the same comparison semantics. Review it separately.",
+     "record_id": "realisation-book"
+    }
+   ],
+   "writes": false
+  },
+  "findings": []
+ },
+ "result": "planner refused"
+}
