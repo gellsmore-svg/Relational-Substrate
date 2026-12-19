@@ -4,7 +4,7 @@
 
 *A Scripture-first account of a relational creation: how physical order, life, persons, corruption and restoration belong to one world without collapsing into one kind of thing.*
 
-Second edition, revision 2.8.2, December 2026. Companion volumes: *The Relational Substrate* (technical), *A Coherent World* (general), *How to Hug the Right Tree* (devotional).
+Second edition, revision 2.9, December 2026. Companion volumes: *The Relational Substrate* (technical), *A Coherent World* (general), *How to Hug the Right Tree* (devotional).
 
 ---
 
@@ -37,6 +37,8 @@ We know created reality from inside it, through what becomes consequential to us
 
 The book is written for an intelligent reader with no specialist training in physics, philosophy or theology who is willing to think carefully. Each technical term is explained where it is first needed. The opening chapter introduces one ordinary scene, seeing a stone in daylight, which returns throughout as a common reference point.
 
-This is revision 2.8.2 of the second edition. The first edition rested on specific mechanisms that later work did not support. The second rebuilds the book on more foundational ideas, and Appendix B records what changed and why. The research behind the book is the work of one author, carried out with extensive computational and AI-assisted exploration. Its records are public, and Appendix B notes what they do and do not show.
+This is revision 2.9 of the second edition. The first edition rested on specific mechanisms that later work did not support. The second rebuilds the book on more foundational ideas, and Appendix B records what changed and why. The research behind the book is the work of one author, carried out with extensive computational and AI-assisted exploration. Its records are public, and Appendix B notes what they do and do not show.
+
+Revision 2.9 is the first written under the author's living publication policy. The book is a living representation of the current understanding, not a collection of finally approved propositions. It therefore includes proposals the author has made but not yet reviewed in their exact wording, contested readings and open questions, each with its status and its *maturity* (how far it has travelled through review) visible, and rejected readings as rejected. Inclusion is not adoption, and Chapter 2 explains the labels. The revision adds two chapters. Chapter 16 follows God's stated purpose for his people, conformity to the image of his Son, from creation through transformation to glory, and asks how transformed lives bear witness. Chapter 17 examines light and darkness across their physical, epistemic, moral and divine senses, and the relation between created light and the light of the knowledge of the glory of God. The closing chapter is now Chapter 18. Appendix E.13 records every new entry, and the project's model-to-manuscript register traces each to its source.
 
 A free electronic edition of this book is available, offered as an open intellectual contribution to encourage reading, sharing and honest discussion. Updated versions and related materials can be found through the project website at <https://relational-substrate.blogspot.com/> and the public research repository at <https://github.com/gellsmore-svg/Relational-Substrate>.

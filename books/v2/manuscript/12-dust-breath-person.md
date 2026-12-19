@@ -105,6 +105,8 @@ The book's reading is broad and, it hopes, non-sectarian. The image of God is no
 
 This verse speaks to Israel, but its pattern reveals something about personal identity in general. What makes a person *this* person, and not another, is not finally a configuration of dust, however stable. It is known, called and named by God.
 
+The image also has a destination. Scripture states God's purpose for his people as conformity "to the image of his Son" (Romans 8:29), and calls Christ "the image of the invisible God" (Colossians 1:15). Humanity was made *in* the image; Christ *is* the image. Chapter 16 follows that line from the image given, through the image turned in the Fall, to the image made visible in Christ and the transformation of persons toward him.
+
 ## The image and the making of futures
 
 One expression of the image deserves more attention than it usually receives, and the author regards it as central. Chapter 4 described God's creating as anticipatory: reality constituted in view of an intended whole, the end informing the beginning. Human beings can do something that resembles this, in a finite and dependent way. Jesus took it for granted:

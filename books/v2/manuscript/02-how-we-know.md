@@ -79,6 +79,8 @@ Because of that, the book keeps track of what kind of claim it is making. It doe
 | Open question | How consciousness relates to physical order. Whether quantum events are fundamentally chancy. |
 | Rejected | That a coherent account is thereby true. |
 
+From revision 2.9 the book uses one more label, kept separate from status. A claim's **maturity** says how far it has travelled through the author's review. It is *author-adopted* if the author has explicitly adopted it, an *author candidate* if the author has accepted it for review, and *proposed* if it has been articulated, usually by an assistant working from the author's direction, and awaits the author's review of its wording. The author's policy is that the book is a living representation of the current understanding, so it includes proposals not yet reviewed, open questions and rejected readings, each visibly labelled. Inclusion is not adoption. A status says what kind of claim something is, a maturity says how settled the author's decision on it is, and neither says that it is true.
+
 Two further labels say where a claim came from, not how firmly it is held. A **model result** happened in one of the project's computer models, built on stated assumptions. A model can show that an idea is possible, coherent and capable of doing work. It cannot show that nature works that way. An **exploratory** result comes from research sessions not yet published as formal records. Appendix E gives the status of every major claim in the book.
 
 ## Local, regional and global coherence
@@ -239,5 +241,27 @@ None of this makes knowledge weak. Mathematical and empirical results can decisi
 Where the book uses *proof* without qualification, it means something bounded. It is the achievement of enough warrant, under stated premises, scope and constraints, for an inferred relationship to be relied on in further reasoning, so that it becomes what the book calls a **coherence factor**. A mathematical proof has this character in its strongest form. An experimental result has it within what its procedures can show. Philosophical and theological arguments have warrant of their own kinds. A coherence factor keeps its scope, its source, its uncertainties and its dependencies in view, so that it can be revised if later work requires. Proof in this sense is real, and it is never the possession of the whole truth of what it concerns. The aim of inquiry is accordingly **inferential precision**: discriminating well between candidate relationships, tracing the warrant for each, and keeping what remains uncertain open to correction.
 
 The posture this asks for is what the first edition called *disciplined confidence*, and it cuts both ways. Confidence must not outrun its warrant. Nor should justified understanding be discounted because it falls short of exhaustive knowledge. Overclaiming and underclaiming are both failures of the same discipline.
+
+## Truth, reality and the pursuit of understanding
+
+In December 2026 the author clarified what the whole inquiry is for, in terms that sharpen this chapter. They are contextual meanings, fixed for this inquiry, not definitions imposed on every other use of the words.
+
+- **Truth** is the totality of what is true, including what creatures cannot reach.
+- **Reality**, in this inquiry, is that domain of truth which creatures can encounter in some way: through experience, through awareness, and through revelation. It is not only what is already known, and not only what can be measured.
+- **Understanding** is our evolving and incomplete grasp of that reality.
+- **Coherence** is the governing discipline by which understanding is pursued and refined. It is not a guarantee of truth.
+
+The formula the author settled on is short: *truth governs the purpose of inquiry; coherence governs its pursuit*. The book is not after coherence for its own sake. It is after truth, and coherence is the way creatures who cannot see the whole go after it. **Status:** working definitions (the author's, contextual). **Maturity:** author-adopted direction; the exact wording of the model records is proposed.
+
+Behind the definitions is a premise the author holds explicitly. There are aspects of truth accessible to creatures and aspects beyond their capacity to encounter. Scripture extends the reach of creaturely awareness by revelation, and it also says plainly that some things belong to God alone:
+
+> `The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law.`
+> *Deuteronomy 29:29*
+
+What is *currently* inaccessible is not the same as what is *intrinsically* inaccessible, and nothing should be inferred to be non-existent merely because it cannot be reached, or to exist merely because it is possible. **Status:** scriptural/theological constraint (the author's metaphysical premise). A related candidate, accepted by the author for review in December 2026, concerns where such limits lie, and Chapter 18 takes it up.
+
+The author also described the stance this asks for, and named it **commitment without entrenchment**. An inquirer should inhabit the coherence constraints they have adopted wholeheartedly, and develop their consequences constructively and in depth, rather than perpetually withholding commitment until some proof arrives that no account will ever have. And the same inquirer should stay open to refinement: exposing dissonance rather than hiding it, tracing it to the exact claim it touches, and revising the claim, its scope or the inference behind it when the grounds require. Commitment without entrenchment is the same posture as the disciplined confidence of the previous section, seen from the other side. Disciplined confidence says how far to trust a claim; commitment without entrenchment says how to live inside the claims one trusts. Neither uses numbers. The book gives no numerical confidence scores, because they would disguise judgment as measurement. **Status:** methodological principle. **Maturity:** author-adopted direction.
+
+Finally, how would anyone know whether such an inquiry is getting anywhere? The author proposed four marks of maturing understanding, as a working framework rather than a scorecard. **Constraining power**: the factors the account admits actually restrict what can be reasonably believed, rather than piling up without effect. **Resilience**: it withstands substantive challenge without artificial accommodation. **Adaptability**: it identifies genuine dissonance, resolves it where the grounds warrant, and is willing to abandon a hypothesis if truth requires it. **Discriminating power**: its factors help tell competing accounts apart, including where they tell against this one. Chapter 17 gives a worked example of the method at small scale, in the way the book's own reading of darkness was refined. **Status:** methodological principle (working framework). **Maturity:** author-adopted in discussion.
 
 With these tools in hand, the book can return to the stone and ask the first ontological question. The stone appears to be a separate thing, sitting on the path, distinct from the light, the air and you. Is that what it fundamentally is?

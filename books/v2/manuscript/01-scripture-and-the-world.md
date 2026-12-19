@@ -49,6 +49,8 @@ This matters for everything that follows. If darkness were nothing, then light w
 
 The visible world rests on what does not appear. That sentence will matter again when we ask what the stone is made of. Our instruments meet the world through its effects. Whatever is deepest in created order is likely to be known indirectly, through what it does, rather than displayed as one more visible object.
 
+Two refinements made in revision 2.9 belong here, and Chapter 17 develops both. First, the reading just given is an inference, and its limits have since been mapped more carefully. Independent study of every verse with the Hebrew word for darkness (the Ed project) found that the text treats darkness as more than a lack, since it is divided, named, given a place and a border, and created (Isaiah 45:7), but also that it nowhere makes darkness a substance. So "a real condition" here means real, nameable and bounded. It does not mean a thing. Second, the light of verse 3 is spoken without any verb of creating. The author reads it as the *manifestation* of a capability for light that belongs to the first creative act of verse 1, not as a further creation, and treats how God manifested it as an open question (Appendix E.13).
+
 ## The Creator and the creature
 
 The second thing Scripture establishes is the most important boundary in the book. God made the world, and the world is not God.
@@ -137,7 +139,7 @@ Likeness of form is not the only way different kinds of reality are joined, thou
 - A **causal connection** holds within one human person, between an embodied act and its moral reality. A lie is spoken with a tongue, and it is also a wrong. The two are connected, since the wrong is done by means of the speaking, and they are not the same thing, since the movement of a tongue is not in itself a wrong.
 - **Ontological identity** would be sameness of kind across categories. The book rejects it.
 
-Whenever a later chapter links one category to another, it says which of these it means.
+Whenever a later chapter links one category to another, it says which of these it means. Chapter 17 refines the list to six, separating linguistic metaphor and typology from the others, and distinguishing a general representation of the spiritual order by all creation (Romans 1:20) from a specific designed pattern such as the tabernacle (Hebrews 8:5). It also distinguishes the direction of language, in which familiar physical light is used to speak of spiritual illumination, from the direction of being, in which created light may have been made to represent a spiritual reality prior to it.
 
 ## What Scripture leaves open, and what it rules out
 
