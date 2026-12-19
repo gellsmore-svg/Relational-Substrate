@@ -167,7 +167,7 @@ Its understanding of the two main words is plain. **אור** is "brightness, by 
 
 But Ed also recorded what the verses say about darkness that a bare "absence" does not capture, and what they do *not* say. Darkness is divided from light, and *named*:
 
-> `And God called the light Day, and the darkness he called Night.`
+> `And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day.`
 > *Genesis 1:5*
 
 It is given a place and a border:

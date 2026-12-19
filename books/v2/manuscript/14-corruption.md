@@ -93,7 +93,7 @@ Scripture describes sin in exactly these terms: not as a series of isolated laps
 > `Jesus answered them, Verily, verily, I say unto you, Whosoever committeth sin is the servant of sin.`
 > *John 8:34*
 
-> `But every man is tempted, when he is drawn away of his own lust, and enticed. Then when lust hath conceived, it bringeth forth sin: and when sin is finished, it bringeth forth death.`
+> `But every man is tempted, when he is drawn away of his own lust, and enticed. Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death.`
 > *James 1:14-15*
 
 Lust conceives and brings forth sin. Sin, finished, brings forth death. Sin hardens and enslaves. Misalignment that is not restored does not stay where it is. It propagates, entrenches and steadily narrows the very capacity that might have turned it back.
