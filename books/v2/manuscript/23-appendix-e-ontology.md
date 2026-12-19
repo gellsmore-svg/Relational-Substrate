@@ -814,6 +814,7 @@ Ed is an independent, Scripture-first research instrument. Its findings constrai
 - The significance of Christ's whole earthly life, without speculative physiology or undocumented detail.
 - In what sense manifestation of Christ is "foundational" to witness, given Romans 10:17.
 - How canonical and pending model records are reconciled into one status-aware manuscript view (the SCL governance barrier below).
+- *Carried from the model's earlier review questions:* the intended scope of "actualisation is fundamentally stochastic" (E.2). E.12 already says that not all physical processes are claimed to be stochastic; which ones are, and whether the claim concerns every actualisation or the foundational level only, is open.
 
 **Governance barriers recorded.** The live project model cannot yet validate any proposal: its semantic projection is missing (SCL #103), and its legacy view pins are refused by the reviewed service. Candidate inputs were therefore validated on a disposable copy, with the disclosed repair the service itself plans. Six reconciliation amendments were needed and are recorded separately: one empty question field, four citation anchors, and one inferred link of the coverage requirement to the book's tracing interaction.
 
