@@ -1552,7 +1552,7 @@ Third:
 > `If I say, Surely the darkness shall cover me; even the night shall be light about me. Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.`
 > *Psalm 139:11-12*
 
-Darkness is darkness *for creatures*: a limit on what they can see and reach, not on God. That fits the fifth candidate closely.
+Darkness is darkness *for creatures*: a limit on what they can see and reach, not on God. That fits concept 6 closely.
 
 Fourth, ordinary night: "Thou makest darkness, and it is night: wherein all the beasts of the forest do creep forth" (Psalm 104:20). Neither evil nor holy covering; any account that makes darkness evil as such fails here.
 
