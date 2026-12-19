@@ -2,7 +2,7 @@
 
 Each term is used in this book in the single sense given here. The chapter in brackets is where the term is first explained. For the status of each claim, and the structure of the ontology as a whole, see Appendix E.
 
-**Absence, four kinds of.** An observation may be absent because it has not yet been made; because it was sought and not obtained; because a hypothesis led us reasonably to expect it and it did not appear; or because present methods cannot reach it. Only the third can count in comparing accounts, and only when the expectation, the access and the sensitivity of the search are all warranted. Absence is never by itself proof of impossibility. (Ch 2, Ch 16)
+**Absence, four kinds of.** An observation may be absent because it has not yet been made; because it was sought and not obtained; because a hypothesis led us reasonably to expect it and it did not appear; or because present methods cannot reach it. Only the third can count in comparing accounts, and only when the expectation, the access and the sensitivity of the search are all warranted. Absence is never by itself proof of impossibility. (Ch 2, Ch 18)
 
 **Actuality, actualisation (T1).** Actualisation is the coming-to-be of one admissible configuration or transition among those that are possible. Actuality is what has come to be, and it is not a memoryless snapshot: it carries the relational traces of its own past. (Ch 4, Ch 6)
 
@@ -20,7 +20,7 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Bara; asah; yatsar.** The Hebrew verbs rendered "create", "make" and "form". In the verbal form used in Genesis 1, *bara* takes only God as subject and never names a material; but the three verbs overlap (Isaiah 43:7; 45:18), and *bara* is also used of ongoing and renewing acts (Psalm 104:30; 51:10). They are not three dictionary boxes. (Ch 1)
 
-**Beauty.** The apprehensible expression of the relational patterns of goodness, spiritual in origin, within created material or logical organisation. True beauty depends on goodness. Not reducible to symmetry or to preference. (Ch 16)
+**Beauty.** The apprehensible expression of the relational patterns of goodness, spiritual in origin, within created material or logical organisation. True beauty depends on goodness. Not reducible to symmetry or to preference. (Ch 18)
 
 **Cadence.** The ordered pattern or relative spacing of opportunities or events, regular or not. The *opportunity cadence* (when actualisation could occur) and the *actualisation cadence* (when it does) can differ. Measured time compares one cadence with a reference cadence. (Ch 6)
 
@@ -68,7 +68,7 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Determinism.** Given a complete preceding configuration and the governing relations that apply to it, exactly one subsequent configuration follows. Necessary constraint is not determinism. See also *effective* and *mathematical determinism*. (Ch 5, Ch 9)
 
-**Disciplined confidence.** Commitment proportionate to warrant: confidence must not outrun the warrant, and justified insight must not be discounted for want of exhaustive knowledge. (Ch 2, Ch 16)
+**Disciplined confidence.** Commitment proportionate to warrant: confidence must not outrun the warrant, and justified insight must not be discounted for want of exhaustive knowledge. (Ch 2, Ch 18)
 
 **Distinction (source distinction).** A distinguishable state or relation that could make a difference to something other than itself. (Ch 7)
 
@@ -202,4 +202,4 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Universal interoperability.** The observed fact that independently located physical things share one grammar of interaction: they can affect one another, have compatible receptivity and commensurable quantities, and compose into stable structures. Every ontology must account for it. (Ch 3)
 
-**Wonder.** A creaturely response to coherence that is intelligible and yet exceeds present comprehension. It invites inquiry rather than ending it. (Ch 16)
+**Wonder.** A creaturely response to coherence that is intelligible and yet exceeds present comprehension. It invites inquiry rather than ending it. (Ch 18)

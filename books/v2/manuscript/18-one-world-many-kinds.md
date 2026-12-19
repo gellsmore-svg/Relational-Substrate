@@ -1,4 +1,4 @@
-# Chapter 16: One World, Many Kinds
+# Chapter 18: One World, Many Kinds
 
 The stone is still on the path. Nothing about it has changed since the first page. What has changed, the book hopes, is how much can be seen in it.
 

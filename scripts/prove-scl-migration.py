@@ -11,7 +11,7 @@ SCL = Path(sys.argv[1]).resolve()
 sys.path.insert(0, str(SCL / "src/tooling"))
 from scl.service import ModelService  # noqa: E402
 
-APPENDIX = Path("books/v2/manuscript/21-appendix-e-ontology.md")
+APPENDIX = Path("books/v2/manuscript/23-appendix-e-ontology.md")
 BRANCHES = {
     "main": "origin/main",
     "#20": "origin/iomr/consumer-root",

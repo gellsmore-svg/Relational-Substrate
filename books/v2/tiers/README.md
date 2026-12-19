@@ -1,6 +1,6 @@
 # Tiered editions of *Coherent Biblical Ontology*
 
-Three shorter editions derived from the second edition. They were first written from revision 2.7 (October 2026) and brought up to revision 2.8.2 in December 2026. The source of truth is `books/v2/manuscript/` together with its governance record, Appendix E (`21-appendix-e-ontology.md`). Revision 2.7 itself serves as the bachelor's tier. Nothing in a tier may claim more, or claim it more firmly, than the source does. If a tier and the source disagree, the source wins and the tier is regenerated.
+Three shorter editions derived from the second edition. They were first written from revision 2.7 (October 2026) and brought up to revision 2.8.2 in December 2026. The source of truth is `books/v2/manuscript/` together with its governance record, Appendix E (`23-appendix-e-ontology.md`). Revision 2.7 itself serves as the bachelor's tier. Nothing in a tier may claim more, or claim it more firmly, than the source does. If a tier and the source disagree, the source wins and the tier is regenerated.
 
 These replace the May 2026 tier files in `~/RS-claude/` (Beginner v1, GCSE v2, A-level v2, Bachelor's v2). Those were built on the first-edition framework: the ontological stack, the transformation tier, matter as settled "knots" and the vorton taught as fact. None of that framework is carried over.
 

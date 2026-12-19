@@ -24,7 +24,7 @@ Coherence is a criterion for evaluating accounts of reality, **not by itself a c
 
 ## The present conceptual framework
 
-The current account is developed in [*Coherent Biblical Ontology*, second edition](books/coherent-biblical-ontology-second-edition.md), especially its [Current Ontological Reference (Appendix E)](books/v2/manuscript/21-appendix-e-ontology.md). The principal ideas, with their status kept explicit, include:
+The current account is developed in [*Coherent Biblical Ontology*, second edition](books/coherent-biblical-ontology-second-edition.md), especially its [Current Ontological Reference (Appendix E)](books/v2/manuscript/23-appendix-e-ontology.md). The principal ideas, with their status kept explicit, include:
 
 | Question | Working approach |
 | --- | --- |
@@ -81,7 +81,7 @@ These programmes investigate **formal possibilities and their implications**. A 
 | If you are interested in… | Go to… |
 | --- | --- |
 | **The overall argument, without requiring technical training** | [*Coherent Biblical Ontology*, second edition](books/coherent-biblical-ontology-second-edition.md) |
-| **The precise current claims, their status, and open questions** | [Appendix E: Current Ontological Reference](books/v2/manuscript/21-appendix-e-ontology.md) |
+| **The precise current claims, their status, and open questions** | [Appendix E: Current Ontological Reference](books/v2/manuscript/23-appendix-e-ontology.md) |
 | **How the book developed and was reviewed** | [Second-edition working record](books/v2/README.md) |
 | **The technical and earlier formulations** | [Books and editions guide](books/README.md) · [*The Relational Substrate*](books/relational-substrate.md) |
 | **What the research programmes have and have not found** | [Research synthesis and its nulls, contrasts, questions and provenance](research-synthesis/generated/index.md) |
