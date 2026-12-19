@@ -1,0 +1,71 @@
+{
+  "title": "CBO 2.9 reconciliation amendments to the RS #31 candidate input (19 Dec 2026)",
+  "basis": "SCL 5823304 propose_change on the 503-operation living view returned questions.fields 'missing Blocks' for the Ed-routing question (OQ-019 in the scratch register). The input supplies an empty Blocks field; SCL requires every question field to be non-empty. After that, validation reported 17 further findings: 8 ref.evidence anchors not found (anchors written without the heading punctuation; SCL matches anchors as exact substrings), 9 dependent epistemic.attribution findings (including an un-anchored #30 attribution), and 1 trace.reach-intent (the coverage Requirement specified no Model).",
+  "applies_to": [
+    {
+      "commit": "19232ed63d6980ffbe6630ddd5db2b4831d59ca0",
+      "path": "meta/iomr-inputs/rs/divine-ontological-intent-candidate-input.json"
+    },
+    {
+      "branch_head": "4c9c68a31a9132ce74d0c05c4d85be67fafd7017",
+      "path": "meta/iomr-inputs/rs/epistemic-boundary-candidate-input.json"
+    }
+  ],
+  "amendments": [
+    {
+      "match": {
+        "op": "add_question",
+        "Question": "Does Ed's current relationship model represent the semantics and epistemic status of cross-domain correspondence adequately?"
+      },
+      "field": "Blocks",
+      "before": "",
+      "after": "none (research-routing question for Ed; no RS record is blocked)",
+      "rationale": "States the input's own meaning (no blocked record) in a form the service accepts; adds no dependency and no semantic claim.",
+      "kind": "question_field"
+    },
+    {
+      "kind": "citation_text",
+      "overlay": "rs31",
+      "before": "#Transformative endurance From Tribulation to Hope",
+      "after": "#Transformative endurance: From Tribulation to Hope",
+      "rationale": "Exact heading text of the cited source; meaning unchanged."
+    },
+    {
+      "kind": "citation_text",
+      "overlay": "rs31",
+      "before": "#Darkness concealment and the manifestation boundary",
+      "after": "#Darkness, concealment and the manifestation boundary",
+      "rationale": "Exact heading text of the cited source; meaning unchanged."
+    },
+    {
+      "kind": "citation_text",
+      "overlay": "rs30",
+      "before": "#candidate-principle",
+      "after": "#Candidate principle",
+      "rationale": "Slug form is not matched by SCL; exact heading text; meaning unchanged."
+    },
+    {
+      "kind": "citation_text",
+      "overlay": "rs30",
+      "before": "author-epistemic-boundary-20261212:meta/iomr-inputs/rs/author-epistemic-boundary-direction-2026-12-12.md\"",
+      "after": "author-epistemic-boundary-20261212:meta/iomr-inputs/rs/author-epistemic-boundary-direction-2026-12-12.md#Candidate principle\"",
+      "rationale": "Un-anchored attribution; anchored to the section its evidence already cites."
+    },
+    {
+      "kind": "add_change",
+      "overlay": "rs31",
+      "change": {
+        "op": "add_relationship",
+        "relationship": {
+          "id": "requirement-cbo-living-model-coverage-specifies-model-cbo-meaning",
+          "type": "specifies",
+          "from": "requirement-cbo-living-model-coverage",
+          "to": "model-cbo-meaning",
+          "rationale": "The coverage register is the acceptance artefact of tracing ontology into prose. Assistant inference (CBO 2.9 reconciliation); the author may prefer model-cbo-governance."
+        }
+      },
+      "rationale": "Resolves trace.reach-intent without a new Intent; reuses the M2.7 candidate's existing chain intent-cbo-faithful-revision/outcome-cbo-meaning/model-cbo-meaning."
+    }
+  ],
+  "status": "assistant reconciliation; not an author decision, not an approval"
+}

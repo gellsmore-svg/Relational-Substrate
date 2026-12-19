@@ -1,0 +1,37 @@
+{
+  "service": "5823304",
+  "review_base": "97fe478627903a1e77ff773db97d14da41f93cf6",
+  "overlays": {
+    "m27_m28_combined": {
+      "script_commit": "3bc70fe688015cd3dfc59dfd01a1dedaf28da625",
+      "operations": 453
+    },
+    "epistemic_boundary_rs30": {
+      "branch_head": "4c9c68a31a9132ce74d0c05c4d85be67fafd7017",
+      "operations": 2
+    },
+    "divine_intent_rs31": {
+      "commit": "19232ed63d6980ffbe6630ddd5db2b4831d59ca0",
+      "operations": 49
+    }
+  },
+  "operation_count": 504,
+  "identity_conflicts": [],
+  "amendments": "cbo29-living-view-amendments.json",
+  "unamended_findings": "1 questions.fields, then 8 ref.evidence + 9 epistemic.attribution + 1 trace.reach-intent; see amendments file",
+  "refused_legacy_views": [
+    "realisation-book",
+    "realisation-delivery",
+    "realisation-research",
+    "realisation-verification"
+  ],
+  "repaired_scratch_revision": "ec45a60e73f1ca622b330fe9b6046d97712ecdba4ebc86e851aa2d96540e735e",
+  "trusted_scratch_replay": "valid",
+  "proposal_revision": "228c81538c689a5d5d1535c37d0687b5e552edf6295518ec91fe443b26495f38",
+  "candidate_revision": "ea0c21434cba97e77f9d3b568f10eb743045a99b293924ca77201f31b8018a01",
+  "validation": "valid",
+  "findings": [],
+  "approval_verified_for_candidate": false,
+  "semantic_approval_recorded": false,
+  "coverage": {}
+}
