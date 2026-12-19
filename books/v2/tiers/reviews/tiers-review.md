@@ -185,3 +185,25 @@ The surface gradient between tiers is preserved, and each new chapter sits at or
 | 10 | Beginner retention of "designed picture" and of Principle 6 without their labels (red-team 2, 3) | Open: author's call; tied to the Principle 6 decision |
 | 11 | The EPUBs did not show their revision: `scripts/epub-v2.lua` dropped the whole title block, edition line included (true in 2.8.2 also, and for the full second edition) | Done: the filter now keeps the title block's tagline and edition line as a "This Edition" page after the title page, listed in the contents |
 | 12 | No human read-through of the six new tier chapters | Open |
+
+---
+
+# Revision 2.9.1 update (19 December 2026)
+
+**Scope.** The tiers follow the author's refinement of 2.9 (`meta/iomr-inputs/rs/author-ontological-refinement-2026-12-19.md`). Changes are in Ch 12, 13 and 14 (Beginner) and Ch 1, 2, 16, 17 and 18 (Intermediate and A-level), the A-level status table, and every front matter. No chapters are added or renumbered.
+
+**Integrity.** I26 and I29 recorded 2.9 readings the author has superseded: a dissonance with Romans 10:17, and rest at substrate depth set aside because of physics. Both are revised, and I32 to I35 added. The changed chapters were checked against each item. One fault was found and fixed in the Beginner draft: the author's idea of darkness was introduced with a gendered pronoun ("his own", "He means"). The author's pronouns are not stated, so the text now names none.
+
+**A defect from 2.9, fixed.** The 2.9 edit of the tiers README dropped its Build and Outcome sections. They are restored and updated.
+
+**Scripture.** All three tiers: 0 mismatches (`check_kjv_quotes.py`). New full quotations: Matthew 5:14–16, 2 Timothy 2:3, 2 Corinthians 12:2–4, Exodus 33:20–23 (33:22 at Beginner); 1 Samuel 17:37 in full at A-level, quoted in prose at the others.
+
+**Load.** The heaviest new passages are the seven concepts of darkness and the seven processes of witness, both lists of seven at Intermediate. As in 2.9 (rank 9), they are kept for integrity as one-line items. At Beginner the seven concepts are *not* listed. The tier carries only the consequences its reader needs: darkness is what we can't reach or see; it may be the sign of something hidden; and God's darkness may be his glory held back.
+
+| Rank | Item | State |
+| --- | --- | --- |
+| 13 | Gendered pronoun for the author in the Beginner draft | Done |
+| 14 | Intermediate lists of seven (darkness; witness) exceed the per-section limit | Open: kept for integrity, as rank 9 |
+| 15 | Tiers README Build and Outcome sections lost in 2.9 | Done (restored) |
+| 16 | No human read-through of the 2.9.1 tier changes | Open |
+
