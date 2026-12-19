@@ -27,6 +27,8 @@ The sequence matters. The heaven and the earth are created in verse 1; in verse 
 
 That bears on the darkness of verse 2. Two things are plain in the text: it is not nothing, since the earth and waters are there with it, and it is not presented as evil. From the sequence the book infers, and labels the inference, that this darkness is a real condition of a real world not yet manifest in the visible order. If darkness were nothing, light would be the arrival of existence itself, and the unseen would seem less real than the seen. Genesis forbids that inference. **Visibility is not the measure of reality.**
 
+Revision 2.9 bounds this reading more carefully (Chapter 17). The Ed project's study of every verse with the Hebrew word for darkness found that the text treats darkness as more than a lack (it is divided, named, given a place and a border, and created, Isaiah 45:7) but nowhere makes it a substance. So "a real condition" means real, nameable and bounded, not a thing. And the light of verse 3 is spoken without any verb of creating: the author reads it as the *manifestation* of a capability for light belonging to the first creative act of verse 1, not a further creation, and treats how God manifested it as open.
+
 > `Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear.`
 > *Hebrews 11:3*
 
@@ -76,6 +78,8 @@ The book distinguishes four ways categories may be related, and says which it me
 - **Representation**: a created form that, by design, shows something of the spiritual order. Creation was made to disclose: "the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made" (Romans 1:20). It instructs without being conscious of doing so.
 - **Causal connection**: within one human person, between an embodied act and its moral reality. A lie is spoken with a tongue and is also a wrong; the two are connected, not identical.
 - **Ontological identity**: sameness of kind across categories. The book rejects it.
+
+Chapter 17 refines the list to six. It separates linguistic metaphor and typology from the others, distinguishes a *general* representation of the spiritual order by all creation (Romans 1:20) from a *specific* designed pattern such as the tabernacle (Hebrews 8:5), and distinguishes the direction of language (familiar light used to speak of spiritual illumination) from the direction of being (created light possibly made to represent a spiritual reality prior to it).
 
 ## What Scripture leaves open
 
