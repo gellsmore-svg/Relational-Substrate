@@ -3273,7 +3273,7 @@ In the author's developing framework, the third heaven is God's heavenly dwellin
 > `It was therefore necessary that the patterns of things in the heavens should be purified with these; but the heavenly things themselves with better sacrifices than these. For Christ is not entered into the holy places made with hands, which are the figures of the true; but into heaven itself, now to appear in the presence of God for us:`
 > *Hebrews 9:23-24*
 
-Paul calls the third heaven "paradise", and Hebrews places "heaven itself" in the presence of God, so the reading has real support. But Paul does not number the heavens, and the familiar count (the sky, the stars, God's presence) is a later interpretation. The book holds the identification as an interpretation under investigation. **Maturity:** proposed (the author's stated direction).
+Paul calls the third heaven "paradise", and Hebrews places "heaven itself" in the presence of God, so the reading has real support. By calling it the "third", Paul does count the heavens: there are at least two others. What he does not say is what the first and second are, or whether there are more than three. The familiar list (the sky, the stars, God's presence) is an interpretation that fills in what he leaves unsaid. The book holds the identification as an interpretation under investigation. **Maturity:** proposed (the author's stated direction).
 
 Six referents are therefore kept apart:
 
@@ -4271,7 +4271,7 @@ Scripture is quoted from the King James Version throughout.
 
 - The author's written direction of 19 December 2026, after reviewing revision 2.9, is reproduced verbatim in the project's model sources (`meta/iomr-inputs/rs/author-ontological-refinement-2026-12-19.md`). Unlike the earlier directions, it is the author's own text.
 - The extension of the Ed project's mandate to the questions of this revision (hope, capacity to receive, divine covering, heavenly referents, designed representation and the relations between referents) is Ed revision `f361342`. None of that research had been done at the time of writing.
-- The traditional enumeration of three heavens (the air, the stars, God's dwelling), against which the author's reading of 2 Corinthians 12:2–4 is to be compared, is an interpretive tradition, not a statement of Paul's; its history is not examined in this revision.
+- Paul counts the heavens as far as a "third" (2 Corinthians 12:2) but does not identify the first two. The traditional identification of the three (the air, the stars, God's dwelling), against which the author's reading of 2 Corinthians 12:2–4 is to be compared, is an interpretive tradition, not a statement of Paul's; its history is not examined in this revision.
 - The author's earlier paper *From Tribulation to Hope* (December 2026): a verbatim copy has not been located, and the book relies on the author's account of it.
 
 ## Intellectual debts

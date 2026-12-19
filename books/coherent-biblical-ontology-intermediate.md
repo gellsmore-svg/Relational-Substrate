@@ -1653,7 +1653,7 @@ More than one can apply at once: the tabernacle is both typology and designed re
 > `I knew a man in Christ above fourteen years ago, (whether in the body, I cannot tell; or whether out of the body, I cannot tell: God knoweth;) such an one caught up to the third heaven. And I knew such a man, (whether in the body, or out of the body, I cannot tell: God knoweth;) How that he was caught up into paradise, and heard unspeakable words, which it is not lawful for a man to utter.`
 > *2 Corinthians 12:2-4*
 
-The author reads the third heaven, which Paul also calls "paradise", as God's heavenly dwelling. That is an interpretation still being checked: Paul does not number the heavens. And God is never confined to a place: "the heaven and heaven of heavens cannot contain thee" (1 Kings 8:27).
+The author reads the third heaven, which Paul also calls "paradise", as God's heavenly dwelling. That is an interpretation still being checked: Paul counts as far as a "third" heaven, so there are at least two others, but he does not say what those are. And God is never confined to a place: "the heaven and heaven of heavens cannot contain thee" (1 Kings 8:27).
 
 The author also thinks light and the tabernacle may be two examples of something much wider: earthly things made to correspond to heavenly ones, so that the Bible can use the earthly thing to speak of the heavenly. The book treats this as a **research programme**, checked one case at a time, not a rule for everything. Two cases the Bible itself suggests are the bread from heaven (John 6:32) and marriage, which Paul calls "a great mystery… concerning Christ and the church" (Ephesians 5:32). **Maturity:** proposed.
 

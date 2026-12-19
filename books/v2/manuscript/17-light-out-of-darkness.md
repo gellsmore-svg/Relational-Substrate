@@ -114,7 +114,7 @@ In the author's developing framework, the third heaven is God's heavenly dwellin
 > `It was therefore necessary that the patterns of things in the heavens should be purified with these; but the heavenly things themselves with better sacrifices than these. For Christ is not entered into the holy places made with hands, which are the figures of the true; but into heaven itself, now to appear in the presence of God for us:`
 > *Hebrews 9:23-24*
 
-Paul calls the third heaven "paradise", and Hebrews places "heaven itself" in the presence of God, so the reading has real support. But Paul does not number the heavens, and the familiar count (the sky, the stars, God's presence) is a later interpretation. The book holds the identification as an interpretation under investigation. **Maturity:** proposed (the author's stated direction).
+Paul calls the third heaven "paradise", and Hebrews places "heaven itself" in the presence of God, so the reading has real support. By calling it the "third", Paul does count the heavens: there are at least two others. What he does not say is what the first and second are, or whether there are more than three. The familiar list (the sky, the stars, God's presence) is an interpretation that fills in what he leaves unsaid. The book holds the identification as an interpretation under investigation. **Maturity:** proposed (the author's stated direction).
 
 Six referents are therefore kept apart:
 
