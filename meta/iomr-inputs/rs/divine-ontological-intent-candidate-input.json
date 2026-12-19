@@ -1,0 +1,1037 @@
+{
+  "title": "Candidate extension: divine ontological intent, transformative endurance and cross-ontological representation (19 Dec 2026)",
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "author-divine-ontological-intent-20261219",
+        "path": "meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md",
+        "ref": "a414232c3fd7bb48a12a76785b84a278aec27049"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-divine-purpose",
+        "type": "Proposition",
+        "name": "Divine purpose of conformity to the Son",
+        "description": "Romans 8:29–30 explicitly identifies conformity to the image of the Son and Christ as firstborn among many brethren as purpose/outcome; mechanism of predestination is a distinct question.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Divine ontological intent"
+          ],
+          "epistemic": {
+            "statement_type": "premise",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Romans 8:29–30; original-language purpose clause awaits Ed review."
+              }
+            ],
+            "roles": [
+              "cbo:source-statement"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Divine ontological intent"
+            ],
+            "applicability": "Scriptural assertion scoped to the cited text; contextual and original-language review pending."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-christ-embodied-revelation",
+        "type": "Proposition",
+        "name": "Christ as embodied revelation",
+        "description": "The incarnation manifests God and sinless humanity through a truly human life; Christ is the exemplar and means of conformity, not merely a teacher. Distinguish divinity from humanity, His life from His redemptive death and resurrection without separating them.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Divine ontological intent"
+          ],
+          "epistemic": {
+            "statement_type": "inference",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "John 1:4–5,14; Col 1:15; 2 Cor 3:18; 4:10–11. Distinct theological synthesis."
+              }
+            ],
+            "roles": [
+              "cbo:theological-constraint"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Divine ontological intent"
+            ],
+            "applicability": "RS/CBO candidate, within the scoped theological or ontological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-b3-regeneration-conformity",
+        "type": "Proposition",
+        "name": "Regeneration and progressive conformity",
+        "description": "Spiritual birth, renewal and glorification belong to a connected divine transformative purpose for the person, not a self-repairing substrate; restoration of the imago Dei and new creation/adoption are related but not yet identified.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Divine ontological intent"
+          ],
+          "epistemic": {
+            "statement_type": "inference",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Gen 1:26–27; John 3:3–6; Rom 8:29–30; 2 Cor 3:18; Gal 4:19; Col 3:10; 1 John 3:2."
+              }
+            ],
+            "roles": [
+              "cbo:ontological-inference"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Divine ontological intent"
+            ],
+            "applicability": "RS/CBO candidate, within the scoped theological or ontological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-ontological-healing",
+        "type": "Proposition",
+        "name": "Ontological healing",
+        "description": "Working term for progressive transformation of the person towards conformity to Christ by God; spiritual and embodied consequences are interconnected without identifying their kinds or promising bodily health in mortal life.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Divine ontological intent"
+          ],
+          "epistemic": {
+            "statement_type": "definition",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Col 3:10; Mal 4:2; 2 Cor 4:10–11 motivate; physiology not established."
+              }
+            ],
+            "roles": [
+              "cbo:working-definition"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Divine ontological intent"
+            ],
+            "applicability": "RS/CBO candidate, within the scoped theological or ontological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-relational-influence",
+        "type": "Proposition",
+        "name": "Ontological relational influence",
+        "description": "A person's relational influence may arise not merely from intentional communication and accomplishment but from the quality and coherence of being as encountered by others.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Six proposed principles"
+          ],
+          "epistemic": {
+            "statement_type": "inference",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "General candidate principle; distinguish ordinary relational effects from specific inferred spiritual consequences."
+              }
+            ],
+            "roles": [
+              "cbo:ontological-inference"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Six proposed principles"
+            ],
+            "applicability": "RS/CBO candidate, within the scoped theological or ontological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-ontological-recognition",
+        "type": "Proposition",
+        "name": "Ontological recognition",
+        "description": "A person may recognise greater coherence through correspondence with their retained created constitution, independently of explicit teaching. Recognition and acceptance are distinct.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Six proposed principles"
+          ],
+          "epistemic": {
+            "statement_type": "hypothesis",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Gen 1:26–27; John 3:19–21; no demonstrated mechanism. Test conscience/image, rival explanations and contrary responses."
+              }
+            ],
+            "roles": [
+              "cbo:working-hypothesis"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Six proposed principles"
+            ],
+            "applicability": "RS/CBO candidate, within the scoped theological or ontological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-transformative-conformity",
+        "type": "Proposition",
+        "name": "Transformative conformity",
+        "description": "Conformity to Christ concerns transformation of the person through God's work, not only reproduction of outward behaviour.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Six proposed principles"
+          ],
+          "epistemic": {
+            "statement_type": "inference",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "2 Cor 3:18; Col 3:10; Rom 8:29; Gal 4:19; original-language and contextual examination pending."
+              }
+            ],
+            "roles": [
+              "cbo:ontological-inference"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Six proposed principles"
+            ],
+            "applicability": "RS/CBO candidate, within the scoped theological or ontological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-relational-propagation",
+        "type": "Proposition",
+        "name": "Ontological propagation through relational influence",
+        "description": "Transformation may increase a person's capacity to manifest divine truth through their being, consequentially affecting others' relational environment; no automatic transmission of regeneration, divinity or salvation.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Six proposed principles"
+          ],
+          "epistemic": {
+            "statement_type": "hypothesis",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Depends on conformity and recognition; examine separately what an encounter manifests and what a recipient receives."
+              }
+            ],
+            "roles": [
+              "cbo:working-hypothesis"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Six proposed principles"
+            ],
+            "applicability": "RS/CBO candidate, within the scoped theological or ontological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-embodied-corroboration",
+        "type": "Proposition",
+        "name": "Embodied corroboration of divine truth",
+        "description": "The consequences of divine truth may become perceptible in increasingly conformed embodied existence, making scriptural claims recognisable without making their truth dependent on human witness.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Six proposed principles"
+          ],
+          "epistemic": {
+            "statement_type": "inference",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "2 Cor 3:2–3; 4:10–11; Titus 2:10; qualitative corroboration, not logical proof."
+              }
+            ],
+            "roles": [
+              "cbo:ontological-inference"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Six proposed principles"
+            ],
+            "applicability": "RS/CBO candidate, within the scoped theological or ontological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-witness-foundation",
+        "type": "Proposition",
+        "name": "Ontological foundation of Christian witness",
+        "description": "Manifestation of Christ in mortal existence is foundational to Christian witness; proclamation and deliberate works articulate and extend rather than substitute for transformation. Persons and churches shine within fallen creation; renewal of creation remains a different, future concern.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Six proposed principles"
+          ],
+          "epistemic": {
+            "statement_type": "inference",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Matt 5:14–16; 28:18–20; 2 Cor 4:10–11; John 17:20–23; Rom 8."
+              }
+            ],
+            "roles": [
+              "cbo:ontological-inference"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Six proposed principles"
+            ],
+            "applicability": "RS/CBO candidate, within the scoped theological or ontological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-endurance-chain",
+        "type": "Proposition",
+        "name": "Tribulation, endurance, tested character and hope",
+        "description": "Romans 5:3–5 names tribulation, endurance, tested character and hope in a sequence, grounding hope's not putting to shame in the love of God shed abroad through the Holy Spirit. Suffering is not an automatic or universal healing mechanism.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Transformative endurance From Tribulation to Hope"
+          ],
+          "epistemic": {
+            "statement_type": "premise",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Rom 5:3–5; original-language terms and causal syntax to be checked; prior paper reconstructed from discussion, not quoted."
+              }
+            ],
+            "roles": [
+              "cbo:source-statement"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Transformative endurance From Tribulation to Hope"
+            ],
+            "applicability": "Scriptural assertion scoped to the cited text; contextual and original-language review pending."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-endurance-reception",
+        "type": "Proposition",
+        "name": "Transformative endurance and reception",
+        "description": "Endurance in faith may prepare persons to receive God's gifts and promises with joy and thanksgiving; investigate the relations between tested character, hope, shame, reception and witness without making gifts earned or worldly outcomes guaranteed.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Transformative endurance From Tribulation to Hope"
+          ],
+          "epistemic": {
+            "statement_type": "hypothesis",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Heb 10:36; 12:5–11; Rom 12:12; 2 Tim 2:3; Jas 1:12; Gal 6:9; John 16:24; no universal chain established."
+              }
+            ],
+            "roles": [
+              "cbo:working-hypothesis"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Transformative endurance From Tribulation to Hope"
+            ],
+            "applicability": "RS/CBO candidate, within the scoped theological or ontological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-creation-light-heart",
+        "type": "Proposition",
+        "name": "Creation and illumination correspondence",
+        "description": "2 Corinthians 4:6 explicitly connects God's command that light shine out of darkness with God's shining in hearts to give knowledge of His glory in Christ; the nature of the underlying correspondence must be investigated.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Cross-ontological representation"
+          ],
+          "epistemic": {
+            "statement_type": "premise",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "2 Cor 4:6; Gen 1:3; distinguish textually established association from ontology."
+              }
+            ],
+            "roles": [
+              "cbo:source-statement"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Cross-ontological representation"
+            ],
+            "applicability": "Scriptural assertion scoped to the cited text; contextual and original-language review pending."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-representation-direction",
+        "type": "Proposition",
+        "name": "Direction of ontological representation",
+        "description": "Physical phenomena may be deliberately constituted to correspond to a reality prior in being and purpose, independently of later linguistic metaphor in the reverse direction. These are distinct, compatible relationships, not an inference of identity or shared mechanism.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Cross-ontological representation"
+          ],
+          "epistemic": {
+            "statement_type": "hypothesis",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Appendix E.10 existing designed representation; 2 Cor 4:6 and Heb 8:5 are motivating examples, not a demonstration of universal design."
+              }
+            ],
+            "roles": [
+              "cbo:working-hypothesis"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Cross-ontological representation"
+            ],
+            "applicability": "RS/CBO candidate, within the scoped theological or ontological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-light-representation",
+        "type": "Proposition",
+        "name": "Physical light as designed representation",
+        "description": "Physical light may be a deliberately created representation of aspects of spiritual reality; investigate alternative metaphorical, structural, typological and consequential explanations rather than assuming a shared mechanism.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Cross-ontological representation"
+          ],
+          "epistemic": {
+            "statement_type": "hypothesis",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Gen 1, 2 Cor 4:6, Rev 21:23; Ed canonical investigation and competing accounts required."
+              }
+            ],
+            "roles": [
+              "cbo:working-hypothesis"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Cross-ontological representation"
+            ],
+            "applicability": "RS/CBO candidate, within the scoped theological or ontological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-manifestation-interface",
+        "type": "Proposition",
+        "name": "Manifestation boundary",
+        "description": "Candidate distinction between the manifest/perceptible order and the underlying non-manifest ontological basis in RS. An interface is conceptual here; no definite two-substance architecture, scale, or physical access mechanism is established.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Darkness concealment and the manifestation boundary"
+          ],
+          "epistemic": {
+            "statement_type": "hypothesis",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Appendix E.10 and PR #30 epistemic inquiry; keep access and constitution distinct."
+              }
+            ],
+            "roles": [
+              "cbo:working-hypothesis"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Darkness concealment and the manifestation boundary"
+            ],
+            "applicability": "RS/CBO candidate, within the scoped theological or ontological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-darkness-hidden-state",
+        "type": "Proposition",
+        "name": "Darkness as underlying non-manifest state",
+        "description": "Physical darkness might correspond to a definite non-manifest ontological condition associated with the invisible side of a manifestation interface; distinguish this from lack of incident light, concealment and a claim of an independent entity.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Darkness concealment and the manifestation boundary"
+          ],
+          "epistemic": {
+            "statement_type": "hypothesis",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Job 38:19–20; Gen 1:2–5; Isa 45:7 motivate; no text specifies location in substrate; ordinary optics remains alternative."
+              }
+            ],
+            "roles": [
+              "cbo:working-hypothesis"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Darkness concealment and the manifestation boundary"
+            ],
+            "applicability": "RS/CBO candidate, within the scoped theological or ontological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-darkness-rest",
+        "type": "Proposition",
+        "name": "Darkness as a rest or inactivity state",
+        "description": "Candidate mechanism: the proposed non-manifest condition may involve inactivity/rest at substrate depth. Neither the state nor its mechanism is established; no assertion of a subatomic scale.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Darkness concealment and the manifestation boundary"
+          ],
+          "epistemic": {
+            "statement_type": "hypothesis",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Depends on the hidden-state and interface hypotheses; empirical discrimination currently unspecified."
+              }
+            ],
+            "roles": [
+              "cbo:mechanism-candidate"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Darkness concealment and the manifestation boundary"
+            ],
+            "applicability": "RS/CBO candidate, within the scoped theological or ontological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-darkness-entity",
+        "type": "Proposition",
+        "name": "Darkness as an ontological entity",
+        "description": "Investigate whether darkness is itself an entity, or whether entity-like scriptural descriptions refer to a condition or another relation. An independently existing entity is a candidate, not an entailment of grammatical personification or agency.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Darkness concealment and the manifestation boundary"
+          ],
+          "epistemic": {
+            "statement_type": "hypothesis",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Job 38:19–20; Isa 45:7; Ed or-hoshekh notes silence about composition and rival readings."
+              }
+            ],
+            "roles": [
+              "cbo:working-hypothesis"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Darkness concealment and the manifestation boundary"
+            ],
+            "applicability": "RS/CBO candidate, within the scoped theological or ontological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-darkness-concealment",
+        "type": "Proposition",
+        "name": "Darkness and limited manifestation",
+        "description": "Non-manifestation or limited access might be a recurring structural correspondence linking some physical, epistemic and spiritual uses of darkness. Do not equate all darkness with moral evil; divine covering and ordinary night are counterexamples.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated model candidate from the 19 December author direction; no authenticated semantic adoption.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Darkness concealment and the manifestation boundary"
+          ],
+          "epistemic": {
+            "statement_type": "hypothesis",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Ex 20:21; Ps 18:11; Ps 104:20; Job 38:19–20; John 3:19–21; compare different contexts; not a lexical definition."
+              }
+            ],
+            "roles": [
+              "cbo:working-hypothesis"
+            ],
+            "attribution": [
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Darkness concealment and the manifestation boundary"
+            ],
+            "applicability": "RS/CBO candidate, within the scoped theological or ontological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "policy-cbo-living-model-coverage",
+        "type": "Policy",
+        "name": "Living manuscript represents current model and maturity",
+        "description": "The live book SHALL cover substantive current model content regardless of approval; visibly distinguish adopted, proposed, contested, rejected, open and superseded records, including unresolved overlays with provenance. Approval is a maturity indicator, not an inclusion gate. Do not bypass actual model governance or publish hypotheses as settled.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Living publication policy"
+          ]
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "requirement-cbo-living-model-coverage",
+        "type": "Requirement",
+        "name": "Trace complete current-model coverage in the living book",
+        "description": "For each current substantive record in the canonical model and reconciled candidate view, locate its representation in the manuscript or appropriate appendix; explicit status, source, revision, dissonance and disposition. Retain rejected alternatives as rejected and superseded material in history.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Acceptance-bearing implementation of the owner’s living-book direction.",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Living publication policy"
+          ],
+          "acceptance": "Publish a model-to-manuscript coverage register with stable IDs, exact revision, chapter/section, status and gaps; no unreported omissions, unresolved overlays or silent semantic promotion."
+        }
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-b3-regeneration-conformity-depends_on-proposition-rs-divine-purpose",
+        "type": "depends_on",
+        "from": "proposition-rs-b3-regeneration-conformity",
+        "to": "proposition-rs-divine-purpose",
+        "rationale": "The account of transformation is governed by the stated outcome."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-b3-regeneration-conformity-depends_on-proposition-rs-christ-embodied-revelation",
+        "type": "depends_on",
+        "from": "proposition-rs-b3-regeneration-conformity",
+        "to": "proposition-rs-christ-embodied-revelation",
+        "rationale": "The incarnation establishes the proposed exemplar and means."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-ontological-healing-depends_on-proposition-rs-b3-regeneration-conformity",
+        "type": "depends_on",
+        "from": "proposition-rs-ontological-healing",
+        "to": "proposition-rs-b3-regeneration-conformity",
+        "rationale": "Working definition scoped to transformative process."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-ontological-recognition-depends_on-proposition-rs-relational-influence",
+        "type": "depends_on",
+        "from": "proposition-rs-ontological-recognition",
+        "to": "proposition-rs-relational-influence",
+        "rationale": "Proposed reception explanation extends the encounter principle."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-transformative-conformity-depends_on-proposition-rs-b3-regeneration-conformity",
+        "type": "depends_on",
+        "from": "proposition-rs-transformative-conformity",
+        "to": "proposition-rs-b3-regeneration-conformity",
+        "rationale": "Application of the connected framework."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-relational-propagation-depends_on-proposition-rs-transformative-conformity",
+        "type": "depends_on",
+        "from": "proposition-rs-relational-propagation",
+        "to": "proposition-rs-transformative-conformity",
+        "rationale": "Transformed being is the subject of the proposed effect."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-relational-propagation-depends_on-proposition-rs-ontological-recognition",
+        "type": "depends_on",
+        "from": "proposition-rs-relational-propagation",
+        "to": "proposition-rs-ontological-recognition",
+        "rationale": "Potential recognition is distinct from acceptance."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-embodied-corroboration-depends_on-proposition-rs-relational-influence",
+        "type": "depends_on",
+        "from": "proposition-rs-embodied-corroboration",
+        "to": "proposition-rs-relational-influence",
+        "rationale": "Manifested consequences may be encountered."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-witness-foundation-depends_on-proposition-rs-embodied-corroboration",
+        "type": "depends_on",
+        "from": "proposition-rs-witness-foundation",
+        "to": "proposition-rs-embodied-corroboration",
+        "rationale": "Embodied witness underlies communication in the proposed account."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-endurance-reception-depends_on-proposition-rs-endurance-chain",
+        "type": "depends_on",
+        "from": "proposition-rs-endurance-reception",
+        "to": "proposition-rs-endurance-chain",
+        "rationale": "Additional proposed steps depend on the textually named relation."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-light-representation-depends_on-proposition-rs-representation-direction",
+        "type": "depends_on",
+        "from": "proposition-rs-light-representation",
+        "to": "proposition-rs-representation-direction",
+        "rationale": "Specific candidate within broader representation hypothesis."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-light-representation-depends_on-proposition-rs-creation-light-heart",
+        "type": "depends_on",
+        "from": "proposition-rs-light-representation",
+        "to": "proposition-rs-creation-light-heart",
+        "rationale": "Explicit textual comparison motivates, not proves, the hypothesis."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-darkness-hidden-state-depends_on-proposition-rs-manifestation-interface",
+        "type": "depends_on",
+        "from": "proposition-rs-darkness-hidden-state",
+        "to": "proposition-rs-manifestation-interface",
+        "rationale": "The state hypothesis depends on the conceptual interface."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-darkness-rest-depends_on-proposition-rs-darkness-hidden-state",
+        "type": "depends_on",
+        "from": "proposition-rs-darkness-rest",
+        "to": "proposition-rs-darkness-hidden-state",
+        "rationale": "Inactivity is a possible mechanism of the proposed state."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-darkness-entity-depends_on-proposition-rs-manifestation-interface",
+        "type": "depends_on",
+        "from": "proposition-rs-darkness-entity",
+        "to": "proposition-rs-manifestation-interface",
+        "rationale": "Investigate entity versus condition without identifying either."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-darkness-concealment-depends_on-proposition-rs-representation-direction",
+        "type": "depends_on",
+        "from": "proposition-rs-darkness-concealment",
+        "to": "proposition-rs-representation-direction",
+        "rationale": "Test this as one possible recurrence across categories."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "policy-cbo-living-model-coverage-constrains-requirement-cbo-living-model-coverage",
+        "type": "constrains",
+        "from": "policy-cbo-living-model-coverage",
+        "to": "requirement-cbo-living-model-coverage",
+        "rationale": "Implement authorial coverage policy without conflating publication with adoption."
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "How do restoration of the original imago Dei, regeneration, adoption, new creation and glorification differ and relate?",
+        "Context": "Investigate Romans 8:29–30 with Genesis, Colossians, Galatians and 1 John; purpose does not decide predestination mechanism.",
+        "Raised by": "Author-direction synthesis",
+        "Date raised": "2026-12-19",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "proposition-rs-b3-regeneration-conformity",
+        "Resolution": "unresolved",
+        "Evidence": "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Divine ontological intent"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "What are the grounds and limitations of recognition through retained created constitution?",
+        "Context": "Distinguish conscience, cognitive recognition, Spirit-led conviction, ordinary social influence and deliberate refusal. No automatic regeneration.",
+        "Raised by": "Author-direction synthesis",
+        "Date raised": "2026-12-19",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "proposition-rs-ontological-recognition",
+        "Resolution": "unresolved",
+        "Evidence": "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Six proposed principles"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "Which aspects of Romans 5's sequence and its proposed links to reception and joy are explicit, contextual or inferred?",
+        "Context": "Analyse clauses, lexical distinctions and counterexamples; suffering not an automatic healing agent.",
+        "Raised by": "Author-direction synthesis",
+        "Date raised": "2026-12-19",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "proposition-rs-endurance-reception",
+        "Resolution": "unresolved",
+        "Evidence": "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Transformative endurance From Tribulation to Hope"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "What distinguishes designed representation from linguistic metaphor, structural likeness, typology and causal connection?",
+        "Context": "Test direction, scope and warrant from Scripture including 2 Cor 4:6, Heb 8:5 and Ezekiel; no common mechanism inferred.",
+        "Raised by": "Author-direction synthesis",
+        "Date raised": "2026-12-19",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "proposition-rs-light-representation",
+        "Resolution": "unresolved",
+        "Evidence": "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Cross-ontological representation"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "Can darkness be distinguished as entity, condition, optical absence, rest/inactivity or non-manifestation?",
+        "Context": "Test divine covering, ordinary night, moral darkness and place/boundary descriptions; do not infer substrate mechanism from wording.",
+        "Raised by": "Author-direction synthesis",
+        "Date raised": "2026-12-19",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "proposition-rs-darkness-hidden-state, proposition-rs-darkness-entity, proposition-rs-darkness-rest",
+        "Resolution": "unresolved",
+        "Evidence": "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Darkness concealment and the manifestation boundary"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "What would discriminate an inaccessible underlying condition from ordinary optical absence?",
+        "Context": "Identify any possible observation or logical constraint, including epistemic boundary limitations. No assumption of universal accessibility or unknowability.",
+        "Raised by": "Author-direction synthesis",
+        "Date raised": "2026-12-19",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "proposition-rs-darkness-rest",
+        "Resolution": "unresolved",
+        "Evidence": "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Darkness concealment and the manifestation boundary"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "Does Ed's current relationship model represent the semantics and epistemic status of cross-domain correspondence adequately?",
+        "Context": "Work A and B of Ed mandate; inspect actual relationship and semantic contracts before proposing capability changes.",
+        "Raised by": "Author-direction synthesis",
+        "Date raised": "2026-12-19",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "",
+        "Resolution": "unresolved",
+        "Evidence": "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Research routing"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "How are canonical and pending overlays reconciled into a complete, status-aware manuscript view?",
+        "Context": "Preserve earlier review inputs #25–30 and new extension; SCL validation remains a separate task.",
+        "Raised by": "Author-direction synthesis",
+        "Date raised": "2026-12-19",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "requirement-cbo-living-model-coverage",
+        "Resolution": "unresolved",
+        "Evidence": "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Living publication policy"
+      }
+    }
+  ]
+}
