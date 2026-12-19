@@ -2690,7 +2690,7 @@ Many Christians can name a person who made the gospel believable to them before 
 
 That ordinary experience raises a question this book has not yet asked directly. Chapter 15 described restoration as God's act, and showed that what is restored in persons is the image itself. But restoration toward *what*? What is God doing in a person between the day of their new birth and the day of their resurrection? And why should what he does in them be visible to anyone else?
 
-This chapter answers from Scripture first. Scripture states the purpose plainly, and the purpose has an exact object: not a better version of ourselves, and not a return to Eden, but conformity to the image of the Son. From that purpose the chapter traces a line through the image given in creation, the image turned in the Fall, the image made visible in Christ, spiritual birth, present transformation in mortal life, the witness that transformed lives bear, and the glory still to come. On the way it examines six principles the author has proposed about how transformed being bears witness, and an earlier inquiry of the author's, *From Tribulation to Hope*, about how endurance and hope belong together.
+This chapter answers from Scripture first. Scripture states the purpose plainly, and the purpose has an exact object: not a better version of ourselves, and not a return to Eden, but conformity to the image of the Son. From that purpose the chapter traces a single line. It begins with the image given in creation and turned in the Fall. It follows the image made visible in Christ, and then spiritual birth and present transformation in mortal life. It ends with the witness that transformed lives bear, and with the glory still to come. On the way it examines six principles the author has proposed about how transformed being bears witness, and an earlier inquiry of the author's, *From Tribulation to Hope*, about how endurance and hope belong together.
 
 A word about status before beginning. Most of what follows is either stated in Scripture or inferred from it, and the chapter says which. Some of it is newer: proposals the author made in December 2026, recorded in the project's model and not yet reviewed in their exact wording. Under the author's living publication policy the book includes them, with their status and maturity visible (Chapter 2; Appendix E.13). Including a proposal is not adopting it. The reader is invited to examine these proposals, not to take them on trust.
 
@@ -2874,7 +2874,7 @@ A person who hates the light has recognised it well enough to avoid it. Recognit
 > `And when he is come, he will reprove the world of sin, and of righteousness, and of judgment:`
 > *John 16:8*
 
-The principle does not say that recognition is the Spirit's conviction, or that it produces new birth. It says that created constitution may answer to coherence when it meets it. This is a working hypothesis. It is not a proved psychological process, and nothing in it measures or predicts who will recognise what. **Status:** working hypothesis (theological; not a claim about the substrate). **Maturity:** proposed.
+The principle does not say that recognition is the Spirit's conviction, or that it produces new birth. It says that created constitution may answer to coherence when it meets it. This is a working hypothesis in the book's sense (Chapter 2). It is not a proved psychological process, and nothing in it measures or predicts who will recognise what. **Status:** RS working hypothesis (theological, not a claim about the substrate). **Maturity:** proposed.
 
 ### 3. Conformity as transformation
 
@@ -2894,7 +2894,7 @@ This principle needs its boundary more than any other, because it could easily b
 > `I have planted, Apollos watered; but God gave the increase. So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase.`
 > *1 Corinthians 3:6-7*
 
-What may propagate is the *setting*: the visibility of truth, the credibility of the words that accompany it, and the possibility of recognition. New birth remains the Spirit's work. **Status:** working hypothesis (theological). **Maturity:** proposed.
+What may propagate is the *setting*: the visibility of truth, the credibility of the words that accompany it, and the possibility of recognition. New birth remains the Spirit's work. **Status:** RS working hypothesis (theological, not a claim about the substrate). **Maturity:** proposed.
 
 ### 5. Corroboration that can be seen
 
@@ -2991,7 +2991,16 @@ Because Romans 5 is so often quoted to people who are suffering, its limits need
 
 Suffering is not good in itself. Chapter 15 said so, and it bears repeating. Tribulation is not required in every case for transformation, and it is not an automatic means of it. Hebrews puts the condition precisely: chastening "yieldeth the peaceable fruit of righteousness *unto them which are exercised thereby*" (Hebrews 12:11). God's gifts are not payment for pain, as if a quantity of suffering purchased a quantity of blessing.
 
-Scripture also distinguishes kinds of difficulty that are easily run together: trial and testing; tribulation and pressure from a hostile world; discipline, the chastening of a Father; persecution for Christ's sake; the ordinary pressures of life; and harm that could and should be avoided. They are not one thing, and what Scripture says of one does not automatically apply to another.
+Scripture also distinguishes kinds of difficulty that are easily run together:
+
+- trial and testing;
+- tribulation, the pressure of a hostile world;
+- discipline, the chastening of a Father;
+- persecution for Christ's sake;
+- the ordinary pressures of life;
+- harm that could and should be avoided.
+
+They are not one thing, and what Scripture says of one does not automatically apply to another.
 
 One misuse must be ruled out absolutely. Nothing in Romans 5, or anywhere in this chapter, implies a duty to remain in abusive or dangerous circumstances. Paul himself escaped danger when he could (Acts 9:23–25). Endurance in faith is not the same as submission to harm, and to use this passage to keep someone in harm's way is to misuse it.
 
@@ -3033,7 +3042,7 @@ Jesus ties the fullness of joy to receiving what is asked in his name, not to en
 > `And ye now therefore have sorrow: but I will see you again, and your heart shall rejoice, and your joy no man taketh from you. And in that day ye shall ask me nothing. Verily, verily, I say unto you, Whatsoever ye shall ask the Father in my name, he will give it you. Hitherto have ye asked nothing in my name: ask, and ye shall receive, that your joy may be full.`
 > *John 16:22-24*
 
-The author's proposal adds something the texts suggest without stating it outright: that endurance changes the *receiver*, enlarging a person's capacity to receive what God gives, and to receive it with joy and thanksgiving rather than with entitlement or indifference. Hebrews 12:10–11 gives that proposal its best footing, since there chastening makes a person a partaker of God's holiness, a change in the one who receives. But "capacity to receive" is the hypothesis's own wording, not Scripture's. The book holds it as a hypothesis worth investigating, together with the open question of which links in the sequence are explicit, which contextual, and which inferred. **Status:** working hypothesis (theological). **Maturity:** proposed.
+The author's proposal adds something the texts suggest without stating it outright: that endurance changes the *receiver*, enlarging a person's capacity to receive what God gives, and to receive it with joy and thanksgiving rather than with entitlement or indifference. Hebrews 12:10–11 gives that proposal its best footing, since there chastening makes a person a partaker of God's holiness, a change in the one who receives. But "capacity to receive" is the hypothesis's own wording, not Scripture's. The book holds it as a hypothesis worth investigating, together with the open question of which links in the sequence are explicit, which contextual, and which inferred. **Status:** RS working hypothesis (theological, not a claim about the substrate). **Maturity:** proposed.
 
 ### Endurance and witness
 
@@ -3074,7 +3083,7 @@ To close, the chapter's content can be placed within the book's framework, so th
 - **The three creative acts.** Conformity to Christ concerns B3, the domain of personal, relational, spiritual and morally accountable agency introduced in Genesis 1:27. The Fall corrupted the orientation of B3 capabilities without removing them (Chapter 14). Transformation is God's re-orientation of those capabilities toward their original pattern. It is not a fourth creative domain, and it is not B3 repairing itself.
 - **The spiritual order and the substrate.** Spiritual birth and transformation belong to the spiritual order, which is prior in being and purpose. They are not configurations of the relational substrate, which is created, non-conscious and not spiritual (Chapter 3; Appendix E.10). The connection between spiritual transformation and embodied life is causal and consequential, and its mechanism is open.
 - **The grammar of transmission.** The pattern of forming, manifesting, carrying and receiving recurs in witness as a structural analogy. It is not an identity, and it is not an explanation of grace.
-- **Status.** The purpose of Romans 8:29 and the sequence of Romans 5:3–5 are stated in Scripture. The connected framework, the Incarnation as embodied revelation, and transformative conformity are inferences from Scripture. Principles 2 and 4 and the link between endurance and reception are working hypotheses. Principles 1, 5 and 6 are inferences, with a dissonance recorded for 6. Ontological healing is a working definition. All of the December 2026 proposals are of *proposed* maturity: included here so that the whole current understanding is visible, and awaiting the author's review. Appendix E.13 gives each entry's status and maturity, and `analysis/v2.9-model-to-manuscript-register.md` traces each to its record in the project's model.
+- **Status.** The purpose of Romans 8:29 and the sequence of Romans 5:3–5 are stated in Scripture. The connected framework, the Incarnation as embodied revelation, and transformative conformity are inferences from Scripture. Principles 2 and 4 and the link between endurance and reception are RS working hypotheses, theological rather than claims about the substrate. Principles 1, 5 and 6 are inferences, with a dissonance recorded for 6. Ontological healing is a working definition. All of the December 2026 proposals are of *proposed* maturity: included here so that the whole current understanding is visible, and awaiting the author's review. Appendix E.13 gives each entry's status and maturity, and `analysis/v2.9-model-to-manuscript-register.md` traces each to its record in the project's model.
 
 The chapter began with someone in whom the gospel could be seen before it could be explained. Its conclusion is that what could be seen was real, and that it was not theirs. It was the life of Jesus, made manifest in mortal flesh, by the God whose stated purpose is that his people be conformed to the image of his Son. The next chapter asks about the light in which such a life is seen, and about the darkness it shines in.
 
@@ -3084,7 +3093,7 @@ The chapter began with someone in whom the gospel could be seen before it could 
 
 Walk into a familiar room at night without switching on the light. The chair is where it always is, and the table, and the edge of the rug you will probably trip on. You know they are there. When you find the switch, the light does not make the chair. It makes the chair *manifest*: visible, locatable, available to you. Darkness did not remove the chair. It concealed it, or more exactly, it left it without anything by which you could meet it.
 
-That small experience holds most of the questions of this chapter. What is darkness: a thing, a condition, an absence, a concealment? What is light, and what does it do that darkness does not? And why does Scripture, from its first page to its last, speak of light and darkness in two registers at once: the light God commanded on the first day, and the light of the knowledge of his glory in the face of Jesus Christ; the darkness on the face of the deep, and the darkness men love because their deeds are evil?
+That small experience holds most of the questions of this chapter. What is darkness: a thing, a condition, an absence, a concealment? What is light, and what does it do that darkness does not? And why does Scripture, from its first page to its last, speak of light and darkness in two registers at once? There is the light God commanded on the first day, and there is the light of the knowledge of his glory in the face of Jesus Christ. There is the darkness on the face of the deep, and there is the darkness men love because their deeds are evil.
 
 Chapter 1 began to answer. It insisted that the same word is not the same thing: God is not made of the light of Genesis 1:3, and Christ is not a kind of radiation. It distinguished four ways different kinds of reality can be joined, and it read the darkness of Genesis 1:2 as a real condition of a real world, not yet manifest, and not evil. Chapter 14 added that moral darkness is something like hiddenness turned to disorder. Chapter 16 ended with lives in which the life of Jesus is made manifest, shining as lights in the world.
 
@@ -3122,7 +3131,7 @@ The first question is about language. Paul uses the light of creation, which his
 
 ### The direction of being
 
-The second question is about reality. The author proposes that the direction of being may run the other way. On the book's premise (Chapter 1; Appendix E.10), the spiritual and moral order is prior in being and purpose to the created runtime order, and the created order represents it by design. If so, then created light may have been constituted *in order to* represent something of the spiritual reality that Paul describes. The light of the first day would not be the original of which spiritual illumination is a copy. It would be the copy, made to show forth an original prior to it.
+The second question is about reality. The author proposes that the direction of being may run the other way. On the book's premise (Chapter 1; Appendix E.10), the spiritual and moral order is prior in being and purpose to the created runtime order, and the created order represents it by design. If so, then created light may have been constituted *in order to* represent something of the spiritual reality that Paul describes. This is what Chapter 1 called a **representation**: a created form that, by design, shows something of the spiritual order. Because it needs a designer and a direction, this chapter calls it a *designed* representation, and sets it beside the other relations below. The light of the first day would not be the original of which spiritual illumination is a copy. It would be the copy, made to show forth an original prior to it.
 
 These two directions are distinct. One does not entail the other. A metaphor can run from physical to spiritual in our speech even if, in reality, the physical was made to represent the spiritual. Equally, the linguistic direction gives no evidence by itself that the ontological direction is real. Figurative language does not make its referent unreal. The spiritual illumination Paul describes is not less real for being described in borrowed words. And the borrowing does not prove that the physical light was designed for it. **Status:** that the two directions are distinct is an ontological inference; that physical light is a designed representation of a prior spiritual reality is an RS working hypothesis. **Maturity:** proposed (Appendix E.13).
 
@@ -3280,7 +3289,7 @@ The author asked, in December 2026, that readers be able to see how the book's m
 
 *The position.* Revision 2.8.2 of this book, in Chapter 1, read the darkness of Genesis 1:2 as "a real condition of a real world, not yet manifest", and not nothing. Chapter 14 read moral darkness as the created capacity for concealment misused.
 
-*The new factors.* Three arrived together. First, on 9 December 2026 the author noted that a positive account of darkness, as opposed to the absence of light, is an interpretive claim whose grounds and historical precedent have not been mapped, and asked that no new status be inferred for it from conversation alone. Second, Ed's independent study found that the text treats darkness as more than a lack, but also that "substance" goes too far. Third, the author proposed, on 19 December, several stronger candidates about darkness, set out in the next section.
+*The new factors.* Three arrived together. First, on 9 December 2026 the author noted that a positive account of darkness, as opposed to the absence of light, is an interpretive claim. Its grounds and its historical precedent have not been mapped, and the author asked that no new status be inferred for it from conversation alone. Second, Ed's independent study found that the text treats darkness as more than a lack, but also that "substance" goes too far. Third, the author proposed, on 19 December, several stronger candidates about darkness, set out in the next section.
 
 *The dissonance.* Chapter 1's reading said "real condition". Ed's finding supports "more than a lack" and resists "substance". The question was whether "real condition" claimed more than the text supports.
 
@@ -3323,7 +3332,7 @@ That dilemma does not refute every version of the idea. It shows what a survivin
 
 Darkness might correspond, across levels, to *non-manifestation*: what does not appear, or what is not accessible to a creature. On this proposal, what unites the physical, epistemic, moral and divine uses of darkness is not a substance or an absence but a relation: something real that is not available to be met.
 
-The room at the start of the chapter fits. So does the epistemic level: to be "in the dark" about something is to lack access to it. The test cases come at the other two levels, and the next section takes them in turn. The coherence assessment found that this candidate performs best of the cross-level proposals, because it accommodates the hardest counterexamples without strain. It also found its chief risk: a notion as broad as "non-manifestation" can be stretched to explain anything, and an account that explains everything explains nothing. The test proposed for it is specific. If it is right, Scripture's darkness language should pair with the vocabulary of hiding, covering and revealing more consistently than with the vocabulary of destruction. That test belongs to Ed and has not yet been run. **Status:** working hypothesis (a structural correspondence, not an identity and not a mechanism). **Maturity:** proposed.
+The room at the start of the chapter fits. So does the epistemic level: to be "in the dark" about something is to lack access to it. The test cases come at the other two levels, and the next section takes them in turn. The coherence assessment found that this candidate performs best of the cross-level proposals, because it accommodates the hardest counterexamples without strain. It also found its chief risk: a notion as broad as "non-manifestation" can be stretched to explain anything, and an account that explains everything explains nothing. The test proposed for it is specific. If it is right, Scripture's darkness language should pair with the vocabulary of hiding, covering and revealing more consistently than with the vocabulary of destruction. That test belongs to Ed and has not yet been run. **Status:** RS working hypothesis (a structural correspondence, not an identity and not a mechanism). **Maturity:** proposed.
 
 ### 6. An interface between what appears and what does not
 
@@ -3332,7 +3341,7 @@ Finally, the author proposed a conceptual distinction: between the manifest orde
 > `Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear.`
 > *Hebrews 11:3*
 
-Chapter 1 drew from this verse that visibility is not the measure of reality, and Appendix E's map already places a "consequence-preserving relation between substrate and manifest world", with its architecture unknown. What the author's December direction adds is a question: whether darkness might be associated with the non-manifest side of that interface. The last section of the chapter takes up the interface itself. **Status:** working hypothesis (conceptual); its architecture is an open question. **Maturity:** author candidate (12 December); proposed (19 December).
+Chapter 1 drew from this verse that visibility is not the measure of reality, and Appendix E's map already places a "consequence-preserving relation between substrate and manifest world", with its architecture unknown. What the author's December direction adds is a question: whether darkness might be associated with the non-manifest side of that interface. The last section of the chapter takes up the interface itself. **Status:** RS working hypothesis (conceptual); its architecture is an open question. **Maturity:** author candidate (12 December); proposed (19 December).
 
 ## Darkness around God, and no darkness in him
 
@@ -3396,7 +3405,7 @@ One case fits the fifth candidate poorly:
 
 "Darkness which may be felt" is not easily described as mere non-manifestation. It may be a plague of physical darkness so dense that it pressed on the body, and the Ed project lists the exact force of the Hebrew phrase as an open question. The book records it as the hardest case for the fifth candidate, and it does not explain it away.
 
-What these cases show, together, is a pattern. Darkness is not evil as such: God dwells in it and gives it to the beasts. It is not nothing: it is named, bounded and created. At every level where it can be tested, it is associated with what is not available to be met: God's covering from creatures, the night in which the world is hidden from sight, the deeds hidden from reproof, the ignorance of the one who does not know. That pattern is the fifth candidate. It is a structural correspondence across levels, not an identity of the levels, and not a mechanism. **Status:** working hypothesis. **Maturity:** proposed.
+What these cases show, together, is a pattern. Darkness is not evil as such: God dwells in it and gives it to the beasts. It is not nothing: it is named, bounded and created. At every level where it can be tested, it is associated with what is not available to be met: God's covering from creatures, the night in which the world is hidden from sight, the deeds hidden from reproof, the ignorance of the one who does not know. That pattern is the fifth candidate. It is a structural correspondence across levels, not an identity of the levels, and not a mechanism. **Status:** RS working hypothesis. **Maturity:** proposed.
 
 ## At the edge of what appears
 
@@ -3423,7 +3432,7 @@ Nothing in the chapter asserts a hidden material darkness, a subatomic scale at 
 | --- | --- | --- |
 | 2 Corinthians 4:6 sets the creative command beside God's shining in hearts | Scriptural/theological constraint | Proposed |
 | The linguistic and ontological directions of light-language are distinct, and may coincide | Ontological inference | Proposed |
-| Physical light is a designed representation of a prior spiritual reality | Working hypothesis | Proposed |
+| Physical light is a designed representation of a prior spiritual reality | RS working hypothesis | Proposed |
 | Hebrews 8:5 shows that specific designed representation exists | Scriptural/theological constraint | Proposed |
 | Hebrews 8:5 proves universal design | Rejected (change of scope) | — |
 | Six relations across categories, kept apart | Ontological inference | Proposed |
@@ -3434,8 +3443,8 @@ Nothing in the chapter asserts a hidden material darkness, a subatomic scale at 
 | Darkness as a definite condition of created order | Ontological inference | Author-adopted (2.8.2); grounds being mapped |
 | Darkness as an independent entity | Open question; no textual anchor found | Proposed |
 | Darkness as rest at substrate depth | Mechanism candidate, not relied on | Proposed |
-| Darkness as non-manifestation across levels | Working hypothesis | Proposed |
-| An interface between manifest and non-manifest | Working hypothesis (conceptual); architecture open | Author candidate; proposed |
+| Darkness as non-manifestation across levels | RS working hypothesis | Proposed |
+| An interface between manifest and non-manifest | RS working hypothesis (conceptual); architecture open | Author candidate; proposed |
 | Darkness is evil as such | Rejected | — |
 
 The Ed project's study of the Greek words for light and darkness, of their Septuagint correspondences, and of the kinds of relation Scripture draws between domains, has not yet been done. Each claim above that depends on it is held as a hypothesis until it is, and the results may strengthen or remove the most promising discriminators in this chapter.

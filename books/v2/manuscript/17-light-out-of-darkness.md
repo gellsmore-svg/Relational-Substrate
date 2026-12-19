@@ -2,7 +2,7 @@
 
 Walk into a familiar room at night without switching on the light. The chair is where it always is, and the table, and the edge of the rug you will probably trip on. You know they are there. When you find the switch, the light does not make the chair. It makes the chair *manifest*: visible, locatable, available to you. Darkness did not remove the chair. It concealed it, or more exactly, it left it without anything by which you could meet it.
 
-That small experience holds most of the questions of this chapter. What is darkness: a thing, a condition, an absence, a concealment? What is light, and what does it do that darkness does not? And why does Scripture, from its first page to its last, speak of light and darkness in two registers at once: the light God commanded on the first day, and the light of the knowledge of his glory in the face of Jesus Christ; the darkness on the face of the deep, and the darkness men love because their deeds are evil?
+That small experience holds most of the questions of this chapter. What is darkness: a thing, a condition, an absence, a concealment? What is light, and what does it do that darkness does not? And why does Scripture, from its first page to its last, speak of light and darkness in two registers at once? There is the light God commanded on the first day, and there is the light of the knowledge of his glory in the face of Jesus Christ. There is the darkness on the face of the deep, and there is the darkness men love because their deeds are evil.
 
 Chapter 1 began to answer. It insisted that the same word is not the same thing: God is not made of the light of Genesis 1:3, and Christ is not a kind of radiation. It distinguished four ways different kinds of reality can be joined, and it read the darkness of Genesis 1:2 as a real condition of a real world, not yet manifest, and not evil. Chapter 14 added that moral darkness is something like hiddenness turned to disorder. Chapter 16 ended with lives in which the life of Jesus is made manifest, shining as lights in the world.
 
@@ -40,7 +40,7 @@ The first question is about language. Paul uses the light of creation, which his
 
 ### The direction of being
 
-The second question is about reality. The author proposes that the direction of being may run the other way. On the book's premise (Chapter 1; Appendix E.10), the spiritual and moral order is prior in being and purpose to the created runtime order, and the created order represents it by design. If so, then created light may have been constituted *in order to* represent something of the spiritual reality that Paul describes. The light of the first day would not be the original of which spiritual illumination is a copy. It would be the copy, made to show forth an original prior to it.
+The second question is about reality. The author proposes that the direction of being may run the other way. On the book's premise (Chapter 1; Appendix E.10), the spiritual and moral order is prior in being and purpose to the created runtime order, and the created order represents it by design. If so, then created light may have been constituted *in order to* represent something of the spiritual reality that Paul describes. This is what Chapter 1 called a **representation**: a created form that, by design, shows something of the spiritual order. Because it needs a designer and a direction, this chapter calls it a *designed* representation, and sets it beside the other relations below. The light of the first day would not be the original of which spiritual illumination is a copy. It would be the copy, made to show forth an original prior to it.
 
 These two directions are distinct. One does not entail the other. A metaphor can run from physical to spiritual in our speech even if, in reality, the physical was made to represent the spiritual. Equally, the linguistic direction gives no evidence by itself that the ontological direction is real. Figurative language does not make its referent unreal. The spiritual illumination Paul describes is not less real for being described in borrowed words. And the borrowing does not prove that the physical light was designed for it. **Status:** that the two directions are distinct is an ontological inference; that physical light is a designed representation of a prior spiritual reality is an RS working hypothesis. **Maturity:** proposed (Appendix E.13).
 
@@ -198,7 +198,7 @@ The author asked, in December 2026, that readers be able to see how the book's m
 
 *The position.* Revision 2.8.2 of this book, in Chapter 1, read the darkness of Genesis 1:2 as "a real condition of a real world, not yet manifest", and not nothing. Chapter 14 read moral darkness as the created capacity for concealment misused.
 
-*The new factors.* Three arrived together. First, on 9 December 2026 the author noted that a positive account of darkness, as opposed to the absence of light, is an interpretive claim whose grounds and historical precedent have not been mapped, and asked that no new status be inferred for it from conversation alone. Second, Ed's independent study found that the text treats darkness as more than a lack, but also that "substance" goes too far. Third, the author proposed, on 19 December, several stronger candidates about darkness, set out in the next section.
+*The new factors.* Three arrived together. First, on 9 December 2026 the author noted that a positive account of darkness, as opposed to the absence of light, is an interpretive claim. Its grounds and its historical precedent have not been mapped, and the author asked that no new status be inferred for it from conversation alone. Second, Ed's independent study found that the text treats darkness as more than a lack, but also that "substance" goes too far. Third, the author proposed, on 19 December, several stronger candidates about darkness, set out in the next section.
 
 *The dissonance.* Chapter 1's reading said "real condition". Ed's finding supports "more than a lack" and resists "substance". The question was whether "real condition" claimed more than the text supports.
 
@@ -241,7 +241,7 @@ That dilemma does not refute every version of the idea. It shows what a survivin
 
 Darkness might correspond, across levels, to *non-manifestation*: what does not appear, or what is not accessible to a creature. On this proposal, what unites the physical, epistemic, moral and divine uses of darkness is not a substance or an absence but a relation: something real that is not available to be met.
 
-The room at the start of the chapter fits. So does the epistemic level: to be "in the dark" about something is to lack access to it. The test cases come at the other two levels, and the next section takes them in turn. The coherence assessment found that this candidate performs best of the cross-level proposals, because it accommodates the hardest counterexamples without strain. It also found its chief risk: a notion as broad as "non-manifestation" can be stretched to explain anything, and an account that explains everything explains nothing. The test proposed for it is specific. If it is right, Scripture's darkness language should pair with the vocabulary of hiding, covering and revealing more consistently than with the vocabulary of destruction. That test belongs to Ed and has not yet been run. **Status:** working hypothesis (a structural correspondence, not an identity and not a mechanism). **Maturity:** proposed.
+The room at the start of the chapter fits. So does the epistemic level: to be "in the dark" about something is to lack access to it. The test cases come at the other two levels, and the next section takes them in turn. The coherence assessment found that this candidate performs best of the cross-level proposals, because it accommodates the hardest counterexamples without strain. It also found its chief risk: a notion as broad as "non-manifestation" can be stretched to explain anything, and an account that explains everything explains nothing. The test proposed for it is specific. If it is right, Scripture's darkness language should pair with the vocabulary of hiding, covering and revealing more consistently than with the vocabulary of destruction. That test belongs to Ed and has not yet been run. **Status:** RS working hypothesis (a structural correspondence, not an identity and not a mechanism). **Maturity:** proposed.
 
 ### 6. An interface between what appears and what does not
 
@@ -250,7 +250,7 @@ Finally, the author proposed a conceptual distinction: between the manifest orde
 > `Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear.`
 > *Hebrews 11:3*
 
-Chapter 1 drew from this verse that visibility is not the measure of reality, and Appendix E's map already places a "consequence-preserving relation between substrate and manifest world", with its architecture unknown. What the author's December direction adds is a question: whether darkness might be associated with the non-manifest side of that interface. The last section of the chapter takes up the interface itself. **Status:** working hypothesis (conceptual); its architecture is an open question. **Maturity:** author candidate (12 December); proposed (19 December).
+Chapter 1 drew from this verse that visibility is not the measure of reality, and Appendix E's map already places a "consequence-preserving relation between substrate and manifest world", with its architecture unknown. What the author's December direction adds is a question: whether darkness might be associated with the non-manifest side of that interface. The last section of the chapter takes up the interface itself. **Status:** RS working hypothesis (conceptual); its architecture is an open question. **Maturity:** author candidate (12 December); proposed (19 December).
 
 ## Darkness around God, and no darkness in him
 
@@ -314,7 +314,7 @@ One case fits the fifth candidate poorly:
 
 "Darkness which may be felt" is not easily described as mere non-manifestation. It may be a plague of physical darkness so dense that it pressed on the body, and the Ed project lists the exact force of the Hebrew phrase as an open question. The book records it as the hardest case for the fifth candidate, and it does not explain it away.
 
-What these cases show, together, is a pattern. Darkness is not evil as such: God dwells in it and gives it to the beasts. It is not nothing: it is named, bounded and created. At every level where it can be tested, it is associated with what is not available to be met: God's covering from creatures, the night in which the world is hidden from sight, the deeds hidden from reproof, the ignorance of the one who does not know. That pattern is the fifth candidate. It is a structural correspondence across levels, not an identity of the levels, and not a mechanism. **Status:** working hypothesis. **Maturity:** proposed.
+What these cases show, together, is a pattern. Darkness is not evil as such: God dwells in it and gives it to the beasts. It is not nothing: it is named, bounded and created. At every level where it can be tested, it is associated with what is not available to be met: God's covering from creatures, the night in which the world is hidden from sight, the deeds hidden from reproof, the ignorance of the one who does not know. That pattern is the fifth candidate. It is a structural correspondence across levels, not an identity of the levels, and not a mechanism. **Status:** RS working hypothesis. **Maturity:** proposed.
 
 ## At the edge of what appears
 
@@ -341,7 +341,7 @@ Nothing in the chapter asserts a hidden material darkness, a subatomic scale at 
 | --- | --- | --- |
 | 2 Corinthians 4:6 sets the creative command beside God's shining in hearts | Scriptural/theological constraint | Proposed |
 | The linguistic and ontological directions of light-language are distinct, and may coincide | Ontological inference | Proposed |
-| Physical light is a designed representation of a prior spiritual reality | Working hypothesis | Proposed |
+| Physical light is a designed representation of a prior spiritual reality | RS working hypothesis | Proposed |
 | Hebrews 8:5 shows that specific designed representation exists | Scriptural/theological constraint | Proposed |
 | Hebrews 8:5 proves universal design | Rejected (change of scope) | — |
 | Six relations across categories, kept apart | Ontological inference | Proposed |
@@ -352,8 +352,8 @@ Nothing in the chapter asserts a hidden material darkness, a subatomic scale at 
 | Darkness as a definite condition of created order | Ontological inference | Author-adopted (2.8.2); grounds being mapped |
 | Darkness as an independent entity | Open question; no textual anchor found | Proposed |
 | Darkness as rest at substrate depth | Mechanism candidate, not relied on | Proposed |
-| Darkness as non-manifestation across levels | Working hypothesis | Proposed |
-| An interface between manifest and non-manifest | Working hypothesis (conceptual); architecture open | Author candidate; proposed |
+| Darkness as non-manifestation across levels | RS working hypothesis | Proposed |
+| An interface between manifest and non-manifest | RS working hypothesis (conceptual); architecture open | Author candidate; proposed |
 | Darkness is evil as such | Rejected | — |
 
 The Ed project's study of the Greek words for light and darkness, of their Septuagint correspondences, and of the kinds of relation Scripture draws between domains, has not yet been done. Each claim above that depends on it is held as a hypothesis until it is, and the results may strengthen or remove the most promising discriminators in this chapter.

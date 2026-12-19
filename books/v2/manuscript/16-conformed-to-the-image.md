@@ -4,7 +4,7 @@ Many Christians can name a person who made the gospel believable to them before 
 
 That ordinary experience raises a question this book has not yet asked directly. Chapter 15 described restoration as God's act, and showed that what is restored in persons is the image itself. But restoration toward *what*? What is God doing in a person between the day of their new birth and the day of their resurrection? And why should what he does in them be visible to anyone else?
 
-This chapter answers from Scripture first. Scripture states the purpose plainly, and the purpose has an exact object: not a better version of ourselves, and not a return to Eden, but conformity to the image of the Son. From that purpose the chapter traces a line through the image given in creation, the image turned in the Fall, the image made visible in Christ, spiritual birth, present transformation in mortal life, the witness that transformed lives bear, and the glory still to come. On the way it examines six principles the author has proposed about how transformed being bears witness, and an earlier inquiry of the author's, *From Tribulation to Hope*, about how endurance and hope belong together.
+This chapter answers from Scripture first. Scripture states the purpose plainly, and the purpose has an exact object: not a better version of ourselves, and not a return to Eden, but conformity to the image of the Son. From that purpose the chapter traces a single line. It begins with the image given in creation and turned in the Fall. It follows the image made visible in Christ, and then spiritual birth and present transformation in mortal life. It ends with the witness that transformed lives bear, and with the glory still to come. On the way it examines six principles the author has proposed about how transformed being bears witness, and an earlier inquiry of the author's, *From Tribulation to Hope*, about how endurance and hope belong together.
 
 A word about status before beginning. Most of what follows is either stated in Scripture or inferred from it, and the chapter says which. Some of it is newer: proposals the author made in December 2026, recorded in the project's model and not yet reviewed in their exact wording. Under the author's living publication policy the book includes them, with their status and maturity visible (Chapter 2; Appendix E.13). Including a proposal is not adopting it. The reader is invited to examine these proposals, not to take them on trust.
 
@@ -188,7 +188,7 @@ A person who hates the light has recognised it well enough to avoid it. Recognit
 > `And when he is come, he will reprove the world of sin, and of righteousness, and of judgment:`
 > *John 16:8*
 
-The principle does not say that recognition is the Spirit's conviction, or that it produces new birth. It says that created constitution may answer to coherence when it meets it. This is a working hypothesis. It is not a proved psychological process, and nothing in it measures or predicts who will recognise what. **Status:** working hypothesis (theological; not a claim about the substrate). **Maturity:** proposed.
+The principle does not say that recognition is the Spirit's conviction, or that it produces new birth. It says that created constitution may answer to coherence when it meets it. This is a working hypothesis in the book's sense (Chapter 2). It is not a proved psychological process, and nothing in it measures or predicts who will recognise what. **Status:** RS working hypothesis (theological, not a claim about the substrate). **Maturity:** proposed.
 
 ### 3. Conformity as transformation
 
@@ -208,7 +208,7 @@ This principle needs its boundary more than any other, because it could easily b
 > `I have planted, Apollos watered; but God gave the increase. So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase.`
 > *1 Corinthians 3:6-7*
 
-What may propagate is the *setting*: the visibility of truth, the credibility of the words that accompany it, and the possibility of recognition. New birth remains the Spirit's work. **Status:** working hypothesis (theological). **Maturity:** proposed.
+What may propagate is the *setting*: the visibility of truth, the credibility of the words that accompany it, and the possibility of recognition. New birth remains the Spirit's work. **Status:** RS working hypothesis (theological, not a claim about the substrate). **Maturity:** proposed.
 
 ### 5. Corroboration that can be seen
 
@@ -305,7 +305,16 @@ Because Romans 5 is so often quoted to people who are suffering, its limits need
 
 Suffering is not good in itself. Chapter 15 said so, and it bears repeating. Tribulation is not required in every case for transformation, and it is not an automatic means of it. Hebrews puts the condition precisely: chastening "yieldeth the peaceable fruit of righteousness *unto them which are exercised thereby*" (Hebrews 12:11). God's gifts are not payment for pain, as if a quantity of suffering purchased a quantity of blessing.
 
-Scripture also distinguishes kinds of difficulty that are easily run together: trial and testing; tribulation and pressure from a hostile world; discipline, the chastening of a Father; persecution for Christ's sake; the ordinary pressures of life; and harm that could and should be avoided. They are not one thing, and what Scripture says of one does not automatically apply to another.
+Scripture also distinguishes kinds of difficulty that are easily run together:
+
+- trial and testing;
+- tribulation, the pressure of a hostile world;
+- discipline, the chastening of a Father;
+- persecution for Christ's sake;
+- the ordinary pressures of life;
+- harm that could and should be avoided.
+
+They are not one thing, and what Scripture says of one does not automatically apply to another.
 
 One misuse must be ruled out absolutely. Nothing in Romans 5, or anywhere in this chapter, implies a duty to remain in abusive or dangerous circumstances. Paul himself escaped danger when he could (Acts 9:23–25). Endurance in faith is not the same as submission to harm, and to use this passage to keep someone in harm's way is to misuse it.
 
@@ -347,7 +356,7 @@ Jesus ties the fullness of joy to receiving what is asked in his name, not to en
 > `And ye now therefore have sorrow: but I will see you again, and your heart shall rejoice, and your joy no man taketh from you. And in that day ye shall ask me nothing. Verily, verily, I say unto you, Whatsoever ye shall ask the Father in my name, he will give it you. Hitherto have ye asked nothing in my name: ask, and ye shall receive, that your joy may be full.`
 > *John 16:22-24*
 
-The author's proposal adds something the texts suggest without stating it outright: that endurance changes the *receiver*, enlarging a person's capacity to receive what God gives, and to receive it with joy and thanksgiving rather than with entitlement or indifference. Hebrews 12:10–11 gives that proposal its best footing, since there chastening makes a person a partaker of God's holiness, a change in the one who receives. But "capacity to receive" is the hypothesis's own wording, not Scripture's. The book holds it as a hypothesis worth investigating, together with the open question of which links in the sequence are explicit, which contextual, and which inferred. **Status:** working hypothesis (theological). **Maturity:** proposed.
+The author's proposal adds something the texts suggest without stating it outright: that endurance changes the *receiver*, enlarging a person's capacity to receive what God gives, and to receive it with joy and thanksgiving rather than with entitlement or indifference. Hebrews 12:10–11 gives that proposal its best footing, since there chastening makes a person a partaker of God's holiness, a change in the one who receives. But "capacity to receive" is the hypothesis's own wording, not Scripture's. The book holds it as a hypothesis worth investigating, together with the open question of which links in the sequence are explicit, which contextual, and which inferred. **Status:** RS working hypothesis (theological, not a claim about the substrate). **Maturity:** proposed.
 
 ### Endurance and witness
 
@@ -388,6 +397,6 @@ To close, the chapter's content can be placed within the book's framework, so th
 - **The three creative acts.** Conformity to Christ concerns B3, the domain of personal, relational, spiritual and morally accountable agency introduced in Genesis 1:27. The Fall corrupted the orientation of B3 capabilities without removing them (Chapter 14). Transformation is God's re-orientation of those capabilities toward their original pattern. It is not a fourth creative domain, and it is not B3 repairing itself.
 - **The spiritual order and the substrate.** Spiritual birth and transformation belong to the spiritual order, which is prior in being and purpose. They are not configurations of the relational substrate, which is created, non-conscious and not spiritual (Chapter 3; Appendix E.10). The connection between spiritual transformation and embodied life is causal and consequential, and its mechanism is open.
 - **The grammar of transmission.** The pattern of forming, manifesting, carrying and receiving recurs in witness as a structural analogy. It is not an identity, and it is not an explanation of grace.
-- **Status.** The purpose of Romans 8:29 and the sequence of Romans 5:3–5 are stated in Scripture. The connected framework, the Incarnation as embodied revelation, and transformative conformity are inferences from Scripture. Principles 2 and 4 and the link between endurance and reception are working hypotheses. Principles 1, 5 and 6 are inferences, with a dissonance recorded for 6. Ontological healing is a working definition. All of the December 2026 proposals are of *proposed* maturity: included here so that the whole current understanding is visible, and awaiting the author's review. Appendix E.13 gives each entry's status and maturity, and `analysis/v2.9-model-to-manuscript-register.md` traces each to its record in the project's model.
+- **Status.** The purpose of Romans 8:29 and the sequence of Romans 5:3–5 are stated in Scripture. The connected framework, the Incarnation as embodied revelation, and transformative conformity are inferences from Scripture. Principles 2 and 4 and the link between endurance and reception are RS working hypotheses, theological rather than claims about the substrate. Principles 1, 5 and 6 are inferences, with a dissonance recorded for 6. Ontological healing is a working definition. All of the December 2026 proposals are of *proposed* maturity: included here so that the whole current understanding is visible, and awaiting the author's review. Appendix E.13 gives each entry's status and maturity, and `analysis/v2.9-model-to-manuscript-register.md` traces each to its record in the project's model.
 
 The chapter began with someone in whom the gospel could be seen before it could be explained. Its conclusion is that what could be seen was real, and that it was not theirs. It was the life of Jesus, made manifest in mortal flesh, by the God whose stated purpose is that his people be conformed to the image of his Son. The next chapter asks about the light in which such a life is seen, and about the darkness it shines in.
