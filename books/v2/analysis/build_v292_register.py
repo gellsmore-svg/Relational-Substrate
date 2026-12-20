@@ -335,7 +335,7 @@ out += ["# Revision 2.9.2 — model-to-manuscript register", "",
 for k, v in REV.items():
     out.append(f"- **{k}**: {v}")
 out += ["- SCL service: reviewed main `5823304`; validation `valid`, 0 findings, 569 operations, candidate revision `ea57da72082d…`, proposal revision `0cc412c6dd27…`, on the disposable scratch base `ec45a60e…` (SCL #103 option D); no approval. The 2.9.1 receipt (554 ops, candidate `81e065df84d3…`) and the 2.9 receipt (504 ops, candidate `ea0c21434cba…`) are kept as history. Live model revision `d87884ca…`: `projection.missing`.",
-        "- Ed (independent evidence): `or-hoshekh` b19470b, `ra` 3a3ae20, `lev` 3a3ae20, `breath-and-life` ccfd50a, mandate b9ae201 and addendum f361342 ; first investigation of *alēthinos*, the heavens and the upholding of creation, 7a54d7d, unreviewed and not adopted.", "",
+        "- Ed (independent evidence): `or-hoshekh` b19470b, `ra` 3a3ae20, `lev` 3a3ae20, `breath-and-life` ccfd50a, mandate b9ae201 and addendum f361342 ; word study of *alēthinos* and the evidence on the heavens and the upholding of creation, ec58bb0, unreviewed. Positions reasoned from that evidence are Abigail's (PR #16), provisional and not adopted.", "",
         "## Records", "", "Records revised in 2.9.1 or 2.9.2 are marked. *Level* is **I** (inventoried), **N** (also narratively developed) or **S** (also semantically checked).", "", "| Overlay | Record | Type | Model status | Statement / adoption (model) | Manuscript location or disposition | Level |", "| --- | --- | --- | --- | --- | --- | --- |"]
 counts = {"printed": 0, "process": 0, "N": 0, "S": 0}
 for ov, rid, typ, name, st, stype, adopt in recs:
