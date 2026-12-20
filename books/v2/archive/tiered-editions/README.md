@@ -1,4 +1,9 @@
-# Tiered editions of *Coherent Biblical Ontology*
+# Retired: the tiered editions of *Coherent Biblical Ontology*
+
+> **Not maintained, and not a statement of the current model.** On 19 December 2026 the author retired the Beginner, Intermediate and A-level editions ([issue #35](https://github.com/gellsmore-svg/Relational-Substrate/issues/35)). *Coherent Biblical Ontology* is now one book, the full second edition, edited in `books/v2/manuscript/`.
+>
+> These are the last sources, frozen as they stood after revision 2.9.1 and the correction that Paul does count the heavens. Later changes to the book are not carried into them. The assembled manuscripts and EPUBs are in Git history at commit `1415d10`. One file remains at its old path, `books/coherent-biblical-ontology-a-level.md`: a notice with the table of claims that the project's model cites. The build commands below no longer exist. The text from here on is the record as it was, and its present tense is that of December 2026. Paths are as they were when the files stood in `books/v2/tiers/`.
+
 
 Three shorter editions derived from the second edition. They were first written from revision 2.7 (October 2026), brought up to revision 2.8.2 in December 2026, then to revision 2.9, and to revision 2.9.1 (19 December 2026). The source of truth is `books/v2/manuscript/` together with its governance record, Appendix E (`23-appendix-e-ontology.md`). Revision 2.7 itself serves as the bachelor's tier. Nothing in a tier may claim more, or claim it more firmly, than the source does. If a tier and the source disagree, the source wins and the tier is regenerated.
 

@@ -1,4 +1,4 @@
--- Second-edition EPUB filter (second edition and the tiered editions).
+-- Second-edition EPUB filter.
 -- 1. Drop the Markdown title and subtitle headings (everything up to the first
 --    level-1 heading after the book title is the title block); the EPUB
 --    carries title metadata, a cover and a generated title page. The title

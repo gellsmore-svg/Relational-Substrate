@@ -82,6 +82,8 @@ jobs:
         uses: actions/checkout@v6
       - name: Book build script parses
         run: bash -n scripts/build-epubs.sh
+      - name: The assembled second edition matches its chapters
+        run: python3 books/v2/tools/assemble_manuscript.py --check
       - name: EPUB filter and sources are present
         run: |
           test -f scripts/epub-cleanup.lua
@@ -90,4 +92,5 @@ jobs:
           test -f books/coherent-biblical-ontology-bachelors.md
           test -f books/epub/relational-substrate.epub
           test -f books/epub/coherent-biblical-ontology.epub
+          test -f books/epub/coherent-biblical-ontology-second-edition.epub
           python3 -c "import json; package=json.load(open('package.json')); assert package['scripts']['books:epub']=='bash scripts/build-epubs.sh'"
