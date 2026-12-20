@@ -84,6 +84,10 @@ jobs:
         run: bash -n scripts/build-epubs.sh
       - name: The assembled second edition matches its chapters
         run: python3 books/v2/tools/assemble_manuscript.py --check
+      - name: The concept graph and the model register are current
+        run: |
+          python3 books/v2/tools/build_concept_graph.py --check
+          python3 books/v2/analysis/build_v292_register.py --check
       - name: EPUB filter and sources are present
         run: |
           test -f scripts/epub-cleanup.lua

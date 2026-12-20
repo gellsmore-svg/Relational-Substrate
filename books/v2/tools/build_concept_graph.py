@@ -22,12 +22,16 @@ Edge types (A -[TYPE]-> B):
   SCRIPTURALLY_BOUNDED_BY A is bounded by Scripture node B
   USED_BY                 B uses A at a later point in the book
 
-Run: python3 books/v2/tools/build_concept_graph.py
+Run: python3 books/v2/tools/build_concept_graph.py [--check]
+--check writes nothing and exits non-zero if a generated file is out of date.
 """
 
 from __future__ import annotations
 
 import json
+import shutil
+import sys
+import tempfile
 from collections import defaultdict, deque
 from pathlib import Path
 
@@ -203,14 +207,16 @@ N = {
  "representation-direction": ("Two directions of light-language", "The linguistic direction (familiar light speaks of spiritual illumination) and a candidate ontological direction (created light made to represent a prior reality) are distinct and may coincide; language alone cannot decide between them.", "ontological inference + RS working hypothesis", "frontier", 4, 5, True, True, "that metaphor makes its referent unreal; that the word pattern proves design", "2 Corinthians 4:6; 'the true Light'"),
  "b1-light": ("B1 light: capability and manifestation", "The capability for light belongs to B1 (Genesis 1:1); Genesis 1:3 is its manifestation, with no intervening bara; the mechanism is open; the light-givers come on the fourth day.", "theological interpretation (author-adopted)", "working", 3, 3, False, False, "the lightbulb picture as a mechanism", "Genesis 1:3, 14-18"),
  "darkness-candidates": ("Darkness: seven concepts", "Optical absence; definite condition of created order; an underlying non-manifest relational state of which darkness is the manifestation (the author's hypothesis); possible entity (no textual anchor); rest as a characteristic of that state (unresolved, not rejected); non-manifestation as a structure across categories (promising, not asserted at every level); the manifestation interface. Not exclusive, not conflated; darkness is not evil as such.", "empirical observation to open question (per concept)", "frontier", 4, 4, True, True, "that darkness is nothing; that it is a substance; that a dark room is inactive", "the dark room: the chair is still there"),
- "manifestation-interface": ("Manifestation interface", "A conceptual distinction between the manifest order and its non-manifest basis; architecture open; 'non-manifest' must say which category (spiritual reality or the basis of physical order).", "RS working hypothesis (conceptual)", "frontier", 4, 5, False, True, "that the spiritual and the substrate are one 'unseen'", "Hebrews 11:3; 2 Corinthians 4:18"),
+ "manifestation-interface": ("Manifestation interface", "A conceptual distinction between the manifest order and its non-manifest basis; architecture open; 'non-manifest' must say which it means (God or heavenly things, or the basis of physical order).", "RS working hypothesis (conceptual)", "frontier", 4, 5, False, True, "that the spiritual and the substrate are one 'unseen'", "Hebrews 11:3; 2 Corinthians 4:18"),
  # ---- revision 2.9.1: the author's refinement
  "darkness-hidden-state": ("Darkness as an underlying non-manifest state", "The author's hypothesis: physical darkness may be the manifestation of a definite relational state on the invisible side of the manifestation interface. Distinct from optical absence and from a condition of the manifest world; open question: for which receiver.", "RS working hypothesis (the author's)", "frontier", 4, 5, False, True, "that it is merely the absence of light; that it is the darkness of the manifest world", "Job 38:19-20: the place of darkness"),
  "equivalence-access": ("Equivalence, discrimination and access", "Observational, ontological and mechanistic equivalence are distinct, and so are discrimination and direct access; observational equivalence does not establish ontological equivalence; lack of direct discrimination justifies neither adoption nor rejection.", "methodological principle", "working", 3, 4, False, True, "that what cannot be tested is false; that what is coherent is established", "two accounts of a dark room that predict the same observations"),
  "covering-attenuation": ("Divine covering as attenuation", "Open hypothesis: the darkness of divine covering may attenuate, withhold or limit the manifestation of God's glory to what creatures can perceive and bear; divine reality, manifested glory, creaturely capacity, concealment, physical and moral darkness kept apart; never a diminution of God's glory.", "RS working hypothesis (theological)", "frontier", 4, 4, False, True, "that God's glory is diminished; that a mechanism or magnitude is known", "Exodus 33:22: I will cover thee with my hand"),
  "hope-growth": ("Consolidation and expansion of hope", "Consolidation: hope strengthened when comparable pressures recur and are met again in faith. Expansion: the range of what can be faced in faith extended. Neither mechanically guaranteed; not a universal law; distinct from fulfilment; God's faithfulness the foundation.", "RS working hypotheses (theological)", "frontier", 3, 3, False, True, "that suffering produces growth automatically; that hope rests on resilience", "1 Samuel 17:37: the lion, the bear, the Philistine"),
- "heavenly-referents": ("Heavenly referents", "The visible heavens, the created cosmos, the non-manifest foundation of physical order (created, not heaven), heavenly realities, the third heaven (on the author's reading God's dwelling) and God's own nature and presence are distinct; no heaven contains God.", "working definition + interpretation", "working", 3, 4, False, True, "that the unseen substrate is heaven; that God is confined to a place", "1 Kings 8:27: the heaven of heavens cannot contain thee"),
+ "heavenly-referents": ("Heavenly referents", "The visible heavens, the created cosmos, the non-manifest foundation of physical order (created, not heaven), heavenly things (the created heavenly realm included), the third heaven (on the author's reading God's dwelling) and God's own nature and presence are distinct; no heaven contains God.", "working definition + interpretation", "working", 3, 4, False, True, "that the unseen substrate is heaven; that God is confined to a place", "1 Kings 8:27: the heaven of heavens cannot contain thee"),
  "representation-programme": ("Designed representation as a programme", "Light and the tabernacle may be examples of a wider correspondence between created realities and prior heavenly realities, investigated case by case (bread, marriage); 'true' does not always mark priority.", "RS working hypothesis (research programme)", "frontier", 4, 5, True, True, "that every created thing is a designed figure; that John 1:9 contrasts true and created light", "John 6:32: the true bread from heaven"),
+ # ---- revision 2.9.2: corrections after the whole-book review
+ "spiritual-senses": ("Five senses of 'spiritual'", "God's own being (uncreated); moral truth and purpose grounded in God (not a creature, not a realm beside him); the created heavenly realm; created spiritual creatures and human persons, soul as well as body; God's own work in persons (his act in a creature). Only the first two are prior to the material creation.", "working definition + scriptural commitment", "working", 3, 4, True, True, "that the whole spiritual realm is uncreated; that heaven or souls are divine; that moral truth is a thing beside God", "an angel and the God who made it"),
 }
 
 # Evidence and Scripture nodes (sources, not reader concepts)
@@ -262,6 +268,7 @@ S = {
  "S-heb85": "Hebrews 8:1-5; 9:24; Ezekiel 1:26-28", "S-rom535": "Romans 5:1-5; Hebrews 10:36; 12:5-11",
  "S-ps1811": "Psalm 18:11; 104:20; 139:11-12; Isaiah 45:7; John 3:19-21",
  "S-ex33": "Exodus 33:18-23; 34:29-35; 1 Timothy 6:16", "S-2cor12": "2 Corinthians 12:2-4; Hebrews 9:23-24; 1 Kings 8:27",
+ "S-neh96": "Nehemiah 9:6",
  "S-1sam17": "1 Samuel 17:37; 2 Corinthians 1:8-10; Philippians 4:11-13; 2 Timothy 2:3",
 }
 
@@ -479,6 +486,10 @@ EDGES = [
  ("heavenly-referents", R, "six-relations"), ("heavenly-referents", "NOT_IDENTICAL_TO", "substrate"), ("heavenly-referents", "SCRIPTURALLY_BOUNDED_BY", "S-2cor12"),
  ("representation-programme", R, "representation-direction"), ("representation-programme", R, "heavenly-referents"), ("representation-programme", "SCRIPTURALLY_BOUNDED_BY", "S-heb85"),
  ("darkness-hidden-state", "EVIDENCED_BY", "E-ed"),
+ # revision 2.9.2
+ ("spiritual-senses", R, "creator-creature"), ("spiritual-senses", R, "category"), ("heavenly-referents", R, "spiritual-senses"),
+ ("representation-direction", R, "spiritual-senses"), ("spiritual-senses", "NOT_IDENTICAL_TO", "substrate"),
+ ("spiritual-senses", "SCRIPTURALLY_BOUNDED_BY", "S-neh96"),
 ]
 
 # Chapter of first introduction under the selected architecture (see architecture-candidates.md).
@@ -557,7 +568,7 @@ METHOD = {"scripture", "creator-creature", "creation-real", "darkness", "descrip
         "creaturely-access", "proof-senses", "equal-standards", "central-question",
         "warrant-proof", "evidential-symmetry", "cap-expr-orig", "descriptive-tiers", "evidential-audit", "absence-kinds", "fully-costed",
         "maturity-label", "truth-reality", "commitment-entrenchment", "inquiry-limits", "six-relations", "representation-direction",
-        "equivalence-access", "representation-programme", "heavenly-referents"}
+        "equivalence-access", "representation-programme", "heavenly-referents", "spiritual-senses"}
 PHYS = {"relation", "object-first", "interoperability", "t0-open", "reachable", "tcr-recursive", "causation", "substrate", "runtime", "mediation", "possibility", "admissibility", "tendency",
         "actualisation", "stochasticity", "constrained-stochasticity", "identity-invariant", "persistence",
         "information-loss", "memory-configuration", "difference", "equivalence", "provenance",
@@ -710,5 +721,28 @@ def main():
     print("top load-bearing:", ", ".join(N[k][0] for k in ranked[:15]))
 
 
+OUTPUTS = ("concept-graph.json", "concept-graph.mmd", "concept-graph.md", "terms-edition2.json")
+
+
+def check():
+    """Build into a scratch directory and compare. Writes nothing in the repository."""
+    global OUT
+    committed = OUT
+    intro_map = committed / "chapter-map.json"
+    with tempfile.TemporaryDirectory() as scratch:
+        OUT = Path(scratch)
+        if intro_map.exists():
+            shutil.copy(intro_map, OUT)
+        main()
+        stale = [n for n in OUTPUTS if not (committed / n).exists() or (OUT / n).read_bytes() != (committed / n).read_bytes()]
+    if stale:
+        print(f"out of date: {', '.join(stale)}; run build_concept_graph.py", file=sys.stderr)
+        return 1
+    print("concept graph is current")
+    return 0
+
+
 if __name__ == "__main__":
+    if "--check" in sys.argv[1:]:
+        sys.exit(check())
     main()

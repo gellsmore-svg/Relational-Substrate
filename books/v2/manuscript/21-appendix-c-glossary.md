@@ -34,7 +34,7 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Cause (working account).** A distinction in one relational condition modifying the admissible actualisation, or consequential state, of another through a distinction-preserving dependency: by excluding, admitting or weighting states, constraining correlations, preserving an invariant, or changing later accessibility. A working hypothesis. (Ch 7)
 
-**Category.** A genuinely distinct kind of reality: material, living, personal, moral, spiritual. God is not a category within creation but its Creator. Categories are not capability domains: the two cut across each other, as life spans all three domains. (Ch 1, Ch 10)
+**Category.** A genuinely distinct kind of reality: material, living, personal, moral, spiritual. The spiritual category means the spiritual life of creatures (see *Spiritual*). God is not a category within creation but its Creator. Categories are not capability domains: the two cut across each other, as life spans all three domains. (Ch 1, Ch 10)
 
 **Chaotic.** Deterministic but so sensitive to its starting point that prediction becomes impractical. Distinct from stochastic. (Ch 5)
 
@@ -68,7 +68,7 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Corruption.** Distortion of good order: wrongdoing, which is wrong in itself, together with its entrenchment as misalignment persists and spreads without being restored. Parasitic, with no being of its own. (Ch 14)
 
-**Created runtime order.** Creation as operating: the non-conscious created relational order that expresses itself materially, distinguished from creation's origin in God's act. It is not all that exists; souls and spiritual creatures are created but are not part of it. The term is borrowed from computing, but creation is not a computer. (Ch 3)
+**Created runtime order.** Creation as operating: the non-conscious created relational order that expresses itself materially, distinguished from creation's origin in God's act. It is not all that exists; heaven, spiritual creatures and human souls are created but are not part of it. The term is borrowed from computing, but creation is not a computer. (Ch 3)
 
 **Creaturely accessibility.** The principle that created observers investigate reality from within it, so that empirical access is mediated by consequential relations compatible with their reception (in the book's proposal, T-C-R). Instruments extend reception without giving access to intrinsic constitution. Inference and revelation reach further by other routes. (Ch 2, Ch 7)
 
@@ -104,7 +104,7 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Handling; perturbation.** Handling relocates or manipulates an identifiable entity while preserving its identity. Perturbation changes the condition, behaviour or configuration of something without relocating a separately identifiable entity. A useful distinction, not a universal classification. (Ch 6)
 
-**Heaven (referents of).** Scripture does not use "heaven" for one referent only. Six are kept apart: the visible heavens; the created physical cosmos; the non-manifest foundation of physical creation (created, not spiritual, and not heaven); heavenly or spiritual realities; the *third heaven* of 2 Corinthians 12:2–4, also called paradise, which the author's developing framework reads as God's heavenly dwelling (an interpretation under investigation); and God's own nature and presence, which no heaven contains (1 Kings 8:27). (Ch 17)
+**Heaven (referents of).** Scripture does not use "heaven" for one referent only. Six are kept apart: the visible heavens; the created physical cosmos; the non-manifest foundation of physical creation (created, not spiritual, and not heaven); heavenly things, including the created heavenly realm and its hosts; the *third heaven* of 2 Corinthians 12:2–4, also called paradise, which the author's developing framework reads as God's heavenly dwelling (an interpretation under investigation); and God's own nature and presence, which no heaven contains (1 Kings 8:27). (Ch 17)
 
 **Higher-order identity.** A configuration that has acquired recognisable, persistent organisation and functions as a distinguishable whole: it outlasts its constituents against a matched comparison, is consequential as a unit, and can be realised in more than one way. The last stage of the working grammar *distinction → relationship → organisation → higher-order identity*, which works within a capability domain and never produces a new kind of capability. (Ch 8)
 
@@ -134,7 +134,7 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Macroscale integrated agency.** The author's name for the repertoire introduced at B2: an integrated, holistically coherent range of animate capabilities, including specialised bodily structures, joints and musculature, locomotion, perception and navigation, coordinated sensing and movement, adaptive behaviour, reproduction and organismic continuity, and a consequential part in ecosystems. Different creatures express different selections of it; it is not a checklist, a single mechanism or a substance. (Ch 11)
 
-**Manifestation.** Created order presenting itself to other things: detectable and encounterable. A physical matter, distinct from anyone's awareness of it. Also used of a capability brought into actual expression: on the author's reading, Genesis 1:3 is the manifestation of the capability for light given in the first creative act. The manifestation *of light itself* (Genesis 1:3) is distinct from the manifestation of other things *by* light. *Non-manifest* always says which category it means: spiritual reality that does not appear, or the hypothesised basis of physical order, which is created and not heaven. (Ch 6, Ch 17)
+**Manifestation.** Created order presenting itself to other things: detectable and encounterable. A physical matter, distinct from anyone's awareness of it. Also used of a capability brought into actual expression: on the author's reading, Genesis 1:3 is the manifestation of the capability for light given in the first creative act. The manifestation *of light itself* (Genesis 1:3) is distinct from the manifestation of other things *by* light. *Non-manifest* always says which category it means: God or heavenly things, which do not appear, or the hypothesised basis of physical order, which is created and not heaven. (Ch 6, Ch 17)
 
 **Material.** Working definition: exhibiting persistent, spatially individuated identity that can, in principle, be mechanically manipulated or relocated while preserving continuity as an identifiable entity. Narrower than *physical*. Not to be widened to rescue a proposition. (Ch 3)
 
@@ -200,9 +200,11 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Relational substrate.** The proposed created relational order within which physical things are constituted and act. It is not matter, not ether, not a field under another name, not a mind, not a soul and not God. Whether it is itself spatial is open. (Ch 3)
 
-**Representation.** A created form that, by design, shows something of another reality. It has a direction (from what is represented to what represents it) and needs evidence of design. *General* representation is creation's disclosure of the spiritual order as a whole (Romans 1:20; the author's premise). *Specific* designed representation is a particular earthly thing made after a particular heavenly pattern (Hebrews 8:5). One of six relations across categories kept apart since revision 2.9: linguistic metaphor, structural analogy, typology, designed representation, causal connection, and ontological identity (rejected). Whether physical light is a specific designed representation is a working hypothesis. (Ch 1, Ch 17)
+**Representation.** A created form that, by design, shows something of another reality. It has a direction (from what is represented to what represents it) and needs evidence of design. *General* representation is creation's disclosure of God and his purpose (Romans 1:20; the author's premise). *Specific* designed representation is a particular earthly thing made after a particular heavenly pattern (Hebrews 8:5). One of six relations across categories kept apart since revision 2.9: linguistic metaphor, structural analogy, typology, designed representation, causal connection, and ontological identity (rejected). Whether physical light is a specific designed representation is a working hypothesis. (Ch 1, Ch 17)
 
 **Rhythm.** Recurrence with a cadence: recurring opportunities or events in relative spacing or phase, possibly irregular or compound. (Ch 6)
+
+**Spiritual (five senses kept apart).** (1) *God's own being*: uncreated. (2) *Moral truth and purpose*: grounded in God; not created things, and not a realm beside him. (3) *The heavenly realm*: created (Nehemiah 9:6). (4) *Spiritual creatures and human persons*, soul as well as body: created. (5) *God's own work in persons*, as in new birth: the act is God's, and the person remains a creature. God is prior in being, and the purpose grounded in him is prior, to the material creation; the third and fourth are creatures. The older phrase *spiritual and moral order* ran these together and is no longer used for the book's own claims (revision 2.9.2). (Ch 1, Ch 17)
 
 **Stochastic.** Described by probabilities over defined possibilities. The word itself does not say whether the probabilities are *epistemic* (ignorance of hidden details) or *ontic* (genuine openness). Not lawless, not arbitrary, not chaotic. (Ch 5)
 

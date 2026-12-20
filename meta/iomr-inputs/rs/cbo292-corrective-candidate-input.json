@@ -1,0 +1,254 @@
+{
+  "title": "CBO 2.9.2 corrections after the whole-book review",
+  "changes": [
+    {
+      "op": "declare_source",
+      "source": {
+        "alias": "cbo-comprehensive-review-20261219",
+        "path": "books/v2/analysis/v2.9.1-comprehensive-review-findings.md",
+        "ref": "450ca0652124b4f2a4d8f2836a3a0269664c766a"
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-spiritual-senses",
+        "type": "Proposition",
+        "name": "Five senses of 'spiritual' distinguished",
+        "description": "Five referents are kept apart: (1) God's own being, uncreated; (2) moral truth and purpose, grounded in God, neither a creature nor a realm beside him; (3) the heavenly realm, created; (4) spiritual creatures and human persons, soul as well as body, created; (5) God's own work in persons, as in regeneration, which is his act in a creature and not a process of the substrate. No statement about one is extended to another.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated record of a finding in the accepted whole-book review of 19 December 2026 (CBO 2.9.2); no authenticated semantic adoption.",
+          "evidence": [
+            "cbo-comprehensive-review-20261219:books/v2/analysis/v2.9.1-comprehensive-review-findings.md#F1 — Disambiguate the spiritual and moral order"
+          ],
+          "epistemic": {
+            "statement_type": "definition",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "The umbrella 'spiritual and moral order' placed created heaven, spiritual creatures and souls outside creation on the natural reading of some sentences."
+              }
+            ],
+            "roles": [
+              "cbo:working-definition"
+            ],
+            "attribution": [
+              "cbo-comprehensive-review-20261219:books/v2/analysis/v2.9.1-comprehensive-review-findings.md#F1 — Disambiguate the spiritual and moral order"
+            ],
+            "applicability": "RS/CBO candidate within the scoped theological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "add_record",
+      "record": {
+        "id": "proposition-rs-heaven-created",
+        "type": "Proposition",
+        "name": "Heaven, spiritual creatures and human souls are created",
+        "description": "The heavenly realm and its hosts, spiritual creatures and human souls are created (Nehemiah 9:6; Colossians 1:16). The Creator-creature distinction is absolute. When the heavenly realm was created, and how that stands to the three creative acts of Genesis 1, is open; Hebrews 9:11 ('not of this building') is read as not of the present physical creation, which the verse does not say in as many words.",
+        "status": "proposed",
+        "metadata": {
+          "basis": "inferred",
+          "inference": "Assistant-articulated record of a finding in the accepted whole-book review of 19 December 2026 (CBO 2.9.2); no authenticated semantic adoption.",
+          "evidence": [
+            "cbo-comprehensive-review-20261219:books/v2/analysis/v2.9.1-comprehensive-review-findings.md#F1 — Disambiguate the spiritual and moral order"
+          ],
+          "epistemic": {
+            "statement_type": "premise",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Explicit for heaven and its host in Nehemiah 9:6 and for things in heaven, visible and invisible, in Colossians 1:16."
+              }
+            ],
+            "roles": [
+              "cbo:theological-constraint"
+            ],
+            "attribution": [
+              "cbo-comprehensive-review-20261219:books/v2/analysis/v2.9.1-comprehensive-review-findings.md#F1 — Disambiguate the spiritual and moral order"
+            ],
+            "applicability": "RS/CBO candidate within the scoped theological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "update_record",
+      "id": "proposition-cbo-e-061",
+      "patch": {
+        "name": "cbo-e-061 God is prior in being, and purpose grounded in him is prior, to the material creation",
+        "description": "God is prior in being, and the moral truth and purpose grounded in him are prior in purpose, to the material creation; the created runtime order depends on God and, by design, shows something of him and of his purpose"
+      }
+    },
+    {
+      "op": "update_record",
+      "id": "proposition-rs-heavenly-referents",
+      "patch": {
+        "description": "Distinguish the visible heavens; the created physical cosmos; the non-manifest foundation of physical creation (created, not spiritual); heavenly things, including the created heavenly realm and its hosts; the third heaven (2 Cor 12:2-4); and God's own nature and presence. Not every biblical occurrence of 'heaven' denotes the same referent. The invisible substrate is never identified with heaven, with a spiritual creature or with God, and God is not ontologically confined to any location (1 Kings 8:27).",
+        "metadata": {
+          "basis": "stated",
+          "evidence": [
+            "author-ontological-refinement-20261219:meta/iomr-inputs/rs/author-ontological-refinement-2026-12-19.md#Cross-ontological representation and the heavenly referent",
+            "cbo-comprehensive-review-20261219:books/v2/analysis/v2.9.1-comprehensive-review-findings.md#F1 — Disambiguate the spiritual and moral order"
+          ],
+          "epistemic": {
+            "statement_type": "definition",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Author-stated distinctions (19 Dec refinement): Gen 1:1, 8, 14; Ps 19:1; 2 Cor 12:2-4; Heb 8:1-2; 1 Kings 8:27; Isa 66:1. Lexical study by Ed outstanding."
+              }
+            ],
+            "roles": [
+              "cbo:working-definition"
+            ],
+            "attribution": [
+              "author-ontological-refinement-20261219:meta/iomr-inputs/rs/author-ontological-refinement-2026-12-19.md#Cross-ontological representation and the heavenly referent",
+              "cbo-comprehensive-review-20261219:books/v2/analysis/v2.9.1-comprehensive-review-findings.md#F1 — Disambiguate the spiritual and moral order"
+            ],
+            "applicability": "RS/CBO candidate within the scoped theological inquiry; no automatic admission as a coherence factor."
+          }
+        }
+      }
+    },
+    {
+      "op": "update_record",
+      "id": "proposition-rs-manifestation-interface",
+      "patch": {
+        "description": "Concept 7 of seven: a candidate interface between the manifest and non-manifest aspects of created physical reality. Conceptual; no two-substance architecture, scale or physical access mechanism is established. 'Non-manifest' must always say which it means: the created non-manifest foundation of physical order is not God, not heaven and not a spiritual creature.",
+        "metadata": {
+          "basis": "inferred",
+          "evidence": [
+            "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Darkness, concealment and the manifestation boundary",
+            "author-ontological-refinement-20261219:meta/iomr-inputs/rs/author-ontological-refinement-2026-12-19.md#Darkness and the manifestation interface",
+            "author-ontological-refinement-20261219:meta/iomr-inputs/rs/author-ontological-refinement-2026-12-19.md#Cross-ontological representation and the heavenly referent",
+            "cbo-comprehensive-review-20261219:books/v2/analysis/v2.9.1-comprehensive-review-findings.md#F1 — Disambiguate the spiritual and moral order"
+          ],
+          "epistemic": {
+            "statement_type": "hypothesis",
+            "adoption": "provisional",
+            "warrants": [
+              {
+                "kind": "unresolved",
+                "grounds": [],
+                "rationale": "Heb 11:3; 2 Cor 4:18 (different category); Appendix E.10 and RS #30. Keep access and constitution distinct."
+              }
+            ],
+            "roles": [
+              "cbo:working-hypothesis"
+            ],
+            "attribution": [
+              "author-ontological-refinement-20261219:meta/iomr-inputs/rs/author-ontological-refinement-2026-12-19.md#Darkness and the manifestation interface",
+              "author-ontological-refinement-20261219:meta/iomr-inputs/rs/author-ontological-refinement-2026-12-19.md#Cross-ontological representation and the heavenly referent",
+              "author-divine-ontological-intent-20261219:meta/iomr-inputs/rs/author-divine-ontological-intent-2026-12-19.md#Darkness, concealment and the manifestation boundary",
+              "cbo-comprehensive-review-20261219:books/v2/analysis/v2.9.1-comprehensive-review-findings.md#F1 — Disambiguate the spiritual and moral order"
+            ],
+            "applicability": "RS/CBO candidate within the scoped theological inquiry; no automatic admission as a coherence factor."
+          },
+          "inference": "Assistant-articulated record of the author's written direction of 19 December 2026 (CBO 2.9.1 refinement); no authenticated semantic adoption."
+        }
+      }
+    },
+    {
+      "op": "update_record",
+      "id": "requirement-cbo-pinned-input",
+      "patch": {
+        "name": "Pin the edition to its source",
+        "description": "The CBO revision workflow SHALL identify the manuscript commit and revision and SHALL distinguish authored chapters from generated outputs. One edition is maintained: the full second edition, assembled from books/v2/manuscript. A retired edition SHALL NOT be presented as current."
+      }
+    },
+    {
+      "op": "update_record",
+      "id": "requirement-cbo-sync",
+      "patch": {
+        "description": "The CBO revision workflow SHALL verify Appendix E, glossary, sources, concept graph and the generated outputs of the one maintained edition against affected manuscript claims before release."
+      }
+    },
+    {
+      "op": "update_record",
+      "id": "requirement-cbo-living-model-coverage",
+      "patch": {
+        "name": "Account for the living model in the book, and say how far the account has been checked"
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-cbo-e-061-depends_on-proposition-rs-spiritual-senses",
+        "type": "depends_on",
+        "from": "proposition-cbo-e-061",
+        "to": "proposition-rs-spiritual-senses",
+        "rationale": "Priority is claimed for the first two senses only."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-heavenly-referents-depends_on-proposition-rs-spiritual-senses",
+        "type": "depends_on",
+        "from": "proposition-rs-heavenly-referents",
+        "to": "proposition-rs-spiritual-senses",
+        "rationale": "The created heavenly realm is one of the five senses and one of the six referents."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-representation-direction-depends_on-proposition-rs-spiritual-senses",
+        "type": "depends_on",
+        "from": "proposition-rs-representation-direction",
+        "to": "proposition-rs-spiritual-senses",
+        "rationale": "A proposed representation must say which of the five it represents."
+      }
+    },
+    {
+      "op": "add_relationship",
+      "relationship": {
+        "id": "proposition-rs-heaven-created-depends_on-proposition-rs-spiritual-senses",
+        "type": "depends_on",
+        "from": "proposition-rs-heaven-created",
+        "to": "proposition-rs-spiritual-senses",
+        "rationale": "States which of the five senses are created."
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "When was the heavenly realm created, and how does its creation stand to the three creative acts of Genesis 1?",
+        "Context": "Genesis 1:1 names the heaven and the earth. The three acts are read as introducing physical existence, animate agency and human persons.",
+        "Raised by": "Whole-book review (CBO 2.9.2)",
+        "Date raised": "2026-12-20",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "proposition-rs-heaven-created",
+        "Resolution": "unresolved",
+        "Evidence": "cbo-comprehensive-review-20261219:books/v2/analysis/v2.9.1-comprehensive-review-findings.md#F1 — Disambiguate the spiritual and moral order"
+      }
+    },
+    {
+      "op": "add_question",
+      "question": {
+        "Question": "Does 'not of this building' in Hebrews 9:11 mean not of the present physical creation, or not created?",
+        "Context": "The book adopts the first. It bears on the third heaven and on 'heaven itself' in Hebrews 9:24.",
+        "Raised by": "Whole-book review (CBO 2.9.2)",
+        "Date raised": "2026-12-20",
+        "Status": "open",
+        "Risk Level": "Medium",
+        "Owner": "Book author",
+        "Blocks": "proposition-rs-heaven-created",
+        "Resolution": "unresolved",
+        "Evidence": "cbo-comprehensive-review-20261219:books/v2/analysis/v2.9.1-comprehensive-review-findings.md#F1 — Disambiguate the spiritual and moral order"
+      }
+    }
+  ]
+}

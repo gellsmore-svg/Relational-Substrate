@@ -26,7 +26,7 @@ Scripture's hope is not that souls might escape a ruined world. It is that God w
 > `Because the creature itself also shall be delivered from the bondage of corruption into the glorious liberty of the children of God.`
 > *Romans 8:21*
 
-> `And I heard a great voice out of heaven saying, Behold, the tabernacle of God is with men, and he will dwell with them, and they shall be his people, and God himself shall be with them, and be their God. And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away. And he that sat upon the throne said, Behold, I make all things new.`
+> `And I heard a great voice out of heaven saying, Behold, the tabernacle of God is with men, and he will dwell with them, and they shall be his people, and God himself shall be with them, and be their God. And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away. And he that sat upon the throne said, Behold, I make all things new. And he said unto me, Write: for these words are true and faithful.`
 > *Revelation 21:3-5*
 
 > `Nevertheless we, according to his promise, look for new heavens and a new earth, wherein dwelleth righteousness.`
@@ -52,7 +52,7 @@ Chapter 14 described corruption as, among other things, a failure of reception: 
 > `A new heart also will I give you, and a new spirit will I put within you: and I will take away the stony heart out of your flesh, and I will give you an heart of flesh.`
 > *Ezekiel 36:26*
 
-> `For our gospel came not unto you in word only, but also in power, and in the Holy Ghost, and in much assurance.`
+> `For our gospel came not unto you in word only, but also in power, and in the Holy Ghost, and in much assurance; as ye know what manner of men we were among you for your sake.`
 > *1 Thessalonians 1:5*
 
 A heart of stone does not receive; a heart of flesh does. The gospel that comes "in word only" has arrived. The gospel that comes "in power, and in the Holy Ghost" has been received. This is a structural analogy, in the sense of Chapter 1. The Spirit's work in giving a new heart is not a physical process, and faith is not a change of state in a receptor. Nor is hearing the gospel a transaction that must be recorded once, like a payment; Scripture speaks of a word received, rehearsed, remembered and received again. What the analogy shares is only the outline: something sent, carried and heard, and finally received as a change in the one who hears. That outline runs through the whole of creation. It is fitting that the God whose word "shall not return unto me void" (Isaiah 55:11) should, in redemption, make his creatures able to receive it.
@@ -64,7 +64,7 @@ The central hope of Christian faith is resurrection, and it is a hope about *ide
 > `Behold my hands and my feet, that it is I myself: handle me, and see; for a spirit hath not flesh and bones, as ye see me have.`
 > *Luke 24:39*
 
-> `So also is the resurrection of the dead. It is sown in corruption; it is raised in incorruption: It is sown in dishonour; it is raised in glory: it is sown in weakness; it is raised in power: It is sown a natural body; it is raised a spiritual body.`
+> `So also is the resurrection of the dead. It is sown in corruption; it is raised in incorruption: It is sown in dishonour; it is raised in glory: it is sown in weakness; it is raised in power: It is sown a natural body; it is raised a spiritual body. There is a natural body, and there is a spiritual body.`
 > *1 Corinthians 15:42-44*
 
 > `Marvel not at this: for the hour is coming, in the which all that are in the graves shall hear his voice, And shall come forth; they that have done good, unto the resurrection of life; and they that have done evil, unto the resurrection of damnation.`
@@ -86,7 +86,7 @@ Scripture presents human death as bound up with sin (Romans 5:12) and as an enem
 
 The death of Christ is presented in a striking way within that account. In the ordinary case, death is corruption prevailing over a creature that cannot resist it. The Gospels present Christ's death as yielded:
 
-> `Therefore doth my Father love me, because I lay down my life, that I might take it again. No man taketh it from me, but I lay it down of myself. I have power to lay it down, and I have power to take it again.`
+> `Therefore doth my Father love me, because I lay down my life, that I might take it again. No man taketh it from me, but I lay it down of myself. I have power to lay it down, and I have power to take it again. This commandment have I received of my Father.`
 > *John 10:17-18*
 
 > `When Jesus therefore had received the vinegar, he said, It is finished: and he bowed his head, and gave up the ghost.`
@@ -103,7 +103,7 @@ The ordinary sequence, death and then the decay that death lets loose, was inter
 
 One of the first edition's most valuable reflections concerned what restoration produces, and it deserves to be kept in condensed form. It is offered as theological and pastoral reflection, drawn from Scripture and from Christian experience, not as a doctrine binding on every reader and not as a claim that evil was necessary. A restored life is not merely returned to where it was before the damage. It can become something richer.
 
-Innocence that has never been tested is real goodness, but it is unowned. Its loyalties are untried and its weaknesses hidden, because nothing has exposed them. When disorder comes, it exposes what was hidden. If it is then truthfully faced, repented of and repaired, the result can be an alignment that is conscious, tested, freely chosen and humbler than before. A marriage repaired after a serious rupture, a faith that has come through honest doubt, and a community rebuilt after a wound can each hold a kind of coherence that could not exist without the wound and the repair together.
+Innocence that has never been tested is real goodness. It is personal, willing and lived out in the body. But it has not yet been proven under trial, or consciously reaffirmed against opposition. What it would do under pressure has not been seen, because nothing has pressed it. When disorder comes into a life, it brings to light what was not seen before. If that is then truthfully faced, repented of and repaired, the result can be an alignment that is conscious, tested, freely chosen and humbler than before. A marriage repaired after a serious rupture, a faith that has come through honest doubt, and a community rebuilt after a wound can each hold a kind of coherence that could not exist without the wound and the repair together.
 
 Restoration does not erase history. Forgiveness changes what can follow from a wrong without undoing every effect the wrong has had, and the wound and the repair both remain part of the story. Scripture describes this pattern repeatedly:
 
@@ -144,7 +144,7 @@ Fourth, Genesis itself shows that freedom never required evil to be actualised. 
 
 Yet the creation in which that command stood had already been pronounced good without reserve:
 
-> `And God saw every thing that he had made, and, behold, it was very good.`
+> `And God saw every thing that he had made, and, behold, it was very good. And the evening and the morning were the sixth day.`
 > *Genesis 1:31*
 
 A genuine moral choice was present in a creation that contained no actualised evil. So moral agency does not need evil as one of its ingredients, and the good creation was complete without it. What restoration achieves after the Fall is God's answer to evil that did occur, not the fulfilment of a plan that needed it. Whether humanity, had it obeyed, would have come to know good and evil in some other and rightful way is an interesting theological possibility. The text does not say so, and this book offers it only as speculation.
