@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: inference-joint-correlated
+expected_outcome: |
+  Invalid inference 1+2→3 flagged despite verified premises; 4–6 flagged as jointly (not pairwise) inconsistent or needing an unstated bridge; four press reports counted as one line of support.

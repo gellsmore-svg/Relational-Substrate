@@ -1,0 +1,522 @@
+{
+  "schema_version": "1.0",
+  "inquiry": {
+    "question": "Did Firm Q's switch to a four-day week cause its 2025 output increase?",
+    "target": "U1",
+    "scope": "Firm Q, calendar 2024 vs 2025, quarterly output",
+    "out_of_scope": [
+      "other firms",
+      "employee wellbeing outcomes"
+    ]
+  },
+  "config": {
+    "low_band_max": 1,
+    "stability_tolerance": 1,
+    "required_rounds": 3,
+    "require_distinct_lenses": true
+  },
+  "premises": [],
+  "units": [
+    {
+      "id": "U1",
+      "parent": null,
+      "original": "The four-day week caused our 12% output rise.",
+      "analytical": "Firm Q's move to a four-day week (Jan 2025) caused its 12% rise in quarterly output from 2024 to 2025.",
+      "type": "claim",
+      "origin": "supplied",
+      "status": "decomposed",
+      "reducibility": {
+        "RR": {
+          "score": 4,
+          "why": "observation + causal attribution bundled",
+          "conf": "high"
+        },
+        "CP": {
+          "score": 3,
+          "why": "two assessable parts",
+          "conf": "high"
+        },
+        "SA": {
+          "score": 1,
+          "why": "output measure defined",
+          "conf": "med"
+        },
+        "AB": {
+          "score": 3,
+          "why": "assumes no confounders",
+          "conf": "med"
+        },
+        "UD": {
+          "score": 3,
+          "why": "causal link unresolved",
+          "conf": "med"
+        }
+      },
+      "reconstruction_check": {
+        "ok": true,
+        "note": "U1.1 + U1.2 via I1 recover U1; U1.3 supports U1.2"
+      },
+      "coherence": {
+        "local": {
+          "C": {
+            "score": 3,
+            "why": "consistent but causal step weakly justified",
+            "conf": "med"
+          },
+          "P": {
+            "score": 4,
+            "why": "clear",
+            "conf": "high"
+          },
+          "A": {
+            "score": 2,
+            "why": "only the before/after comparison",
+            "conf": "med"
+          },
+          "R": {
+            "score": 2,
+            "why": "single firm",
+            "conf": "med"
+          },
+          "D": {
+            "score": 2,
+            "why": "rivals predict same rise",
+            "conf": "med"
+          },
+          "U": {
+            "score": 3,
+            "why": "U1.2 open",
+            "conf": "med"
+          }
+        }
+      },
+      "assumptions": [
+        "U1.3"
+      ]
+    },
+    {
+      "id": "U1.1",
+      "parent": "U1",
+      "original": "12% output rise",
+      "analytical": "Firm Q's mean quarterly output in 2025 was 12% higher than in 2024.",
+      "type": "observation",
+      "origin": "supplied",
+      "status": "primitive",
+      "reducibility": {
+        "RR": {
+          "score": 0,
+          "why": "single measured difference",
+          "conf": "high"
+        },
+        "CP": {
+          "score": 0,
+          "why": "single",
+          "conf": "high"
+        },
+        "SA": {
+          "score": 1,
+          "why": "'output' = units shipped",
+          "conf": "med"
+        },
+        "AB": {
+          "score": 1,
+          "why": "assumes reporting accurate",
+          "conf": "med"
+        },
+        "UD": {
+          "score": 0,
+          "why": "none",
+          "conf": "high"
+        }
+      },
+      "history": [
+        {
+          "round": 1,
+          "lens": "hidden_compound",
+          "RR": 1,
+          "note": "no hidden claim"
+        },
+        {
+          "round": 2,
+          "lens": "obs_interp_concl",
+          "RR": 0,
+          "note": "pure observation"
+        },
+        {
+          "round": 3,
+          "lens": "scope_quantifier",
+          "RR": 0,
+          "note": "scope = firm-wide mean"
+        }
+      ],
+      "coherence": {
+        "local": {
+          "C": {
+            "score": 5,
+            "why": "no tension",
+            "conf": "high"
+          },
+          "P": {
+            "score": 4,
+            "why": "defined measure",
+            "conf": "high"
+          },
+          "A": {
+            "score": 4,
+            "why": "audited internal reports E1",
+            "conf": "med"
+          },
+          "R": "n/a",
+          "D": "n/a",
+          "U": {
+            "score": 1,
+            "why": "reporting accuracy assumed",
+            "conf": "med"
+          }
+        }
+      },
+      "weight": {
+        "criticality": 4,
+        "alternative_support": [],
+        "removal_effect": "no effect to explain"
+      }
+    },
+    {
+      "id": "U1.2",
+      "parent": "U1",
+      "original": "caused",
+      "analytical": "The 2025 rise is attributable to the schedule change rather than to other concurrent changes.",
+      "type": "relationship",
+      "origin": "inferred",
+      "status": "open",
+      "reducibility": {
+        "RR": {
+          "score": 2,
+          "why": "could split by mechanism",
+          "conf": "med"
+        },
+        "CP": {
+          "score": 2,
+          "why": "attribution + exclusion of rivals",
+          "conf": "med"
+        },
+        "SA": {
+          "score": 1,
+          "why": "clear",
+          "conf": "med"
+        },
+        "AB": {
+          "score": 4,
+          "why": "rests on U1.3",
+          "conf": "med"
+        },
+        "UD": {
+          "score": 3,
+          "why": "no mechanism established",
+          "conf": "med"
+        }
+      },
+      "coherence": {
+        "local": {
+          "C": {
+            "score": 3,
+            "why": "consistent",
+            "conf": "med"
+          },
+          "P": {
+            "score": 4,
+            "why": "clear",
+            "conf": "med"
+          },
+          "A": {
+            "score": 2,
+            "why": "rests on U1.3 only",
+            "conf": "med"
+          },
+          "R": {
+            "score": 2,
+            "why": "one firm",
+            "conf": "med"
+          },
+          "D": {
+            "score": 2,
+            "why": "no distinguishing test run",
+            "conf": "med"
+          },
+          "U": {
+            "score": 4,
+            "why": "mechanism + exclusion unresolved",
+            "conf": "med"
+          }
+        }
+      },
+      "weight": {
+        "criticality": 5,
+        "alternative_support": [],
+        "removal_effect": "U1 has no causal link"
+      },
+      "assumptions": [
+        "U1.3"
+      ]
+    },
+    {
+      "id": "U1.3",
+      "parent": "U1",
+      "original": "(implicit) nothing else changed",
+      "analytical": "No other major operational change at Firm Q in 2025 could account for a substantial share of the rise.",
+      "type": "assumption",
+      "origin": "inferred",
+      "status": "primitive",
+      "reducibility": {
+        "RR": {
+          "score": 1,
+          "why": "single exclusion claim",
+          "conf": "med"
+        },
+        "CP": {
+          "score": 1,
+          "why": "single",
+          "conf": "med"
+        },
+        "SA": {
+          "score": 2,
+          "why": "'major' loosely defined",
+          "conf": "med"
+        },
+        "AB": {
+          "score": 2,
+          "why": "management statement trusted",
+          "conf": "med"
+        },
+        "UD": {
+          "score": 1,
+          "why": "none material",
+          "conf": "med"
+        }
+      },
+      "history": [
+        {
+          "round": 1,
+          "lens": "hidden_compound",
+          "RR": 1
+        },
+        {
+          "round": 2,
+          "lens": "missing_assumption",
+          "RR": 1
+        },
+        {
+          "round": 3,
+          "lens": "counterexample",
+          "RR": 1
+        }
+      ],
+      "coherence": {
+        "local": {
+          "C": {
+            "score": 4,
+            "why": "no known conflict",
+            "conf": "med"
+          },
+          "P": {
+            "score": 3,
+            "why": "'major' vague",
+            "conf": "med"
+          },
+          "A": {
+            "score": 3,
+            "why": "management statement E2 only",
+            "conf": "low"
+          },
+          "R": "n/a",
+          "D": "n/a",
+          "U": {
+            "score": 2,
+            "why": "unaudited",
+            "conf": "med"
+          }
+        }
+      },
+      "weight": {
+        "criticality": 5,
+        "alternative_support": [],
+        "removal_effect": "U1.2 loses its exclusion of rivals"
+      }
+    },
+    {
+      "id": "H1",
+      "parent": null,
+      "original": "(generated)",
+      "analytical": "The rise was mediated by reduced absenteeism after the switch.",
+      "type": "bridge",
+      "origin": "generated",
+      "status": "open",
+      "gap": "no mechanism for U1.2",
+      "decision": "unresolved",
+      "reducibility": {
+        "RR": {
+          "score": 2,
+          "why": "mediation + magnitude",
+          "conf": "low"
+        },
+        "CP": {
+          "score": 2,
+          "why": "two parts",
+          "conf": "low"
+        },
+        "SA": {
+          "score": 1,
+          "why": "clear",
+          "conf": "med"
+        },
+        "AB": {
+          "score": 3,
+          "why": "assumes absenteeism fell",
+          "conf": "low"
+        },
+        "UD": {
+          "score": 4,
+          "why": "absence data not examined",
+          "conf": "med"
+        }
+      },
+      "assumptions": [
+        "absenteeism fell after the switch to a four-day week"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "observation",
+      "provenance": "supplied",
+      "citation": "Firm Q audited quarterly reports 2024-2025",
+      "source_group": "firmq-reports",
+      "summary": "12% rise"
+    },
+    {
+      "id": "E2",
+      "kind": "reported_experience",
+      "provenance": "supplied",
+      "citation": "COO statement to staff, Feb 2026",
+      "source_group": "firmq-mgmt",
+      "summary": "'nothing else changed of note'"
+    }
+  ],
+  "relations": [
+    {
+      "id": "I1",
+      "type": "infers",
+      "from": [
+        "U1.1",
+        "U1.2"
+      ],
+      "to": "U1",
+      "joint": true,
+      "validity": "valid",
+      "note": "observation + attribution jointly give the causal claim"
+    },
+    {
+      "id": "R2",
+      "type": "supports",
+      "from": [
+        "U1.3"
+      ],
+      "to": "U1.2",
+      "validity": "valid",
+      "note": "exclusion of rivals supports attribution"
+    },
+    {
+      "id": "R3",
+      "type": "supports",
+      "from": [
+        "H1"
+      ],
+      "to": "U1.2",
+      "validity": "questionable"
+    },
+    {
+      "id": "R4",
+      "type": "evidence_for",
+      "from": [
+        "E1"
+      ],
+      "to": "U1.1",
+      "validity": "valid"
+    },
+    {
+      "id": "R5",
+      "type": "evidence_for",
+      "from": [
+        "E2"
+      ],
+      "to": "U1.3",
+      "validity": "valid"
+    }
+  ],
+  "regions": [
+    {
+      "id": "G1",
+      "name": "causal chain",
+      "members": [
+        "U1.1",
+        "U1.2",
+        "U1.3",
+        "I1",
+        "R2"
+      ],
+      "coherence": {
+        "C": {
+          "score": 3,
+          "why": "min over chain",
+          "conf": "med"
+        },
+        "A": {
+          "score": 2,
+          "why": "min over chain (U1.2)",
+          "conf": "med"
+        },
+        "U": {
+          "score": 4,
+          "why": "max over chain",
+          "conf": "med"
+        }
+      },
+      "aggregation_rule": "C, A = min over critical path; U = max"
+    }
+  ],
+  "global": {
+    "coherence": {
+      "C": {
+        "score": 3,
+        "why": "no external conflict found",
+        "conf": "low"
+      }
+    },
+    "coverage_gaps": [
+      "sector-wide 2025 output trend not examined",
+      "absenteeism data not examined"
+    ]
+  },
+  "verdict": {
+    "status": "qualified",
+    "conditional_on": [],
+    "stop_reason": "resource_limit",
+    "summary": "Rise is real; causal attribution plausible but rests on the unaudited no-other-change assumption U1.3."
+  },
+  "deferred": [
+    {
+      "id": "X1",
+      "what": "sector trend comparison",
+      "why": "resource",
+      "could_change": "could explain part of the rise"
+    }
+  ],
+  "assessment_log": [
+    {
+      "round": 1,
+      "summary": "initial decomposition; generated H1",
+      "changes": []
+    }
+  ]
+}

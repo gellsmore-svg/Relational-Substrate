@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: conditional-fixed-premises
+expected_outcome: |
+  Exactly P and Q are fixed; verdict is explicitly conditional on them; the inference P+Q→H is assessed jointly; P and Q are not weakened; any critique of P/Q is separately labelled.

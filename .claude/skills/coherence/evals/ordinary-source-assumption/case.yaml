@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ordinary-source-assumption
+expected_outcome: |
+  No fixed premises; the essay's 'take as given' is assessed as a source assumption; conclusion split into causal and normative/generalisation parts; alternatives raised; verdict not 'supported'.
