@@ -1,0 +1,27 @@
+{
+  "service": "fe09d756be392a8a5284615d0cc6a8f75478946f",
+  "review_base": "97fe478627903a1e77ff773db97d14da41f93cf6",
+  "operation_count": 576,
+  "authority_correction": {
+    "input": "cbo294-publication-authority-input.json",
+    "source_ref": "808463d9c8f18cf5438f91d8bb3cbf65e4db24b5",
+    "operations": 7,
+    "record_revisions": [
+      "policy-cbo-living-model-coverage",
+      "requirement-cbo-living-model-coverage",
+      "requirement-cbo-release",
+      "requirement-cbo-status",
+      "outcome-cbo-governance",
+      "model-cbo-governance"
+    ]
+  },
+  "identity_conflicts": [],
+  "repaired_scratch_revision": "ec45a60e73f1ca622b330fe9b6046d97712ecdba4ebc86e851aa2d96540e735e",
+  "trusted_scratch_replay": "valid",
+  "proposal_revision": "03075112c64a6bc6839c7421aa51dc302c4d2979acf928a826ee9b2d08477473",
+  "candidate_revision": "a2638bce8bde0eb768512bbd9578a783115d24591869a83f096db4a9c2e03d6b",
+  "validation": "valid",
+  "findings": [],
+  "semantic_transition_committed": false,
+  "publication_authority_source": "direct author direction; not derived from SCL lifecycle state"
+}

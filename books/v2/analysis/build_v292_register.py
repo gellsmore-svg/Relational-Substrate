@@ -38,6 +38,7 @@ REV = {
     "rs31": "RS #31 merged 19232ed (+ cbo29 amendments)",
     "cbo291": "CBO 2.9.1 author-directed refinement, cbo291-author-refinement-candidate-input.json (source 7824585), 50 ops incl. 13 revisions",
     "cbo292": "CBO 2.9.2 corrections after the whole-book review, cbo292-corrective-candidate-input.json (source 450ca06), 15 ops incl. 6 revisions",
+    "cbo295": "CBO 2.9.5 darkness-ontology correction, cbo295-darkness-ontology-input.json (source b4fc83b), 13 ops incl. 12 record revisions; rehearsed in the 589-operation living view",
 }
 
 def appe_line(text):
@@ -94,16 +95,16 @@ MAP = {
     "proposition-rs-representation-direction": "App E E.13 'Two directions'; E.2 row; Ch 17; Ch 1 note",
     "proposition-rs-light-representation": "App E E.13; E.2 row; Ch 17 'Why language alone cannot settle it'; 'A wider programme'",
     "proposition-rs-manifestation-interface": "App E E.13 concept 7; E.2 row; Ch 17 concept 7 and 'At the edge of what appears'",
-    "proposition-rs-darkness-hidden-state": "App E E.13 concept 3 (own row); E.2 row (3); Ch 17 concept 3 'An underlying non-manifest relational state'; Ch 1 note; Ch 18; Glossary 'Darkness'",
-    "proposition-rs-darkness-rest": "App E E.13 concept 5; E.2 row (5); Ch 17 concept 5 (reconstructed; unresolved, not rejected)",
-    "proposition-rs-darkness-entity": "App E E.13 concept 4; E.2 row (4); Ch 17 concept 4",
+    "proposition-rs-darkness-hidden-state": "App E E.13 concept 3 (own row); E.2 row (3); Ch 17 concept 3 'Manifestation through the non-manifest physical order'; Ch 1 note; Ch 18; Glossary 'Darkness' (corrected 2.9.5)",
+    "proposition-rs-darkness-rest": "App E E.13 concept 5; E.2 row (5); Ch 17 concept 5 (rest may characterise darkness; unresolved, not rejected; corrected 2.9.5)",
+    "proposition-rs-darkness-entity": "App E E.13 concept 4; E.2 row (4); Ch 17 concept 4 (exact mode of being open; positive ontology held; corrected 2.9.5)",
     "proposition-rs-darkness-concealment": "App E E.13 concept 6; E.2 row (6); Ch 17 concept 6 and 'Darkness around God'; Ch 14 note",
     "policy-cbo-living-model-coverage": "Applied: Preface, Ch 2 (maturity), App E E.2/E.13; this register",
     "requirement-cbo-living-model-coverage": "Implemented by this register (acceptance: stable IDs, exact revision, location, status, gaps; 2.9.1 adds the fidelity check)",
     # cbo291 new records
     "proposition-rs-witness-processes": "App E E.13 principle 6 (limit column); E.2 row; Ch 16 'Seven things, not one'; Glossary 'Witness'",
-    "proposition-rs-darkness-optical-absence": "App E E.13 concept 1; E.2 row (1); Ch 17 concept 1",
-    "proposition-rs-darkness-created-condition": "App E E.13 concept 2; E.2 row (2); Ch 17 concept 2; Ch 1",
+    "proposition-rs-darkness-optical-absence": "App E E.13 concept 1; E.2 row (1); Ch 17 concept 1 (receiver-level observation, not ontology; corrected 2.9.5)",
+    "proposition-rs-darkness-created-condition": "App E E.13 concept 2; E.2 row (2); Ch 17 concept 2; Ch 1 (ontologically real created darkness; corrected 2.9.5)",
     "proposition-rs-equivalence-distinctions": "App E E.13 'Equivalence, discrimination and access'; E.2 row; Ch 17 same section; Ch 2; Ch 18; Glossary 'Equivalence'",
     "proposition-rs-divine-covering-attenuation": "App E E.13 'Divine covering as attenuation'; E.2 row; Ch 17 'Covering as the attenuation of glory'; Ch 18; Glossary 'Attenuation'",
     "proposition-rs-manifestation-distinctions": "App E E.13 (six distinctions); E.2 row; Ch 17 'Covering as the attenuation of glory'",
@@ -125,10 +126,10 @@ FIDELITY = {
     "proposition-rs-witness-foundation": [("16", "substantive ontological witness in its own right"), ("16", "The author does not consider them to be in dissonance"), ("23", "substantive ontological witness")],
     "proposition-rs-witness-processes": [("16", "Seven things, not one"), ("16", "Relational encounter"), ("23", "Seven processes are distinguished")],
     "proposition-rs-ontological-recognition": [("16", "its truth, its beauty and its rightness"), ("16", "that it is saving faith")],
-    "proposition-rs-darkness-optical-absence": [("17", "1. Optical absence"), ("23", "Optical absence")],
-    "proposition-rs-darkness-created-condition": [("17", "2. A definite condition of created order")],
-    "proposition-rs-darkness-hidden-state": [("17", "3. An underlying non-manifest relational state"), ("17", "relational state on the invisible side of the manifestation interface"), ("23", "A definite underlying non-manifest relational state")],
-    "proposition-rs-darkness-entity": [("17", "4. A possible entity")],
+    "proposition-rs-darkness-optical-absence": [("17", "1. Insufficient illumination received"), ("23", "Insufficient illumination received")],
+    "proposition-rs-darkness-created-condition": [("17", "2. Ontologically real created darkness"), ("17", "darkness is an ontological thing")],
+    "proposition-rs-darkness-hidden-state": [("17", "3. Manifestation through the non-manifest physical order"), ("17", "physical darkness may be the manifestation or perceptible consequence of ontologically real darkness"), ("23", "Manifestation through the non-manifest physical order")],
+    "proposition-rs-darkness-entity": [("17", "4. The mode of being of darkness"), ("17", "its exact classification remains open")],
     "proposition-rs-darkness-rest": [("17", "It does not propose that all activity in the substrate ceases wherever it is dark"), ("17", "unresolved, not rejected")],
     "proposition-rs-darkness-concealment": [("17", "6. Non-manifestation as a structure across categories"), ("17", "does not assert that darkness necessarily is non-manifestation at every level")],
     "proposition-rs-manifestation-interface": [("17", "7. The manifestation interface")],
@@ -203,9 +204,9 @@ RELATION = {
     ("alethinos-inquiry", "representation-direction"): ("17", "it cannot carry the light hypothesis by itself"),
     ("third-heaven-dwelling", "heavenly-referents"): ("17", "the third heaven, on the author's reading God's heavenly dwelling"),
     ("manifestation-interface", "heavenly-referents"): ("17", "\"non-manifest\" always says which category it means"),
-    ("darkness-hidden-state", "manifestation-interface"): ("17", "relational state on the invisible side of the manifestation interface (concept 7)"),
-    ("darkness-hidden-state", "equivalence-distinctions"): ("17", "Suppose concept 3 made no observable difference beyond concept 1"),
-    ("darkness-rest", "darkness-hidden-state"): ("17", "whether the underlying state of concept 3 might be characterised by rest"),
+    ("darkness-hidden-state", "manifestation-interface"): ("17", "ontologically real darkness associated with the invisible side of the manifestation interface (concept 7)"),
+    ("darkness-hidden-state", "equivalence-distinctions"): ("17", "Suppose the author's ontology made no observable difference from the privation account"),
+    ("darkness-rest", "darkness-hidden-state"): ("17", "whether ontologically real darkness, or its relational configuration, might be characterised by rest"),
     ("darkness-rest", "equivalence-distinctions"): ("17", "Concepts 3 and 5 raise a question of method"),
     ("divine-covering-attenuation", "manifestation-distinctions"): ("17", "The hypothesis concerns the second, third and fourth"),
     ("divine-covering-attenuation", "darkness-concealment"): None,
@@ -239,7 +240,8 @@ STATUS_ROW = {
     "spiritual-senses": "Five senses of spiritual", "heaven-created": "Heaven, spiritual creatures and human souls are created",
 }
 # Differences found in 2.9.2 and left for the author: neither side is changed to make the check pass.
-KNOWN_STATUS = {"b3-regeneration-conformity", "representation-direction", "third-heaven-dwelling", "transformative-conformity"}
+KNOWN_STATUS = {"b3-regeneration-conformity", "representation-direction", "third-heaven-dwelling", "transformative-conformity",
+                "darkness-created-condition", "darkness-entity"}
 
 _MS_TEXT = {p.name[:2]: p.read_text().replace("*", "") for p in MS.glob("[0-9][0-9]-*.md")}
 fidelity_fail = []
@@ -329,8 +331,8 @@ ops = [x for x in inv if x["op"] in ("add_record",)]
 recs = [("canonical", r["id"], r["type"], r.get("name"), r.get("status"), "", "") for r in canon]
 recs += [(x["overlay"] + ({"cbo291": " (revised 2.9.1)", "cbo292": " (revised 2.9.2)"}.get(x.get("revised_in"), "")), x["id"], x["type"], x.get("name"), x.get("status"), x.get("statement_type") or "", x.get("adoption") or "") for x in ops]
 
-out += ["# Revision 2.9.2 — model-to-manuscript register", "",
-        "Generated by `build_v292_register.py`. Every record of the canonical model and of the reconciled candidate view validated for this revision (`meta/iomr-inputs/rs/cbo292-living-view-rehearsal.json`) is listed with its location in the manuscript or its explicit disposition. **Listing is not adoption.** Model status `proposed` and `planned` are SCL lifecycle states; the book's status and maturity are in Appendix E.", "", "@@LEVELS@@", "",
+out += ["# Revision 2.9.2 base — current model-to-manuscript register", "",
+        "Generated by `build_v292_register.py`. Every record of the canonical model and of the reconciled candidate view validated for revision 2.9.2 (`meta/iomr-inputs/rs/cbo292-living-view-rehearsal.json`) is listed with its location in the manuscript or its explicit disposition. Its darkness fidelity checks and locations were updated in revision 2.9.5 against the separately rehearsed 589-operation view. **Listing is not adoption.** Model status `proposed` and `planned` are SCL lifecycle states; the book's substantive claim status is in Appendix E.", "", "@@LEVELS@@", "",
         "## Sources and exact revisions", ""]
 for k, v in REV.items():
     out.append(f"- **{k}**: {v}")
@@ -398,16 +400,16 @@ for rid, expect, found, _ in differ:
     out.append(f"- `{rid}`: the model has \"{expect}\"; the book has \"{found}\".")
 
 out += ["", "## Semantic check", "",
-        f"{sum(len(v) for v in FIDELITY.values())} phrases across {len(FIDELITY)} records were checked against the manuscript (asterisks ignored): the records revised or added in 2.9.1 and 2.9.2, and inherited records on which much of the book rests. The other content records have not been checked for meaning.",
+        f"{sum(len(v) for v in FIDELITY.values())} phrases across {len(FIDELITY)} records were checked against the manuscript (asterisks ignored): the records revised or added in 2.9.1 and 2.9.2, the darkness records corrected in 2.9.5, and inherited records on which much of the book rests. The other content records have not been checked for meaning.",
         f"- Failures: {len(fidelity_fail)}." + ("" if not fidelity_fail else " " + "; ".join(fidelity_fail)),
-        "- 2.9 attenuation corrected: `proposition-rs-darkness-hidden-state` was mapped in 2.9 to 'a definite condition of created order' (Ch 17 candidate 2), which lost its meaning (a state on the non-manifest side of the interface). It now has its own concept, row and passage.",
+        "- 2.9 and 2.9.1 attenuation corrected in 2.9.5: the darkness records now distinguish insufficient illumination received, the author's positive ontology of created darkness, manifestation, exact classification and possible rest without reducing darkness to a condition or state.",
         "", "## Conflicts, dissonance and gaps", "",
         "- **Principle 6 vs Romans 10:17** — the 2.9 dissonance is withdrawn: the author's stated position (2.9.1) is that witness from being and faith through hearing are complementary; recorded as history in App E E.14.",
         "- **Darkness rest vs physical description** — the 2.9 verdict applied to a reading the author did not propose; the hypothesis is unresolved, not rejected (Ch 17 concept 5; App E E.14).",
-        "- **Darkness as hidden state: receiver question** — open (for which receiver darkness is the manifestation); coherence reassessment X2.",
+        "- **Darkness and receiver conditions** — a receiver's threshold belongs to how physical darkness is encountered, not to the ontology of darkness; the exact manifestation relation remains open (2.9.5).",
         "- **Alethinos** — John 1:9's contrast is with John the Baptist; the discriminator is narrowed (Ch 17).",
-        "- **Ch 14 'that darkness misused'** — kept as the book's interpretation beside the seven concepts (Ch 14 note).",
-        "- **Ch 1 'real condition' reading** — now concept 2; author's 9 Dec request to map grounds recorded.",
+        "- **Ch 14 moral darkness** — kept as the book's interpretation beside the seven distinctions; it does not make created darkness evil (Ch 14 note).",
+        "- **Ch 1 opening order** — the old 'real condition' reading is superseded; Chapter 1 states the positive ontology briefly and routes the developed argument to Chapter 17 (2.9.5).",
         "- **#31 input defects** — six reconciliation amendments (`meta/iomr-inputs/rs/cbo29-living-view-amendments.json`), unchanged in 2.9.1; one is an inferred `specifies` link awaiting author review.",
         "- **Superseded** — Slice 1 wording of the RS primary intent, outcome and process model (superseded by #27; history only). The 2.9.1 revisions are `update_record` patches: SCL keeps each record's previous digest and provenance.",
         "- **Relationships the book does not state** — listed above. The model may claim too much, or the book too little. That is the author's to decide, and no sentence was added to make the count complete. One was added to Ch 16 §5, where the dependence of corroboration on encounter was plain from the argument.",
