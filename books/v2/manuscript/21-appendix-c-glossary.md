@@ -146,7 +146,7 @@ Each term is used in this book in the single sense given here. The chapter in br
 
 **Maturing understanding, four marks of.** Constraining power, resilience, adaptability and discriminating power: a working framework for judging whether an inquiry is progressing, not a scorecard. (Ch 2)
 
-**Maturity (of a claim).** How far a claim has travelled through the author's review: author-adopted, author candidate, proposed, open, rejected, superseded. Kept separate from *status*, which says what kind of claim it is; neither says the claim is true. Introduced with the living publication policy in revision 2.9. (Ch 2; Appendix E.13)
+**Publication authority.** The author's direction that material be represented in the CBO IOMR model is authority to publish it in the book. This is distinct from *status*, which says what kind of claim it is and what limits belong to it. (Ch 2; Appendix E.13; E.17)
 
 **Memory (physical).** Past distinctions embodied in present relations so that they alter what is currently reachable, how likely it is, or how a thing responds. No separate memory substance is required. A working hypothesis. (Ch 6)
 

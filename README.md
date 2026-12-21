@@ -87,7 +87,7 @@ These programmes investigate **formal possibilities and their implications**. A 
 | **What the research programmes have and have not found** | [Research synthesis and its nulls, contrasts, questions and provenance](research-synthesis/generated/index.md) |
 | **The exploratory research methodology** | [Open-Thetical Research](research-methods/open-thetical-research.md) |
 
-The first edition of *Coherent Biblical Ontology* is retained as a [historical baseline](books/coherent-biblical-ontology-bachelors.md); the **second edition (revision 2.9.3, December 2026)** is the current book and the only maintained edition. Its chapter sources live in [`books/v2/manuscript/`](books/v2/manuscript/), and its assembled Markdown and validated EPUB are described in the [books guide](books/README.md).
+The first edition of *Coherent Biblical Ontology* is retained as a [historical baseline](books/coherent-biblical-ontology-bachelors.md); the **second edition (revision 2.9.4, December 2026)** is the current book and the only maintained edition. Its chapter sources live in [`books/v2/manuscript/`](books/v2/manuscript/), and its assembled Markdown and validated EPUB are described in the [books guide](books/README.md).
 
 ## Earlier work and repository history
 
