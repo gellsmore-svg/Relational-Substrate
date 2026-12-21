@@ -1,0 +1,33 @@
+{
+  "service": "fe09d756be392a8a5284615d0cc6a8f75478946f",
+  "review_base": "97fe478627903a1e77ff773db97d14da41f93cf6",
+  "operation_count": 589,
+  "darkness_correction": {
+    "input": "cbo295-darkness-ontology-input.json",
+    "source_ref": "b4fc83b803d1c189698532f7f667974409a6c93b",
+    "operations": 13,
+    "record_revisions": [
+      "proposition-rs-darkness-optical-absence",
+      "proposition-rs-darkness-created-condition",
+      "proposition-rs-darkness-hidden-state",
+      "proposition-rs-darkness-entity",
+      "proposition-rs-darkness-rest",
+      "proposition-rs-darkness-concealment",
+      "requirement-cbo-assumption-hygiene",
+      "requirement-cbo-symmetry",
+      "policy-cbo-fairness",
+      "requirement-rs-ai-assumption-discipline",
+      "requirement-cbo-living-model-coverage",
+      "requirement-cbo-constructive-purpose"
+    ]
+  },
+  "identity_conflicts": [],
+  "repaired_scratch_revision": "ec45a60e73f1ca622b330fe9b6046d97712ecdba4ebc86e851aa2d96540e735e",
+  "trusted_scratch_replay": "valid",
+  "proposal_revision": "97f7036aaf80bcbc7cf547777abc9c77ab5ad192054c62b5f6b50649bd7d176e",
+  "candidate_revision": "0c90afaf335f7c8e5e70a3089fba565176fbadd66792bc72acd972923cdfb9ff",
+  "validation": "valid",
+  "findings": [],
+  "semantic_transition_committed": false,
+  "author_direction": "darkness is ontologically real; corpus familiarity supplies no ontological privilege"
+}

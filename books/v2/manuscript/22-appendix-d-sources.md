@@ -122,7 +122,7 @@ Scripture is quoted from the King James Version throughout.
 - On the direction of metaphor in embodied cognition (knowing as seeing): G. Lakoff and M. Johnson, *Metaphors We Live By* (University of Chicago Press, 1980).
 - On participation in the divine nature in Eastern Christian theology (*theosis*): Athanasius, *On the Incarnation* 54; V. Lossky, *The Mystical Theology of the Eastern Church* (1944; English translation 1957).
 - On Genesis 1:3, an avenue noted by the author and not examined in this revision: the Vilna Gaon, *Aderet Eliyahu* on Genesis 1:3.
-- The privative account of darkness, as the absence of light, has a long history in Christian thought, associated especially with Augustine. Its relation to Ed's finding that the text treats darkness as more than a lack is not examined in this revision and is recorded as further work.
+- The privative account of darkness, as the absence of light, has a long history in Christian thought, associated especially with Augustine. Revision 2.9.5 treats it as a competing ontology rather than a default supplied by that history. It is assessed on the same evidential field as the author's positive account of ontologically real created darkness.
 
 **Chapters 16 to 18 and Appendix E.14 (revision 2.9.1).**
 
