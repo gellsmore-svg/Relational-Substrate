@@ -1,6 +1,6 @@
 # Amendment to the Before the Message skill: returning to what the reader has met before
 
-**Applies to:** the maintained `before-the-message` skill (`SKILL.md`). The installed copy at `~/.claude/skills/before-the-message/SKILL.md` is identical to the copy in the SCL repository at `.kiro/skills/before-the-message/SKILL.md`. Neither is maintained in this repository, so the amendment is proposed here for whoever maintains the skill to apply.
+**Applies to:** the `before-the-message` skill. **Applied on 21 December 2026** to the installed copy (`~/.claude/skills/before-the-message/SKILL.md`), to the SCL repository's `.kiro/skills/before-the-message/SKILL.md`, and to this repository's `.claude/skills/before-the-message/SKILL.md`, which now hold the amended text. This file remains the record of what changed and why.
 
 **Status:** proposal from the CBO shared-descriptors rewrite (brief in this PR). Evidence: `books/v2/analysis/shared-descriptors-editorial-pilot.md` on the manuscript branch, §2.5 and §6.
 

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: decompose-and-stop
+expected_outcome: |
+  Compact sentence split into observation, causal, generalisation and normative units with conditions/quantifiers preserved; primitive only after ≥3 low, distinct-lens rounds; primitives keep AB/UD; record validates; selection effect raised.

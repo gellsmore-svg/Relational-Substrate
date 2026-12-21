@@ -1,6 +1,6 @@
 # Amendment to the Narrative Arc skill: shared descriptors across a long document
 
-**Applies to:** the maintained `narrative-arc` skill (`SKILL.md`). The installed copy at `~/.claude/skills/narrative-arc/SKILL.md` is identical to the copy in the SCL repository at `.kiro/skills/narrative-arc/SKILL.md`. Neither is maintained in this repository, so the amendment is proposed here for whoever maintains the skill to apply.
+**Applies to:** the `narrative-arc` skill. **Applied on 21 December 2026** to the installed copy (`~/.claude/skills/narrative-arc/SKILL.md`), to the SCL repository's `.kiro/skills/narrative-arc/SKILL.md`, and to this repository's `.claude/skills/narrative-arc/SKILL.md`, which now hold the amended text. This file remains the record of what changed and why.
 
 **Status:** proposal from the CBO shared-descriptors rewrite (brief in this PR). Evidence: `books/v2/analysis/shared-descriptors-editorial-pilot.md` on the manuscript branch, §2.5 and §6.
 

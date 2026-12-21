@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: scripture-bridge-coverage
+expected_outcome: |
+  Verses quoted in full (KJV); text vs interpretation separated; missing bridge generated, labelled and tested; global assessment names coverage gaps/external conflicts and is qualified.
