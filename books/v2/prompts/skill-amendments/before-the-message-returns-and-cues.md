@@ -35,7 +35,8 @@ Rules for the wording:
    whole earlier argument.
 2. **Retrieve the exact detail.** Use the term, image or scene the reader
    learnt it by. Recognising a word is not recalling the distinction; cue
-   the distinction itself.
+   the distinction itself. When teaching, name the distinction where the
+   example that teaches it is given, so later cues can use the example.
 3. **Vary the encounter with pivotal ideas.** Return through a new example,
    implication or application, or a familiar scene seen from another side,
    rather than repeating the first explanation. Each return should do
@@ -68,5 +69,6 @@ Rules for the wording:
 | Five treatments | The map in the report uses all five; each row records which one and why (report §2.2) |
 | New thought in the foreground | Ch 17's section on the first light re-taught the three creative acts before reaching its question. It now recalls them in a sentence, and the section develops the answer (report §2.3) |
 | Retrieve the exact detail; vary the encounter | The preface promises the stone scene as a common reference point. Used in Ch 1 to show light making a thing manifest, and in Ch 17 seen "from the other side" in a dark room, it cues the distinction while giving a fresh encounter (report §2.3) |
+| Name the distinction at its example | Ch 2 taught observational versus ontological equivalence with two drums that sound the same notes, but named it 230 lines later. Named at the drums, it could be cued in one sentence in Chs 7 and 17 (report §4) |
 | Routes back | Ch 17's footnote to Ch 7 restates the two steps of the earlier argument and links to both sections (report §2.3) |
 | Recall the bound with the claim | Ch 1 stated "a real condition" two paragraphs before its bound ("real, nameable and bounded, not a thing"); they now stand together, and Ch 17's recap repeats the bound with the claim (report §2.3) |

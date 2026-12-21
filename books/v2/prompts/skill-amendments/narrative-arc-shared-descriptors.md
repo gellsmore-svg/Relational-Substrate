@@ -56,13 +56,18 @@ Look for these patterns; each has been the cause of real reader effort:
 3. **Revision notes in the reading path.** In a living document, refinements
    tend to be written at the first place a topic appears, with a note of when
    they were made. That puts the history in the reader's way. Move each
-   refinement to the use it modifies; leave the history to the change record.
+   refinement to the use it modifies; leave the history to the change record,
+   and the date or maturity to the passage's status line. Keep a history in
+   the text only where showing the change is itself the point.
 4. **Recap instead of reactivation.** A section that summarises earlier
    sections is not the same as one that brings back what *its own*
    inferences need. Derive a recap from the inferences that follow it, in the
    order they use them. This often exposes a dependency the old recap missed.
 5. **Equal emphasis.** Supporting material is given the same weight as the
    main advance, so the reader cannot see what is new.
+6. **Misdirected routes.** Forward pointers, cross-references and index or
+   glossary entries are routes too. Check that each names the place where the
+   work is actually done, and update them whenever a teaching moves.
 
 ### Plan routes back
 
@@ -118,4 +123,6 @@ several encounters; give each one a purpose.
 | Diagnostic 3 (revision notes) | Ch 1 carried a 2.9 revision note that placed the first light within "the first creative act" two sections before the creative acts were taught (report §2.1, item 1) |
 | Diagnostic 4 (recap vs reactivation) | Ch 17's recap omitted Ch 7, on which its last third depends; deriving the recap from the chapter's inferences found it (report §2.1, item 3) |
 | Routes back | Ch 17's concept 7 depends on Ch 7, nine chapters earlier; the main prose now carries the two steps and a linked footnote restates them (report §2.3) |
+| Diagnostic 6 (misdirected routes) | Ch 7 named Ch 18 for a question that Ch 17 takes up; the glossary's *Manifestation* entry did not cite the chapters that now teach it (report §6) |
+| Diagnostic 3, status line | Chs 6, 14 and 18 opened passages with revision dates ("The author refined this account in December 2026…"); the dates already stood in their status lines (report §3) |
 | Pinned phrases | The CBO register pins 105 phrases (70 for record meaning, 35 for relationships) to chapter files; the map listed them before Ch 1 was restructured, and none broke |
