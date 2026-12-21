@@ -939,10 +939,9 @@ Revision 2.9.3 is editorial. The author asked for the book to be explained with 
 - *Dates kept to status lines.* Chapters 6, 14 and 18 no longer open passages with the date of a revision. The dates remain in the status and maturity lines.
 - *Routes corrected.* One pointer in Chapter 7 named Chapter 18 for a question that Chapter 17 takes up; it now names both. The glossary entry for *manifestation* lists the chapters that teach it.
 
-**Decided by the author.** The footnote in Chapter 17, the first in the book, is kept (21 December 2026). It gives the exact sections of Chapter 7, with links, for a reader who wants the earlier argument back.
+**Decided by the author.** The footnote in Chapter 17, the first in the book, is kept (21 December 2026). It gives the exact sections of Chapter 7, with links, for a reader who wants the earlier argument back. The Ed project is named in Chapter 1, where its study of the Hebrew word for darkness is first used, as well as in Chapter 17, which reports it (21 December 2026).
 
 **Decisions open for the author.**
 
 1. John 3:19–21 is quoted in full in Chapters 13, 16 and 17. All three quotations are kept. Whether Chapters 16 and 17 should refer back to Chapter 13 instead is open.
-2. Chapter 1 credits "an independent study of every verse with the Hebrew word for darkness", and Chapter 17 names the Ed project. Whether Ed should be named in Chapter 1 is open.
-3. Two passages keep a revision history in the text on purpose, because they show the method at work: Chapter 16's reconciliation with Romans 10, and Chapter 17's "How this book's own reading changed". Whether they should stay in the main text is open.
+2. Two passages keep a revision history in the text on purpose, because they show the method at work: Chapter 16's reconciliation with Romans 10, and Chapter 17's "How this book's own reading changed". Whether they should stay in the main text is open.
