@@ -924,3 +924,24 @@ The book reads this as not belonging to the present, physical creation, and not 
 **Independent evidence: Ed.** Ed keeps the word study of *alēthinos*: it read all 25 New Testament verses that use the word, and the word alone does not mark a heavenly original. Ed also keeps the searches and the wording behind the two positions above. No person has yet reviewed them (Ed revision `ec58bb0`).
 
 **Not adopted, in addition to E.14.** Any claim that the whole spiritual realm is uncreated. Any claim that heaven, a spiritual creature or a human soul is divine by nature. Any claim that moral truth is a created thing, or a reality independent of God.
+
+## E.16 Explaining each distinction where it is needed (recorded in revision 2.9.3)
+
+Revision 2.9.3 is editorial. The author asked for the book to be explained with the least effort its reader needs to follow and assess the argument, and for each idea the book uses more than once to be traced from where it is first taught to every later use. The method, the map of those ideas and every change are in `analysis/shared-descriptors-editorial-pilot.md`; the commands and results are in `analysis/v2.9.3-revision-record.md`.
+
+**Nothing in this appendix changed.** No claim, status, maturity, citation or quotation of Scripture was altered, added or removed. The project's model is unchanged, and the model-to-manuscript register of revision 2.9.2 remains current.
+
+**What changed for the reader.**
+
+- *Explained where it is first needed.* Chapter 1 now gives the limit of its reading of darkness ("real, nameable and bounded", not a thing) where the reading is first drawn, and explains the light of the first day, with the two senses of *manifestation*, only after the three creative acts have been introduced. A note that anticipated Chapter 17 was removed. Chapter 2 names the difference between observational and ontological equivalence where its example, the two drums, is given.
+- *Brought back where a later chapter depends on it.* Chapter 17 opens by recalling the four earlier distinctions it uses, including Chapter 7's account of manifestation, and gives a footnote with links back to Chapter 7. Chapters 6, 7, 10, 14 and 17 recall the earlier passage they rely on by name. Where a reminder states a claim, it states it with its limit and status.
+- *Not anticipated before it is argued.* Chapter 14 no longer states Chapter 17's conclusion about darkness in advance.
+- *Dates kept to status lines.* Chapters 6, 14 and 18 no longer open passages with the date of a revision. The dates remain in the status and maturity lines.
+- *Routes corrected.* One pointer in Chapter 7 named Chapter 18 for a question that Chapter 17 takes up; it now names both. The glossary entry for *manifestation* lists the chapters that teach it.
+
+**Decisions open for the author.**
+
+1. John 3:19–21 is quoted in full in Chapters 13, 16 and 17. All three quotations are kept. Whether Chapters 16 and 17 should refer back to Chapter 13 instead is open.
+2. Chapter 1 credits "an independent study of every verse with the Hebrew word for darkness", and Chapter 17 names the Ed project. Whether Ed should be named in Chapter 1 is open.
+3. The footnote in Chapter 17 is the first in the book. Whether to keep it or turn it into a cross-reference is open.
+4. Two passages keep a revision history in the text on purpose, because they show the method at work: Chapter 16's reconciliation with Romans 10, and Chapter 17's "How this book's own reading changed". Whether they should stay in the main text is open.

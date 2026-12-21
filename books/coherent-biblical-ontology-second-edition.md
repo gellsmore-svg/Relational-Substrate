@@ -4,7 +4,7 @@
 
 *A Scripture-first account of a relational creation: how physical order, life, persons, corruption and restoration belong to one world without collapsing into one kind of thing.*
 
-Second edition, revision 2.9.2, December 2026. Companion volumes: *The Relational Substrate* (technical), *A Coherent World* (general), *How to Hug the Right Tree* (devotional).
+Second edition, revision 2.9.3, December 2026. Companion volumes: *The Relational Substrate* (technical), *A Coherent World* (general), *How to Hug the Right Tree* (devotional).
 
 ---
 
@@ -37,9 +37,9 @@ We know created reality from inside it, through what becomes consequential to us
 
 The book is written for an intelligent reader with no specialist training in physics, philosophy or theology who is willing to think carefully. Each technical term is explained where it is first needed. The opening chapter introduces one ordinary scene, seeing a stone in daylight, which returns throughout as a common reference point.
 
-This is revision 2.9.2 of the second edition, which is the only maintained edition of the book. The first edition rested on specific mechanisms that later work did not support. The second rebuilds the book on more foundational ideas, and Appendix B records what changed and why. The research behind the book is the work of one author, carried out with extensive computational and AI-assisted exploration. Its records are public, and Appendix B notes what they do and do not show.
+This is revision 2.9.3 of the second edition, which is the only maintained edition of the book. The first edition rested on specific mechanisms that later work did not support. The second rebuilds the book on more foundational ideas, and Appendix B records what changed and why. The research behind the book is the work of one author, carried out with extensive computational and AI-assisted exploration. Its records are public, and Appendix B notes what they do and do not show.
 
-Revision 2.9 is the first written under the author's living publication policy. The book is a living representation of the current understanding, not a collection of finally approved propositions. It therefore includes proposals the author has made but not yet reviewed in their exact wording, contested readings and open questions, each with its status and its *maturity* (how far it has travelled through review) visible, and rejected readings as rejected. Inclusion is not adoption, and Chapter 2 explains the labels. The revision adds two chapters. Chapter 16 follows God's stated purpose for his people, conformity to the image of his Son, from creation through transformation to glory, and asks how transformed lives bear witness. Chapter 17 examines light and darkness across their physical, epistemic, moral and divine senses, and the relation between created light and the light of the knowledge of the glory of God. The closing chapter is now Chapter 18. Appendix E.13 records every new entry, and the project's model-to-manuscript register traces each to its source. Revision 2.9.1 follows the author's written review of 2.9: it sharpens both new chapters where 2.9 had represented the author's meaning imprecisely, and Appendix E.14 records what changed. Revision 2.9.2 follows a review of the whole book. It separates five senses of the word *spiritual* that earlier revisions had run together, gives every quoted verse in full, and corrects one sentence about innocence. Appendix E.15 records it.
+Revision 2.9 is the first written under the author's living publication policy. The book is a living representation of the current understanding, not a collection of finally approved propositions. It therefore includes proposals the author has made but not yet reviewed in their exact wording, contested readings and open questions, each with its status and its *maturity* (how far it has travelled through review) visible, and rejected readings as rejected. Inclusion is not adoption, and Chapter 2 explains the labels. The revision adds two chapters. Chapter 16 follows God's stated purpose for his people, conformity to the image of his Son, from creation through transformation to glory, and asks how transformed lives bear witness. Chapter 17 examines light and darkness across their physical, epistemic, moral and divine senses, and the relation between created light and the light of the knowledge of the glory of God. The closing chapter is now Chapter 18. Appendix E.13 records every new entry, and the project's model-to-manuscript register traces each to its source. Revision 2.9.1 follows the author's written review of 2.9: it sharpens both new chapters where 2.9 had represented the author's meaning imprecisely, and Appendix E.14 records what changed. Revision 2.9.2 follows a review of the whole book. It separates five senses of the word *spiritual* that earlier revisions had run together, gives every quoted verse in full, and corrects one sentence about innocence. Appendix E.15 records it. Revision 2.9.3 is editorial and changes no claim. It explains each distinction where the reader first needs it, brings it back where a later chapter depends on it, and removes notes that anticipated later chapters. Appendix E.16 records it.
 
 A free electronic edition of this book is available, offered as an open intellectual contribution to encourage reading, sharing and honest discussion. Updated versions and related materials can be found through the project website at <https://relational-substrate.blogspot.com/> and the public research repository at <https://github.com/gellsmore-svg/Relational-Substrate>.
 
@@ -5244,3 +5244,24 @@ The book reads this as not belonging to the present, physical creation, and not 
 **Independent evidence: Ed.** Ed keeps the word study of *alēthinos*: it read all 25 New Testament verses that use the word, and the word alone does not mark a heavenly original. Ed also keeps the searches and the wording behind the two positions above. No person has yet reviewed them (Ed revision `ec58bb0`).
 
 **Not adopted, in addition to E.14.** Any claim that the whole spiritual realm is uncreated. Any claim that heaven, a spiritual creature or a human soul is divine by nature. Any claim that moral truth is a created thing, or a reality independent of God.
+
+## E.16 Explaining each distinction where it is needed (recorded in revision 2.9.3)
+
+Revision 2.9.3 is editorial. The author asked for the book to be explained with the least effort its reader needs to follow and assess the argument, and for each idea the book uses more than once to be traced from where it is first taught to every later use. The method, the map of those ideas and every change are in `analysis/shared-descriptors-editorial-pilot.md`; the commands and results are in `analysis/v2.9.3-revision-record.md`.
+
+**Nothing in this appendix changed.** No claim, status, maturity, citation or quotation of Scripture was altered, added or removed. The project's model is unchanged, and the model-to-manuscript register of revision 2.9.2 remains current.
+
+**What changed for the reader.**
+
+- *Explained where it is first needed.* Chapter 1 now gives the limit of its reading of darkness ("real, nameable and bounded", not a thing) where the reading is first drawn, and explains the light of the first day, with the two senses of *manifestation*, only after the three creative acts have been introduced. A note that anticipated Chapter 17 was removed. Chapter 2 names the difference between observational and ontological equivalence where its example, the two drums, is given.
+- *Brought back where a later chapter depends on it.* Chapter 17 opens by recalling the four earlier distinctions it uses, including Chapter 7's account of manifestation, and gives a footnote with links back to Chapter 7. Chapters 6, 7, 10, 14 and 17 recall the earlier passage they rely on by name. Where a reminder states a claim, it states it with its limit and status.
+- *Not anticipated before it is argued.* Chapter 14 no longer states Chapter 17's conclusion about darkness in advance.
+- *Dates kept to status lines.* Chapters 6, 14 and 18 no longer open passages with the date of a revision. The dates remain in the status and maturity lines.
+- *Routes corrected.* One pointer in Chapter 7 named Chapter 18 for a question that Chapter 17 takes up; it now names both. The glossary entry for *manifestation* lists the chapters that teach it.
+
+**Decisions open for the author.**
+
+1. John 3:19–21 is quoted in full in Chapters 13, 16 and 17. All three quotations are kept. Whether Chapters 16 and 17 should refer back to Chapter 13 instead is open.
+2. Chapter 1 credits "an independent study of every verse with the Hebrew word for darkness", and Chapter 17 names the Ed project. Whether Ed should be named in Chapter 1 is open.
+3. The footnote in Chapter 17 is the first in the book. Whether to keep it or turn it into a cross-reference is open.
+4. Two passages keep a revision history in the text on purpose, because they show the method at work: Chapter 16's reconciliation with Romans 10, and Chapter 17's "How this book's own reading changed". Whether they should stay in the main text is open.
