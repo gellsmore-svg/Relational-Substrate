@@ -88,7 +88,7 @@ On the relational proposal, mathematics works because created order is structure
 > `Knowest thou the ordinances of heaven? canst thou set the dominion thereof in the earth?`
 > *Job 38:33*
 
-> `For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made, even his eternal power and Godhead.`
+> `For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made, even his eternal power and Godhead; so that they are without excuse:`
 > *Romans 1:20*
 
 Creation is intelligible: it can be "understood by the things that are made". Its ordinances can be known, though not commanded. This is the ground of science, and it is why science can be trusted within its domain. Scripture does not tell us the Navier–Stokes equations. It tells us why a world in which such equations hold, and in which human minds can find them, is exactly what one should expect of a creation made through the Word.

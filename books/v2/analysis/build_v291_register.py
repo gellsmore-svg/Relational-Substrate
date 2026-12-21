@@ -1,4 +1,6 @@
-"""Build the revision 2.9.1 model-to-manuscript register (books/v2/analysis/v2.9.1-model-to-manuscript-register.md).
+"""HISTORY: describes the manuscript at 865322c and does not pass on a later one. Current: build_v292_register.py.
+
+Build the revision 2.9.1 model-to-manuscript register (books/v2/analysis/v2.9.1-model-to-manuscript-register.md).
 
 Inputs (all in this repository):
 - v2.9.1-living-view-inventory.json: the 554 operations validated by

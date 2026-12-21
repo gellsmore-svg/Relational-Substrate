@@ -78,7 +78,7 @@ They are not exclusive: the tabernacle is both typology and designed representat
 > `I knew a man in Christ above fourteen years ago, (whether in the body, I cannot tell; or whether out of the body, I cannot tell: God knoweth;) such an one caught up to the third heaven. And I knew such a man, (whether in the body, or out of the body, I cannot tell: God knoweth;) How that he was caught up into paradise, and heard unspeakable words, which it is not lawful for a man to utter.`
 > *2 Corinthians 12:2-4*
 
-In the author's developing framework the third heaven, "paradise", is God's heavenly dwelling: the "heaven itself" Christ entered "to appear in the presence of God for us" (Hebrews 9:24). Paul gives no enumeration of heavens, so this is an interpretation under investigation. And no heaven contains God: "the heaven and heaven of heavens cannot contain thee" (1 Kings 8:27). The substrate is never identified with heaven or the spiritual order. **Status:** working definition (the referents); interpretation (the third heaven). **Maturity:** proposed.
+In the author's developing framework the third heaven, "paradise", is God's heavenly dwelling: the "heaven itself" Christ entered "to appear in the presence of God for us" (Hebrews 9:24). Paul's "third" does count the heavens, and implies at least two others, but he does not identify them or say outright that the third is God's dwelling, so this is an interpretation under investigation. And no heaven contains God: "the heaven and heaven of heavens cannot contain thee" (1 Kings 8:27). The substrate is never identified with heaven or the spiritual order. **Status:** working definition (the referents); interpretation (the third heaven). **Maturity:** proposed.
 
 The author considers light and the tabernacle possible examples of a much wider relationship between created realities and prior heavenly realities: Scripture may use an earthly thing to communicate a heavenly one *because* the earthly thing was constituted to correspond. This is an open **research programme**, investigated case by case for direction, nature, purpose, warrant and referent, not a universal claim. Scripture offers candidates: the true bread (John 6:32), and marriage, "a great mystery: but I speak concerning Christ and the church" (Ephesians 5:32). **Status:** RS working hypothesis (programme). **Maturity:** proposed.
 
@@ -155,7 +155,7 @@ Third:
 > `If I say, Surely the darkness shall cover me; even the night shall be light about me. Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.`
 > *Psalm 139:11-12*
 
-Darkness is darkness *for creatures*: a limit on what they can see and reach, not on God. That fits the fifth candidate closely.
+Darkness is darkness *for creatures*: a limit on what they can see and reach, not on God. That fits concept 6 closely.
 
 Fourth, ordinary night: "Thou makest darkness, and it is night: wherein all the beasts of the forest do creep forth" (Psalm 104:20). Neither evil nor holy covering; any account that makes darkness evil as such fails here.
 

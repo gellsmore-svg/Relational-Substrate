@@ -49,7 +49,7 @@ This distinction is a clear example of Scripture shaping ontology. Philosophy wo
 
 Scripture uses a consistent vocabulary for the inner life of a human person, the soul and the spirit, which is neither identical with the body nor detachable from it in this life:
 
-> `For what man knoweth the things of a man, save the spirit of man which is in him?`
+> `For what man knoweth the things of a man, save the spirit of man which is in him? even so the things of God knoweth no man, but the Spirit of God.`
 > *1 Corinthians 2:11*
 
 > `The spirit of man is the candle of the LORD, searching all the inward parts of the belly.`

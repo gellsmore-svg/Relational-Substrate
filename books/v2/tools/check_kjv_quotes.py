@@ -4,7 +4,8 @@ Usage: python3 -I books/v2/tools/check_kjv_quotes.py /path/to/pg10.txt [manuscri
 The KJV text is Project Gutenberg eBook #10 (public domain), supplied by the caller and not
 bundled. Comparison ignores case, punctuation and apostrophe style. A quote is EXACT if it equals
 the cited range, PARTIAL if it is a contiguous part of it, ELIDED if it is split at "..." and every
-piece is a contiguous part of the range in order, and MISMATCH otherwise.
+piece is a contiguous part of the range in order, and MISMATCH otherwise. Anything but EXACT fails:
+the book quotes whole verses (revision 2.9.2). Add -v to see PARTIAL and ELIDED quotes.
 """
 import re, sys
 from pathlib import Path
@@ -88,7 +89,7 @@ def main():
                     print(f"{kind} {Path(f).name}:{n} {ref}\n  ms : {' '.join(buf)[:300]}\n  kjv: {(text or '')[:300]}")
             buf = [] if not q else buf
     print(stats)
-    return 1 if stats["MISMATCH"] else 0
+    return 1 if any(n for kind, n in stats.items() if kind != "EXACT") else 0
 
 if __name__ == "__main__":
     sys.exit(main())

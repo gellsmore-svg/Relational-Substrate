@@ -106,21 +106,31 @@ Creation, then, is not one flat category in which everything is the same sort of
 > `And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.`
 > *Genesis 2:7*
 
-Dust, breath and living soul: a body formed from the same material as the rest of creation, life imparted by God, and a living person who is more than the dust and yet not separable from it in this life. Chapter 12 will return to this verse at length. For now the point is simpler. Scripture distinguishes kinds of reality, which the book will call **categories**. The material is one category. The living is another, built on the material but not reducible to it. The personal is another. The spiritual is another. And God is not a category within creation at all, but its Creator.
+Dust, breath and living soul: a body formed from the same material as the rest of creation, life imparted by God, and a living person who is more than the dust and yet not separable from it in this life. Chapter 12 will return to this verse at length. For now the point is simpler. Scripture distinguishes kinds of reality, which the book will call **categories**. The material is one category. The living is another, built on the material but not reducible to it. The personal is another. The spiritual, in the sense of created spiritual life, is another. And God is not a category within creation at all, but its Creator.
 
 Categories and creative acts are not the same list, and it helps to see why.
 
 There are more kinds of reality than there are creative acts. Plants are a clear example. They are living things, yet Genesis brings them forth with no *bara*: "Let the earth bring forth grass, the herb yielding seed" (Genesis 1:11-12). So life itself, in the sense that plants share with animals, is not one of the three places where the text says God *created*. Genesis also separates the creatures "wherein there is life" from "every green herb" given to them for food (Genesis 1:30); the Hebrew phrase there, *nephesh hayyah*, "living creature", is first used of the creatures of 1:20-21.
 
-The moral and spiritual orders show the difference from the other side. They are not the product of any of the three acts at all. On the author's premise they are prior to the material creation in being and purpose: the material order depends on them and, by design, represents them (Appendix E). The three acts say where new capability enters the created order. The categories say what kinds of reality there are. Chapters 10 and 11 show how the two fit together.
+The word *spiritual* needs particular care, because it is used of several different things, and only some of them are created. This book keeps five apart:
+
+1. **God's own being.** "God is a Spirit" (John 4:24). He is uncreated, and he is not a category within creation.
+2. **Moral truth and purpose.** What is good, and what creation is for, are grounded in God: in who he is and in what he intends. They are not things he made alongside other things, and they are not a realm that exists beside him.
+3. **The heavenly realm.** Heaven and its hosts are created: "thou hast made heaven, the heaven of heavens, with all their host" (Nehemiah 9:6).
+4. **Spiritual creatures and human persons.** Angels are creatures. So are men and women, soul as well as body.
+5. **God's own work in persons.** When the Spirit gives new birth or renews a heart, God himself is acting. The act is his. The person in whom he acts remains a creature, and the new life is given, not divine by nature.
+
+The line between Creator and creature runs through this list, and it is never blurred. The first is the Creator. The second is grounded in him. The third and fourth are creatures. The fifth is the Creator at work in a creature. So the book will not speak of "the spiritual order" as though it were one thing, created or uncreated. It says which of the five it means.
+
+The categories differ from the creative acts here too. None of the three acts brought moral truth into being. On the author's premise, God is prior in being to everything he made, and the moral truth and purpose grounded in him are prior in purpose to the material creation. The material order depends on God and, by design, shows something of him and of what he intends (Appendix E). The same is not said of heaven, of angels or of souls, which are creatures as truly as stones are. The three acts say where new capability enters the created order. The categories say what kinds of reality there are. Chapters 10 and 11 show how the two fit together.
 
 Categories matter because the argument of this book has a particular risk. It will claim that physical reality is relational at its foundation, and later that relation also runs through life, persons, morality and redemption. A careless reader, or a careless author, could slide from "relation appears everywhere" to "everything is the same kind of thing". That slide would be a serious error, and Scripture itself shows why.
 
 ## The same word is not the same thing
 
-Consider light. In Genesis 1:3 God says, "Let there be light", and there is created light. In the Gospel of John, Christ says:
+Consider light. In Genesis 1:3 God says, "Let there be light", and there is created light. In the Gospel of John, Christ speaks of himself as light:
 
-> `I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.`
+> `Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.`
 > *John 8:12*
 
 And John's first letter says:
@@ -135,11 +145,11 @@ This is the distinction the whole book depends on, and it deserves a name. A **s
 Likeness of form is not the only way different kinds of reality are joined, though, and the book needs to say which joining it means at each point. Four relations are kept apart, and later chapters will refer back to them.
 
 - A **structural analogy** is a likeness of form between different kinds, as between created light and Christ's making-manifest. Each is really what it is, and they resemble each other in shape.
-- A **representation** is a created form that, by design, shows something of the spiritual order. Paul says that the invisible things of God "are clearly seen, being understood by the things that are made" (Romans 1:20). That is more than resemblance. Creation was made to disclose, and it instructs without being conscious of doing so, rather as a well-made map shows a country without knowing anything about it.
+- A **representation** is a created form that, by design, shows something of a reality beyond itself: of God and his purpose, or of heavenly things. Paul says that the invisible things of God "are clearly seen, being understood by the things that are made" (Romans 1:20). That is more than resemblance. Creation was made to disclose, and it instructs without being conscious of doing so, rather as a well-made map shows a country without knowing anything about it.
 - A **causal connection** holds within one human person, between an embodied act and its moral reality. A lie is spoken with a tongue, and it is also a wrong. The two are connected, since the wrong is done by means of the speaking, and they are not the same thing, since the movement of a tongue is not in itself a wrong.
 - **Ontological identity** would be sameness of kind across categories. The book rejects it.
 
-Whenever a later chapter links one category to another, it says which of these it means. Chapter 17 refines the list to six, separating linguistic metaphor and typology from the others, and distinguishing a general representation of the spiritual order by all creation (Romans 1:20) from a specific designed pattern such as the tabernacle (Hebrews 8:5). It also distinguishes the direction of language, in which familiar physical light is used to speak of spiritual illumination, from the direction of being, in which created light may have been made to represent a spiritual reality prior to it.
+Whenever a later chapter links one category to another, it says which of these it means. Chapter 17 refines the list to six, separating linguistic metaphor and typology from the others, and distinguishing the general disclosure of God by all creation (Romans 1:20) from a specific designed pattern such as the tabernacle (Hebrews 8:5). It also distinguishes the direction of language, in which familiar physical light is used to speak of spiritual illumination, from the direction of being, in which created light may have been made to represent a reality prior to it.
 
 ## What Scripture leaves open, and what it rules out
 
@@ -150,9 +160,9 @@ At the same time, Scripture leaves a great deal open. It does not tell us how el
 > `It is the glory of God to conceal a thing: but the honour of kings is to search out a matter.`
 > *Proverbs 25:2*
 
-Some of Scripture's language provokes questions without answering them. The prophet speaks of the One
+Some of Scripture's language provokes questions without answering them. The prophet says of God:
 
-> `that stretcheth out the heavens as a curtain, and spreadeth them out as a tent to dwell in.`
+> `It is he that sitteth upon the circle of the earth, and the inhabitants thereof are as grasshoppers; that stretcheth out the heavens as a curtain, and spreadeth them out as a tent to dwell in:`
 > *Isaiah 40:22*
 
 Language like this sits uneasily with the habit of imagining space as an empty container that simply exists, and it invites the question of what extension itself is. It does not supply a geometry for the deep order of creation, and this book does not extract one from it. Scripture constrains and provokes.

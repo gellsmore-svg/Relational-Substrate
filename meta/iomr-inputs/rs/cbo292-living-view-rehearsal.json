@@ -1,0 +1,68 @@
+{
+  "service": "5823304",
+  "review_base": "97fe478627903a1e77ff773db97d14da41f93cf6",
+  "overlays": {
+    "m27_m28_combined": {
+      "script_commit": "3bc70fe688015cd3dfc59dfd01a1dedaf28da625",
+      "operations": 453
+    },
+    "epistemic_boundary_rs30": {
+      "branch_head": "4c9c68a31a9132ce74d0c05c4d85be67fafd7017",
+      "operations": 2
+    },
+    "divine_intent_rs31": {
+      "commit": "19232ed63d6980ffbe6630ddd5db2b4831d59ca0",
+      "operations": 49
+    },
+    "author_refinement_cbo291": {
+      "input": "cbo291-author-refinement-candidate-input.json",
+      "source_ref": "78245854dd0a69f8c801b990eddf71e9267e6fa1",
+      "operations": 50,
+      "record_revisions": [
+        "proposition-rs-witness-foundation",
+        "proposition-rs-ontological-recognition",
+        "proposition-rs-darkness-hidden-state",
+        "proposition-rs-darkness-entity",
+        "proposition-rs-darkness-rest",
+        "proposition-rs-darkness-concealment",
+        "proposition-rs-manifestation-interface",
+        "proposition-rs-endurance-chain",
+        "proposition-rs-endurance-reception",
+        "proposition-rs-representation-direction",
+        "proposition-rs-light-representation",
+        "proposition-rs-creation-light-heart",
+        "proposition-rs-ontological-healing"
+      ]
+    },
+    "corrections_cbo292": {
+      "input": "cbo292-corrective-candidate-input.json",
+      "source_ref": "450ca0652124b4f2a4d8f2836a3a0269664c766a",
+      "operations": 15,
+      "record_revisions": [
+        "proposition-cbo-e-061",
+        "proposition-rs-heavenly-referents",
+        "proposition-rs-manifestation-interface",
+        "requirement-cbo-pinned-input",
+        "requirement-cbo-sync",
+        "requirement-cbo-living-model-coverage"
+      ]
+    }
+  },
+  "operation_count": 569,
+  "identity_conflicts": [],
+  "amendments": "cbo29-living-view-amendments.json (2.9, unchanged)",
+  "refused_legacy_views": [
+    "realisation-book",
+    "realisation-delivery",
+    "realisation-research",
+    "realisation-verification"
+  ],
+  "repaired_scratch_revision": "ec45a60e73f1ca622b330fe9b6046d97712ecdba4ebc86e851aa2d96540e735e",
+  "trusted_scratch_replay": "valid",
+  "proposal_revision": "0cc412c6dd277edfaba9d757123c98620f80b1d72d87b9b1ee645e7ed9562ff0",
+  "candidate_revision": "ea57da72082daab0b4574e853714cb09ddf94364040943bc5b654a249ae69a89",
+  "validation": "valid",
+  "findings": [],
+  "approval_verified_for_candidate": false,
+  "semantic_approval_recorded": false
+}

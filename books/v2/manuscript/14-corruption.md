@@ -50,9 +50,9 @@ The framework of Chapter 11 sharpens one question about that position without an
 
 One consequence holds on every reading of the mechanism. The subjection of creation is God's act, and God's acts are not corrupt. Corruption, as the previous section described it, is parasitic: a distortion with no being of its own. The futility to which creation was subjected is a judgment, coherent and purposed, and given "in hope". Corruption suffered in the higher orders of creation does not mean that its primitive order has become incoherent. And the intention of Chapter 1 still looks forward. A judgment given in hope is ordered toward a restoration not yet seen. In the same scene as the curse comes the word about the woman's seed (Genesis 3:15), which Christian tradition has long read as the first promise of the gospel. The comprehensive intention is not abandoned at the Fall. Chapter 15 asks how it is fulfilled.
 
-Nor does every suffering follow from the sufferer's own sin. Asked whose sin had made a man blind, Jesus answered:
+Nor does every suffering follow from the sufferer's own sin. The disciples asked Jesus whose sin had made a man blind, the man's or his parents':
 
-> `Neither hath this man sinned, nor his parents: but that the works of God should be made manifest in him.`
+> `Jesus answered, Neither hath this man sinned, nor his parents: but that the works of God should be made manifest in him.`
 > *John 9:3*
 
 Creation's subjection is the condition of all. It is not a ledger of each.

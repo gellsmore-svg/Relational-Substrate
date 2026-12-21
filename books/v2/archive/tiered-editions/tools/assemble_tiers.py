@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Assemble the tiered editions from books/v2/tiers/<tier>/*.md.
+"""RETIRED with the tiered editions (issue #35); kept as a record and not runnable from here.
+
+Assemble the tiered editions from books/v2/tiers/<tier>/*.md.
 
 Each tier's chapter files are its editable sources; the assembled file
 books/coherent-biblical-ontology-<tier>.md is the published manuscript and

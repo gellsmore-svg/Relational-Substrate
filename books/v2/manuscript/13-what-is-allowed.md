@@ -108,7 +108,7 @@ Opportunity in this sense is relative to the person. A nanosecond is no occasion
 
 An athlete's two minutes of competition rest on months of preparation, and what she can do in them is the fruit of what she did before. Earlier choices change capacity, disposition and which options are even visible when the moment comes. They condition what follows without deciding it. A moral life is a trajectory in which much is open and nothing begins from nowhere. In this chapter's terms, preparation changes operational admissibility, what is within a person's power. Responsibility follows the same shape:
 
-> `For unto whomsoever much is given, of him shall be much required: and to whom men have committed much, of him they will ask the more.`
+> `But he that knew not, and did commit things worthy of stripes, shall be beaten with few stripes. For unto whomsoever much is given, of him shall be much required: and to whom men have committed much, of him they will ask the more.`
 > *Luke 12:48*
 
 More is asked of those given more, in gifts, opportunities and formation. That is a difference of responsibility, not of worth.

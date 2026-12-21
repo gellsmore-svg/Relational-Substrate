@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Generate front covers for the tiered editions as editable SVG.
+"""RETIRED with the tiered editions (issue #35); kept as a record and not runnable from here.
+
+Generate front covers for the tiered editions as editable SVG.
 
 Reuses the second-edition artwork (morning light, a field of relations, the
 stone) with a different seed per tier, so each edition is recognisably part

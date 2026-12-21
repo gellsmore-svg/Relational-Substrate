@@ -56,8 +56,8 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 1,
-    "transitive_dependents": 135,
-    "betweenness": 0.0095,
+    "transitive_dependents": 136,
+    "betweenness": 0.0097,
     "cross_domain_reach": 3,
     "rank_sum": 235,
     "rank": 41
@@ -77,6 +77,7 @@
     "anticipatory-coherence",
     "category",
     "purpose-upstream",
+    "spiritual-senses",
     "substrate",
     "true-logic"
    ],
@@ -107,8 +108,8 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 2,
-    "transitive_dependents": 129,
-    "betweenness": 0.0395,
+    "transitive_dependents": 130,
+    "betweenness": 0.0396,
     "cross_domain_reach": 3,
     "rank_sum": 179,
     "rank": 20
@@ -151,9 +152,9 @@
    "metrics": {
     "prerequisite_depth": 2,
     "transitive_dependents": 37,
-    "betweenness": 0.0247,
+    "betweenness": 0.0244,
     "cross_domain_reach": 3,
-    "rank_sum": 215,
+    "rank_sum": 216,
     "rank": 31
    }
   },
@@ -192,10 +193,10 @@
    "metrics": {
     "prerequisite_depth": 3,
     "transitive_dependents": 2,
-    "betweenness": 0.0071,
+    "betweenness": 0.007,
     "cross_domain_reach": 3,
-    "rank_sum": 317,
-    "rank": 75
+    "rank_sum": 321,
+    "rank": 78
    }
   },
   {
@@ -229,9 +230,9 @@
    "metrics": {
     "prerequisite_depth": 1,
     "transitive_dependents": 133,
-    "betweenness": 0.0019,
+    "betweenness": 0.002,
     "cross_domain_reach": 1,
-    "rank_sum": 389,
+    "rank_sum": 392,
     "rank": 108
    }
   },
@@ -269,7 +270,7 @@
     "transitive_dependents": 131,
     "betweenness": 0.0022,
     "cross_domain_reach": 1,
-    "rank_sum": 382,
+    "rank_sum": 385,
     "rank": 105
    }
   },
@@ -316,10 +317,10 @@
    "metrics": {
     "prerequisite_depth": 3,
     "transitive_dependents": 26,
-    "betweenness": 0.0704,
+    "betweenness": 0.0697,
     "cross_domain_reach": 3,
-    "rank_sum": 189,
-    "rank": 23
+    "rank_sum": 190,
+    "rank": 24
    }
   },
   {
@@ -357,7 +358,7 @@
     "transitive_dependents": 115,
     "betweenness": 0.0012,
     "cross_domain_reach": 2,
-    "rank_sum": 304,
+    "rank_sum": 306,
     "rank": 67
    }
   },
@@ -396,7 +397,7 @@
     "transitive_dependents": 6,
     "betweenness": 0.0031,
     "cross_domain_reach": 1,
-    "rank_sum": 416,
+    "rank_sum": 418,
     "rank": 121
    }
   },
@@ -434,10 +435,10 @@
    "metrics": {
     "prerequisite_depth": 1,
     "transitive_dependents": 33,
-    "betweenness": 0.0266,
+    "betweenness": 0.0263,
     "cross_domain_reach": 1,
-    "rank_sum": 331,
-    "rank": 85
+    "rank_sum": 334,
+    "rank": 86
    }
   },
   {
@@ -471,9 +472,9 @@
    "metrics": {
     "prerequisite_depth": 2,
     "transitive_dependents": 18,
-    "betweenness": 0.004,
+    "betweenness": 0.0039,
     "cross_domain_reach": 1,
-    "rank_sum": 405,
+    "rank_sum": 409,
     "rank": 116
    }
   },
@@ -510,8 +511,8 @@
     "transitive_dependents": 17,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 441,
-    "rank": 140
+    "rank_sum": 444,
+    "rank": 141
    }
   },
   {
@@ -554,7 +555,7 @@
    "metrics": {
     "prerequisite_depth": 6,
     "transitive_dependents": 16,
-    "betweenness": 0.145,
+    "betweenness": 0.1438,
     "cross_domain_reach": 3,
     "rank_sum": 170,
     "rank": 16
@@ -596,9 +597,9 @@
    "metrics": {
     "prerequisite_depth": 2,
     "transitive_dependents": 13,
-    "betweenness": 0.0628,
+    "betweenness": 0.0619,
     "cross_domain_reach": 3,
-    "rank_sum": 217,
+    "rank_sum": 218,
     "rank": 32
    }
   },
@@ -638,9 +639,9 @@
    "metrics": {
     "prerequisite_depth": 3,
     "transitive_dependents": 2,
-    "betweenness": 0.0234,
+    "betweenness": 0.0232,
     "cross_domain_reach": 2,
-    "rank_sum": 303,
+    "rank_sum": 305,
     "rank": 66
    }
   },
@@ -677,9 +678,9 @@
    "metrics": {
     "prerequisite_depth": 2,
     "transitive_dependents": 17,
-    "betweenness": 0.0165,
+    "betweenness": 0.0172,
     "cross_domain_reach": 2,
-    "rank_sum": 272,
+    "rank_sum": 271,
     "rank": 55
    }
   },
@@ -714,10 +715,10 @@
    "metrics": {
     "prerequisite_depth": 2,
     "transitive_dependents": 19,
-    "betweenness": 0.0016,
+    "betweenness": 0.0018,
     "cross_domain_reach": 1,
-    "rank_sum": 426,
-    "rank": 127
+    "rank_sum": 428,
+    "rank": 128
    }
   },
   {
@@ -754,7 +755,7 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 18,
-    "betweenness": 0.0071,
+    "betweenness": 0.0075,
     "cross_domain_reach": 1,
     "rank_sum": 364,
     "rank": 99
@@ -794,9 +795,9 @@
    "metrics": {
     "prerequisite_depth": 5,
     "transitive_dependents": 17,
-    "betweenness": 0.0052,
+    "betweenness": 0.005,
     "cross_domain_reach": 1,
-    "rank_sum": 376,
+    "rank_sum": 378,
     "rank": 103
    }
   },
@@ -837,7 +838,7 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 8,
-    "betweenness": 0.0334,
+    "betweenness": 0.0333,
     "cross_domain_reach": 2,
     "rank_sum": 223,
     "rank": 34
@@ -879,9 +880,9 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 9,
-    "betweenness": 0.0118,
+    "betweenness": 0.0111,
     "cross_domain_reach": 2,
-    "rank_sum": 275,
+    "rank_sum": 279,
     "rank": 58
    }
   },
@@ -899,7 +900,8 @@
     "analogy-vs-identity",
     "boundary-validity",
     "consciousness",
-    "personhood"
+    "personhood",
+    "spiritual-senses"
    ],
    "cross_domain_relations": [],
    "evidence": [],
@@ -920,11 +922,11 @@
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 3,
-    "transitive_dependents": 49,
-    "betweenness": 0.0257,
+    "transitive_dependents": 50,
+    "betweenness": 0.0296,
     "cross_domain_reach": 2,
-    "rank_sum": 234,
-    "rank": 40
+    "rank_sum": 230,
+    "rank": 39
    }
   },
   {
@@ -961,7 +963,7 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 5,
-    "betweenness": 0.0086,
+    "betweenness": 0.0085,
     "cross_domain_reach": 2,
     "rank_sum": 289,
     "rank": 61
@@ -1009,7 +1011,7 @@
    "metrics": {
     "prerequisite_depth": 6,
     "transitive_dependents": 106,
-    "betweenness": 0.1028,
+    "betweenness": 0.1033,
     "cross_domain_reach": 3,
     "rank_sum": 140,
     "rank": 9
@@ -1048,7 +1050,7 @@
     "transitive_dependents": 107,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 395,
+    "rank_sum": 397,
     "rank": 111
    }
   },
@@ -1086,7 +1088,7 @@
     "transitive_dependents": 108,
     "betweenness": 0.0077,
     "cross_domain_reach": 2,
-    "rank_sum": 251,
+    "rank_sum": 250,
     "rank": 48
    }
   },
@@ -1108,7 +1110,8 @@
    "cross_domain_relations": [
     "creator-creature",
     "heavenly-referents",
-    "soul-spirit"
+    "soul-spirit",
+    "spiritual-senses"
    ],
    "evidence": [],
    "scripture_bounds": [
@@ -1133,10 +1136,10 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 98,
-    "betweenness": 0.0791,
+    "betweenness": 0.084,
     "cross_domain_reach": 3,
-    "rank_sum": 138,
-    "rank": 7
+    "rank_sum": 135,
+    "rank": 5
    }
   },
   {
@@ -1210,10 +1213,10 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 0,
-    "betweenness": 0.0064,
+    "betweenness": 0.0063,
     "cross_domain_reach": 1,
-    "rank_sum": 429,
-    "rank": 130
+    "rank_sum": 431,
+    "rank": 131
    }
   },
   {
@@ -1255,9 +1258,9 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 95,
-    "betweenness": 0.0506,
+    "betweenness": 0.0514,
     "cross_domain_reach": 2,
-    "rank_sum": 159,
+    "rank_sum": 157,
     "rank": 13
    }
   },
@@ -1294,7 +1297,7 @@
     "transitive_dependents": 0,
     "betweenness": 0.0013,
     "cross_domain_reach": 2,
-    "rank_sum": 364,
+    "rank_sum": 366,
     "rank": 100
    }
   },
@@ -1330,9 +1333,9 @@
    "metrics": {
     "prerequisite_depth": 17,
     "transitive_dependents": 0,
-    "betweenness": 0.012,
+    "betweenness": 0.0122,
     "cross_domain_reach": 1,
-    "rank_sum": 344,
+    "rank_sum": 346,
     "rank": 92
    }
   },
@@ -1384,9 +1387,9 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 83,
-    "betweenness": 0.0815,
+    "betweenness": 0.081,
     "cross_domain_reach": 2,
-    "rank_sum": 144,
+    "rank_sum": 145,
     "rank": 10
    }
   },
@@ -1424,9 +1427,9 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 76,
-    "betweenness": 0.0038,
+    "betweenness": 0.0037,
     "cross_domain_reach": 1,
-    "rank_sum": 318,
+    "rank_sum": 320,
     "rank": 77
    }
   },
@@ -1468,7 +1471,7 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 78,
-    "betweenness": 0.0341,
+    "betweenness": 0.0339,
     "cross_domain_reach": 2,
     "rank_sum": 166,
     "rank": 15
@@ -1507,10 +1510,10 @@
    "metrics": {
     "prerequisite_depth": 11,
     "transitive_dependents": 75,
-    "betweenness": 0.0043,
+    "betweenness": 0.0042,
     "cross_domain_reach": 1,
-    "rank_sum": 308,
-    "rank": 70
+    "rank_sum": 311,
+    "rank": 72
    }
   },
   {
@@ -1555,7 +1558,7 @@
    "metrics": {
     "prerequisite_depth": 12,
     "transitive_dependents": 72,
-    "betweenness": 0.0833,
+    "betweenness": 0.0823,
     "cross_domain_reach": 3,
     "rank_sum": 102,
     "rank": 2
@@ -1604,10 +1607,10 @@
    "metrics": {
     "prerequisite_depth": 13,
     "transitive_dependents": 67,
-    "betweenness": 0.0512,
+    "betweenness": 0.0506,
     "cross_domain_reach": 2,
-    "rank_sum": 133,
-    "rank": 5
+    "rank_sum": 135,
+    "rank": 6
    }
   },
   {
@@ -1657,9 +1660,9 @@
    "metrics": {
     "prerequisite_depth": 15,
     "transitive_dependents": 61,
-    "betweenness": 0.0383,
+    "betweenness": 0.0381,
     "cross_domain_reach": 2,
-    "rank_sum": 138,
+    "rank_sum": 139,
     "rank": 8
    }
   },
@@ -1699,7 +1702,7 @@
     "transitive_dependents": 0,
     "betweenness": 0.0008,
     "cross_domain_reach": 2,
-    "rank_sum": 335,
+    "rank_sum": 337,
     "rank": 88
    }
   },
@@ -1742,8 +1745,8 @@
     "transitive_dependents": 2,
     "betweenness": 0.0004,
     "cross_domain_reach": 2,
-    "rank_sum": 325,
-    "rank": 80
+    "rank_sum": 327,
+    "rank": 81
    }
   },
   {
@@ -1785,7 +1788,7 @@
    "metrics": {
     "prerequisite_depth": 16,
     "transitive_dependents": 6,
-    "betweenness": 0.024,
+    "betweenness": 0.0238,
     "cross_domain_reach": 2,
     "rank_sum": 202,
     "rank": 28
@@ -1824,7 +1827,7 @@
     "transitive_dependents": 62,
     "betweenness": 0.0036,
     "cross_domain_reach": 1,
-    "rank_sum": 327,
+    "rank_sum": 329,
     "rank": 83
    }
   },
@@ -1863,10 +1866,10 @@
    "metrics": {
     "prerequisite_depth": 14,
     "transitive_dependents": 62,
-    "betweenness": 0.0012,
+    "betweenness": 0.0011,
     "cross_domain_reach": 1,
-    "rank_sum": 331,
-    "rank": 86
+    "rank_sum": 333,
+    "rank": 85
    }
   },
   {
@@ -1907,10 +1910,10 @@
    "metrics": {
     "prerequisite_depth": 16,
     "transitive_dependents": 54,
-    "betweenness": 0.0452,
+    "betweenness": 0.0453,
     "cross_domain_reach": 2,
     "rank_sum": 137,
-    "rank": 6
+    "rank": 7
    }
   },
   {
@@ -1946,8 +1949,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0008,
     "cross_domain_reach": 1,
-    "rank_sum": 442,
-    "rank": 141
+    "rank_sum": 445,
+    "rank": 142
    }
   },
   {
@@ -1987,8 +1990,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0043,
     "cross_domain_reach": 1,
-    "rank_sum": 394,
-    "rank": 110
+    "rank_sum": 398,
+    "rank": 113
    }
   },
   {
@@ -2024,8 +2027,8 @@
     "transitive_dependents": 37,
     "betweenness": 0.0112,
     "cross_domain_reach": 1,
-    "rank_sum": 325,
-    "rank": 81
+    "rank_sum": 327,
+    "rank": 82
    }
   },
   {
@@ -2061,7 +2064,7 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 36,
-    "betweenness": 0.0062,
+    "betweenness": 0.0061,
     "cross_domain_reach": 2,
     "rank_sum": 255,
     "rank": 50
@@ -2104,9 +2107,9 @@
    "metrics": {
     "prerequisite_depth": 17,
     "transitive_dependents": 34,
-    "betweenness": 0.0437,
+    "betweenness": 0.0433,
     "cross_domain_reach": 1,
-    "rank_sum": 223,
+    "rank_sum": 224,
     "rank": 35
    }
   },
@@ -2141,8 +2144,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 438,
-    "rank": 137
+    "rank_sum": 441,
+    "rank": 138
    }
   },
   {
@@ -2178,7 +2181,7 @@
    "metrics": {
     "prerequisite_depth": 18,
     "transitive_dependents": 30,
-    "betweenness": 0.0202,
+    "betweenness": 0.0199,
     "cross_domain_reach": 2,
     "rank_sum": 161,
     "rank": 14
@@ -2213,8 +2216,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 443,
-    "rank": 142
+    "rank_sum": 446,
+    "rank": 143
    }
   },
   {
@@ -2251,9 +2254,9 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 31,
-    "betweenness": 0.0108,
+    "betweenness": 0.0106,
     "cross_domain_reach": 2,
-    "rank_sum": 219,
+    "rank_sum": 221,
     "rank": 33
    }
   },
@@ -2312,7 +2315,7 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 27,
-    "betweenness": 0.2082,
+    "betweenness": 0.206,
     "cross_domain_reach": 3,
     "rank_sum": 77,
     "rank": 1
@@ -2349,7 +2352,7 @@
     "transitive_dependents": 0,
     "betweenness": 0.0039,
     "cross_domain_reach": 1,
-    "rank_sum": 378,
+    "rank_sum": 381,
     "rank": 104
    }
   },
@@ -2386,9 +2389,9 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0129,
+    "betweenness": 0.0128,
     "cross_domain_reach": 1,
-    "rank_sum": 334,
+    "rank_sum": 336,
     "rank": 87
    }
   },
@@ -2424,8 +2427,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 428,
-    "rank": 129
+    "rank_sum": 431,
+    "rank": 132
    }
   },
   {
@@ -2463,7 +2466,7 @@
     "transitive_dependents": 13,
     "betweenness": 0.0008,
     "cross_domain_reach": 1,
-    "rank_sum": 385,
+    "rank_sum": 387,
     "rank": 106
    }
   },
@@ -2503,7 +2506,7 @@
     "transitive_dependents": 3,
     "betweenness": 0.0016,
     "cross_domain_reach": 1,
-    "rank_sum": 407,
+    "rank_sum": 410,
     "rank": 117
    }
   },
@@ -2539,8 +2542,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 472,
-    "rank": 150
+    "rank_sum": 475,
+    "rank": 151
    }
   },
   {
@@ -2584,10 +2587,10 @@
    "metrics": {
     "prerequisite_depth": 13,
     "transitive_dependents": 12,
-    "betweenness": 0.0511,
+    "betweenness": 0.051,
     "cross_domain_reach": 2,
     "rank_sum": 173,
-    "rank": 18
+    "rank": 17
    }
   },
   {
@@ -2621,8 +2624,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 476,
-    "rank": 152
+    "rank_sum": 479,
+    "rank": 153
    }
   },
   {
@@ -2667,9 +2670,9 @@
    "metrics": {
     "prerequisite_depth": 14,
     "transitive_dependents": 1,
-    "betweenness": 0.0233,
+    "betweenness": 0.0231,
     "cross_domain_reach": 1,
-    "rank_sum": 340,
+    "rank_sum": 342,
     "rank": 89
    }
   },
@@ -2705,10 +2708,10 @@
    "metrics": {
     "prerequisite_depth": 15,
     "transitive_dependents": 0,
-    "betweenness": 0.0117,
+    "betweenness": 0.0116,
     "cross_domain_reach": 2,
-    "rank_sum": 296,
-    "rank": 64
+    "rank_sum": 297,
+    "rank": 63
    }
   },
   {
@@ -2742,7 +2745,7 @@
     "transitive_dependents": 3,
     "betweenness": 0.0037,
     "cross_domain_reach": 2,
-    "rank_sum": 321,
+    "rank_sum": 322,
     "rank": 79
    }
   },
@@ -2782,7 +2785,7 @@
    "metrics": {
     "prerequisite_depth": 17,
     "transitive_dependents": 33,
-    "betweenness": 0.0178,
+    "betweenness": 0.0177,
     "cross_domain_reach": 2,
     "rank_sum": 177,
     "rank": 19
@@ -2823,7 +2826,7 @@
    "metrics": {
     "prerequisite_depth": 18,
     "transitive_dependents": 6,
-    "betweenness": 0.0462,
+    "betweenness": 0.0457,
     "cross_domain_reach": 2,
     "rank_sum": 180,
     "rank": 22
@@ -2912,7 +2915,7 @@
     "transitive_dependents": 9,
     "betweenness": 0.0053,
     "cross_domain_reach": 2,
-    "rank_sum": 285,
+    "rank_sum": 286,
     "rank": 59
    }
   },
@@ -2948,8 +2951,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0014,
     "cross_domain_reach": 1,
-    "rank_sum": 474,
-    "rank": 151
+    "rank_sum": 477,
+    "rank": 152
    }
   },
   {
@@ -2987,10 +2990,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0835,
+    "betweenness": 0.0821,
     "cross_domain_reach": 3,
-    "rank_sum": 172,
-    "rank": 17
+    "rank_sum": 175,
+    "rank": 18
    }
   },
   {
@@ -3031,7 +3034,7 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 9,
-    "betweenness": 0.018,
+    "betweenness": 0.0178,
     "cross_domain_reach": 2,
     "rank_sum": 179,
     "rank": 21
@@ -3072,7 +3075,7 @@
    "metrics": {
     "prerequisite_depth": 21,
     "transitive_dependents": 7,
-    "betweenness": 0.0086,
+    "betweenness": 0.0085,
     "cross_domain_reach": 2,
     "rank_sum": 209,
     "rank": 29
@@ -3109,10 +3112,10 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 0,
-    "betweenness": 0.0106,
+    "betweenness": 0.0116,
     "cross_domain_reach": 3,
-    "rank_sum": 247,
-    "rank": 47
+    "rank_sum": 242,
+    "rank": 45
    }
   },
   {
@@ -3156,7 +3159,7 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 19,
-    "betweenness": 0.0422,
+    "betweenness": 0.0432,
     "cross_domain_reach": 3,
     "rank_sum": 106,
     "rank": 3
@@ -3198,10 +3201,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0273,
+    "betweenness": 0.0275,
     "cross_domain_reach": 2,
-    "rank_sum": 245,
-    "rank": 46
+    "rank_sum": 247,
+    "rank": 47
    }
   },
   {
@@ -3242,8 +3245,8 @@
     "transitive_dependents": 21,
     "betweenness": 0.0041,
     "cross_domain_reach": 2,
-    "rank_sum": 239,
-    "rank": 42
+    "rank_sum": 241,
+    "rank": 44
    }
   },
   {
@@ -3281,7 +3284,7 @@
     "transitive_dependents": 6,
     "betweenness": 0.0095,
     "cross_domain_reach": 1,
-    "rank_sum": 306,
+    "rank_sum": 308,
     "rank": 68
    }
   },
@@ -3319,7 +3322,7 @@
     "transitive_dependents": 12,
     "betweenness": 0.0057,
     "cross_domain_reach": 2,
-    "rank_sum": 223,
+    "rank_sum": 224,
     "rank": 36
    }
   },
@@ -3359,7 +3362,7 @@
     "transitive_dependents": 11,
     "betweenness": 0.0041,
     "cross_domain_reach": 2,
-    "rank_sum": 227,
+    "rank_sum": 228,
     "rank": 38
    }
   },
@@ -3404,7 +3407,7 @@
    "metrics": {
     "prerequisite_depth": 22,
     "transitive_dependents": 10,
-    "betweenness": 0.0381,
+    "betweenness": 0.0378,
     "cross_domain_reach": 2,
     "rank_sum": 148,
     "rank": 11
@@ -3441,8 +3444,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 432,
-    "rank": 135
+    "rank_sum": 435,
+    "rank": 137
    }
   },
   {
@@ -3486,9 +3489,9 @@
    "metrics": {
     "prerequisite_depth": 23,
     "transitive_dependents": 7,
-    "betweenness": 0.0398,
+    "betweenness": 0.0393,
     "cross_domain_reach": 2,
-    "rank_sum": 152,
+    "rank_sum": 153,
     "rank": 12
    }
   },
@@ -3525,9 +3528,9 @@
    "metrics": {
     "prerequisite_depth": 24,
     "transitive_dependents": 0,
-    "betweenness": 0.0107,
+    "betweenness": 0.0106,
     "cross_domain_reach": 2,
-    "rank_sum": 263,
+    "rank_sum": 266,
     "rank": 53
    }
   },
@@ -3566,7 +3569,7 @@
    "metrics": {
     "prerequisite_depth": 11,
     "transitive_dependents": 8,
-    "betweenness": 0.0118,
+    "betweenness": 0.0116,
     "cross_domain_reach": 2,
     "rank_sum": 256,
     "rank": 51
@@ -3605,10 +3608,10 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 8,
-    "betweenness": 0.0071,
+    "betweenness": 0.0072,
     "cross_domain_reach": 2,
-    "rank_sum": 320,
-    "rank": 78
+    "rank_sum": 319,
+    "rank": 76
    }
   },
   {
@@ -3643,10 +3646,10 @@
    "metrics": {
     "prerequisite_depth": 14,
     "transitive_dependents": 5,
-    "betweenness": 0.0099,
+    "betweenness": 0.0098,
     "cross_domain_reach": 2,
     "rank_sum": 273,
-    "rank": 57
+    "rank": 56
    }
   },
   {
@@ -3680,8 +3683,8 @@
     "transitive_dependents": 6,
     "betweenness": 0.0022,
     "cross_domain_reach": 1,
-    "rank_sum": 430,
-    "rank": 134
+    "rank_sum": 432,
+    "rank": 133
    }
   },
   {
@@ -3719,10 +3722,10 @@
    "metrics": {
     "prerequisite_depth": 18,
     "transitive_dependents": 4,
-    "betweenness": 0.0154,
+    "betweenness": 0.0152,
     "cross_domain_reach": 2,
     "rank_sum": 240,
-    "rank": 43
+    "rank": 42
    }
   },
   {
@@ -3797,7 +3800,7 @@
     "transitive_dependents": 1,
     "betweenness": 0.0011,
     "cross_domain_reach": 2,
-    "rank_sum": 414,
+    "rank_sum": 416,
     "rank": 120
    }
   },
@@ -3835,7 +3838,7 @@
     "transitive_dependents": 1,
     "betweenness": 0.0014,
     "cross_domain_reach": 2,
-    "rank_sum": 425,
+    "rank_sum": 427,
     "rank": 126
    }
   },
@@ -3872,8 +3875,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 2,
-    "rank_sum": 492,
-    "rank": 156
+    "rank_sum": 494,
+    "rank": 157
    }
   },
   {
@@ -3910,7 +3913,7 @@
     "betweenness": 0.0002,
     "cross_domain_reach": 2,
     "rank_sum": 368,
-    "rank": 102
+    "rank": 101
    }
   },
   {
@@ -3946,10 +3949,10 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 9,
-    "betweenness": 0.0089,
+    "betweenness": 0.0088,
     "cross_domain_reach": 2,
     "rank_sum": 240,
-    "rank": 44
+    "rank": 43
    }
   },
   {
@@ -3981,9 +3984,9 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0033,
+    "betweenness": 0.0032,
     "cross_domain_reach": 2,
-    "rank_sum": 348,
+    "rank_sum": 350,
     "rank": 94
    }
   },
@@ -4023,10 +4026,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 7,
-    "betweenness": 0.0383,
+    "betweenness": 0.0382,
     "cross_domain_reach": 2,
-    "rank_sum": 190,
-    "rank": 24
+    "rank_sum": 189,
+    "rank": 23
    }
   },
   {
@@ -4064,9 +4067,9 @@
    "metrics": {
     "prerequisite_depth": 22,
     "transitive_dependents": 6,
-    "betweenness": 0.0278,
+    "betweenness": 0.0275,
     "cross_domain_reach": 2,
-    "rank_sum": 190,
+    "rank_sum": 191,
     "rank": 25
    }
   },
@@ -4101,8 +4104,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 443,
-    "rank": 143
+    "rank_sum": 446,
+    "rank": 144
    }
   },
   {
@@ -4139,10 +4142,10 @@
    "metrics": {
     "prerequisite_depth": 3,
     "transitive_dependents": 12,
-    "betweenness": 0.0143,
+    "betweenness": 0.0144,
     "cross_domain_reach": 2,
     "rank_sum": 326,
-    "rank": 82
+    "rank": 80
    }
   },
   {
@@ -4180,10 +4183,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 10,
-    "betweenness": 0.0148,
+    "betweenness": 0.0147,
     "cross_domain_reach": 2,
     "rank_sum": 317,
-    "rank": 76
+    "rank": 75
    }
   },
   {
@@ -4219,7 +4222,7 @@
     "transitive_dependents": 1,
     "betweenness": 0.0011,
     "cross_domain_reach": 2,
-    "rank_sum": 416,
+    "rank_sum": 418,
     "rank": 122
    }
   },
@@ -4255,8 +4258,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0013,
     "cross_domain_reach": 2,
-    "rank_sum": 439,
-    "rank": 138
+    "rank_sum": 441,
+    "rank": 139
    }
   },
   {
@@ -4288,10 +4291,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 0,
-    "betweenness": 0.0056,
+    "betweenness": 0.0055,
     "cross_domain_reach": 2,
-    "rank_sum": 448,
-    "rank": 144
+    "rank_sum": 451,
+    "rank": 145
    }
   },
   {
@@ -4331,7 +4334,7 @@
    "metrics": {
     "prerequisite_depth": 5,
     "transitive_dependents": 7,
-    "betweenness": 0.0183,
+    "betweenness": 0.0178,
     "cross_domain_reach": 3,
     "rank_sum": 251,
     "rank": 49
@@ -4366,8 +4369,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 2,
-    "rank_sum": 471,
-    "rank": 148
+    "rank_sum": 473,
+    "rank": 149
    }
   },
   {
@@ -4402,10 +4405,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 1,
-    "betweenness": 0.005,
+    "betweenness": 0.0049,
     "cross_domain_reach": 2,
-    "rank_sum": 366,
-    "rank": 101
+    "rank_sum": 368,
+    "rank": 102
    }
   },
   {
@@ -4441,9 +4444,9 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 2,
-    "betweenness": 0.0077,
+    "betweenness": 0.0076,
     "cross_domain_reach": 2,
-    "rank_sum": 340,
+    "rank_sum": 342,
     "rank": 90
    }
   },
@@ -4478,9 +4481,9 @@
    "metrics": {
     "prerequisite_depth": 11,
     "transitive_dependents": 2,
-    "betweenness": 0.0059,
+    "betweenness": 0.0058,
     "cross_domain_reach": 2,
-    "rank_sum": 341,
+    "rank_sum": 344,
     "rank": 91
    }
   },
@@ -4520,8 +4523,8 @@
     "transitive_dependents": 1,
     "betweenness": 0.0031,
     "cross_domain_reach": 1,
-    "rank_sum": 429,
-    "rank": 131
+    "rank_sum": 432,
+    "rank": 134
    }
   },
   {
@@ -4554,10 +4557,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.004,
+    "betweenness": 0.0041,
     "cross_domain_reach": 1,
-    "rank_sum": 420,
-    "rank": 124
+    "rank_sum": 421,
+    "rank": 123
    }
   },
   {
@@ -4590,10 +4593,10 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 0,
-    "betweenness": 0.0009,
+    "betweenness": 0.0008,
     "cross_domain_reach": 1,
-    "rank_sum": 459,
-    "rank": 146
+    "rank_sum": 463,
+    "rank": 147
    }
   },
   {
@@ -4630,8 +4633,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 2,
-    "rank_sum": 439,
-    "rank": 139
+    "rank_sum": 441,
+    "rank": 140
    }
   },
   {
@@ -4667,9 +4670,9 @@
    "metrics": {
     "prerequisite_depth": 23,
     "transitive_dependents": 0,
-    "betweenness": 0.0016,
+    "betweenness": 0.0015,
     "cross_domain_reach": 1,
-    "rank_sum": 423,
+    "rank_sum": 426,
     "rank": 125
    }
   },
@@ -4704,8 +4707,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 586,
-    "rank": 163
+    "rank_sum": 589,
+    "rank": 164
    }
   },
   {
@@ -4740,10 +4743,10 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 4,
-    "betweenness": 0.0653,
+    "betweenness": 0.0645,
     "cross_domain_reach": 2,
     "rank_sum": 310,
-    "rank": 72
+    "rank": 71
    }
   },
   {
@@ -4779,10 +4782,10 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 4,
-    "betweenness": 0.0238,
+    "betweenness": 0.0236,
     "cross_domain_reach": 2,
     "rank_sum": 308,
-    "rank": 71
+    "rank": 69
    }
   },
   {
@@ -4819,7 +4822,7 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 4,
-    "betweenness": 0.0335,
+    "betweenness": 0.0333,
     "cross_domain_reach": 2,
     "rank_sum": 299,
     "rank": 65
@@ -4858,8 +4861,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 2,
-    "rank_sum": 509,
-    "rank": 159
+    "rank_sum": 511,
+    "rank": 160
    }
   },
   {
@@ -4905,7 +4908,7 @@
    "metrics": {
     "prerequisite_depth": 4,
     "transitive_dependents": 17,
-    "betweenness": 0.0939,
+    "betweenness": 0.0922,
     "cross_domain_reach": 3,
     "rank_sum": 201,
     "rank": 27
@@ -4947,8 +4950,8 @@
     "transitive_dependents": 1,
     "betweenness": 0.0056,
     "cross_domain_reach": 1,
-    "rank_sum": 471,
-    "rank": 149
+    "rank_sum": 474,
+    "rank": 150
    }
   },
   {
@@ -4997,9 +5000,9 @@
    "metrics": {
     "prerequisite_depth": 3,
     "transitive_dependents": 25,
-    "betweenness": 0.0586,
+    "betweenness": 0.0582,
     "cross_domain_reach": 3,
-    "rank_sum": 212,
+    "rank_sum": 213,
     "rank": 30
    }
   },
@@ -5036,8 +5039,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0028,
     "cross_domain_reach": 2,
-    "rank_sum": 490,
-    "rank": 155
+    "rank_sum": 492,
+    "rank": 156
    }
   },
   {
@@ -5074,8 +5077,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 597,
-    "rank": 164
+    "rank_sum": 600,
+    "rank": 165
    }
   },
   {
@@ -5110,10 +5113,10 @@
    "metrics": {
     "prerequisite_depth": 23,
     "transitive_dependents": 4,
-    "betweenness": 0.0058,
+    "betweenness": 0.0057,
     "cross_domain_reach": 2,
-    "rank_sum": 272,
-    "rank": 56
+    "rank_sum": 273,
+    "rank": 57
    }
   },
   {
@@ -5152,7 +5155,7 @@
    "metrics": {
     "prerequisite_depth": 24,
     "transitive_dependents": 3,
-    "betweenness": 0.0908,
+    "betweenness": 0.0897,
     "cross_domain_reach": 3,
     "rank_sum": 112,
     "rank": 4
@@ -5188,10 +5191,10 @@
    "metrics": {
     "prerequisite_depth": 25,
     "transitive_dependents": 0,
-    "betweenness": 0.0139,
+    "betweenness": 0.0137,
     "cross_domain_reach": 2,
-    "rank_sum": 295,
-    "rank": 63
+    "rank_sum": 296,
+    "rank": 62
    }
   },
   {
@@ -5227,9 +5230,9 @@
    "metrics": {
     "prerequisite_depth": 25,
     "transitive_dependents": 1,
-    "betweenness": 0.0055,
+    "betweenness": 0.0056,
     "cross_domain_reach": 1,
-    "rank_sum": 348,
+    "rank_sum": 350,
     "rank": 95
    }
   },
@@ -5267,10 +5270,10 @@
    "metrics": {
     "prerequisite_depth": 9,
     "transitive_dependents": 4,
-    "betweenness": 0.0168,
+    "betweenness": 0.0164,
     "cross_domain_reach": 3,
-    "rank_sum": 244,
-    "rank": 45
+    "rank_sum": 246,
+    "rank": 46
    }
   },
   {
@@ -5310,9 +5313,9 @@
    "metrics": {
     "prerequisite_depth": 21,
     "transitive_dependents": 0,
-    "betweenness": 0.0152,
+    "betweenness": 0.015,
     "cross_domain_reach": 2,
-    "rank_sum": 313,
+    "rank_sum": 314,
     "rank": 74
    }
   },
@@ -5353,9 +5356,9 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 1,
-    "betweenness": 0.0311,
+    "betweenness": 0.0307,
     "cross_domain_reach": 2,
-    "rank_sum": 261,
+    "rank_sum": 262,
     "rank": 52
    }
   },
@@ -5393,8 +5396,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0028,
     "cross_domain_reach": 1,
-    "rank_sum": 484,
-    "rank": 153
+    "rank_sum": 487,
+    "rank": 154
    }
   },
   {
@@ -5433,10 +5436,10 @@
    "metrics": {
     "prerequisite_depth": 21,
     "transitive_dependents": 4,
-    "betweenness": 0.0265,
+    "betweenness": 0.0262,
     "cross_domain_reach": 2,
-    "rank_sum": 229,
-    "rank": 39
+    "rank_sum": 230,
+    "rank": 40
    }
   },
   {
@@ -5472,9 +5475,9 @@
    "metrics": {
     "prerequisite_depth": 22,
     "transitive_dependents": 0,
-    "betweenness": 0.0067,
+    "betweenness": 0.0066,
     "cross_domain_reach": 2,
-    "rank_sum": 347,
+    "rank_sum": 348,
     "rank": 93
    }
   },
@@ -5511,10 +5514,10 @@
    "metrics": {
     "prerequisite_depth": 24,
     "transitive_dependents": 0,
-    "betweenness": 0.0034,
+    "betweenness": 0.0033,
     "cross_domain_reach": 1,
-    "rank_sum": 419,
-    "rank": 123
+    "rank_sum": 422,
+    "rank": 124
    }
   },
   {
@@ -5551,7 +5554,7 @@
     "transitive_dependents": 0,
     "betweenness": 0.0008,
     "cross_domain_reach": 2,
-    "rank_sum": 385,
+    "rank_sum": 387,
     "rank": 107
    }
   },
@@ -5586,8 +5589,8 @@
     "transitive_dependents": 3,
     "betweenness": 0.0009,
     "cross_domain_reach": 1,
-    "rank_sum": 470,
-    "rank": 147
+    "rank_sum": 471,
+    "rank": 148
    }
   },
   {
@@ -5621,10 +5624,10 @@
    "metrics": {
     "prerequisite_depth": 10,
     "transitive_dependents": 2,
-    "betweenness": 0.0136,
+    "betweenness": 0.0135,
     "cross_domain_reach": 1,
-    "rank_sum": 392,
-    "rank": 109
+    "rank_sum": 394,
+    "rank": 110
    }
   },
   {
@@ -5658,7 +5661,7 @@
     "transitive_dependents": 3,
     "betweenness": 0.0027,
     "cross_domain_reach": 3,
-    "rank_sum": 311,
+    "rank_sum": 312,
     "rank": 73
    }
   },
@@ -5694,8 +5697,8 @@
     "transitive_dependents": 2,
     "betweenness": 0.0013,
     "cross_domain_reach": 2,
-    "rank_sum": 396,
-    "rank": 113
+    "rank_sum": 398,
+    "rank": 114
    }
   },
   {
@@ -5727,9 +5730,9 @@
    "metrics": {
     "prerequisite_depth": 12,
     "transitive_dependents": 0,
-    "betweenness": 0.0103,
+    "betweenness": 0.0102,
     "cross_domain_reach": 2,
-    "rank_sum": 395,
+    "rank_sum": 397,
     "rank": 112
    }
   },
@@ -5762,8 +5765,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 549,
-    "rank": 160
+    "rank_sum": 552,
+    "rank": 161
    }
   },
   {
@@ -5797,8 +5800,8 @@
     "transitive_dependents": 1,
     "betweenness": 0.0005,
     "cross_domain_reach": 1,
-    "rank_sum": 502,
-    "rank": 158
+    "rank_sum": 505,
+    "rank": 159
    }
   },
   {
@@ -5834,8 +5837,8 @@
     "transitive_dependents": 2,
     "betweenness": 0.0013,
     "cross_domain_reach": 1,
-    "rank_sum": 429,
-    "rank": 132
+    "rank_sum": 432,
+    "rank": 135
    }
   },
   {
@@ -5870,7 +5873,7 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 583,
+    "rank_sum": 586,
     "rank": 162
    }
   },
@@ -5906,10 +5909,10 @@
    "metrics": {
     "prerequisite_depth": 2,
     "transitive_dependents": 5,
-    "betweenness": 0.0106,
+    "betweenness": 0.0105,
     "cross_domain_reach": 1,
-    "rank_sum": 456,
-    "rank": 145
+    "rank_sum": 460,
+    "rank": 146
    }
   },
   {
@@ -5943,8 +5946,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0006,
     "cross_domain_reach": 1,
-    "rank_sum": 608,
-    "rank": 165
+    "rank_sum": 612,
+    "rank": 166
    }
   },
   {
@@ -5980,7 +5983,7 @@
    "metrics": {
     "prerequisite_depth": 5,
     "transitive_dependents": 3,
-    "betweenness": 0.0252,
+    "betweenness": 0.0249,
     "cross_domain_reach": 2,
     "rank_sum": 351,
     "rank": 96
@@ -6026,10 +6029,10 @@
    "metrics": {
     "prerequisite_depth": 24,
     "transitive_dependents": 2,
-    "betweenness": 0.0287,
+    "betweenness": 0.0284,
     "cross_domain_reach": 1,
-    "rank_sum": 294,
-    "rank": 62
+    "rank_sum": 297,
+    "rank": 64
    }
   },
   {
@@ -6065,7 +6068,7 @@
     "transitive_dependents": 3,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 432,
+    "rank_sum": 434,
     "rank": 136
    }
   },
@@ -6098,8 +6101,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 485,
-    "rank": 154
+    "rank_sum": 488,
+    "rank": 155
    }
   },
   {
@@ -6138,9 +6141,9 @@
    "metrics": {
     "prerequisite_depth": 25,
     "transitive_dependents": 0,
-    "betweenness": 0.0356,
+    "betweenness": 0.0353,
     "cross_domain_reach": 2,
-    "rank_sum": 287,
+    "rank_sum": 288,
     "rank": 60
    }
   },
@@ -6179,7 +6182,7 @@
     "transitive_dependents": 1,
     "betweenness": 0.0011,
     "cross_domain_reach": 1,
-    "rank_sum": 410,
+    "rank_sum": 413,
     "rank": 119
    }
   },
@@ -6219,9 +6222,9 @@
    "metrics": {
     "prerequisite_depth": 6,
     "transitive_dependents": 5,
-    "betweenness": 0.0145,
+    "betweenness": 0.0139,
     "cross_domain_reach": 2,
-    "rank_sum": 352,
+    "rank_sum": 353,
     "rank": 97
    }
   },
@@ -6234,7 +6237,8 @@
    "domain": "method",
    "prerequisites": [
     "anticipatory-coherence",
-    "six-relations"
+    "six-relations",
+    "spiritual-senses"
    ],
    "dependents": [
     "representation-programme"
@@ -6252,17 +6256,17 @@
    "common_misunderstanding": "that metaphor makes its referent unreal; that the word pattern proves design",
    "conceptual_difficulty": 4,
    "abstraction_level": 5,
-   "simultaneously_interacting_concepts": 3,
+   "simultaneously_interacting_concepts": 4,
    "decomposable": true,
-   "context_load_hint": 12,
+   "context_load_hint": 13,
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 1,
-    "betweenness": 0.01,
+    "betweenness": 0.0112,
     "cross_domain_reach": 2,
-    "rank_sum": 399,
-    "rank": 114
+    "rank_sum": 393,
+    "rank": 109
    }
   },
   {
@@ -6297,9 +6301,9 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 0,
-    "betweenness": 0.016,
+    "betweenness": 0.0158,
     "cross_domain_reach": 2,
-    "rank_sum": 354,
+    "rank_sum": 355,
     "rank": 98
    }
   },
@@ -6340,16 +6344,16 @@
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 1,
-    "betweenness": 0.0079,
+    "betweenness": 0.0081,
     "cross_domain_reach": 3,
-    "rank_sum": 329,
+    "rank_sum": 330,
     "rank": 84
    }
   },
   {
    "id": "manifestation-interface",
    "term": "Manifestation interface",
-   "definition": "A conceptual distinction between the manifest order and its non-manifest basis; architecture open; 'non-manifest' must say which category (spiritual reality or the basis of physical order).",
+   "definition": "A conceptual distinction between the manifest order and its non-manifest basis; architecture open; 'non-manifest' must say which it means (God or heavenly things, or the basis of physical order).",
    "epistemic_category": "RS working hypothesis (conceptual)",
    "research_maturity": "frontier",
    "domain": "physical",
@@ -6378,9 +6382,9 @@
    "metrics": {
     "prerequisite_depth": 19,
     "transitive_dependents": 1,
-    "betweenness": 0.0166,
+    "betweenness": 0.0164,
     "cross_domain_reach": 3,
-    "rank_sum": 223,
+    "rank_sum": 224,
     "rank": 37
    }
   },
@@ -6419,10 +6423,10 @@
    "metrics": {
     "prerequisite_depth": 20,
     "transitive_dependents": 0,
-    "betweenness": 0.0059,
+    "betweenness": 0.006,
     "cross_domain_reach": 3,
-    "rank_sum": 307,
-    "rank": 69
+    "rank_sum": 308,
+    "rank": 70
    }
   },
   {
@@ -6459,8 +6463,8 @@
     "transitive_dependents": 1,
     "betweenness": 0.0058,
     "cross_domain_reach": 2,
-    "rank_sum": 429,
-    "rank": 133
+    "rank_sum": 430,
+    "rank": 130
    }
   },
   {
@@ -6497,8 +6501,8 @@
     "transitive_dependents": 0,
     "betweenness": 0.0025,
     "cross_domain_reach": 2,
-    "rank_sum": 426,
-    "rank": 128
+    "rank_sum": 428,
+    "rank": 129
    }
   },
   {
@@ -6534,19 +6538,20 @@
     "transitive_dependents": 0,
     "betweenness": 0.0,
     "cross_domain_reach": 1,
-    "rank_sum": 495,
-    "rank": 157
+    "rank_sum": 498,
+    "rank": 158
    }
   },
   {
    "id": "heavenly-referents",
    "term": "Heavenly referents",
-   "definition": "The visible heavens, the created cosmos, the non-manifest foundation of physical order (created, not heaven), heavenly realities, the third heaven (on the author's reading God's dwelling) and God's own nature and presence are distinct; no heaven contains God.",
+   "definition": "The visible heavens, the created cosmos, the non-manifest foundation of physical order (created, not heaven), heavenly things (the created heavenly realm included), the third heaven (on the author's reading God's dwelling) and God's own nature and presence are distinct; no heaven contains God.",
    "epistemic_category": "working definition + interpretation",
    "research_maturity": "working",
    "domain": "method",
    "prerequisites": [
-    "six-relations"
+    "six-relations",
+    "spiritual-senses"
    ],
    "dependents": [
     "representation-programme"
@@ -6566,16 +6571,16 @@
    "common_misunderstanding": "that the unseen substrate is heaven; that God is confined to a place",
    "conceptual_difficulty": 3,
    "abstraction_level": 4,
-   "simultaneously_interacting_concepts": 2,
+   "simultaneously_interacting_concepts": 3,
    "decomposable": false,
-   "context_load_hint": 9,
+   "context_load_hint": 10,
    "load_bearing_declared": true,
    "metrics": {
     "prerequisite_depth": 7,
     "transitive_dependents": 1,
     "betweenness": 0.01,
     "cross_domain_reach": 2,
-    "rank_sum": 408,
+    "rank_sum": 410,
     "rank": 118
    }
   },
@@ -6609,10 +6614,57 @@
    "metrics": {
     "prerequisite_depth": 8,
     "transitive_dependents": 0,
-    "betweenness": 0.0003,
+    "betweenness": 0.0001,
     "cross_domain_reach": 1,
-    "rank_sum": 582,
-    "rank": 161
+    "rank_sum": 586,
+    "rank": 163
+   }
+  },
+  {
+   "id": "spiritual-senses",
+   "term": "Five senses of 'spiritual'",
+   "definition": "God's own being (uncreated); moral truth and purpose grounded in God (not a creature, not a realm beside him); the created heavenly realm; created spiritual creatures and human persons, soul as well as body; God's own work in persons (his act in a creature). Only the first two are prior to the material creation.",
+   "epistemic_category": "working definition + scriptural commitment",
+   "research_maturity": "working",
+   "domain": "method",
+   "prerequisites": [
+    "category",
+    "creator-creature"
+   ],
+   "dependents": [
+    "heavenly-referents",
+    "representation-direction"
+   ],
+   "cross_domain_relations": [
+    "substrate"
+   ],
+   "evidence": [],
+   "scripture_bounds": [
+    "S-neh96"
+   ],
+   "intended_first_introduction": "Ch 1",
+   "reactivation_points": [
+    "Ch 3",
+    "Ch 10",
+    "Ch 16",
+    "Ch 17",
+    "Ch 18"
+   ],
+   "example_needed": "an angel and the God who made it",
+   "common_misunderstanding": "that the whole spiritual realm is uncreated; that heaven or souls are divine; that moral truth is a thing beside God",
+   "conceptual_difficulty": 3,
+   "abstraction_level": 4,
+   "simultaneously_interacting_concepts": 3,
+   "decomposable": true,
+   "context_load_hint": 10,
+   "load_bearing_declared": true,
+   "metrics": {
+    "prerequisite_depth": 4,
+    "transitive_dependents": 3,
+    "betweenness": 0.0059,
+    "cross_domain_reach": 2,
+    "rank_sum": 427,
+    "rank": 127
    }
   }
  ],
@@ -6898,6 +6950,10 @@
   {
    "id": "S-2cor12",
    "reference": "2 Corinthians 12:2-4; Hebrews 9:23-24; 1 Kings 8:27"
+  },
+  {
+   "id": "S-neh96",
+   "reference": "Nehemiah 9:6"
   },
   {
    "id": "S-1sam17",
@@ -9269,6 +9325,36 @@
    "source": "darkness-hidden-state",
    "type": "EVIDENCED_BY",
    "target": "E-ed"
+  },
+  {
+   "source": "spiritual-senses",
+   "type": "REQUIRES",
+   "target": "creator-creature"
+  },
+  {
+   "source": "spiritual-senses",
+   "type": "REQUIRES",
+   "target": "category"
+  },
+  {
+   "source": "heavenly-referents",
+   "type": "REQUIRES",
+   "target": "spiritual-senses"
+  },
+  {
+   "source": "representation-direction",
+   "type": "REQUIRES",
+   "target": "spiritual-senses"
+  },
+  {
+   "source": "spiritual-senses",
+   "type": "NOT_IDENTICAL_TO",
+   "target": "substrate"
+  },
+  {
+   "source": "spiritual-senses",
+   "type": "SCRIPTURALLY_BOUNDED_BY",
+   "target": "S-neh96"
   }
  ]
 }
