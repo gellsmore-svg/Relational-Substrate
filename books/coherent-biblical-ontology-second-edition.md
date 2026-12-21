@@ -3038,4 +3038,2233 @@ Suffering is not good in itself. Chapter 15 said so, and it bears repeating. Tri
 Scripture also distinguishes kinds of difficulty that are easily run together:
 
 - trial and testing;
--
+- tribulation, the pressure of a hostile world;
+- discipline, the chastening of a Father;
+- persecution for Christ's sake;
+- the ordinary pressures of life;
+- harm that could and should be avoided.
+
+They are not one thing, and what Scripture says of one does not automatically apply to another.
+
+One misuse must be ruled out absolutely. Nothing in Romans 5, or anywhere in this chapter, implies a duty to remain in abusive or dangerous circumstances. Paul himself escaped danger when he could (Acts 9:23–25). Endurance in faith is not the same as submission to harm, and to use this passage to keep someone in harm's way is to misuse it.
+
+### Consolidation and expansion of hope
+
+What happens to hope as it goes through the sequence? The author proposes two processes, complementary to each other, as descriptions of ontological transformation. They are not universal psychological laws.
+
+The first is **consolidation**. When comparable pressures recur, a person who has already endured them in faith does not meet them with exactly the same constitution as before. The earlier experience of God's faithfulness may strengthen and substantiate their hope, giving a more stable expectation that he will be faithful again. Scripture gives this reasoning in so many words. David, offering to face Goliath, argues from what has already happened:
+
+> `David said moreover, The LORD that delivered me out of the paw of the lion, and out of the paw of the bear, he will deliver me out of the hand of this Philistine. And Saul said unto David, Go, and the LORD be with thee.`
+> *1 Samuel 17:37*
+
+The lion and the bear were not the same as the Philistine, but they were comparable, and David's hope in the face of the third rested on God's faithfulness in the first two. Paul's account of his despair in Asia moves through all three tenses in a single breath:
+
+> `For we would not, brethren, have you ignorant of our trouble which came to us in Asia, that we were pressed out of measure, above strength, insomuch that we despaired even of life: But we had the sentence of death in ourselves, that we should not trust in ourselves, but in God which raiseth the dead: Who delivered us from so great a death, and doth deliver: in whom we trust that he will yet deliver us:`
+> *2 Corinthians 1:8-10*
+
+"Delivered… doth deliver… will yet deliver." That is consolidation in a sentence. Notice also what it is not: Paul did not trust in his own resilience, which had failed ("we despaired even of life"), but "in God which raiseth the dead". What is consolidated is hope in God, not confidence in oneself.
+
+The second is **expansion**. Through transformative experience a person may develop a greater capacity to hope in circumstances beyond any they have met before: the boundaries of what they are able to face in faith may be extended. Paul describes a capacity learned across a widening range of states:
+
+> `Not that I speak in respect of want: for I have learned, in whatsoever state I am, therewith to be content. I know both how to be abased, and I know how to abound: every where and in all things I am instructed both to be full and to be hungry, both to abound and to suffer need. I can do all things through Christ which strengtheneth me.`
+> *Philippians 4:11-13*
+
+"I have learned… I am instructed." And he tells Timothy that endurance is a formed capacity, the kind a soldier has:
+
+> `Thou therefore endure hardness, as a good soldier of Jesus Christ.`
+> *2 Timothy 2:3*
+
+A soldier is not someone to whom hardness merely happens. Endurance has been trained into him, so that he can face what an untrained person could not. That is the shape of expansion, though the texts imply the widening of range rather than stating it.
+
+**How the two relate.** Growth extends a person's capacity; consolidation establishes, strengthens and integrates what has been developed. Repeated experience of comparable things may contribute chiefly to consolidation, and new, qualitatively different experience chiefly to expansion. The two need each other: an expansion never consolidated would be brittle, and consolidation without any expansion would hold a person within the range they already know. How exactly they relate is an open question the author has asked to be investigated.
+
+Four boundaries apply to both. Neither is mechanically guaranteed by suffering: tribulation can also break or embitter. Neither is a law of psychology that would hold for anyone; the passage speaks of "we", the justified. The growth of hope *in the person* is distinct from the fulfilment of what is hoped for, which is God's to give and is often still future. And God's faithfulness, love and agency remain the foundation throughout: what consolidates is hope in *him*, and the love that keeps hope from shame was "shed abroad" before any of it began. **Status:** RS working hypotheses (theological, not claims about the substrate).
+
+### Endurance and receiving
+
+The author's paper went further, and proposed a connection that Romans 5 does not state on its own: that endurance in faith may prepare a person to *receive* God's gifts, promises, joy and thanksgiving. Several passages put endurance and receiving together in sequence:
+
+> `Cast not away therefore your confidence, which hath great recompence of reward. For ye have need of patience, that, after ye have done the will of God, ye might receive the promise.`
+> *Hebrews 10:35-36*
+
+> `Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.`
+> *James 1:12*
+
+> `And let us not be weary in well doing: for in due season we shall reap, if we faint not.`
+> *Galatians 6:9*
+
+Hebrews 12 adds a reason that goes beyond timing. God chastens "for our profit, that we might be partakers of his holiness":
+
+> `And ye have forgotten the exhortation which speaketh unto you as unto children, My son, despise not thou the chastening of the Lord, nor faint when thou art rebuked of him: For whom the Lord loveth he chasteneth, and scourgeth every son whom he receiveth. If ye endure chastening, God dealeth with you as with sons; for what son is he whom the father chasteneth not? But if ye be without chastisement, whereof all are partakers, then are ye bastards, and not sons. Furthermore we have had fathers of our flesh which corrected us, and we gave them reverence: shall we not much rather be in subjection unto the Father of spirits, and live? For they verily for a few days chastened us after their own pleasure; but he for our profit, that we might be partakers of his holiness. Now no chastening for the present seemeth to be joyous, but grievous: nevertheless afterward it yieldeth the peaceable fruit of righteousness unto them which are exercised thereby.`
+> *Hebrews 12:5-11*
+
+James sets the same pattern inside joy:
+
+> `My brethren, count it all joy when ye fall into divers temptations; Knowing this, that the trying of your faith worketh patience. But let patience have her perfect work, that ye may be perfect and entire, wanting nothing.`
+> *James 1:2-4*
+
+Peter speaks of faith "tried with fire" and found precious at Christ's appearing (1 Peter 1:6–7), and Job, in the depth of his trial, of coming forth "as gold" (Job 23:10, quoted in Chapter 15).
+
+So the texts do state sequences of endurance followed by receiving. The coherence assessment noted their scope, though. They are promissory, and often look to the end: "the promise", "the crown of life", "in due season", "at the appearing of Jesus Christ". They do not promise immediate worldly outcomes. And they stand beside texts that keep gifts as gifts:
+
+> `Every good gift and every perfect gift is from above, and cometh down from the Father of lights, with whom is no variableness, neither shadow of turning.`
+> *James 1:17*
+
+> `For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord.`
+> *Romans 6:23*
+
+Jesus ties the fullness of joy to receiving what is asked in his name, not to endurance:
+
+> `And ye now therefore have sorrow: but I will see you again, and your heart shall rejoice, and your joy no man taketh from you. And in that day ye shall ask me nothing. Verily, verily, I say unto you, Whatsoever ye shall ask the Father in my name, he will give it you. Hitherto have ye asked nothing in my name: ask, and ye shall receive, that your joy may be full.`
+> *John 16:22-24*
+
+The author's proposal adds something the texts suggest without stating it outright: that endurance changes the *receiver*, enlarging a person's capacity to receive what God gives, and to receive it with joy and thanksgiving rather than with entitlement or indifference. Hebrews 12:10–11 gives that proposal its best footing, since there chastening makes a person a partaker of God's holiness, a change in the one who receives. But "capacity to receive" is the hypothesis's own wording, not Scripture's.
+
+The author develops the proposal in one more direction. Ontological growth may increase a person's capacity not only to receive God's blessings but to *appreciate* them and to *respond faithfully* to them. That means receiving a gift as a gift, with thanksgiving rather than entitlement, and using it as the giver intends rather than squandering it. On this view the links run through the whole of this chapter. Transformative endurance forms tested character. Tested character carries hope that is consolidated and expanded. A person so formed may be more able to receive, appreciate and answer God's blessing with joy and thanksgiving. And that received and answered blessing is part of what is manifested in their life, which is the embodied witness of the six principles. Each link is proposed, not established, and the order is not a mechanism.
+
+One thing must not be confused with any of this. Capacity to receive is not earning, meriting or causing God's gifts. A child who has grown able to appreciate a gift has not paid for it, and a gift that could be bought would not be a gift (James 1:17; Romans 6:23). Nor does any of this imply that suffering is good in itself, or that it is necessary for everyone's spiritual growth. **Status:** RS working hypothesis (theological, not a claim about the substrate); which links are explicit, contextual or inferred is an open question.
+
+### Endurance and witness
+
+The proposal connects the endurance sequence with the witness of the earlier sections in one specific way. A person who has been through tribulation in faith, and whose hope has been proved, consolidated and enlarged and found not to shame them, may manifest *received love*, the love "shed abroad in our hearts", in the ordinary texture of their existence. That is what the grandmother at the beginning of the chapter was doing. Her patience was not her achievement displayed. It was something given, received and now visible. Romans 12:12 holds the three together in one line: "Rejoicing in hope; patient in tribulation; continuing instant in prayer." Blessing, hope, joy and eternal fulfilment remain distinct from each other, and none of them is a guarantee of a better week.
+
+## Healing within the conditions we live in
+
+The author drew attention to one more text, from the last chapter of the Old Testament:
+
+> `But unto you that fear my name shall the Sun of righteousness arise with healing in his wings; and ye shall go forth, and grow up as calves of the stall.`
+> *Malachi 4:2*
+
+The image is of morning after a long night, and of young animals let out of the stall into the open field, leaping. It invites reflection on healing and flourishing *within* the conditions creatures live in, not only after them.
+
+Two cautions keep the reflection honest. The English association of "Sun" with "Son" is a coincidence of English. The Hebrew word is *shemesh*, the sun, and nothing in the Hebrew makes it a pun on "son". Christian readers have long heard Christ in the verse, and that is a reading of the whole canon, not a feature of the Hebrew word. And the calves are not a proof about animal health. That animals are free of human moral corruption does not mean they are free of disease, and the verse is not a physiology. The verse is a promise, to those who fear God's name, of healing and of freedom. What that healing includes now, and what it awaits, is held as an open question. **Status:** open question.
+
+## Glory still to come
+
+The purpose stated in Romans 8 ends in glory: "whom he justified, them he also glorified". The transformation of this life is real and partial. Its completion is promised and not yet seen:
+
+> `Beloved, now are we the sons of God, and it doth not yet appear what we shall be: but we know that, when he shall appear, we shall be like him; for we shall see him as he is. And every man that hath this hope in him purifieth himself, even as he is pure.`
+> *1 John 3:2-3*
+
+> `For our conversation is in heaven; from whence also we look for the Saviour, the Lord Jesus Christ: Who shall change our vile body, that it may be fashioned like unto his glorious body, according to the working whereby he is able even to subdue all things unto himself.`
+> *Philippians 3:20-21*
+
+> `And as we have borne the image of the earthy, we shall also bear the image of the heavenly.`
+> *1 Corinthians 15:49*
+
+"We shall be like him; for we shall see him as he is." The present transformation comes "by beholding as in a glass" (2 Corinthians 3:18), and its completion comes by seeing him as he is. Glorification includes the body: "our vile body… fashioned like unto his glorious body". That is why Chapter 15 insisted that Scripture's hope is not the escape of souls from matter. The purpose of conformity reaches all the way down into embodiment.
+
+And glory does not erase the creature. Those who are glorified are "like him". They are not him. They bear the image of the heavenly, as they once bore the image of the earthy. The Creator–creature distinction is not a stage that glory leaves behind. It is the shape of the relationship that glory completes. Restoration does not erase history either (Chapter 15). The glorified are the same persons whose lives were lived, whose tribulations were endured, and whose hope was proved, now made like the One to whom they were being conformed all along.
+
+## Where this sits in the ontology
+
+To close, the chapter's content can be placed within the book's framework, so that nothing in it is mistaken for something it is not.
+
+- **The three creative acts.** Conformity to Christ concerns B3, the domain of personal, relational, spiritual and morally accountable agency introduced in Genesis 1:27. The Fall corrupted the orientation of B3 capabilities without removing them (Chapter 14). Transformation is God's re-orientation of those capabilities toward their original pattern. It is not a fourth creative domain, and it is not B3 repairing itself.
+- **God's work and the substrate.** Spiritual birth and transformation are God's own work in created persons. They are real, and they are not configurations of the relational substrate, which is created, non-conscious and not spiritual (Chapters 1 and 3; Appendix E.10). The connection between spiritual transformation and embodied life is causal and consequential, and its mechanism is open.
+- **The grammar of transmission.** The pattern of forming, manifesting, carrying and receiving recurs in witness as a structural analogy. It is not an identity, and it is not an explanation of grace.
+- **Status.** The purpose of Romans 8:29 and the sequence of Romans 5:3–5 are stated in Scripture. The connected framework, the Incarnation as embodied revelation, and transformative conformity are inferences from Scripture. Principles 2 and 4, the consolidation and expansion of hope, and the link between endurance and capacity to receive are RS working hypotheses, theological rather than claims about the substrate. Principles 1, 5 and 6 are inferences; revision 2.9.1 records the author's position that the sixth is complementary to Romans 10:17, not in dissonance with it. Ontological healing is a working definition. Appendix E.13 gives each entry's status, and `analysis/v2.9.2-model-to-manuscript-register.md` traces each to its record in the project's model.
+
+The chapter began with someone in whom the gospel could be seen before it could be explained. Its conclusion is that what could be seen was real, and that it was not theirs. It was the life of Jesus, made manifest in mortal flesh, by the God whose stated purpose is that his people be conformed to the image of his Son. The next chapter asks about the light in which such a life is seen, and about the darkness it shines in.
+
+---
+
+# Chapter 17: Light Out of Darkness
+
+Walk into a familiar room at night without switching on the light. The chair is where it always is, and the table, and the edge of the rug you will probably trip on. You know they are there. When you find the switch, the light does not make the chair. It makes the chair *manifest*: visible, locatable, available to you. Darkness did not remove the chair. It concealed it, or more exactly, it left it without anything by which you could meet it. This is the morning scene of Chapter 1 from the other side. There, light brought into view a stone that was already on the path. Here, the absence of light leaves the chair exactly where it is, and out of reach.
+
+That small experience holds most of the questions of this chapter. What is darkness: a thing, a condition, an absence, a concealment? What is light, and what does it do that darkness does not? And why does Scripture, from its first page to its last, speak of light and darkness in two registers at once? There is the light God commanded on the first day, and there is the light of the knowledge of his glory in the face of Jesus Christ. There is the darkness on the face of the deep, and there is the darkness men love because their deeds are evil.
+
+Earlier chapters have prepared four things that this one needs. First, the same word is not the same thing. God is not made of the light of Genesis 1:3, and Christ is not a kind of radiation: created light and Christ's making-manifest share a form, not a nature, and Chapter 1 kept four ways of joining different kinds of reality apart. Second, Chapter 1 read the darkness of Genesis 1:2 as a real condition of a real world, not yet manifest and not evil: real, nameable and bounded, but not a thing. On the author's reading, which it labelled as such, it placed the light of the first day within the first creative act, as the manifestation of a capability God had already given, and it distinguished light made manifest from things made manifest *by* light. Third, the book has since followed manifestation itself. A stone presents itself to other things whether or not anyone is looking (Chapter 6). Whatever becomes manifest to a creature reaches it as something transmitted, carried and received, and so creaturely knowing of the world runs through what creatures can receive (Chapter 7). Fourth, Chapter 14 read moral darkness as something like hiddenness turned to disorder, and Chapter 16 ended with lives in which the life of Jesus is made manifest, shining as lights in the world.
+
+This chapter takes those threads further, under the author's direction of December 2026. It asks how created light and spiritual light are related, and in which direction. It examines what Scripture says, and does not say, about darkness, using the independent Hebrew research of the Ed project. And it considers the author's question whether darkness may correspond to something on the far side of the boundary between what appears and what does not. Much of what follows is hypothesis, and the chapter says so at each step. The aim is to set the possibilities out clearly enough to be tested, not to settle them by eloquence.
+
+## Four levels, kept apart
+
+Before any argument, one discipline. The words "light" and "darkness" are used in Scripture, and in ordinary speech, at four different levels:
+
+- **Physical**: the light of the sun and of a lamp; the darkness of night and of a cave.
+- **Epistemic**: knowing and not knowing; what is disclosed and what is hidden from us. "Shed light on the matter."
+- **Moral**: good and evil; truth and deceit. "Men loved darkness rather than light, because their deeds were evil."
+- **Divine glory and divine hiddenness**: God's own light, "God is light"; and the thick darkness in which he dwells and covers himself.
+
+The levels are connected, and that is why the same words serve for all of them. They are not identical, and treating them as one causes most of the confusions this chapter will meet. Every claim below says which level it concerns. Where a claim crosses levels, it says what kind of crossing it means.
+
+## The God who commanded the light
+
+The verse on which this chapter turns is in Paul's second letter to the Corinthians:
+
+> `For God, who commanded the light to shine out of darkness, hath shined in our hearts, to give the light of the knowledge of the glory of God in the face of Jesus Christ.`
+> *2 Corinthians 4:6*
+
+Paul sets two acts of God side by side. The first is the command of Genesis 1:3: "Let there be light". The second is God's shining "in our hearts", which gives the knowledge of his glory as it is seen in Christ's face. The same God does both. The same word, light, names both. And the structure of the two is the same: in each, light comes where there was darkness, by God's command, and makes something manifest that was not manifest before.
+
+That much is in the text. **Status:** scriptural/theological constraint. The correspondence between creation and illumination is explicit, and the book does not need to infer it. But the verse states the correspondence, and only that. It does not say that created light was designed to represent the inner illumination, or which way being runs between them. Those are features of a hypothesis the book is about to examine, and they should not be read back into the verse.
+
+The "heart" in which God shines deserves a word, because English hears it as the seat of feeling. The Ed project read all 853 occurrences of the Hebrew words for the heart, לב and לבב, and concluded that they name "what is inside: of a person, where one understands, wills and feels". Thinking is as much the heart's work as feeling. So when Paul, writing in Greek with this Hebrew background, speaks of light shining "in our hearts" to give *knowledge*, he is not describing an emotion. He is describing an illumination of the whole inner person, understanding included. (Ed has not yet studied the Greek *kardia*; this note relies on its Hebrew findings.)
+
+What the text does not say is what *kind* of correspondence joins the two acts. Here two questions need to be separated.
+
+### The direction of language
+
+The first question is about language. Paul uses the light of creation, which his readers could see, to describe an inward illumination that they could not see from outside. That is the ordinary direction of metaphor: from the familiar and visible to the less familiar and invisible. We do it constantly. "I see what you mean." "That shed light on it." The physical comes first in our experience, and we borrow its words for what comes later.
+
+### The direction of being
+
+The second question is about reality. The author proposes that the direction of being may run the other way. On the book's premise (Chapter 1; Appendix E.10), God is prior in being to the created runtime order, the purpose grounded in him is prior to it, and the created order shows something of both by design. If so, then created light may have been constituted *in order to* represent something of the reality that Paul describes: God making himself known. Chapter 7 ended with the same suggestion about consequence in general: in a world made by a God whose word goes out and accomplishes what he purposes, physical transmitting, carrying and receiving may be one of the ways created order bears the likeness of its Maker. Here the suggestion is put to one case, and examined. This is what Chapter 1 called a **representation**: a created form that, by design, shows something of a reality beyond itself. Because it needs a designer and a direction, this chapter calls it a *designed* representation, and sets it beside the other relations below. The light of the first day would not be the original of which spiritual illumination is a copy. It would be the copy, made to show forth an original prior to it.
+
+These two directions are distinct. One does not entail the other. A metaphor can run from physical to spiritual in our speech even if, in reality, the physical was made to represent the spiritual. Equally, the linguistic direction gives no evidence by itself that the ontological direction is real. Figurative language does not make its referent unreal. The spiritual illumination Paul describes is not less real for being described in borrowed words. And the borrowing does not prove that the physical light was designed for it. **Status:** that the two directions are distinct is an ontological inference; that physical light is a designed representation of a reality prior to it is an RS working hypothesis.
+
+### Why language alone cannot settle it
+
+The coherence assessment for this revision found a consequence that is worth stating plainly, because it cuts both ways.
+
+Chapter 4 described anticipatory coherence: God constituted earlier domains in view of later ones. Suppose he also made human understanding in view of the realities it was meant to grasp. Then it is *no accident* that light is the natural word for spiritual illumination. Our eyes, our language and the light itself would all have been fitted to one another, and to the spiritual reality, from the start. On that view the linguistic direction and the ontological direction coincide: we speak from the physical to the spiritual because the physical was made to point to the spiritual.
+
+The difficulty is that a purely linguistic account says the same thing about the words. Students of language have long shown how human beings think of knowing as seeing, of good as light and of ignorance as darkness, because of how embodied creatures experience the world. That account explains the pattern of the words without any design. So the pattern of the words cannot decide between the two accounts. Both predict it.
+
+What could decide between them must therefore come from elsewhere. The book sees three possibilities:
+
+- **Explicit texts.** Scripture says in some places that created things were made to disclose God (Romans 1:20; Psalm 19:1–4), and in one place that a particular earthly thing was made after a heavenly pattern (Hebrews 8:5, below). Whether it says anything comparable about light is the question.
+- **The language of "true".** Hebrews uses the Greek adjective *alēthinos*, "true", for the heavenly original of which the earthly tabernacle was a figure: "the true tabernacle, which the Lord pitched, and not man" (Hebrews 8:2), and "the holy places made with hands, which are the figures of the true" (Hebrews 9:24). Jesus uses the same word in exactly that pattern of the manna: "Moses gave you not that bread from heaven; but my Father giveth you the true bread from heaven" (John 6:32). Revision 2.9 of this book hoped that John's "true Light" (John 1:9) would show the same pattern for light. Read in its context, it does not. John's contrast is with John the Baptist: "He was not that Light, but was sent to bear witness of that Light. That was the true Light" (John 1:8–9). The figure set beside the true Light is a witness to it, not the light of the first day. And elsewhere the adjective simply means genuine as against false, as in "the living and true God" set against idols (1 Thessalonians 1:9). So "true" does not reliably mark ontological priority. Where a passage sets an earthly provision beside a heavenly one, as with the bread and the tabernacle, it may. That makes it a narrower discriminator than 2.9 suggested, and it cannot carry the light hypothesis by itself. Ed's first study of the Greek word, which no person has yet reviewed, read all 25 New Testament verses that use it and reached the same limit (Appendix E.15).
+- **Several relations at once.** Light in Scripture discloses, gives life, guides, exposes and glorifies. If the correspondence between physical and spiritual light carries many independent relations at once, more than a single metaphor would need, that raises its plausibility as a designed correspondence. It does not prove it, because a rich metaphor can also carry many relations.
+
+**Status:** the discriminators are a methodological proposal. The second was partly applied in revision 2.9.1, and weakened as a test for light.
+
+## A pattern shown in the mount
+
+Hebrews gives Scripture's clearest example of an earthly thing made to represent a heavenly one:
+
+> `Who serve unto the example and shadow of heavenly things, as Moses was admonished of God when he was about to make the tabernacle: for, See, saith he, that thou make all things according to the pattern shewed to thee in the mount.`
+> *Hebrews 8:5*
+
+> `Now of the things which we have spoken this is the sum: We have such an high priest, who is set on the right hand of the throne of the Majesty in the heavens; A minister of the sanctuary, and of the true tabernacle, which the Lord pitched, and not man.`
+> *Hebrews 8:1-2*
+
+> `For Christ is not entered into the holy places made with hands, which are the figures of the true; but into heaven itself, now to appear in the presence of God for us:`
+> *Hebrews 9:24*
+
+Everything the author's proposal needs is present here, for one case. There is a heavenly reality, there before the tabernacle was. There is an earthly structure, the tabernacle, made later. (To come before the tabernacle is not to be uncreated. The text compares the earthly with the heavenly, and not the creature with the Creator.) There is a designer, God, who showed Moses the pattern. There is a direction: the earthly is "the example and shadow of heavenly things", and "the figures of the true". And there is a purpose: the earthly serves to show the heavenly until the reality itself is entered.
+
+So Hebrews 8:5 establishes that **designed representation** is a real relation in Scripture's account of the world. It is not merely a modern reading imposed on the text. **Status:** scriptural/theological constraint.
+
+It does not establish that everything in creation is such a representation, or that light is. That step would change the scope of the claim from one structure, explicitly so described, to all structures. The coherence assessment marked that inference as invalid, and the book rejects it. Hebrews 8:5 is a precedent, not a proof. **Status:** rejected (the generalisation).
+
+The book's broader premise, that created order shows something of God and his purpose by design, rests elsewhere: on texts about creation as a whole.
+
+> `For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made, even his eternal power and Godhead; so that they are without excuse:`
+> *Romans 1:20*
+
+> `The heavens declare the glory of God; and the firmament sheweth his handywork. Day unto day uttereth speech, and night unto night sheweth knowledge. There is no speech nor language, where their voice is not heard. Their line is gone out through all the earth, and their words to the end of the world. In them hath he set a tabernacle for the sun,`
+> *Psalm 19:1-4*
+
+These texts say that creation discloses God. They are general, and what they say creation discloses is general too: "his eternal power and Godhead", "the glory of God". So there are two strengths of designed representation, and the book keeps them apart. One is **general**: creation as a whole is made to disclose its Maker (Romans 1:20; the author's premise in E.10). The other is **specific**: a particular earthly thing made after a particular heavenly pattern (Hebrews 8:5). Whether physical light is a specific representation of a specific spiritual reality, and not only a part of creation's general disclosure, is exactly the open question of the previous section.
+
+### Six relations, not four
+
+Chapter 1 kept four relations apart: structural analogy, representation, causal connection and ontological identity. The work of this chapter refines that list without removing anything from it. Six relations are now distinguished:
+
+1. **Linguistic metaphor.** One thing is described in terms of another. "The light of the knowledge of the glory of God." Its direction runs from the familiar to the less familiar.
+2. **Structural analogy.** Two different kinds of thing share a likeness of relations. Created light and Christ's making-manifest both disclose.
+3. **Typology.** A person, event or institution in Scripture anticipates a later fulfilment, and Scripture itself warrants the connection. The tabernacle and Christ's entry "into heaven itself" are an example.
+4. **Designed representation.** A created form is constituted so as to show something of another reality. It has a direction, from what is represented to what represents it, and it needs evidence of design. It may be general, as with creation's disclosure of God, or specific, as with the tabernacle.
+5. **Causal or consequential connection.** One thing influences or depends on another, beyond mere resemblance. An embodied act and its moral reality are connected in this way.
+6. **Ontological identity.** The claim that two things across categories are the same kind of thing. The book rejects it.
+
+These relations are not exclusive. The tabernacle is both a typology and a designed representation. Light may be a metaphor, a structural analogy and a designed representation all at once. What matters is that each claim says which relation it means, and that no relation is inferred from another. A shared structure does not show identity. A resemblance does not show design. A designed representation does not show that the two things work by a common mechanism. **Status:** ontological inference (refines E.10).
+
+## Which heaven?
+
+Hebrews 8:5 speaks of "heavenly things", and the author has asked for more precision about what that means. Scripture does not use "heaven" for one referent only. It speaks of the visible heavens, where the lights were set "in the firmament of the heaven" (Genesis 1:17). It speaks of "the heaven and the heaven of heavens" (Deuteronomy 10:14). And Paul speaks of a third heaven:
+
+> `I knew a man in Christ above fourteen years ago, (whether in the body, I cannot tell; or whether out of the body, I cannot tell: God knoweth;) such an one caught up to the third heaven. And I knew such a man, (whether in the body, or out of the body, I cannot tell: God knoweth;) How that he was caught up into paradise, and heard unspeakable words, which it is not lawful for a man to utter.`
+> *2 Corinthians 12:2-4*
+
+In the author's developing framework, the third heaven is God's heavenly dwelling, the "heaven itself" into which Christ entered "now to appear in the presence of God for us":
+
+> `It was therefore necessary that the patterns of things in the heavens should be purified with these; but the heavenly things themselves with better sacrifices than these. For Christ is not entered into the holy places made with hands, which are the figures of the true; but into heaven itself, now to appear in the presence of God for us:`
+> *Hebrews 9:23-24*
+
+Paul calls the third heaven "paradise", and Hebrews places "heaven itself" in the presence of God, so the reading has real support. By calling it the "third", Paul does count the heavens: there are at least two others. What he does not say is what the first and second are, or whether there are more than three. The familiar list (the sky, the stars, God's presence) is an interpretation that fills in what he leaves unsaid. The book holds the identification as an interpretation under investigation. **Status:** scriptural/theological interpretation under investigation.
+
+Six referents are therefore kept apart:
+
+1. **the visible heavens**, the sky and its lights;
+2. **the created physical cosmos** as a whole;
+3. **the non-manifest foundation of physical creation**, the relational substrate of this book's hypothesis, which is created and not spiritual;
+4. **heavenly things**, the created heavenly realm and its hosts, and the "heavenly things" of which earthly things may be figures;
+5. **the third heaven**, on the author's reading God's heavenly dwelling, which is not God himself;
+6. **God's own nature and presence**, which no heaven contains.
+
+Solomon's prayer guards the last distinction for good:
+
+> `But will God indeed dwell on the earth? behold, the heaven and heaven of heavens cannot contain thee; how much less this house that I have builded?`
+> *1 Kings 8:27*
+
+Two errors are excluded. The invisible substrate of this book's hypothesis is never to be identified with heaven, with spiritual creatures or with God. All are "unseen", but being unseen does not make them one kind of thing. The substrate is the hypothesised basis of *physical* creation. Heaven and its hosts are created too, and they are not physical creation or its basis: "thou hast made heaven, the heaven of heavens, with all their host" (Nehemiah 9:6). God is not created at all. The next sections return to that danger. And God is not ontologically confined to any place, not even to the third heaven. **Status:** working definition (the distinctions); interpretation (the third heaven as God's dwelling).
+
+### A wider programme
+
+The author considers that light and the tabernacle may be two examples of a much wider relationship between realities within physical creation and prior heavenly realities. The language of Scripture may use an earthly thing to communicate a heavenly reality precisely *because* the earthly thing was constituted to correspond to it. That is the ontological direction of the previous sections, and it stays distinct from the ordinary direction of metaphor.
+
+The book holds this as an open research programme, not a universal claim, for the reason Hebrews 8:5 already gave: one case explicitly so described does not make every case so. Each candidate has to be examined on its own, for its direction, its nature (typology, designed representation, or both), its purpose, its warrant in Scripture and its precise heavenly referent. Scripture itself offers candidates. One is the bread: "my Father giveth you the true bread from heaven" (John 6:32). Another is marriage, which Paul reads as a figure of Christ and the church:
+
+> `For this cause shall a man leave his father and mother, and shall be joined unto his wife, and they two shall be one flesh. This is a great mystery: but I speak concerning Christ and the church.`
+> *Ephesians 5:31-32*
+
+Whether marriage was *constituted* to represent that union, or is read as a figure of it after the fact, is exactly the kind of question the programme asks. **Status:** RS working hypothesis (a research programme).
+
+## The appearance of the likeness of the glory
+
+The prophet Ezekiel saw what no one can describe, and he described it with unusual care:
+
+> `And above the firmament that was over their heads was the likeness of a throne, as the appearance of a sapphire stone: and upon the likeness of the throne was the likeness as the appearance of a man above upon it. And I saw as the colour of amber, as the appearance of fire round about within it, from the appearance of his loins even upward, and from the appearance of his loins even downward, I saw as it were the appearance of fire, and it had brightness round about. As the appearance of the bow that is in the cloud in the day of rain, so was the appearance of the brightness round about. This was the appearance of the likeness of the glory of the LORD. And when I saw it, I fell upon my face, and I heard a voice of one that spake.`
+> *Ezekiel 1:26-28*
+
+Count the qualifications in the final sentence. Ezekiel does not say, "This was the LORD". He says, "This was the *appearance* of the *likeness* of the *glory* of the LORD". Three steps of distance separate what he saw from the One he saw. The whole passage works the same way: "the likeness of a throne", "as the appearance of", "as it were". He returns to the throne in chapter 10 with the same care:
+
+> `Then I looked, and, behold, in the firmament that was above the head of the cherubims there appeared over them as it were a sapphire stone, as the appearance of the likeness of a throne.`
+> *Ezekiel 10:1*
+
+Later he sees the glory return to the temple:
+
+> `And, behold, the glory of the God of Israel came from the way of the east: and his voice was like a noise of many waters: and the earth shined with his glory.`
+> *Ezekiel 43:2*
+
+Two things follow, and they must be held together.
+
+First, Ezekiel reports a **real encounter**. He fell on his face. He heard a voice. The layered language is not a sign that nothing was there. It is the language of a man who met something real and would not claim more precision than he had. Figurative and visionary language can communicate genuine reality, and the book will not treat it as decoration.
+
+Second, the layered language **marks the distance** between the vision and its referent. The appearance is not the glory, and the glory is not the LORD in his essence. Ezekiel's care is itself a lesson in the discipline of this chapter: likeness is not identity. Even the comparison with the rainbow is marked as a comparison: "*as* the appearance of the bow".
+
+Many Christian readers identify the figure "as the appearance of a man" with the pre-incarnate Christ. That is an interpretation, drawn from the whole canon. It is not explicit in Ezekiel, and the book records it as an interpretation. **Status:** scriptural/theological constraint (the texts report real visionary encounters through marked likeness); interpretation (the identification of the figure).
+
+Scripture's last book closes the circle that its first opened. On the first day God made light before he made the sun. At the end, the city of God needs no sun at all:
+
+> `And the city had no need of the sun, neither of the moon, to shine in it: for the glory of God did lighten it, and the Lamb is the light thereof.`
+> *Revelation 21:23*
+
+> `And there shall be no night there; and they need no candle, neither light of the sun; for the Lord God giveth them light: and they shall reign for ever and ever.`
+> *Revelation 22:5*
+
+If the author's proposal is right, this is what a designed representation's completion would look like: the figure gives way to what it figured. The reader should notice that the passage fits the proposal without proving it. Revelation's imagery can be read in several ways, and the book offers the fit as a coherence observation, not as evidence.
+
+## Light that belongs to the first creative act
+
+Chapter 1 placed the first light within the first creative act, B1, and the author settled that reading in December 2026. It is worth looking at the text it rests on, because this chapter now asks more of it.
+
+> `And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters. And God said, Let there be light: and there was light. And God saw the light, that it was good: and God divided the light from the darkness. And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day.`
+> *Genesis 1:2-5*
+
+There is no *bara* in verse 3, the verb Genesis 1 keeps for the three creative acts (1:1, 1:21, 1:27). God says, and there is light. The Ed project's study of the Hebrew confirms it: none of the three verbs of making is used there. The author's reading is that the physical capability for light belongs to B1, introduced in Genesis 1:1, and that Genesis 1:3 describes its **manifestation**, not a further introduction of physical capability. The capability was there in the created order. On the first day it was brought into actual expression. This is the author's interpretation within the three-act reading, not something the Hebrew verb proves by itself. **Status:** scriptural/theological constraint (the author's interpretation).
+
+How God brought light into manifestation is open. The author has excluded the obvious picture, that of switching on a bulb by supplying energy to a waiting filament, as a proposal about mechanism. The picture is an illustration. No source of the first light, no energy budget and no physical process is adopted. One historical avenue the author has noted is the Vilna Gaon's commentary on Genesis 1:3. It is a line of inquiry, not an authority, and it is no warrant for a physical theory. **Status:** open question.
+
+Genesis then distinguishes the light of the first day from the lights of the fourth:
+
+> `And God said, Let there be lights in the firmament of the heaven to divide the day from the night; and let them be for signs, and for seasons, and for days, and years: And let them be for lights in the firmament of the heaven to give light upon the earth: and it was so. And God made two great lights; the greater light to rule the day, and the lesser light to rule the night: he made the stars also. And God set them in the firmament of the heaven to give light upon the earth, And to rule over the day and over the night, and to divide the light from the darkness: and God saw that it was good.`
+> *Genesis 1:14-18*
+
+Ed's reading of the Hebrew draws out the distinction: what is made on the fourth day are the מאורות, the *givers of light*. Light itself comes first; its bearers come later and are appointed to it. The author connects this with the order of time (Chapter 6). The first day expresses the sequence of day and night; the fourth appoints the lights to a recurring role, "for signs, and for seasons, and for days, and years". Measurable time, on the author's reading, is a provision of God for finite creatures, set in place before the creatures who would need it, which is anticipatory coherence again. **Status:** the author's interpretation (author-adopted, 9 December 2026).
+
+This is where the chapter's two inquiries meet, and Chapter 1's distinction between two senses of manifestation has to be kept as they do. In Genesis 1:3 it is light *itself* that is manifested: a capability belonging to the first creative act is brought into actual expression. In the room at the start of the chapter, as on the path in Chapter 1, light manifests *something else*: the chair, which was there all along, becomes visible *by* light. Scripture uses both. Light is made manifest on the first day, and deeds are "made manifest" by coming to the light (John 3:21). The two are related and not the same, and the book does not let one stand in for the other. Both, though, concern something real coming into appearance. The rest of the chapter asks what lies on the other side of appearance.
+
+## What Scripture says about darkness
+
+Two careless answers are common. One says darkness is simply nothing: the absence of light, and no more. The other treats darkness as a thing, a substance or power in its own right, usually an evil one. Scripture fits neither comfortably, and the independent study of the Hebrew shows why.
+
+The Ed project read every verse containing the Hebrew words for light and darkness: all 121 with אור, *light*, all 80 with חשך, *darkness*, and all 49 with the lesser words for darkness. Its findings were reached without consulting any theory of what light or darkness physically is, and without regard to this book's hypothesis. That independence is what makes them useful here. Ed's findings constrain this book; the book does not constrain them.
+
+Its understanding of the two main words is plain. **אור** is "brightness, by which things can be seen". **חשך** is "obscurity, where there is too little light to see by". Both are defined by seeing. That is the ordinary, physical level, and the book has no quarrel with it.
+
+But Ed also recorded what the verses say about darkness that a bare "absence" does not capture, and what they do *not* say. Darkness is divided from light, and *named*:
+
+> `And God called the light Day, and the darkness he called Night. And the evening and the morning were the first day.`
+> *Genesis 1:5*
+
+It is given a place and a border:
+
+> `Where is the way where light dwelleth? and as for darkness, where is the place thereof, That thou shouldest take it to the bound thereof, and that thou shouldest know the paths to the house thereof?`
+> *Job 38:19-20*
+
+And the LORD is said to create it, in the only verse where either noun is the object of a verb of making:
+
+> `I form the light, and create darkness: I make peace, and create evil: I the LORD do all these things.`
+> *Isaiah 45:7*
+
+(Ed's study of the word translated "evil" in this verse, רע, concluded that it means adversity, the opposite of peace and wellbeing, and not moral wrongdoing. The verse does not say that God does wrong.)
+
+On the other side, Ed's study listed claims that go further than the verses allow:
+
+- That the darkness of Genesis 1:2 was never made. Silence about its beginning is not a statement that it had none, and Isaiah 45:7 says the LORD creates darkness.
+- That darkness is a substance because God sends it. The same psalm has God call a famine and send darkness (Psalm 105:16, 28). Being sent does not make something a substance.
+- That darkness is nothing but a lack. It is divided, named, and given a place and a border.
+- That darkness is evil. Isaiah 5:20 sets darkness beside evil. But darkness is also the night God gives the animals, and his own covering.
+- That any verse says what light or darkness consists of. The verses tell of sources, effects and failings, not of composition.
+
+**Status:** empirical observation of the text (Ed's study is a record of what the verses contain); the conclusions about overreach are Ed's interpretive judgments, independently reached.
+
+### How this book's own reading changed
+
+The author asked, in December 2026, that readers be able to see how the book's method actually works, not only its conclusions. The book's reading of darkness is a fair example, so it is set out here as one.
+
+*The position.* Revision 2.8.2 of this book, in Chapter 1, read the darkness of Genesis 1:2 as "a real condition of a real world, not yet manifest", and not nothing. Chapter 14 read moral darkness as the created capacity for concealment misused.
+
+*The new factors.* Three arrived together. First, on 9 December 2026 the author noted that a positive account of darkness, as opposed to the absence of light, is an interpretive claim. Its grounds and its historical precedent have not been mapped, and the author asked that no new status be inferred for it from conversation alone. Second, Ed's independent study found that the text treats darkness as more than a lack, but also that "substance" goes too far. Third, the author proposed, on 19 December, several stronger candidates about darkness, set out in the next section.
+
+*The dissonance.* Chapter 1's reading said "real condition". Ed's finding supports "more than a lack" and resists "substance". The question was whether "real condition" claimed more than the text supports.
+
+*The result.* The reading survives, but more precisely bounded. The text does support darkness as real, nameable and bounded, and as created. It does not by itself decide whether darkness is a definite *state* of something or a *condition* of a region, as night is. So Chapter 1's reading is kept as an inference, now marked as one whose grounds are being mapped, and it is no longer free to be read as "darkness is a thing". Chapter 1 now states it in that bounded form. **Status:** ontological inference.
+
+That is how a coherence factor is meant to work in this book. A new factor arrived, a dissonance was named and traced to the exact claim it touched, and the claim was refined rather than either defended at all costs or dropped.
+
+## Seven concepts of darkness
+
+The author's direction of 19 December proposed several ways of understanding darkness, and the author's refinement of the same day asked that seven concepts be kept apart. They are not necessarily mutually exclusive: one can be true of a dark room while another is true of what underlies it. But none may be conflated with another, and the warrant for one may not be borrowed for another. Revision 2.9 of this book listed six candidates and, in doing so, folded the author's central hypothesis (concept 3 below) into a different one (concept 2). That is corrected here.
+
+### 1. Optical absence
+
+Physical darkness is the observable absence or insufficiency of illumination: too little light to see by. This is what a physicist would say, and it is what the Hebrew word ordinarily means. At the physical level it is not in doubt. It describes what is observed. Whether anything further underlies what is observed is a separate question, which this concept neither asks nor answers. **Status:** empirical observation (physical level).
+
+### 2. A definite condition of created order
+
+Darkness, at least in Genesis 1:2, is a real, nameable, bounded condition of the created world, not nothing. This is Chapter 1's reading, refined as above. It is supported by the text's naming, dividing and bounding of darkness, and by Isaiah 45:7's statement that the LORD creates it. Its limit is that naming and bounding do not distinguish a state from a condition, as night is a condition of a region. It concerns the manifest world: darkness as it is part of creation as creatures meet it. **Status:** ontological inference.
+
+### 3. An underlying non-manifest relational state
+
+This is the author's own hypothesis, and the most important of the seven: physical darkness may correspond to a particular, definite relational state on the invisible side of the manifestation interface (concept 7). Darkness, on this view, is the manifestation or perceptible consequence of that state. It is not merely a condition of the manifest world, as in concept 2. It is the way a definite underlying reality appears to creatures who cannot see it directly.
+
+It differs from each of the others. Unlike concept 1, it says something about what underlies what is observed. Unlike concept 2, it locates the definite reality on the non-manifest side of the interface, not in the manifest world. Unlike concept 4, it does not make darkness an entity. Unlike concept 5, it does not yet say what the underlying state is like. And unlike concept 6, it concerns physical darkness, not a pattern across categories.
+
+What could support it? No text locates darkness in the relational substrate, and the book will not pretend otherwise. But several texts motivate the inquiry. Darkness has a place and a bound (Job 38:19–20). It is created (Isaiah 45:7). It is named and divided as though it were something definite (Genesis 1:4–5). And what is seen was not made of what appears (Hebrews 11:3). The book's hypothesis is that physical things are constituted within a created relational order that does not itself appear (Chapter 3). On that hypothesis the question is a natural one to ask: does the darkness that creatures observe correspond to something definite in that order?
+
+The hypothesis also faces a question of precision, which the coherence reassessment for revision 2.9.1 raised. Physical darkness is relative to a receiver. A room that is dark to human eyes may be bright in the infrared to a creature that sees heat. So the hypothesis must eventually say *for which receiver* darkness is the manifestation of the underlying state: human perception, the band of light human eyes receive, or the absence of all radiation. Scripture's darkness is ordinarily darkness as creatures experience it ("too little light to see by"), which suggests where an answer might begin. This is a question the hypothesis must answer, not a reason to dismiss it. **Status:** RS working hypothesis (the author's).
+
+### 4. A possible entity
+
+Darkness might be an entity in its own right. Scripture sometimes speaks of darkness in ways that sound like agency: God sends it, it covers, it has a place. Paul even speaks of "the power of darkness":
+
+> `Who hath delivered us from the power of darkness, and hath translated us into the kingdom of his dear Son:`
+> *Colossians 1:13*
+
+But grammatical agency is not evidence of an entity. Famine is sent too. And Paul's phrase sets two *realms of authority* side by side, the power of darkness and the kingdom of the Son. It describes the domain of rebellion against God, at the moral and spiritual level, not a substance called darkness. If darkness were an entity, Isaiah 45:7 would make it a created one, never co-eternal with God: the book rejects every dualism of light and darkness as rival first principles (Appendix A). The coherence assessment found no textual anchor for the entity reading. It is kept as an open question, with that finding attached. **Status:** open question.
+
+### 5. Rest or inactivity as a characteristic of the underlying state
+
+The author asked whether the underlying state of concept 3 might be characterised by rest or inactivity. The hypothesis has to be stated on its own terms before it is challenged, because revision 2.9 of this book did not do so.
+
+It does **not** propose that all activity in the substrate ceases wherever it is dark. It does **not** propose that dark physical environments contain no physical activity. And it is **not** merely the claim that a conventional light-bearing mode is not excited. The question is whether a particular underlying relational state, perhaps characterised by rest, has darkness as its manifestation or perceptible consequence.
+
+Revision 2.9 tested a different claim: that wherever it is dark, the underlying order is inactive. It pointed out, correctly, that a dark region of space still has gravitation, fields and moving matter, and that a sealed, unlit room still has air in motion and atoms in their ordinary agitation. But that refutes only the claim it tested, which the author never made. Physical activity in a dark place no more contradicts a particular underlying state than activity on the surface of the sea contradicts a stillness in its depths. The 2.9 verdict ("the strong form conflicts with physical description") is withdrawn as a verdict on the author's hypothesis, and kept in Appendix E.14 as history.
+
+So the hypothesis is **unresolved, not rejected**. Neither the state nor rest as its character is established, no scale is asserted, and the book does not rely on it. **Status:** mechanism candidate (not relied on).
+
+### Equivalence, discrimination and access
+
+Concepts 3 and 5 raise a question of method that the author has asked the book to state carefully, because it governs every hypothesis about what does not appear. Five things are distinct:
+
+- **Observational equivalence**: two accounts predict the same observations.
+- **Ontological equivalence**: two accounts describe the same reality.
+- **Mechanistic equivalence**: two accounts involve the same mechanism.
+- **Discrimination**: the ability to tell competing accounts apart.
+- **Direct access**: the ability to examine an underlying reality directly.
+
+Observational equivalence does not establish ontological equivalence. Chapter 2's two drums showed the pattern: they sound exactly the same notes, and they are different shapes. Suppose concept 3 made no observable difference beyond concept 1: everything we could measure about a dark room came out the same on either account. That would show that our observations cannot separate the two accounts. It would not show that they are the same account, or that the underlying state is unreal.
+
+It may be that creatures cannot directly investigate or experimentally demonstrate some aspects of the non-manifest order. That is a possibility to investigate, not an established boundary (Chapter 18). And the absence of direct empirical discrimination justifies neither adopting a hypothesis nor rejecting it. An inferred account can still acquire warrant in other ways: through its coherence with everything else that is known, through the constraints it places on other claims and they on it, through indirect consequences, and through Scripture. Much of this book's ontology is of that kind. An unresolved question should not be turned into a negative verdict merely because its mechanism cannot yet be shown, any more than it should be adopted merely because it is coherent. **Status:** methodological principle.
+
+### 6. Non-manifestation as a structure across categories
+
+Darkness might correspond, across levels, to *non-manifestation*: what does not appear, or what is not accessible to a creature. On this proposal, what links the physical, epistemic, moral and divine uses of darkness is not a substance or an absence but a relation: something real that is not available to be met.
+
+The room at the start of the chapter fits. So does the epistemic level: to be "in the dark" about something is to lack access to it. The test cases come at the other two levels, and the next section takes them in turn. The coherence assessment found that this candidate performs best of the cross-level proposals. It also found its chief risk: a notion as broad as "non-manifestation" can be stretched to explain anything, and an account that explains everything explains nothing. The book therefore holds it as a promising but provisional correspondence, and does not assert that darkness *necessarily* is non-manifestation at every level. The test proposed for it is specific. If it is right, Scripture's darkness language should pair with the vocabulary of hiding, covering and revealing more consistently than with the vocabulary of destruction. That test belongs to Ed and has not yet been run. **Status:** RS working hypothesis (a structural correspondence, not an identity and not a mechanism).
+
+### 7. The manifestation interface
+
+Finally, the author proposed a conceptual distinction: between the manifest order, what is given to creatures to perceive, and an underlying basis that does not itself appear. The idea of such an interface is not new to the book. Hebrews says it outright:
+
+> `Through faith we understand that the worlds were framed by the word of God, so that things which are seen were not made of things which do appear.`
+> *Hebrews 11:3*
+
+Chapter 1 drew from this verse that visibility is not the measure of reality. Chapter 7 then gave the idea a working form. Whatever the architecture of the relation between the underlying order and the manifest world, consequence must be preserved across it, or the deepest distinctions would make no difference to anything that appears. And because whatever appears to a creature reaches it through reception, creaturely empirical access is bounded by what creatures can receive.[^ch7-manifestation] Appendix E's map places the same "consequence-preserving relation between substrate and manifest world", with its architecture unknown. What the author's December direction adds is a question: whether darkness might be associated with the non-manifest side of that interface, which is concept 3. The last section of the chapter takes up the interface itself. **Status:** RS working hypothesis (conceptual); its architecture is an open question.
+
+[^ch7-manifestation]: Chapter 7, sections "[Manifestation](#manifestation)" and "[What T-C-R means for knowing](#what-t-c-r-means-for-knowing)". The first argues that a created order beneath the manifest world would be idle unless consequence were preserved between them, and declines to assume any one architecture: two descriptions of one fact, two resolutions of one order, or a mapping not yet understood. The second draws the boundary of empirical knowledge from it: "creaturely empirical access is mediated by consequential relations compatible with creaturely reception". That boundary is where inference and revelation work, not a line beyond which nothing can be known.
+
+## Darkness around God, and no darkness in him
+
+The test cases for concept 6, non-manifestation across categories, are the ones that any account of darkness must meet. They are not inconveniences to be explained away. They are the most important evidence.
+
+The first is the darkness in which God dwells:
+
+> `He made darkness his secret place; his pavilion round about him were dark waters and thick clouds of the skies.`
+> *Psalm 18:11*
+
+> `And the people stood afar off, and Moses drew near unto the thick darkness where God was.`
+> *Exodus 20:21*
+
+> `And ye came near and stood under the mountain; and the mountain burned with fire unto the midst of heaven, with darkness, clouds, and thick darkness.`
+> *Deuteronomy 4:11*
+
+> `Then spake Solomon, The LORD said that he would dwell in the thick darkness.`
+> *1 Kings 8:12*
+
+(Psalm 18:11 in the King James Version is 18:12 in the Hebrew numbering that Ed uses.)
+
+These verses cannot be about evil. God surrounds himself with darkness, dwells in it, and is met in it. The point of each is that God is *there*, in the darkness, fully present. That does not mean the darkness is not physical darkness: God's presence within it does not exclude the absence of light to see by, and the people at Sinai saw a mountain covered in cloud and thick darkness. Revision 2.9 of this book said these verses "cannot be about absence", and that did not follow. What they certainly describe is **covering**: a presence that does not make itself available to sight. Moses draws near "unto the thick darkness *where God was*". That is non-manifestation in its purest form.
+
+The second test case is a verse that seems to say the opposite:
+
+> `This then is the message which we have heard of him, and declare unto you, that God is light, and in him is no darkness at all.`
+> *1 John 1:5*
+
+Do Psalm 18 and 1 John 1 contradict each other? Revision 2.9 of this book said they would, unless the levels were kept apart. That overstated it. Even before any difference of sense is noticed, darkness *around* God and darkness *in* God are different relations. The first concerns what surrounds him and how he is met; the second concerns what he is. To be covered by something is not to be made of it. So the two verses are not contradictory even on a first reading. Keeping the levels apart adds clarity, because the context of 1 John is moral: "if we say that we have fellowship with him, and walk in darkness, we lie, and do not the truth" (1 John 1:6). There is no moral darkness *in* God, and darkness *around* God is a covering from creatures.
+
+The third test case settles a further question, and it is perhaps the most remarkable verse on darkness in the Bible:
+
+> `If I say, Surely the darkness shall cover me; even the night shall be light about me. Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.`
+> *Psalm 139:11-12*
+
+"The darkness hideth not from thee." For God, darkness conceals nothing. "The darkness and the light are both alike to thee." Darkness is darkness *for creatures*. It is a limit on what creatures can see and reach, not a limit on God. This fits concept 6 closely: darkness as limited access is a feature of the creature's position, which is exactly why it does not apply to the Creator. It also fits the author's direction on the limits of creaturely knowing (Chapter 18). **Status:** scriptural/theological constraint (the text); its bearing on the candidates is interpretation.
+
+The fourth test case is ordinary night:
+
+> `He appointed the moon for seasons: the sun knoweth his going down. Thou makest darkness, and it is night: wherein all the beasts of the forest do creep forth.`
+> *Psalm 104:19-20*
+
+Here darkness is neither evil nor holy covering. It is simply night, made by God and given to the animals for their life. Any account that makes darkness evil as such fails here. **Status:** scriptural/theological constraint.
+
+The fifth is moral darkness. Jesus describes it, and the words he uses are words of manifestation:
+
+> `And this is the condemnation, that light is come into the world, and men loved darkness rather than light, because their deeds were evil. For every one that doeth evil hateth the light, neither cometh to the light, lest his deeds should be reproved. But he that doeth truth cometh to the light, that his deeds may be made manifest, that they are wrought in God.`
+> *John 3:19-21*
+
+The one who does evil avoids the light "lest his deeds should be reproved", that is, exposed. The one who does truth comes to the light "that his deeds may be *made manifest*". On the text's own terms, moral darkness is chosen concealment. That is concept 6 again, now at the moral level, and it agrees with what Chapter 14 already said: moral darkness is hiddenness turned to disorder. Paul can therefore say that persons themselves were darkness and are now light:
+
+> `For ye were sometimes darkness, but now are ye light in the Lord: walk as children of light:`
+> *Ephesians 5:8*
+
+That is the transformation of Chapter 16, described in the vocabulary of this chapter.
+
+One case fits concept 6 poorly:
+
+> `And the LORD said unto Moses, Stretch out thine hand toward heaven, that there may be darkness over the land of Egypt, even darkness which may be felt. And Moses stretched forth his hand toward heaven; and there was a thick darkness in all the land of Egypt three days: They saw not one another, neither rose any from his place for three days: but all the children of Israel had light in their dwellings.`
+> *Exodus 10:21-23*
+
+"Darkness which may be felt" is not easily described as mere non-manifestation. It may be a plague of physical darkness so dense that it pressed on the body, and the Ed project lists the exact force of the Hebrew phrase as an open question. The book records it as the hardest case for concept 6, and it does not explain it away.
+
+What these cases show, together, is a pattern. Darkness is not evil as such: God dwells in it and gives it to the beasts. It is not nothing: it is named, bounded and created. And wherever it can be tested, it is associated with what is not available to be met: God's covering from creatures, the night in which the world is hidden from sight, the deeds hidden from reproof, the ignorance of the one who does not know. That pattern is concept 6. It is a promising structural correspondence across levels, not an identity of the levels, not a mechanism, and not a claim that darkness *must* be non-manifestation at every level. Exodus 10:21 is a reminder that it may not be. **Status:** RS working hypothesis.
+
+### Covering as the attenuation of glory
+
+The author has raised a further question about the darkness around God, and it is put here as an open hypothesis. Might the darkness of divine covering represent an attenuation, a withholding or a limitation of the manifestation of God's glory to what creatures can perceive and bear? Perhaps an extreme one?
+
+Six things must be kept apart to ask it properly:
+
+1. **divine reality itself**, what God is;
+2. **divine glory as manifested**, God's glory as it is shown;
+3. **the capacity of a creature to receive** that manifestation;
+4. **deliberate divine concealment or limitation** of the manifestation;
+5. **physical darkness**;
+6. **moral darkness**.
+
+The hypothesis concerns the second, third and fourth, and asks whether the fifth, at Sinai and in the Temple, is how the fourth appears to creatures. It never concerns the first. Covering would be no diminution of God's intrinsic glory or nature, any more than a veil diminishes a face.
+
+Scripture gives the pattern itself explicitly, though not in the vocabulary of darkness. When Moses asks to see God's glory, God limits what Moses is shown, for Moses' sake:
+
+> `And he said, I beseech thee, shew me thy glory. And he said, I will make all my goodness pass before thee, and I will proclaim the name of the LORD before thee; and will be gracious to whom I will be gracious, and will shew mercy on whom I will shew mercy. And he said, Thou canst not see my face: for there shall no man see me, and live. And the LORD said, Behold, there is a place by me, and thou shalt stand upon a rock: And it shall come to pass, while my glory passeth by, that I will put thee in a clift of the rock, and will cover thee with my hand while I pass by: And I will take away mine hand, and thou shalt see my back parts: but my face shall not be seen.`
+> *Exodus 33:18-23*
+
+"I will cover thee with my hand while I pass by." The covering is deliberate, it is a mercy, and its purpose is that a creature should live. When Moses comes down from the mountain, even the glory *reflected* in his face is more than the people can bear, and it is attenuated by a veil:
+
+> `And it came to pass, when Moses came down from mount Sinai with the two tables of testimony in Moses' hand, when he came down from the mount, that Moses wist not that the skin of his face shone while he talked with him. And when Aaron and all the children of Israel saw Moses, behold, the skin of his face shone; and they were afraid to come nigh him. And Moses called unto them; and Aaron and all the rulers of the congregation returned unto him: and Moses talked with them. And afterward all the children of Israel came nigh: and he gave them in commandment all that the LORD had spoken with him in mount Sinai. And till Moses had done speaking with them, he put a vail on his face. But when Moses went in before the LORD to speak with him, he took the vail off, until he came out. And he came out, and spake unto the children of Israel that which he was commanded. And the children of Israel saw the face of Moses, that the skin of Moses' face shone: and Moses put the vail upon his face again, until he went in to speak with him.`
+> *Exodus 34:29-35*
+
+And Paul describes God in terms that seem at first to be the opposite of thick darkness:
+
+> `Who only hath immortality, dwelling in the light which no man can approach unto; whom no man hath seen, nor can see: to whom be honour and power everlasting. Amen.`
+> *1 Timothy 6:16*
+
+God dwells in "light which no man can approach unto"; Solomon says he dwells "in the thick darkness" (1 Kings 8:12). The hypothesis suggests how both can be true. The light is what God dwells in. The darkness is how that light is met by creatures who could not bear it unveiled: a manifestation limited, perhaps to the extreme, for their sake. That would make the cloud and thick darkness at Sinai a mercy of the same kind as the hand in the cleft of the rock.
+
+The book holds this as a coherent and textually motivated hypothesis, and as no more. That God limits the manifestation of his glory is stated in Exodus 33. That the *darkness* of Psalm 18:11 and Exodus 20:21 is an instance of that limitation is an inference, since Exodus 33 speaks of a hand, not of darkness. Nothing is established about the mechanism, the magnitude or the constitution of such a covering. **Status:** RS working hypothesis (theological; not a claim about the substrate).
+
+
+## At the edge of what appears
+
+The last question is the largest, and the book holds it most loosely. Is there an interface between what appears to creatures and what does not, and is darkness in some sense a sign of it?
+
+Scripture plainly affirms that there is more than appears:
+
+> `While we look not at the things which are seen, but at the things which are not seen: for the things which are seen are temporal; but the things which are not seen are eternal.`
+> *2 Corinthians 4:18*
+
+Hebrews 11:3, quoted above, says that what is seen was not made of what appears. And the book's own hypothesis proposes that the physical world is constituted within a relational substrate that is not itself one more visible object (Chapter 3).
+
+But here a careful reader will notice a danger. "What is not seen" names two quite different things. In 2 Corinthians 4:18 the unseen things are eternal: the spiritual reality of God's kingdom and the glory to come. In the book's hypothesis, the unseen basis of physical order is created and temporal: the substrate is a creature, not spiritual, not eternal. Both are "non-manifest". They are not the same kind of thing at all. An account that spoke of "the non-manifest" without saying which would slide between the things of God and heaven on one side and the substrate on the other, which is the very confusion the book has refused from Chapter 1 onward. So the book adopts a rule: **"non-manifest" always says which category it means**. **Status:** methodological principle.
+
+With that rule in place, the author's question can be put precisely. Within the physical order, is there a boundary between what becomes manifest to creatures and an underlying basis that does not, and is it a boundary of inquiry as well as of sight? The author's direction of 12 December takes this up as a question about the limits of knowing. Scripture affirms that creaturely knowledge has limits, and inquiry may help to find where they lie. The B1 order, the physical creation, is the primary candidate region in which such a limit might lie. It is not an established cut-off, it may be a grey zone rather than a line, and the history of the discovery of the atom is a warning against declaring anything permanently inaccessible merely because it is not yet known. Chapter 18 returns to this. **Status:** the existence of limits is the author's premise; their location is an open question.
+
+The author's further suggestion, that darkness may be associated with the non-manifest side of such a boundary, is now easier to state. On concept 7, there is a boundary between the manifest and the non-manifest within physical order. On concept 3, physical darkness is the manifestation of a definite state on the far side of it. On concept 6, darkness at other levels shares the structure of non-manifestation. Put together, darkness would be the creaturely experience of the edge of manifestation. That is a coherent picture. No observation yet distinguishes it from the ordinary account, and the book says so plainly. But by the principle set out above, that tells us what observation cannot yet do; it does not tell us that the picture is false, or that it is true. If the underlying state were observationally equivalent to optical absence, what could still bear on it? Its coherence with the rest of the book's account, the constraints it places on other claims and they on it, any indirect consequences, and what Scripture says. The question is recorded as open. It may be answerable. It may itself mark a limit of creaturely access. Either answer would be a real result of inquiry.
+
+Nothing in the chapter *asserts* a hidden material darkness, a subatomic scale at which darkness lives, a mechanism of rest in the substrate, or that the absence of light reveals hidden structure. Concepts 3 and 5 are asked as hypotheses, not asserted, and they are not rejected either. Job's questions about the place of darkness are an invitation to inquire, and the author takes them as such. They do not locate darkness in the substrate.
+
+## What is held, and what is open
+
+| Claim | Status |
+| --- | --- |
+| 2 Corinthians 4:6 sets the creative command beside God's shining in hearts (the verse states the correspondence, not its kind) | Scriptural/theological constraint |
+| The linguistic and ontological directions of light-language are distinct, and may coincide | Ontological inference |
+| Physical light is a designed representation of a reality prior to it | RS working hypothesis |
+| "True" (*alēthinos*) always marks ontological priority | Rejected (John 1:8–9; 1 Thessalonians 1:9); where it does is open |
+| Hebrews 8:5 shows that specific designed representation exists | Scriptural/theological constraint |
+| Hebrews 8:5 proves universal design | Rejected (change of scope) |
+| Designed representation as a research programme beyond light and the tabernacle | RS working hypothesis |
+| Six heavenly referents kept apart; no heaven contains God | Working definition |
+| The third heaven as God's heavenly dwelling | Interpretation under investigation |
+| Six relations across categories, kept apart | Ontological inference |
+| Ezekiel reports real encounters through marked likeness | Scriptural/theological constraint |
+| The capability for light belongs to B1; Genesis 1:3 is its manifestation; light manifested is distinct from things manifested by light | The author's interpretation |
+| How the first light was manifested | Open question |
+| (1) Darkness as optical absence | Empirical observation (physical level) |
+| (2) Darkness as a definite condition of created order | Ontological inference; grounds being mapped |
+| (3) Darkness as the manifestation of an underlying non-manifest relational state | RS working hypothesis (the author's) |
+| (4) Darkness as a possible entity | Open question; no textual anchor found |
+| (5) Rest as a characteristic of the underlying state | Mechanism candidate, not relied on; unresolved, not rejected |
+| (6) Non-manifestation as a structure across categories | RS working hypothesis; not asserted at every level |
+| (7) The manifestation interface | RS working hypothesis (conceptual); architecture open |
+| Observational, ontological and mechanistic equivalence are distinct; lack of direct discrimination settles nothing either way | Methodological principle |
+| Darkness around God and none in God are not contradictory | Scriptural/theological constraint (inference) |
+| Divine covering as attenuation of manifested glory to creatures | RS working hypothesis |
+| Darkness is evil as such | Rejected |
+
+The Ed project's study of the Greek words for light and darkness, and of their Septuagint correspondences, has not yet been done. What kinds of relation Scripture draws between domains is a question for the Abigail project, which has provisional positions on the vine, the tabernacle and the heavens and has not yet weighed them (Appendix E.15). Each claim above that depends on it is held as a hypothesis until it is, and the results may strengthen or remove the most promising discriminators in this chapter.
+
+The chapter began with a dark room and a chair that was there all along. Its conclusion is modest and, the book hopes, worth having. Light, in Scripture, is what makes the real manifest, at every level: the chair, the truth, the deeds that are wrought in God, the glory of God in the face of Jesus Christ. Darkness is not nothing, and it is not evil as such. Wherever it can be tested, it is associated with what is not available to be met, and the author asks whether, at the physical level, it is the appearance of something definite that does not itself appear. For creatures that is a real limit. For God it is no limit at all: "the darkness and the light are both alike to thee". The God who commanded light to shine out of darkness has shone in human hearts. Whether the light of the first day was made in order to show that, the book holds as a hypothesis worth testing. That the two acts belong together, Scripture says plainly.
+
+---
+
+# Chapter 18: One World, Many Kinds
+
+The stone is still on the path. Nothing about it has changed since the first page. What has changed, the book hopes, is how much can be seen in it.
+
+It is a creature, made by God and held by him, not divine and not self-explaining. On the proposal this book has developed, it is a stable form within a created order of relation: real and distinct, but constituted within relation rather than sealed off from it. Its possible forms were bounded and weighted before any became actual, and those bounds were shaped by purpose, though the stone itself intends nothing. Its actual history unfolded by constrained chance. It persists because the changes it undergoes preserve what it is. It comes to you because a difference at its surface constrains the light, is preserved by a chain of dependency, and becomes a consequence in you. Its behaviour, and the light's, is regular enough to be written in exact mathematics, because countless open events, constrained and coordinated, add up to a reliable whole. And the light that brings it to you was given, on the author's reading, with eyes and seeing in view.
+
+The woodlouse beneath it belongs to a second kind of creature, alive as the root beside it is alive, but also able to sense its world and act in it as one whole. And you, who see the stone, are formed from the same dust, alive by the same gift, and share the woodlouse's capacity to perceive and move. Yet you are a person: known and called by God, answerable for what you do, able to keep or break a promise and to conceive a future and work toward it, wounded by corruption and offered restoration. You belong to the same world as the stone, and you are not the same kind of thing.
+
+## The shape of the whole
+
+Gathered together, the book's account runs like this.
+
+God creates reality. Created physical order is real, and it is not self-grounding: it holds together because it is held. The deepest physical ontology the Relational Substrate proposes is relational rather than object-first. Actualisation is conditioned before anything happens, both by what is forbidden and by what is favoured. The book calls those conditions T0 and reads them as constrained possibility, while leaving open what kind of thing they finally are. What has already happened shapes what is currently reachable. Actualisation is, on the book's working hypothesis, fundamentally stochastic: consistent with quantum theory, though not established by it. Persistence, identity and regularity arise through structured relational continuity. A thing remains the same *kind* of thing by preserving its relevant equivalence class, judged by what reachable futures could tell apart, with invariants as its certificates and provenance as part of it where it still matters. Whether it is the same *individual* is a further question, of continuity and lineage, which remains open. Regularity is the stable behaviour of many chance events, constrained and coordinated in the right way. Transmit, carry and receive name the grammar by which any distinction becomes consequential to another state: a distinction capable of constraining beyond itself, a dependency that preserves it, and a consequence that depends on it. The book proposes that this is the form of consequential relation itself, and that cause, in a chancy world, is a distinction modifying what another state can become. Stable global behaviour does not require every underlying transition to be determined in advance. Mathematics describes that stable behaviour, often with astonishing precision, without thereby becoming the reality it describes. Material things are one achievement of this order: configurations that have acquired persistent, individuated identity that can be handled, as distinct from material organisation, such as a sound, that passes through them. Whether materiality itself emerges from an order that is not material is the book's central question, held as a hypothesis. Organised identities persist across changes of carrier when the relations that constitute them are preserved and a compatible receiver recovers them. And identities gather recursively, from distinction through relationship and organisation to higher-order wholes that act within the next order.
+
+Because material reality is relational from its foundation, the physical world does not begin as a scatter of metaphysically isolated objects that must somehow acquire relation later. That matters for global coherence. Life, personhood, morality, consequence, corruption and restoration need not be bolted onto a physical world of a different kind. Yet material, biological, personal and spiritual categories remain genuinely distinct. Relation runs through all of them, and relation across categories does not erase category. The substrate is not the soul. Physical transmission is not divine speech. A law of physics is not a commandment. Creation is not God.
+
+Restoration has an end in view, and Scripture names it: conformity to the image of God's Son (Romans 8:29). The image given in creation, turned in the Fall and made visible in Christ is renewed in persons by God, from new birth through present transformation to glory. That transformation is made manifest in mortal flesh. The manifestation is itself a witness, with a weight of its own: others may meet it and recognise in it something of the truth and beauty of humanity as God intended, before a word is spoken. It is also the ground of the integrity of what is spoken, and it works with the word heard, not in place of it (Chapter 16). Hope, tested in tribulation, may be consolidated and enlarged, and its ground is the love of God already given. Light, at every level Scripture uses the word, is what makes the real manifest, and darkness, wherever it can be tested, is associated with what is not available to be met. The author asks whether physical darkness is the appearance of a definite state that does not itself appear, and whether the darkness around God is his glory veiled for creatures' sake. Whether created light was made in order to represent the light of the knowledge of the glory of God remains a hypothesis (Chapter 17).
+
+Observation, measurement and successful mathematics strongly constrain what can responsibly be claimed about the physical world. They reach us, on the book's proposal, through the same grammar by which anything becomes consequential: we know created things through what they make consequential to us and to our instruments. So empirical description does not exhaust ontology, and the metaphysical pictures that travel with it are proposals to be tested like any other, by one standard applied to every account. Scripture provides the governing frame within which this book seeks coherence. The whole project is an attempt to construct the most globally coherent account available, while remaining honest about observation, mathematics, experiment, metaphysics, uncertainty and revelation.
+
+One thread ties all of this together. On the author's premise, creation exhibits anticipatory coherence: one purposefully constituted reality, progressively realised through three creative acts that are distinct and irreducible, each enabling the next, while the whole is constituted from the beginning in view of its intended culmination. The physical order (B1) was made able to bear creatures that perceive and act (B2), and both were made able to bear persons who know and answer God (B3). Within each domain, emergence and formation are rich and real. Across the boundaries, defining capabilities are introduced, not derived: ontological discontinuity within teleological unity. And because the whole was made within one intention, its coherence is not an accident discovered afterwards. Coherence is not merely a property of created reality. It is a property of the creative intention that constitutes reality. That is the book's answer to the question Chapter 2 posed: why this arrangement exists as the particular, mutually enabling whole that it is. Human beings, made in God's image, show a finite but genuine expression of that same purpose-directed coherence whenever they conceive a good end and work toward it. The Creator has made a reality in which creatures can themselves create with intention, and within which they can freely and meaningfully respond to their Creator.
+
+## Three acts, one world
+
+The relations among the three domains are not a simple stack, each layer resting on the one below, nor a tree branching from a root. They form one relational system, in which several kinds of dependence run at once:
+
+- **ontological origin**: each domain begins in its own creative act;
+- **capability dependency**: each later domain needs the capabilities of the earlier ones in order to exist at all;
+- **operational enablement**: animate agency is exercised through chemistry, and personal choice through a body;
+- **relational interoperability**: a shared grammar lets each domain take up the distinctions of the others (Chapter 7);
+- **teleological orientation**: the earlier domains were constituted in view of the later, and all in view of the culmination (Chapter 4);
+- **consequential interaction**: what happens in any domain can make a difference in the others, as wrongdoing reaches the land, or a poisoned river a village (Chapter 10).
+
+The first runs from the Creator to each domain. The second and third run upward, in the order of realisation. The fifth runs downward, in the order of intention. The fourth and sixth run in every direction. Appendix E draws the system as a graph. Nothing in it adds a new kind of thing to the book's ontology. It names relations among what is already there.
+
+Scripture gives the system its centre, and the centre is a Person:
+
+> `Who is the image of the invisible God, the firstborn of every creature: For by him were all things created, that are in heaven, and that are in earth, visible and invisible, whether they be thrones, or dominions, or principalities, or powers: all things were created by him, and for him: And he is before all things, and by him all things consist. And he is the head of the body, the church: who is the beginning, the firstborn from the dead; that in all things he might have the preeminence. For it pleased the Father that in him should all fulness dwell; And, having made peace through the blood of his cross, by him to reconcile all things unto himself; by him, I say, whether they be things in earth, or things in heaven.`
+> *Colossians 1:15-20*
+
+The one who is "the firstborn of every creature", by whom and for whom all things were created, is also "the beginning, the firstborn from the dead", in whom all things are reconciled. He is "the image of the invisible God", the image in which human beings were made and to which they are renewed (Chapter 15). The foundation of the order of realisation and the end of the order of intention are not two principles. They meet in Christ. This is the deepest form of the teleological unity the book has described: creation, redemption and consummation are one work, held together in the Son.
+
+The author has noticed one further correspondence, and it should be offered with care. Three distinct creative acts issue in one inseparable created reality, and the God who made it is one God in three Persons. The correspondence is suggestive, and Christian thinkers since Augustine have looked for traces of the Trinity in what God made. But the two structures are not the same, and the differences matter more than the likeness. The Father, the Son and the Holy Spirit are coequal and coeternal, one in being: no Person is created, none is later than another, and none is lesser. The three creative domains are created, introduced in order, and unequal in their dependence: the third cannot exist without the second and the first. A matching number proves nothing about the Trinity or about creation. If the correspondence means anything, it is that unity in distinction, many kinds held together without being merged, is the kind of unity one might expect from a Creator whose own life is unity in distinction. **Status:** a suggestive theological reflection, subordinate to the arguments of this book. Nothing rests on it.
+
+## What kind of confidence this deserves
+
+The account contains claims of very different strength, and the reader is owed a final sorting of them.
+
+Some of it the book asserts because Scripture asserts it: creation, the Creator–creature distinction, the reality of persons, corruption and restoration, the resurrection. These are held as commitments of faith, received rather than derived, and the book has tried not to make Scripture say more than it says.
+
+Some of it is observation, measurement and well-tested mathematics. Physics describes the world with extraordinary precision. Quantum predictions are probabilistic. Deterministic large-scale laws can be the stable behaviour of countless chancy small-scale events. None of this is the book's own, and none of it is in dispute here. What the book does dispute is that any one interpretation of these findings, including the familiar picture of independent objects in a container of space, inherits their authority.
+
+Some of it is philosophical argument. Description does not by itself settle ontology, and a successful description of consequences does not fix the nature of their cause. Every account starts from assumptions, and none may stretch its entities to fit whatever turns up. Plausibility can be compared rigorously without being turned into numbers. Structural analogy is not identity. And, most importantly, global coherence is a stronger test of a worldview than local success. These the book has argued for, and they stand or fall with the arguments.
+
+And some of it is the Relational Substrate proposal itself. Relation is foundational. Actualisation is constrained chance. Relational equivalence can preserve sameness of kind through change, while individual continuity is a further question, one of lineage. T-C-R names something basic about how created order is connected. Materiality is emergent. And identities are organised, carried and cohered through a recursive grammar of emergence. These are hypotheses. The project's models have shown them to be coherent and workable, and they do not show that nature works this way. The models have also marked limits: the simplest relational rules give no account of gravity's effect on clocks (Chapter 9). The book's case for them is the case of Chapter 10: that together they make the whole of what we know hang together better than the alternative, with no gulf between the physical world and the human one.
+
+The account of creation's structure sorts the same way. Anticipatory coherence, the three creative acts, non-emergence across their boundaries, and making with intention as an expression of the image are the author's theological and metaphysical premises, read from Scripture. They are not experimental results and are not offered as such. Nor are they conclusions waiting on proof that every alternative is impossible, a proof no ontology possesses for its foundations. They are offered for their explanatory reach: why the physical order has the form of what later appears in it, why domains not derived from one another fit together, and why seeking coherence is not an arbitrary method. Where they meet mainstream accounts of biological origins, the meeting is over sufficiency and ultimate interpretation, not over observations, and it has not been settled empirically.
+
+Chapters 10 to 12 set out a way of making that meeting fair, and it should be said plainly what it found. When the author's account and its strongest rivals are set side by side, with the same observations in front of each, no account observes sufficiency, and every account carries its heaviest assumption at the same step: from organised complexity to integrated agency, and from animal capacity to personal life. The laboratory results of recent decades, especially the evolution of large multicellular forms, are uncomfortable for the author's position, and the book has said so. They narrow the organisational gap without, so far, touching the gap of agency. Whether that second gap is of the same kind as the first is precisely what the accounts disagree about, and the evidence does not decide it. This is not a draw declared in advance. It is the honest result of examining every account by the same standard. Its value is that every reader can now see where each account's weight rests, the author's included.
+
+Chapter 2 promised a closer look at one observation of the author's. Investigation now has extraordinary experimental, computational and observational power. Yet the greatest discontinuities of capability in what we know, at the origin of physical existence, of animal agency and of personal life, remain unbridged by any established demonstration, and they fall at the places where Genesis 1 uses its distinct word for creation. Does that correspondence count for anything?
+
+The four kinds of absence from Chapter 2 give the answer, and it is more modest than either side might wish. The rival accounts hold that these transitions took immense spans of time and immense numbers of generations. On their own terms, then, they do not predict that a laboratory should by now have reproduced the origin of animal agency or of persons. For them the absence is not the absence of something expected. It is closer to the glance across long grass than to the careful search of the drawer. So the absence does not count heavily against them, and the book does not claim that it does. What remains is the correspondence itself. Two sources that did not consult each other, the text of Genesis and the present state of observational knowledge, mark their largest discontinuities in the same places. The author's account expects that correspondence; the others do not specifically expect it. That gives it some weight as a coherence factor. Its weight is limited, though, in three ways. The discontinuities may be gaps in present knowledge rather than in nature. Judging which discontinuities are the "greatest" is a qualitative judgment, and there are other candidates, such as the origin of life itself, which the book places within the first domain. And the boundaries were drawn by people who already knew the text. The correspondence is a real consideration, worth stating and worth testing as knowledge grows. It is not a proof, and it is not a probability.
+
+That combination calls for what the first edition called *disciplined confidence*: confidence where the grounds are strong, openness where they are not, and honesty about which is which. Appendix E records the current status of every major claim in one place, together with the questions that remain open and the readings the book rejects.
+
+## The limits of creaturely knowing
+
+There is a deeper reason for that discipline, and Scripture gives it.
+
+> `Where wast thou when I laid the foundations of the earth? declare, if thou hast understanding.`
+> *Job 38:4*
+
+> `For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known.`
+> *1 Corinthians 13:12*
+
+Human beings know from inside creation. They cannot step outside it and see its foundations from the vantage point of its Maker. Whatever the deepest order of the world is, we meet it through its effects, through instruments and inference, through a glass. In the terms of Chapter 7, we know created things through the distinctions they make consequential to receivers like us and to the instruments we build. Like the caller of a private function in Chapter 2, we can learn its behaviour well without its inner nature being fixed by what we learn. That is not a defect to be overcome by enough research. It is part of being a creature. It is also why the warrant this book claims for its ontology is that of a coherence argument, held with disciplined confidence, and why Scripture, which comes to us from the One who laid the foundations, is the frame within which the argument is made. So the book ends with two accounts that belong together. One explains why reality is constituted as a purposeful relational whole: it was made within one coherent intention. The other explains why human understanding of that whole must be inferential, disciplined and finite: creatures know it from within, through what becomes consequential to them. The aim of such understanding is not exhaustive proof. It is increasing inferential precision, and it is enough to live by.
+
+But Job's question is not a rebuke to inquiry. The same book that asks "where wast thou?" catalogues the wonders of creation in loving detail, and the God who asks it invites Job to look. "It is the glory of God to conceal a thing: but the honour of kings is to search out a matter" (Proverbs 25:2). Partial knowledge is still knowledge. To search out the order of creation, while knowing that we see in part, is one of the honours God gives to creatures made in his image.
+
+One further principle belongs here, which the author has accepted as a candidate for review. Scripture affirms that creaturely knowledge has limits, and inquiry may help to find where they lie. Identifying a limit is itself a legitimate result of inquiry, even when it yields no prediction and no practical use. But neither error is permitted: assuming that everything is knowable, or declaring a particular subject unknowable too early. The author's primary candidate for such a limit is the first creative domain itself: the boundary, if there is one, between the physical world as it is manifested to creatures and the non-manifest basis on which, on the book's hypothesis, it rests. That basis is created; it is not heaven, it is not a spiritual creature, and it is not God (Chapter 17). It is a candidate region, not an established cut-off, and perhaps a grey zone rather than a line. The history of the atom, long thought indivisible and then divided, is a standing warning against mistaking present ignorance for intrinsic inaccessibility. The opposite error is guarded against too: if some part of the non-manifest order cannot be reached by experiment, that would not make an account of it false, and an unresolved question is not to be turned into a negative verdict merely because its mechanism cannot yet be shown (Chapter 17). The mathematics of fields and the binding of atoms remain legitimate subjects of inquiry. And Job's questions about the foundations, the measures and the place of light and darkness (Job 38:4–6, 19–20) motivate the inquiry without establishing any physical threshold. **Status:** scriptural/theological constraint (that limits exist; the author's premise); open question (where they lie).
+
+Inquiry of this kind is a way, and Scripture's deepest word for it is Christ's own:
+
+> `Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.`
+> *John 14:6*
+
+The author reads the three words together: the way as a road actually walked, the truth as what grounds it, the life as participation in it, with the Father as the destination, who is one with the Son ("I and my Father are one", John 10:30). That is a theological reading, offered as one. It fits what this book has described: partial understanding refined, step by step, toward a coherence that only God knows perfectly. Truth is what is so. The way toward it is walked by creatures, and it is not the same as the truth it seeks.
+
+The fitting response to such a world is **wonder**: the response of a creature to coherence that is intelligible and yet exceeds what it can now comprehend. Wonder does not end inquiry. It invites it. On the author's account, creation was made to be read this way. Its order shows something of God, and of the purpose that is prior to it (Chapter 1). And its beauty, the apprehensible expression of the patterns of goodness, which is spiritual in origin, can be met in created things without being exhausted by them, even where what is beautiful is not perfect in every part.
+
+## Living in a relational world
+
+If the world is as described here, some practical consequences follow. They are not deductions from physics, which would contradict Chapter 13, but ways of living that fit the grain of the world.
+
+Science is to be honoured. It studies a real, ordered, intelligible creation, and its successes are possible precisely because creation is not chaos. It is also to be held in its place: it describes how the created order behaves, and the questions of what that order is, what it is for and how we should live in it are not answered by description alone.
+
+Consequence is to be taken seriously. In a relational world, what we say and do goes out from us, is carried, and is received in others and in the creation around us. Words, promises, neglect and care all travel. Responsibility is not an arbitrary overlay. It answers to real effects flowing through a real order.
+
+Wisdom is more than technique. A civilisation can learn to calculate brilliantly while forgetting what its calculations are about, and to build powerfully while forgetting what its buildings are for.
+
+> `Through wisdom is an house builded; and by understanding it is established: And by knowledge shall the chambers be filled with all precious and pleasant riches.`
+> *Proverbs 24:3-4*
+
+Cleverness can build a tower against the heavens. Wisdom asks first what is being built and why.
+
+Making itself is part of the calling. If the capacity to conceive a future and work toward it is a finite expression of the image of God (Chapter 12), then design, craft, planning, building and teaching are ways of bearing that image. They are to be done well, and they answer for their ends.
+
+And creation is to be cared for, because it is not a stage set for human drama but a creation that groans with us and waits with us for its deliverance. The land mourns when its people lie and kill (Hosea 4:3). It will rejoice when its Lord comes (Psalm 96:12-13).
+
+## The end of the matter
+
+A book about ontology can end in abstraction, and this one should not. The whole account, with all its distinctions and cautions, points beyond itself: to the One who made the stone and the light and the eye and the person who sees, who holds all things together, who has not abandoned what he made, and who has promised to make all things new.
+
+> `Let us hear the conclusion of the whole matter: Fear God, and keep his commandments: for this is the whole duty of man. For God shall bring every work into judgment, with every secret thing, whether it be good, or whether it be evil.`
+> *Ecclesiastes 12:13-14*
+
+The framework ends there, not because it is unimportant, but because that is where everything it describes finally rests.
+
+---
+
+# Appendix A: Points of Divergence
+
+The body of this book builds a positive account and spends little time on alternatives. This appendix gathers the main points at which the account diverges from other serious views of reality. Each view is stated as fairly as space allows, together with where and why this book parts company with it. Several of these views have been held by thinkers of great ability, and the book does not regard their holders as foolish. The divergences fall into four groups: views of the world's origin and ground, views of what matter is, views of persons, and views of knowledge.
+
+## Origin and ground
+
+**Eternal or self-explaining cosmos.** Many ancient philosophies, and some modern cosmologies, treat the physical cosmos as having always existed, or as needing no explanation beyond itself. Some modern proposals treat a vast or infinite ensemble of universes, a proposal about many physical cosmoi, as the final explanation of why ours is as it is. *Divergence:* Scripture teaches that the world had a beginning in God's creative act and depends on him continually (Genesis 1:1; Colossians 1:17). The book does not reject cosmological research, whose results it accepts as description. It rejects the metaphysical step by which a physical ensemble is treated as self-explaining.
+
+**Pantheism and strong panentheism.** Pantheism identifies God with the world. Strong forms of panentheism hold that the world is part of God's own being, or that God develops through it, as in some process theologies. *Divergence:* the Creator–creature distinction (Psalm 100:3; Romans 1:25). This matters especially for a relational ontology. A deepest created order is easily mistaken for something divine, and the book insists that the substrate is a creature.
+
+**Dualisms of light and darkness, or spirit and matter.** Manichaean dualism treats darkness or evil as a co-eternal principle opposing the good. Gnostic systems treat matter as the defective work of a lesser power and salvation as escape from it. *Divergence:* darkness in Genesis 1 is a created condition, not a rival principle; evil is parasitic, not original (Chapter 14); matter is good, and redemption is resurrection, not escape (Chapter 15).
+
+**Deism and occasionalism.** Deism holds that God made the world and withdrew. Occasionalism holds that created things have no real operations, so that God alone acts in every event. *Divergence:* Chapter 4's "non-agentic runtime under continuous upholding" sits between them. Created order really operates, and it is never self-sustaining.
+
+## Matter and the physical world
+
+**Materialism and reductionism.** Materialism holds that matter, or whatever physics ultimately describes, is all there is. Reductionism, in its strong form, holds that every higher-level reality is nothing but its lower-level parts. *Divergence:* the book accepts that persons are made of dust and that living things are built from chemistry, and it insists on the explanatory reality of organisation (Chapter 11). It rejects the claim that persons, consciousness, obligation and meaning are nothing but physical configuration (Chapters 12 and 13). It also argues, in Chapter 10, that object-based materialism leaves an unexplained gulf between the physical base and human life.
+
+**Object-first ontology.** Distinct from materialism, this is the widespread assumption that reality's basic furniture is self-contained objects with intrinsic properties, and that relations are secondary. It is compatible with theism, and many Christians hold it. *Divergence:* this is the main philosophical contrast of the book (Chapters 3 and 10). It is argued on grounds of global coherence, chiefly that self-contained objects must be given a common interface from elsewhere to explain why everything interacts by one grammar, and it is not presented as a matter of faith.
+
+**Mathematical universe views.** Some thinkers hold that reality simply *is* a mathematical structure, so that the success of mathematics in physics is explained by identity. *Divergence:* Chapter 9 treats mathematics as describing real regularities with great success, without being identical to what it describes.
+
+**Idealism.** Idealism holds that reality is fundamentally mental, or constituted by being perceived or interpreted. *Divergence:* Scripture presents a world that is really there before any creature perceives it (Genesis 1), and the relational ontology is not a mental one: relation, in this book's sense, is a real standing-between, not an act of thought.
+
+**Panpsychism.** Some recent philosophers propose that consciousness, or something like it, is a fundamental feature of all matter. *Divergence:* the book does not attribute awareness or intention to the substrate (Chapter 4). It treats consciousness as belonging to persons and creatures, and as unexplained by the ontology (Chapter 12).
+
+## Persons
+
+**Cartesian substance dualism.** This view treats mind and body as two separate substances that somehow interact. *Divergence:* Genesis 2:7 presents one living creature formed from dust and breath, not two things yoked together. The book also holds that the inner person is real and not reducible to the body (Chapter 12). It does not offer a theory of how soul and body relate, and Christians hold several.
+
+**Embodiment-constituted personhood.** This view holds that to be a person is simply to be a certain kind of body. *Divergence:* the Trinity (Chapter 12).
+
+**Unrestricted emergentism.** Many naturalist accounts, and some theistic ones, hold that animal agency, mind and personhood arise from physical organisation alone, by natural processes, as ever more complex arrangements of what was already there. *Divergence:* the book accepts emergence within each created domain, and every mechanism by which living and personal capacities operate (Chapters 10 and 11). It holds, as the author's premise, that the defining capabilities of animate creatures and of persons were introduced by distinct creative acts and are not derivable from what came before (Chapter 10). The disagreement concerns sufficiency and ultimate interpretation, not observation, and it has not been settled empirically.
+
+**Annihilationism and universalism without judgment.** The first holds that death ends the person. The second holds that all will be restored without moral reckoning. *Divergence:* Scripture teaches universal resurrection, to life or to judgment (John 5:28-29; Matthew 25:46).
+
+## Knowledge
+
+**Scientism.** Scientism is the view that science is the only route to knowledge, or that whatever science cannot measure does not exist. It differs from science itself. *Divergence:* Chapter 2 distinguishes methodological naturalism, a sound rule of scientific practice, from metaphysical naturalism, which does not follow from it. The inability of a method to detect something does not show that the thing is not there.
+
+The first edition of this book devoted a chapter to Paul's warning against "oppositions of science falsely so called" (1 Timothy 6:20). The point of that chapter can be stated briefly. Paul's warning is not a rejection of inquiry. It names a recurring structural fault, in which genuine but limited knowledge gains authority, then claims more than it has established, smuggles in metaphysical premises, and sets itself against truth. The fault can occur in any discipline, including theology. A related fault is the demand that any new ontology must first reproduce the entire formal apparatus of an incumbent theory before it may even be considered, even when the question raised is precisely what that apparatus describes. The appropriate response is not suspicion of science. It is attention to the difference between what has been measured and what has been inferred from the measurements.
+
+**Relativism.** Relativism holds that there is no truth about reality, only perspectives. *Divergence:* coherence, in this book, is a means of seeking truth, and Chapters 2 and 10 insist that coherence is not the same as truth. The book holds that there is a truth to be sought, and that God knows it fully.
+
+---
+
+# Appendix B: Technical Notes and Research Status
+
+This appendix is for readers who want to know what lies behind the physical chapters: what the research has and has not shown, where first-edition material has gone, and which ideas came from exploratory work not yet published as formal records. The technical volume, *The Relational Substrate*, and the public research repository (<https://github.com/gellsmore-svg/Relational-Substrate>) give the detail.
+
+## The research process
+
+The research behind this book is the work of one author. It has made extensive use of computational modelling and of AI-assisted analysis, using several AI systems, for exploration, calculation and review. Agreement among those systems is not treated as independent corroboration, since they share training material and can share one another's summaries (Chapter 10). Where the book speaks of "the project", it means this body of work, not an institution or a team. The research history recorded here is provenance. The book's argument does not depend on the order in which ideas were found, and the main chapters state the current claims directly.
+
+## Recorded research behind this edition
+
+| Programme | Date | What it established | What it did not establish |
+| --- | --- | --- | --- |
+| Validation and order effects | June 2026 | The direction of a history-dependence prediction in metal fatigue was confirmed on open data, and the same direction held in three further domains | The size of the effect: the model's magnitudes were many times too small. Classified by the project as a directional lens, not a quantitative theory. In July 2026 the programme was closed as a drift from the project's objective (decision D1); the directional finding was not withdrawn |
+| Topological modelling | July 2026 | Since July the modelling programme's stated objective has been the *vorton*: a stable knotted structure in the substrate, proposed as the one structural primitive of matter, with light, electricity and magnetism downstream of it (decision D2). A coherent derivation, from one assumed substrate structure, of several structural features of matter. Computational checks, with no adjustable parameters, that identity can be carried by a whole-number invariant | Any measured number. The derivation of fermion behaviour and charge quantisation holds only in a special, non-generic case that remains unproven. The substrate structure was chosen, not demonstrated. The book therefore does not rely on the vorton |
+| Stochastic calculator (SC-001 to SC-027R) | September 2026 | Exact arithmetic outputs from very many distinct chance-driven paths. A number's sameness carried as a conserved equivalence class. No recovery after destruction. A working transmit–carry–receive protocol for decimal carry, in which correctness depended on the receiver counting each carry once. Designed covariance stabilising an aggregate. Reliability explained by an ordinary survival formula | Any unique Relational Substrate mechanism or physical implication. The project's own analysis concludes that ordinary computer science and probability explain every result. The protocol's particular choices (consuming the source, once-only receipt) suit arithmetic and are not general features of T-C-R |
+| Constraint laboratory, Generation 1 | 3 Oct 2026 | Exhaustive census of the smallest relational rule systems (two to five points, links forming and dissolving). Forbidding rules alone change which patterns are reachable, the rhythm of movement and whether the system halts; favouring rules change only how time is distributed | Any claim about nature. Its report of a "cancelling pair" was later reclassified (next row) |
+| Constraint laboratory, Generation 1b | 3 Oct 2026 | The same census, re-analysed after removing sets that write one rule twice with two weights. That reclassifies the "cancelling pair" as a single rule with stacked weights. Genuine global cancellations at three points are 40 structured triples. Exact calculation reveals large hidden variety: one coarse family contains 1,042 distinct exact behaviours, and at five points two systems share every recorded summary yet differ in entropy ("observable equality is not kernel equality") | It does not replace Generation 1's committed records, which stand as the history |
+| Constraint laboratory, Generation 2 | 3 Oct 2026 | Rules allowed to respond to the total number of links. Of 10,430 such rule sets, 9,776 reproduce existing behaviour and 654 are new exact behaviours, in 189 new families. The 30 families with genuinely new patterns of possibility all come from pairs of count-gated *forbidding* rules; favouring rules opened none, and no single count rule opened a new family. 16 new genuine cancellations appear as reciprocal count pairs | A hoped-for sequence of "organisation, then dissolution, then genuinely new organisation" was **not found**. An automatic flag that seemed to suggest it turned out, on inspection, to mark ordinary reconnection, clearing and regrowth, simple loss, or a fixed two-state toggle. At the time, the laboratory listed memory of the previous state and a genuinely three-way relation as candidate next steps |
+| Constraint laboratory, Generation 3 | 3 Oct 2026 | An independent three-way relation among three points, existing alongside the pairwise links (16 states). In 7,385 rule sets, a three-way relation that conditions a pairwise change alters the law of pairwise change irreducibly (2,940 sets). Hiding the three-way relation makes the visible pairwise process non-Markov in 5,250 sets: apparent memory with no history variable in the rules. Pure pairwise rules never did either | No new pairwise patterns of possibility. No genuine global cancellations. Constructive reorganisation cannot even be expressed at three points, because pairwise graphs with the same number of links are all alike there. The laboratory now names a probe at four points, not added history, as the next step |
+
+| Constraint laboratory, Generations 4–8D | October 2026 | At four points, with a three-way relation: a current three-way condition exactly changes the weighting of the next pairwise event, while information about its *initial* value in the pairwise state falls below 10⁻¹⁰ within 64 pairwise events. Current efficacy and memory of the initial condition are different properties. Two such conditions compose by adding their log-weights, and their probability consequences are coupled only through normalisation. Systems with the same balanced local information can still behave differently from a given starting graph | Any claim about nature: the rule grammar is the experimenter's. These generations were used in this edition only to check the working account of causation in Chapter 7 |
+| Constraint laboratory, Generations 8E–8P | October 2026 | Constraints compose in an ordinary hierarchy: more complex rules add higher-order relational terms, and several rules add together. Local interaction effects can become lasting differences of shape and occupancy. History carried by the process lets one visible configuration face different futures, and admitting that history into a richer present restores dependence on the present alone. Such history stays predictive when exact detail is forgotten, and a coarse description can hide it completely. History two steps deep can matter where one step does not. Exact accounts of when a passage between states is unaffected by history, and of how much a task needs to know | Physical memory, physical time, gravity, purpose or theology: the laboratory's own integration map excludes these. External review of 8O and 8P is pending. Used in this edition for Chapter 6 (memory) and Appendix E.6 |
+| Gravity, Temporality and Emergent Spatiality (GT), rounds G0–E5D (GT-P001 to GT-P012) | 13–15 Oct 2026 | In the laboratory's grammar, with N ≤ 7 points: rules define relational potentials ("basins"); a direction of change needs a non-gradient tendency or a one-way rule; directed change (succession) and preference for a reference (gathering) separate; a reference made of relations takes part through the same rules; and what is likely is a different question from what lasts. Twenty ontology proposals, adopted in revision 2.5 at their own stated status (Appendix E.8) | Any claim about gravity or time in nature. The rules do not tie clock rates to potential, which is a negative result. Gathering at seven points fell to the null. Several apparent persistence effects reduce to traffic between states once comparisons are matched; a few survive, notably one triangle pattern's durability |
+
+The negative results in Generations 2 and 3 are valuable. It shows that simple pairwise rules, even with a whole-system count added, do not produce the kind of constructive reorganisation the project was looking for, and it narrows the next question. Generation 3 then showed that an independently existing higher-order relation is dynamically productive in a specific way: it carries information about the next pairwise change that the pairwise state alone does not. It does not show that higher-order relation is physically fundamental. None of this is a failure of the ontology, and none of it is a confirmation.
+
+## Exploratory research not yet published as formal records
+
+Several lines of the project's research were carried out in conversational research sessions whose records are not in the repository. Their conclusions inform Chapters 6 to 10. They are described in the book as exploratory, and they should not be cited as completed experiments until formal records exist. The repository file `books/v2/analysis/conversational-research-import-v2.md` lists them with their status.
+
+- **Contextual identity and provenance** (Chapter 6). States can be equivalent under one description and distinguishable by a later interaction. A distinction may be ignored only where no reachable future can draw on it. Past paths can survive in present structure. *Adjacent recorded evidence:* Generation 1b's hidden variety; the calculator's equivalence classes. *Limits from the same exploratory line:* rebuilt organisation or function was not always the same identity restored; some exploratory runs drifted toward one dominant regime; identity-specific recovery sometimes needed contextual help; no universal mechanism of identity was found.
+- **Coordination in rings of chancy units** (Chapter 9). Equal individual chances do not fix whole-system behaviour. What stabilises is coordination aligned with consequence, and stability of the mean is not stability of fluctuations. *Adjacent recorded evidence:* the calculator's covariance and ring-locality results.
+- **Effective laws** (Chapter 9). Deterministic continuum equations such as Navier–Stokes as effective descriptions; the open question of which relational conditions make stable effective laws possible. No derivation is claimed.
+- **Projection and hidden structure** (Chapters 6 and 9). The lesson was drawn while studying the geometry used in some modern calculations of particle interactions (the "positive Grassmannian" and "amplituhedron"). Distinct underlying configurations can project to one mathematical object and still differ in what they do. The book makes no claim about that physics itself.
+
+## The calculator as an illustration
+
+Chapter 5 uses the stochastic calculator once, as an illustration of how chance and exactness relate. It is not evidence about nature. The details are recorded here:
+
+- 40,000 additions and subtractions were all correct.
+- From one fixed starting arrangement, 4,000 runs followed 4,000 different paths, and all were correct.
+- With an occasional fault (the outright deletion of a relation), accuracy fell smoothly as enforcement weakened, as an ordinary survival formula had predicted before the decisive runs. A rule enforced 99.9 per cent of the time held the right answer in about half of runs after 2,000 steps.
+- After destruction, the original number was never recovered (1,800 trials).
+- When a carried ten could be received twice, accuracy fell to about 83 per cent at a low replay rate and 48 per cent at a high one. With protection against duplicate receipt, it was correct every time. This illustrates a transactional receiver (Chapter 7).
+- Paired insertion and removal of neutral relations gave each count a variance of about 77 and a covariance of exactly −77, so the total did not vary (Chapter 9).
+- Restricting cancellation to neighbouring regions on a ring kept every answer exact but raised the mean step count from about 30 to about 356 at 32 regions. Multiplication and division needed whole-system bookkeeping.
+
+## Equivalence is not the same individual
+
+The exploratory research distinguished four kinds of recovery: of function, of organisation, of the relevant equivalence class, and of the same individual or lineage. The first three were sometimes achieved without the fourth, and recovery of the same lineage sometimes depended on contextual help. Chapter 6 therefore separates sameness of kind or state (equivalence) from individual continuity (lineage). The project has not established what carries individual continuity in physical systems.
+
+## An open problem: where carriers come from
+
+The project has built models in which distinctions, provenance and equivalence are carried through explicitly designed relational protocols, and it has shown that carriers can be substituted while what matters is preserved. It has **not** shown that a physically adequate architecture of carriers and lineages emerges by itself from minimal relational rules, or that nature uses the project's carrier grammar. That is one of the most important open questions in the programme.
+
+## Revisions of this edition
+
+The first edition rested on specific proposed mechanisms (knotted closures in a continuous medium, a closed list of five kinds of change, particular accounts of light and magnetism) that later work did not support; the section below records where each went. The second edition (October 2026) rebuilt the book on more foundational ideas. Revisions 2.1 to 2.3 corrected it against further research and review. Revision 2.4 followed a full human reading: it made global coherence run in both directions, reopened T0, restated T-C-R as the grammar of consequential manifestation, and added Appendix E. Revision 2.5 reduced the reader's load in the Preface and Chapters 1 to 9, gave the book one vocabulary of claim status, adopted the Gravity/Time ontology proposals at model scope (Appendix E.8), and brought this appendix up to date. Revision 2.6 developed an ontological brief written by the author. It fixed a working definition of *material* and distinguished material organisation from material individuals (Chapters 3 and 6). It compared three propositions about matter's foundation (Chapter 3). It admitted qualitative comparison of plausibility, named metaphysical elasticity, and stated the boundary between knowing behaviour and knowing ontology (Chapter 2). It introduced the identity organiser and identity coherer (Chapter 7). It added a chapter on organised identity and the recursive grammar of emergence (Chapter 8), and it assessed the mathematics below. Revision 2.7 integrated the author's research conversations of 31 October 2026, settled by the author's recorded decisions. It stated the book's account of knowing: true and inferential logic, proof as warrant, coherence factors, the anatomy of error and independent convergence (Chapters 2 and 10). It made the non-material origin of matter a theological premise while keeping Proposition B's mechanism a hypothesis (Chapter 3). It added succession, cadence and time (Chapter 6), time as moral opportunity (Chapter 13) and the subjection of creation (Chapter 14). It named four relations across categories (Chapter 1), and it removed restated claims and reflexive disclaimers throughout (Appendix E.10). Revision 2.8 integrated the author's brief of 28 November 2026 on *anticipatory coherence*. It read the three places where Genesis 1 uses *bara* as three creative acts, introducing physical existence, macroscale integrated agency and human persons, with lexical precision about the verbs (Chapter 1). It held that creation was constituted from the beginning in view of its culmination, so that coherence belongs to creative intention (Chapters 2 and 4). It stated the author's premise that emergence works within each domain and does not produce the next, reconciling Chapter 10's account of emergence and introducing a formal definition of closure that states the thesis without proving it (Chapter 10; Appendix E.11). It traced Transmit–Carry–Receive across the three domains (Chapter 7), proposed human anticipatory coherence as an expression of the image of God (Chapter 12), and carried the framework through freedom, corruption, restoration and the final synthesis (Chapters 13 to 16 in that revision's numbering; the final synthesis is now Chapter 18). It also completed every block quotation of Scripture that had used an ellipsis. Revision 2.8.1 strengthened the book's epistemology (Chapter 2): created observers know reality from within it, through consequential relations compatible with their reception, so that a successful description of consequences constrains ontology without fixing it; it distinguished four senses of proof, named the ontological proof fallacy, and held every ontology to one standard. It connected Transmit–Carry–Receive to these limits of observation (Chapter 7), described the second creative act as introducing a coherent repertoire of animate capability (Chapter 11), restated non-emergence as a premise reasoned from, and corrected the formal model in Appendix E.11. Revision 2.8.2 integrated the author's brief of 6 December 2026, which arose from research discussions with two AI systems on 5 and 6 December 2026 and from an investigation of optical information storage on 2 December 2026. The discussions had at first asked the author's non-emergence premise for a justification not asked of its emergentist rivals, and the revision makes the correction of that asymmetry part of the book's method. It distinguished empirical warrant from deductive proof, introduced evidential symmetry, and set out four kinds of absence (Chapter 2). It defined a fully costed ontology, kept apart from the comparison of Propositions A, B and C (Chapter 3). It distinguished suitability from sufficiency, and a capability from its conditions of expression and its origination (Chapter 4). It named three functional modes of carriage, propagation, retention and transduction, and described the stopped-light experiments of Lene Vestergaard Hau and colleagues as a case of relational information surviving complete changes of physical embodiment (Chapters 7 and 8). It introduced three descriptive tiers of evidence and a comparative audit of what each account observes, infers and assumes (Chapter 10). It applied the audit to both creative thresholds, recording the laboratory evolution of multicellularity as evidence uncomfortable for the author's position, and gave positive descriptive marks of macroscale agency and an open treatment of hard cases (Chapters 11 and 12). And it weighed the correspondence between Genesis 1's creative acts and the persistence of major discontinuities in observational knowledge, as a coherence factor of limited weight (then Chapter 16, now Chapter 18; Appendix E.12). At the author's direction it set aside every length budget and restored explanatory steps that earlier compression had removed. Revision 2.9 (19 December 2026) made the book a living representation of the substantive current model, with each claim's status visible and rejected readings retained as rejected (Chapter 2; Appendix E.13). It added Chapter 16, on God's stated purpose of conformity to the image of his Son, six proposed principles of witness from transformed being, and the author's inquiry *From Tribulation to Hope*; and Chapter 17, on light and darkness, the six relations across categories that refine Chapter 1's four, the direction of representation, and six candidate accounts of darkness, tested against the independent Hebrew research of the Ed project. Revision 2.9.1 (19 December 2026) followed the author's own written review of 2.9, which accepted its direction and asked for greater precision and fidelity. It corrected three of 2.9's readings of the author's meaning: the witness of transformed being is substantive in its own right and complementary to faith through hearing, not in dissonance with it; the author's hypothesis that physical darkness is the manifestation of an underlying non-manifest state was restored as one of seven distinct concepts of darkness, after 2.9 had folded it into another; and the hypothesis of rest in that state was reconstructed and left unresolved, where 2.9 had tested a form the author never proposed. It added the consolidation and expansion of hope, the hypothesis that divine covering attenuates manifested glory for creatures, the distinction of heavenly referents including the third heaven, and designed representation as a research programme (Appendix E.14). It integrated the author's directions of 9, 10 and 12 December 2026 on truth and accessible reality, commitment without entrenchment, the light of Genesis 1:3 as the manifestation of a capability given in the first creative act, succession and measured time, and the limits of creaturely inquiry (Chapters 1, 2, 6 and 18). The closing chapter became Chapter 18. Every new entry is traced to its record in the project's model in a published register, and the model view received structural validation through the project's modelling service; that result does not govern the author's publication authority. Revision 2.9.2 (December 2026) followed an accepted review of the whole book. It separated five senses of the word *spiritual*, so that heaven, spiritual creatures and human souls are never placed outside creation. It replaced a sentence that called untested innocence "unowned". It completed eleven partial quotations of Scripture, stated more exactly what the model register checks, and retired the shorter editions, so that there is one book (Appendix E.15). Revision 2.9.3 improved the placement and recurrence of explanations without changing any claim. Revision 2.9.4 corrected the publication-authority model, removed the redundant maturity labels and retained the substantive status of every claim. The working record of each revision is kept with the manuscript in the project repository.
+
+Since October 2026 the project's research rounds have followed a stated method the author calls *open-thetical research*: each round is frozen before it runs, weak, null and failed results are recorded alongside positive ones, and the next round is chosen because of what was observed, not to confirm a prediction. Version 1.1 of the method (revision 2.7) adds four things: investigation by whatever method suits the question, not experiment alone; the analysis of a failed candidate into the relation that failed and the elements that remain sound; a test of whether agreeing lines of inquiry are really independent; and the admission of a coherence factor only with its scope, provenance and review triggers recorded, judged on several dimensions together, with no single numerical threshold.
+
+Appendix E.13 also lists, as history, positions the author stated in research conversations of November and December 2026 and recorded in the project's model: that constraints primarily organise creation and stochasticity operates within them; that stochastic processes are nested and coupled across domains; that moral agency is not a stochastic domain; that God is not dependent on chance; and several open questions and one recorded dissonance. Where a later decision of the author differs, the later decision governs.
+
+## First-edition material now held here
+
+**The ontological stack.** The first edition divided actual order into levels T1A to T1D2 (primitive geometry, micro-organisation, objecthood, kinds, persistence of kinds, created and creature-made orders), with T2 for lived manifestation. This edition uses T0 (whatever conditions actualisation, read as constrained possibility) and T1 (actuality, understood as carrying its own history). The finer levels remain useful for technical classification. The T2 label is retired. "Manifestation" is described in ordinary words and kept distinct from conscious awareness, so that it cannot be mistaken for an explanation of consciousness.
+
+**The five operations.** The first edition proposed that every change in the substrate is one of five operations (propagation, reconfiguration, alignment adjustment, closure formation, dissolution), and associated light, electricity and magnetism with the first three. It is retained in the technical volume as a classificatory proposal. It has not been tested, and this edition does not rely on it.
+
+**Closure knots.** The first edition proposed that matter's stable identities are knot-like closures in the substrate, with a specific mechanism of persistence. This edition keeps the general idea that identity can be carried by invariant organisation, which the July 2026 computations support in principle. The specific mechanism is the technical volume's candidate, not declared ontology.
+
+**Light, electricity and magnetism.** The first edition described light as a coherent transient torsional disturbance, magnetism as held twist and electricity as ordered reconfiguration. The July 2026 work derived the *structure* of the homogeneous Maxwell equations from an assumed substrate geometry, a notable internal result. No quantitative account of light or electromagnetism has been produced from the substrate, so these mappings do not appear in the body of this book.
+
+**Time and relativity.** The first edition explained the slowing of clocks by the substrate's resistance to reconfiguration. That explanation was never made quantitative and added no prediction to general relativity, which describes these effects precisely. This edition retains only the reading of time as the ordering of actualisation (Chapter 6).
+
+**Agent "dialects" and miracles.** The first edition proposed that miracles are operations performed under wider permissions within the same created grammar. This edition withdraws that proposal, because it risked placing God's action inside the possibilities of created order. Chapter 15 states the present position: Scripture's accounts of miracles are received as given, and the ontology offers no mechanism for them.
+
+**Earlier T-C-R wording.** The first draft of this edition defined transmission as release "at a cost to the source" and reception as occurring "once". Both came from the calculator's arithmetic protocol, and both became subcases in v2.1. Revision 2.4 went further. It retired the description of transmission as a distinction becoming "available beyond its locality", because that presupposed a locality and something travelling from it. T-C-R is now stated as the grammar of consequential manifestation: distinction, preserved dependency, consequence (Chapter 7).
+
+## Mathematical connections
+
+Revision 2.6 examined several bodies of established mathematics for what they clarify in the ontology. Each is listed with what it supplies and where its relevance stops. None establishes the relational substrate, and none was adopted as a mechanism.
+
+- **Comparative probability** (Chapter 2). Keynes treated some probabilities as non-numerical and some as incomparable. De Finetti and Koopman gave axioms for "at least as probable as". Kraft, Pratt and Seidenberg showed in 1959 that, on finite sets of five or more outcomes, some orderings satisfying those axioms cannot be represented by any probability measure. Together these show that comparative judgments of likelihood are a rigorous subject in their own right. *Limit:* the mathematics shows comparisons are legitimate. It does not supply the premises of any particular comparison, and those must be stated.
+- **Spectral geometry** (Chapters 2 and 8). Kac asked in 1966 whether a drum's shape is fixed by its frequencies. Some features are: area, for instance. In 1992 Gordon, Webb and Wolpert showed that the shape as a whole is not. This is a precise case of behaviour underdetermining structure, and of geometry constraining which modes of activity are admissible. *Limit:* it concerns idealised membranes, and it carries no claim that the substrate is a geometric space.
+- **Synergetics** (Chapter 8). Haken's theory of self-organisation describes how a few slowly varying *order parameters* emerge from many interacting components and then govern them (the slaving principle), the laser being the paradigm. It is the clearest established case of a higher-order organisation constraining what sustains it. *Limit:* it describes emergence within matter, and it presupposes the components.
+- **Coupled and nonlinear oscillation** (Chapter 8). Phase locking (from Huygens's clocks to Kuramoto's models), mode coupling and resonance, nonlinear frequency mixing, and stable localised patterns such as solitary waves and oscillons. They show that interacting activity can produce persistent, individuated and interacting structures, and that identity can sit in the relations among modes. *Limit:* every example is a medium already given. Whether anything like this constitutes material individuality is a mechanism candidate only.
+- **Computational mechanics** (Chapter 6). Crutchfield, Young and Shalizi defined *causal states*, classes of histories that imply the same distribution of futures, and proved them the minimal maximally predictive description of a process. The book's criterion of sameness of kind belongs to this tradition. *Limit:* causal states are relative to a chosen observed process, and predictive equivalence is not individual continuity or ontological identity.
+- **Information preservation** (Chapters 7 and 8). Redundancy, error correction, channel matching, invariants, lossy coding, reconstruction and provenance are the working tools of communication engineering. They make precise how identity survives a change of carrier and why recovery depends on the receiver. Perceptual audio coding is a clean case of receiver-relative equivalence. *Limit:* engineering channels are designed; whether created order produces its own carriers is the open problem recorded above.
+- **Indivisible stochastic processes** (Chapter 5). Barandes defines a stochastic process by transition probabilities from conditioning times to later times, without requiring that they compose through intermediate times. He works with whole classes of processes sharing those first-order probabilities, and he proves a correspondence with unitary quantum systems. An intermediate time becomes a conditioning time at a "division event", when an environment registers the system. Interference is the gap between the indivisible dynamics and any step-by-step approximation. It touches this book at three points: ontic stochasticity, non-decomposable dependence across time, and the role of registration, which resembles reception. *Limits:* it reproduces quantum predictions and so cannot be separated from rival interpretations by experiment. By Barandes's own account it leaves the probabilities of whole histories unspecified, giving a trajectory of probabilities at each time rather than a probability measure over trajectories. So the picture of one definite path through configurations is an interpretive addition. Its extension to continuous configuration spaces has been questioned. The book has found no published critique that states the trajectory point in exactly these terms, and it records the point as following from Barandes's text.
+- **Quantum Darwinism** (Chapter 8). Zurek's account of how many redundant records of a system's pointer states spread into its environment, so that independent observers agree. It is a physical model of objectivity through redundant carriers. *Limit:* it is a programme within quantum theory, distinct from Darwin's biology. Its kinship with T-C-R is structural.
+- **Quantum field theory** (Chapter 9). The most precisely confirmed framework in physics. The book separates its formalism, its predictions, interpretations of its states and operators, field realism and material realism. Its success bears on the first two. *Limit, in both directions:* it does not by itself establish that fields are fundamental material substances, and it does not prove the substrate.
+
+## A note on the label T0
+
+"T0" has been used in three ways in the project's work. In the books it has meant constrained possibility, the shape of what created order can bear. In the project's AMS research notes it names the continuous substrate domain, an underlying order inferred rather than observed. And the July 2026 research notes use "T0" to "T7" as rungs of a ladder of thought experiments, in which "T0" means the substrate at rest. From revision 2.4 this book holds only the minimal commitment fixed: T0 names whatever conditions actualisation. "Constrained possibility" is the book's working reading. What kind of thing T0 finally is remains open (Chapter 4 and Appendix E).
+
+---
+
+# Appendix C: Glossary
+
+Each term is used in this book in the single sense given here. The chapter in brackets is where the term is first explained. For the status of each claim, and the structure of the ontology as a whole, see Appendix E.
+
+**Absence, four kinds of.** An observation may be absent because it has not yet been made; because it was sought and not obtained; because a hypothesis led us reasonably to expect it and it did not appear; or because present methods cannot reach it. Only the third can count in comparing accounts, and only when the expectation, the access and the sensitivity of the search are all warranted. Absence is never by itself proof of impossibility. (Ch 2, Ch 18)
+
+**Actuality, actualisation (T1).** Actualisation is the coming-to-be of one admissible configuration or transition among those that are possible. Actuality is what has come to be, and it is not a memoryless snapshot: it carries the relational traces of its own past. (Ch 4, Ch 6)
+
+**Admissibility.** Whether a transition is possible at all within created physical order: a hard boundary of the possible. Not to be confused with moral permission. Chapter 13 distinguishes physical, operational and moral admissibility; unqualified, the word means physical. (Ch 4)
+
+**Alignment.** Fitting the order a thing or person is made for. In persons, a moral and relational condition, not a physical measurement. (Ch 13)
+
+**Anticipatory coherence.** In the author's definition, "the intentional constitution of present capabilities, constraints and relationships in view of an intended future whole". Applied to creation, the author's premise that God constituted earlier domains from their inception in view of later ones and of creation's culmination, so that coherence belongs to the creative intention and not only to created reality. *Human anticipatory coherence* is its finite, derivative counterpart in persons: conceiving a good end, reasoning back to what it needs, and working toward it accountably; the author proposes it as an expression of the image of God. Not retrocausality, and not creation from nothing. (Ch 1, Ch 4, Ch 12)
+
+**Attenuation (of manifested glory).** The author's open hypothesis that the darkness of divine covering (Exodus 20:21; Psalm 18:11; 1 Kings 8:12) may be an attenuation, withholding or limitation of the manifestation of God's glory to what creatures can perceive and bear. Scripture explicitly records God limiting the manifestation of his glory for a creature's sake (Exodus 33:20–23) and a veil attenuating reflected glory (Exodus 34:29–35). Never a diminution of God's intrinsic glory; mechanism and magnitude not established. Working hypothesis. (Ch 17)
+
+**Attractor.** In the mathematics of changing systems, a state or set of states toward which a system tends from a wide range of starting points and to which it returns when disturbed. A reliable outcome is not by itself evidence of one. (Ch 9)
+
+**B0.** The absence of the created material and perceptual order: the starting reference of the order of realisation. Not the absence of God, spiritual reality or divine intention; not a state, realm or time; not T0. (Ch 1)
+
+**B1, B2, B3 (the three creative acts).** The author's reading of the three places where Genesis 1 uses *bara* (1:1; 1:21; 1:27, five occurrences in all). B1 introduces physical existence and its foundational relational capabilities; B2 introduces macroscale integrated agency; B3 introduces human personal, relational, spiritual and morally accountable agency. The domains are cumulative: each includes what came before. An interpretation, consistent with the Hebrew and not entailed by it. (Ch 1)
+
+**Bara; asah; yatsar.** The Hebrew verbs rendered "create", "make" and "form". In the verbal form used in Genesis 1, *bara* takes only God as subject and never names a material; but the three verbs overlap (Isaiah 43:7; 45:18), and *bara* is also used of ongoing and renewing acts (Psalm 104:30; 51:10). They are not three dictionary boxes. (Ch 1)
+
+**Beauty.** The apprehensible expression of the relational patterns of goodness, spiritual in origin, within created material or logical organisation. True beauty depends on goodness. Not reducible to symmetry or to preference. (Ch 18)
+
+**Cadence.** The ordered pattern or relative spacing of opportunities or events, regular or not. The *opportunity cadence* (when actualisation could occur) and the *actualisation cadence* (when it does) can differ. Measured time compares one cadence with a reference cadence. (Ch 6)
+
+**Capability; repertoire; capability domain.** A capability is a kind of consequential operation available to configurations in a domain: what they can be, receive, integrate and make consequential. It is not a substance. A repertoire is a set of capabilities realised together as an integrated whole, not one indivisible operation. A capability domain is what a creative act introduces, together with everything before it. Distinct from an *order* of organisation, which is a level within the grammar of emergence: orders are climbed within a domain, and domains are not reached by climbing orders. (Ch 8, Ch 10, Ch 11)
+
+**Capacity to receive.** The hypothesis that ontological growth through transformative endurance may increase a person's capacity to receive, appreciate and faithfully respond to God's blessings, with joy and thanksgiving rather than entitlement. The hypothesis's own wording, not Scripture's. Never earning, meriting or causing God's gifts. Working hypothesis. (Ch 16)
+
+**Carrier.** Whatever bears the dependency that preserves a distinction at a given stage: in manifest cases a wave, a current, a fire, a record, a chain of local interactions. Carriers may be substituted without loss, provided the relevant distinction is preserved. At the most primitive level the relation itself may be the carrier. (Ch 7)
+
+**Cause (working account).** A distinction in one relational condition modifying the admissible actualisation, or consequential state, of another through a distinction-preserving dependency: by excluding, admitting or weighting states, constraining correlations, preserving an invariant, or changing later accessibility. A working hypothesis. (Ch 7)
+
+**Category.** A genuinely distinct kind of reality: material, living, personal, moral, spiritual. The spiritual category means the spiritual life of creatures (see *Spiritual*). God is not a category within creation but its Creator. Categories are not capability domains: the two cut across each other, as life spans all three domains. (Ch 1, Ch 10)
+
+**Chaotic.** Deterministic but so sensitive to its starting point that prediction becomes impractical. Distinct from stochastic. (Ch 5)
+
+**Coherence.** Non-contradiction is necessary but not sufficient. Coherence also requires real connection between the parts of an account, valid interfaces where domains meet, meaning kept through explanatory layers and round trips, stability when one domain is repaired, accountable distinctions between kinds of knowing, and preservation of real distinctions. *Local*: a model explains a bounded phenomenon. *Regional*: neighbouring domains integrate. *Global*: the whole account of reality passes these tests together. Global coherence runs both ways: it tests the metaphysics that commonly travels with physics as well as the book's own proposal. Coherence is not the same as truth. In the author's formula of revision 2.9, truth governs the purpose of inquiry and coherence governs its pursuit: coherence is the governing discipline, not a guarantee of truth. (Ch 2, Ch 10)
+
+**Coherence factor.** A relation admitted for reuse in further reasoning because it has sufficient warrant, with its scope, provenance, uncertainties and revision triggers kept visible. A candidate in a finite inquiry, never a constituent of God's knowledge. (Ch 2)
+
+**Coherence: ontological, epistemological, moral.** *Ontological coherence* is the relational constitution of reality, which on the author's premise belongs first to God's creative intention. *Epistemological coherence* is human recognition of that order and the recursive refinement of understanding. *Moral coherence* is the responsible orientation of agency toward truth, goodness and right relationship. Connected, not identical: consistency is not goodness. (Ch 2, Ch 12)
+
+**Commitment without entrenchment.** Wholehearted inhabiting and development of the adopted coherence constraints, together with openness to refine them: dissonance exposed and traced to the claim it touches, not hidden or used as a reason to abandon commitment. The other side of disciplined confidence. (Ch 2)
+
+**Comparative evidential audit.** The book's method for weighing accounts at a creative threshold. For each account, and at each descriptive tier, it records what is *observed*, what is *inferred* and what is *assumed*. The observed column is the same for every account. Its purpose is to expose each account's explanatory debts, not to conceal them. (Ch 10, Ch 11, Ch 12)
+
+**Competitive clearance.** One sense of "enabling": a change that removes competing alternatives, so that another event becomes the likelier next one without its own rate or possibility changing. The project's model reports call this "opportunity". (Ch 7)
+
+**Conditions of expression.** The configurations, mechanisms and circumstances through which a capability becomes consequential: the hall, instruments and trained fingers through which an orchestra's music is heard. Explaining them is not explaining the capability's *origination*. Chapter 10's *operation* and *formation* are the two halves of this question. (Ch 4, Ch 10)
+
+**Configuration closure; capability closure.** The *configuration closure* of a set of capabilities is every configuration and actualisation reachable with them under a domain's admissible rules, over any history. The *capability closure* is every capability those configurations can realise under the same rules. Emergence within a domain stays inside its capability closure. Working definitions in a formal model (Appendix E.11), which clarify a premise and do not prove it. (Ch 10)
+
+**Conformity to Christ.** God's stated purpose for his people: to be "conformed to the image of his Son" (Romans 8:29). Transformation of the person by God, not only imitation of behaviour; the believer is conformed to the Son and does not become the Son. (Ch 16)
+
+**Consolidation of hope.** The proposed process by which hope is strengthened and substantiated when comparable pressures recur and are met again in faith, so that a person meets them with a more stable expectation of God's faithfulness (1 Samuel 17:37; 2 Corinthians 1:8–10). Not a universal psychological law, not mechanically produced by suffering, and distinct from the fulfilment of what is hoped for. Compare *expansion of hope*. Working hypothesis. (Ch 16)
+
+**Constrained stochastic actualisation.** The Relational Substrate hypothesis that what becomes actual is stochastic in the ontic sense: which admissible option occurs is not uniquely determined by the preceding created configuration and its governing relations, though it is weighted by tendency and shaped by constraint. The openness is relative to created determination and does not imply that God lacks knowledge of the outcome. (Ch 5)
+
+**Constraint, explicitly and implicitly intrinsic.** *Explicitly intrinsic* constraints belong to the primitive created order, fixed for creaturely operation. *Implicitly intrinsic* constraints follow necessarily from a configuration once it is actual, even if it arose by chance. (Ch 4)
+
+**Currently reachable.** What can actually happen next, given the present state and the history it carries. Distinct from total admissibility, everything created order could ever bear. (Ch 4)
+
+**Coordination.** Relations among chance events that make them vary together. What stabilises a whole is coordination aligned with consequence and responsive to the current state, not correlation as such. It is not a controller. (Ch 9)
+
+**Corruption.** Distortion of good order: wrongdoing, which is wrong in itself, together with its entrenchment as misalignment persists and spreads without being restored. Parasitic, with no being of its own. (Ch 14)
+
+**Created runtime order.** Creation as operating: the non-conscious created relational order that expresses itself materially, distinguished from creation's origin in God's act. It is not all that exists; heaven, spiritual creatures and human souls are created but are not part of it. The term is borrowed from computing, but creation is not a computer. (Ch 3)
+
+**Creaturely accessibility.** The principle that created observers investigate reality from within it, so that empirical access is mediated by consequential relations compatible with their reception (in the book's proposal, T-C-R). Instruments extend reception without giving access to intrinsic constitution. Inference and revelation reach further by other routes. (Ch 2, Ch 7)
+
+**Darkness.** At the physical level, too little light to see by. In Scripture also named, bounded and created (Genesis 1:5; Job 38:19–20; Isaiah 45:7), God's covering (Psalm 18:11), the night given to the beasts (Psalm 104:20), and, at the moral level, chosen concealment (John 3:20–21). Not evil as such and not a substance. Revision 2.9.1 keeps seven concepts apart: (1) optical absence; (2) a definite condition of created order; (3) the author's hypothesis that physical darkness is the manifestation of a definite underlying relational state on the non-manifest side of the manifestation interface; (4) a possible entity; (5) rest as a possible characteristic of that state; (6) non-manifestation as a possible structure across categories, promising but not asserted at every level; (7) the manifestation interface itself. They are not necessarily exclusive and are never conflated. (Ch 1, Ch 14, Ch 17)
+
+**Deductive proof; empirical warrant.** A deductive proof establishes its conclusion within stated axioms, definitions and rules, with a certainty relative to those starting points. Empirical warrant is knowledge constrained by observation; it can become strong enough to stake lives on, as in engineering, without becoming deductive proof or exhaustive knowledge of what things ultimately are. (Ch 2)
+
+**Descriptive tiers.** Three levels at which evidence about a capability is gathered: *component mechanisms* (individual processes such as a nerve firing), *higher-order organisation* (many components coordinated, where organisational emergence is found) and *whole-agent capability* (an integrated creature or person acting as a whole). Levels of investigation, not domains of reality or creative acts. Evidence at one tier does not answer questions at another. (Ch 10)
+
+**Determinism.** Given a complete preceding configuration and the governing relations that apply to it, exactly one subsequent configuration follows. Necessary constraint is not determinism. See also *effective* and *mathematical determinism*. (Ch 5, Ch 9)
+
+**Disciplined confidence.** Commitment proportionate to warrant: confidence must not outrun the warrant, and justified insight must not be discounted for want of exhaustive knowledge. (Ch 2, Ch 18)
+
+**Distinction (source distinction).** A distinguishable state or relation that could make a difference to something other than itself. (Ch 7)
+
+**Effective determinism.** Regular, reliable, predictable behaviour at the scale observed, whatever the underlying process. A fact about regularity, not a metaphysical claim. (Ch 9)
+
+**Emergence within matter; emergence of matter.** The first is the rise of higher-order identities from the organisation of existing matter, observed everywhere. The second is the constitution of material individuality within a created order that is not itself material, the book's working hypothesis. The first does not demonstrate the second. Both belong to the physical domain; whether a new capability domain can emerge from an earlier one is a third question (see *non-emergence*). (Ch 6)
+
+**Equivalence (observational, ontological, mechanistic).** Two accounts are *observationally* equivalent if they predict the same observations, *ontologically* equivalent if they describe the same reality, and *mechanistically* equivalent if they involve the same mechanism. Observational equivalence does not establish ontological equivalence, and a lack of direct empirical discrimination justifies neither adopting nor rejecting a hypothesis. Distinct again from the ability to discriminate between accounts and from direct access. Methodological principle. (Ch 2, Ch 17)
+
+**Equivalence class.** All the states that count as "the same" for a given purpose: those that no relevant interaction could tell apart. (Ch 6)
+
+**Evidential symmetry.** The principle that neither emergence nor non-emergence receives a head start because it belongs to a familiar scientific, philosophical or theological framework; each is asked the same questions. Equal scrutiny is not equal weight: accounts examined by one standard may differ greatly in plausibility. (Ch 2, Ch 10)
+
+**Expansion of hope.** The proposed process by which transformative experience extends the range of circumstances a person can face in faith (Philippians 4:11–13; 2 Timothy 2:3). Growth extends capacity; *consolidation* establishes and integrates it. Not mechanically guaranteed, and distinct from fulfilment. Working hypothesis. (Ch 16)
+
+**Formation.** The shaping, dividing, gathering, filling and bringing forth of what exists within a created domain, by ordinary process or by God's formative work, as distinct from the creative introduction of a new capability. Most of Genesis 1 is formation. (Ch 1)
+
+**Fully costed ontology.** An account of reality that declares its foundational commitments, observational support, inferential dependencies, explanatory achievements, unresolved questions, additional assumptions, and what would materially weaken it. The book asks this of every account, its own included. (Ch 3, Ch 10)
+
+**Gathering.** In the project's models, a time-weighted preference for relation to a reference structure. Distinct from *succession*; neither is gravity. A claim of gathering must name its clock and survive adjustment for density. (Ch 9)
+
+**Handling; perturbation.** Handling relocates or manipulates an identifiable entity while preserving its identity. Perturbation changes the condition, behaviour or configuration of something without relocating a separately identifiable entity. A useful distinction, not a universal classification. (Ch 6)
+
+**Heaven (referents of).** Scripture does not use "heaven" for one referent only. Six are kept apart: the visible heavens; the created physical cosmos; the non-manifest foundation of physical creation (created, not spiritual, and not heaven); heavenly things, including the created heavenly realm and its hosts; the *third heaven* of 2 Corinthians 12:2–4, also called paradise, which the author's developing framework reads as God's heavenly dwelling (an interpretation under investigation); and God's own nature and presence, which no heaven contains (1 Kings 8:27). (Ch 17)
+
+**Higher-order identity.** A configuration that has acquired recognisable, persistent organisation and functions as a distinguishable whole: it outlasts its constituents against a matched comparison, is consequential as a unit, and can be realised in more than one way. The last stage of the working grammar *distinction → relationship → organisation → higher-order identity*, which works within a capability domain and never produces a new kind of capability. (Ch 8)
+
+**Holistic mutual coherence under asymmetric dependence.** The relation among the creative domains: each depends on those before it for its possibilities (dependence runs in the order of realisation), while all were shaped together by one intention (purpose runs in the order of intention). (Ch 4)
+
+**Identity (of physical things).** Sameness of kind or state: continuity of a thing's relevant equivalence class through admissible change, judged by what reachable future interactions could discriminate. Invariants certify it, and provenance is part of it where it remains consequential. Distinct from *individual continuity*. Personal identity resembles both but is not defined by them. (Ch 6)
+
+**Identity coherer.** A relational organisation capable of preserving or reconstructing consequentially relevant identity from variations received through a compatible interface. A functional role, chiefly on the receiving side of T-C-R; not a substance. (Ch 7)
+
+**Identity organiser.** A relational organisation or process that establishes, structures or constrains distinctions so that they can take part in a coherent, consequential identity. A functional role, chiefly on the transmitting side of T-C-R; not a substance. (Ch 7)
+
+**Independent relational convergence.** Agreement among lines of inquiry whose premises, evidence and reasoning are substantially independent. It strengthens warrant only as far as the independence is real. (Ch 10)
+
+**Individual continuity.** Being the same continuing individual, and not merely an equivalent replacement. It requires continuity of lineage and history in addition to equivalence. What carries it in physical things is an open question. (Ch 6)
+
+**Inferential logic.** In the author's words, "the recursive refinement of partial understanding towards true logic through the discovery and application of relational coherence within the boundaries of created runtime order". (Ch 2)
+
+**Invariant.** A quantity or feature left unchanged by a set of transformations. One carrier or certificate of identity, not necessarily all of it. (Ch 6)
+
+**Irreducible repertoire; creative introduction.** A repertoire is irreducible relative to a domain if its integration lies outside that domain's capability closure, even where some of its constituents lie inside it. A creative introduction adds such a repertoire to a domain's capabilities. That B2 and B3 are creative introductions is the author's premise. (Ch 10)
+
+**Joint process.** How chance events are related to one another, as distinct from the chance of each event alone (its *marginal* probability). Equal marginals do not imply the same joint process or the same behaviour of the whole. (Ch 9)
+
+**Linguistic metaphor.** One thing described in terms of another, usually from the familiar to the less familiar. Its direction in speech does not settle the direction of being. (Ch 17)
+
+**Logic; reasoning; relational inference.** Logic is the necessary relational structure of consistency, implication, exclusion and possibility. Reasoning is its application, which can be done well or badly. At higher orders, reasoning about represented relationships is relational inference. (Ch 2, Ch 12)
+
+**Macroscale integrated agency.** The author's name for the repertoire introduced at B2: an integrated, holistically coherent range of animate capabilities, including specialised bodily structures, joints and musculature, locomotion, perception and navigation, coordinated sensing and movement, adaptive behaviour, reproduction and organismic continuity, and a consequential part in ecosystems. Different creatures express different selections of it; it is not a checklist, a single mechanism or a substance. (Ch 11)
+
+**Manifestation.** Created order presenting itself to other things: detectable and encounterable. A physical matter, distinct from anyone's awareness of it. Also used of a capability brought into actual expression: on the author's reading, Genesis 1:3 is the manifestation of the capability for light given in the first creative act. The manifestation *of light itself* (Genesis 1:3) is distinct from the manifestation of other things *by* light. *Non-manifest* always says which category it means: God or heavenly things, which do not appear, or the hypothesised basis of physical order, which is created and not heaven. (Ch 1, Ch 6, Ch 7, Ch 17)
+
+**Material.** Working definition: exhibiting persistent, spatially individuated identity that can, in principle, be mechanically manipulated or relocated while preserving continuity as an identifiable entity. Narrower than *physical*. Not to be widened to rescue a proposition. (Ch 3)
+
+**Material organisation.** A real configuration, pattern or process instantiated through material reality, whose organisational identity need not be an additional, independently material entity: a sound wave, a chord, a river. Some acquire entity-like individuality (a solitary wave, a skyrmion) and remain material organisation. (Ch 6)
+
+**Mathematical determinism.** A property of equations: the state at one moment fixes the state at every later moment. Compatible with a non-deterministic world underneath. (Ch 9)
+
+**Matter.** Material individuals and the kinds they belong to. On the book's working hypothesis, stable relational form, not primitive substance. Real, measurable and consequential. See *material*. (Ch 3, Ch 6)
+
+**Maturing understanding, four marks of.** Constraining power, resilience, adaptability and discriminating power: a working framework for judging whether an inquiry is progressing, not a scorecard. (Ch 2)
+
+**Publication authority.** The author's direction that material be represented in the CBO IOMR model is authority to publish it in the book. This is distinct from *status*, which says what kind of claim it is and what limits belong to it. (Ch 2; Appendix E.13; E.17)
+
+**Memory (physical).** Past distinctions embodied in present relations so that they alter what is currently reachable, how likely it is, or how a thing responds. No separate memory substance is required. A working hypothesis. (Ch 6)
+
+**Metaphysical elasticity.** Assigning additional, insufficiently justified properties to an explanatory entity whenever they are needed to preserve an interpretation, without acknowledging the added assumptions or evidential burden. Colloquially, the *Harry Potter problem*. (Ch 2)
+
+**Non-emergence (principle).** The author's theological and metaphysical premise that emergence is permitted within each domain, but the defining capabilities of a later creative domain do not emerge from the earlier ones: a distinct creative act introduces what was not already generable. Stated with *ontological discontinuity within teleological unity* and *distinct in origin, irreducible in capability, inseparable in intended function*. It concerns origin, not operation or formation, and it is a premise reasoned from, not a conclusion awaiting proof that every alternative is impossible. (Ch 10)
+
+**Ontological healing.** Working definition: the progressive transformation of the person, by God, toward conformity to Christ. It concerns the whole embodied person, so emotional, relational and bodily consequences are possible, but no empirical generalisation about them is made; it is not a promise of physical healing in mortal life and names no biological or physical mechanism. (Ch 16)
+
+**Ontology.** An account of what must be there for described behaviour to be possible. Distinct from description. (Ch 2)
+
+**Ontological proof fallacy.** The step from "we have an increasingly accurate description of observable behaviour" to "we have established the ultimate intrinsic ontology responsible for it". It rests on an assumption of exhaustive accessibility, which is itself metaphysical. Not attributed to scientists in general. (Ch 2)
+
+**Ontological discontinuity within teleological unity.** The creative domains differ in what they are fundamentally able to do, and the later is not the unfolding of the earlier; yet all belong to one intention and were constituted together for one end. (Ch 10)
+
+**Opportunity.** A distinguishable occasion at which present conditions make one or more admissible actualisations available. An opportunity can pass with nothing happening. Distinct from possibility, admissibility and actualisation. (Ch 4)
+
+**Order of creative intention; order of creative realisation.** In intention, the culmination informs what earlier domains must be able to bear (B3 → B2 → B1). In realisation, creation comes to be from its foundation upward (B0 → B1 → B2 → B3). The first is the order of a purpose, the second the order of its carrying out; neither is retrocausal. (Ch 1, Ch 4)
+
+**Origination.** How a capability first became available within created order, as distinct from what the capability is and from its conditions of expression. Chapter 10 calls it *origin*. Observing a creature acquire a capability by development is not observing the origination of a capability domain. (Ch 4, Ch 10)
+
+**Persistence.** Continued re-actualisation within the same relevant equivalence class, against some kind of disturbance, over some length of time; for a continuing individual, along an unbroken history. (Ch 6)
+
+**Person.** A centre of awareness, relation, agency, address and responsibility. Personhood is deeper than embodiment; human persons are persons in an embodied, creaturely mode. (Ch 12)
+
+**Possibility, constrained.** The book's working reading of T0: what created order is capable of, meaning the configurations and transitions that can occur at all, together with how they are weighted. A way of speaking, not a realm. (Ch 4)
+
+**Proof.** Used without qualification: sufficient warrant, under declared premises, scope and constraints, for an inferred relation to serve as a coherence factor in further reasoning. Proof is never possession of the whole truth. Four senses are distinguished: *formal proof*, conclusive derivation from stated axioms and rules; *empirical demonstration*, strong evidence under stated conditions and measurement assumptions; *ontological inference*, reasoning about ultimate constitution from evidence that may not determine it uniquely; and *exhaustive ontological proof*, a claim to have established ultimate reality conclusively, which no account possesses and which is not a threshold for legitimate inquiry. (Ch 2)
+
+**Projection (coarse-graining).** A description that maps several distinct underlying states onto one visible state. It can hide distinctions that later matter. (Ch 6, Ch 9)
+
+**Propagation; retention; transduction.** Three functional modes of carriage in T-C-R. *Propagation* preserves a distinction across space, as ripples cross a pond. *Retention* preserves it across time without travel, keeping it available for later reception, as a footprint or a memory does. *Transduction* preserves or systematically transforms it across a change in the physical form that embodies it, as a voice becomes current and then light. Complementary, combinable and recurring; not stages of a pipeline, and not new operations of the substrate. (Ch 7)
+
+**Provenance.** Past distinctions that survive in present relational structure. Part of a thing's identity where some reachable future could draw on them; safely ignored where none could. (Ch 6)
+
+**Qualitative plausibility.** A comparative judgment that one account is more or less plausible than another, given stated observations, constraints, assumptions and alternatives. Distinct from logical possibility and from numerical probability, and valid without the latter. Classed as robust, conditional or unavailable. (Ch 2)
+
+**Reality (in this inquiry).** That domain of truth which creatures can encounter in some way, including through experience, awareness and revelation; not only what is known or measurable. A contextual meaning, not imposed on other uses of the word. (Ch 2)
+
+**Reception.** Another state changed, or constrained in what it can become, because of the source distinction. Reception is consequence, not mere arrival. How a receiver treats repeated or continuing arrivals (once, continuously, cumulatively, or harmlessly repeated) is a property of the receiver. (Ch 7)
+
+**Receiver compatibility.** What a receiver can register, and how it responds, as set by its own admissibility. Consequential reception depends on compatibility between the organisation in which a distinction is preserved and the organisation of the receiver. (Ch 7)
+
+**Recognition (ontological).** The working hypothesis that a person who meets a life more fully what a human life was meant to be may recognise something of its truth, beauty and rightness through what remains of the image in their own created constitution, possibly before any teaching (2 Corinthians 4:2; Romans 2:14–15). Recognition is not acceptance, not saving faith, and not the Spirit's conviction; it can be blocked or refused (John 3:19–20). (Ch 16)
+
+**Relation.** A real standing-between in which each relatum is conditioned by the other. *Interactional* relation holds between things already fully what they are. *Constitutive* relation partly makes things what they are. The Relational Substrate proposal concerns the second. (Ch 3)
+
+**Relational error.** An incorrect asserted relation within a structure whose other elements may remain sound, as in 2 + 2 = 5. Not the same as moral evil. (Ch 10)
+
+**Relational identity compatibility.** The working principle that a distinguishable identity remains coherent across changes of instantiation when the relationships needed for its consequential recognition or operation are preserved through compatible T-C-R processes. (Ch 8)
+
+**Relational substrate.** The proposed created relational order within which physical things are constituted and act. It is not matter, not ether, not a field under another name, not a mind, not a soul and not God. Whether it is itself spatial is open. (Ch 3)
+
+**Representation.** A created form that, by design, shows something of another reality. It has a direction (from what is represented to what represents it) and needs evidence of design. *General* representation is creation's disclosure of God and his purpose (Romans 1:20; the author's premise). *Specific* designed representation is a particular earthly thing made after a particular heavenly pattern (Hebrews 8:5). One of six relations across categories kept apart since revision 2.9: linguistic metaphor, structural analogy, typology, designed representation, causal connection, and ontological identity (rejected). Whether physical light is a specific designed representation is a working hypothesis. (Ch 1, Ch 17)
+
+**Rhythm.** Recurrence with a cadence: recurring opportunities or events in relative spacing or phase, possibly irregular or compound. (Ch 6)
+
+**Spiritual (five senses kept apart).** (1) *God's own being*: uncreated. (2) *Moral truth and purpose*: grounded in God; not created things, and not a realm beside him. (3) *The heavenly realm*: created (Nehemiah 9:6). (4) *Spiritual creatures and human persons*, soul as well as body: created. (5) *God's own work in persons*, as in new birth: the act is God's, and the person remains a creature. God is prior in being, and the purpose grounded in him is prior, to the material creation; the third and fourth are creatures. The older phrase *spiritual and moral order* ran these together and is no longer used for the book's own claims (revision 2.9.2). (Ch 1, Ch 17)
+
+**Stochastic.** Described by probabilities over defined possibilities. The word itself does not say whether the probabilities are *epistemic* (ignorance of hidden details) or *ontic* (genuine openness). Not lawless, not arbitrary, not chaotic. (Ch 5)
+
+**Succession.** The directed relational order of actual consequence: this, then that, because of this. On the author's premise it is fundamental and prior to any measurement of it. Distinct from *gathering*. (In the project's models, a model exhibits direction only with a non-gradient tendency or a one-way rule; that is a fact about models.) (Ch 6)
+
+**Sufficient to support; sufficient to originate.** A domain is sufficient to support a capability when that capability can operate through what the domain makes possible; it would be sufficient to originate it if it could produce the capability itself. The physical order is anticipatorily suitable for animate creatures and persons: sufficient to support them, not sufficient to originate them. (Ch 4)
+
+**Suitability; sufficiency.** An earlier domain is *suitable* for a later capability when it can support it; it is *sufficient* when it can originate it. On the author's premise the physical order is comprehensively suitable for animate creatures and persons without being sufficient to originate them. See *Sufficient to support; sufficient to originate*. (Ch 4)
+
+**T0.** The book's label for whatever conditions actualisation. That much is a firm commitment. What kind of thing T0 is remains open; "constrained possibility" is the working reading (Appendix E). T0 is created and belongs to what B1 introduces; it is not B0. (Ch 4)
+
+**Structural analogy.** A likeness of form between realities of different kinds. Distinct from *ontological identity*, sameness of kind. (Ch 1)
+
+**Time; time as moral opportunity.** *Time* is the ordering of actualisation, directed by consequence; measured time compares cadences. *Time as moral opportunity* is time's significance for persons, relative to their capacity, conditions and history. Connected levels of one account, not two kinds of time. (Ch 6, Ch 13)
+
+**Tendency.** The relative likelihood of an admissible transition compared with the others. A weighting, not a permission, and not a probability that anyone assigns. (Ch 4)
+
+**Theatre of stochasticity.** The author's description of creation as "a deterministically created theatre of stochasticity": God's creative acts determine capabilities and constraints, while actualisation within them is constrained-stochastic and persons genuinely act. *Determined* here is not the determinism of Ch 5. Stochasticity is not moral freedom. (Ch 5, Ch 13)
+
+**Transmission.** A distinction in one relational condition being capable of constraining something other than itself. The source may or may not be changed in the process. (Ch 7)
+
+**Transmit–Carry–Receive (T-C-R).** The grammar of consequential manifestation: distinction → preserved dependency → consequence. It presupposes no travel, metric space, intermediate object or exactly-once reception. The book's working hypothesis is that it is the form of consequential relation itself, and recursive. (Ch 7)
+
+**True logic.** Ultimate global coherence, perfectly comprehended and perfectly applicable, inseparable in the personal nature of God. No creature possesses it exhaustively. (Ch 2)
+
+**True randomness.** Occurrence with no governing admissibility relation or pattern. Rejected by the book as incompatible with a coherent created order. Distinct from stochasticity. (Ch 5)
+
+**Truth.** The totality of what is true, including what creatures cannot reach. Distinct from our understanding of it. (Ch 2)
+
+**Typology.** A textually warranted relation of anticipation and fulfilment between persons, events or institutions in Scripture, such as the tabernacle and Christ's entry into heaven (Hebrews 9:24). (Ch 17)
+
+**Understanding.** Our evolving and incomplete grasp of accessible reality. What the book versions and refines; it does not version truth. (Ch 2)
+
+**Universal interoperability.** The observed fact that independently located physical things share one grammar of interaction: they can affect one another, have compatible receptivity and commensurable quantities, and compose into stable structures. Every ontology must account for it. (Ch 3)
+
+**Witness (ontological foundation of).** The proposal that the manifestation of the life of Christ in a person is itself a substantive ontological witness, independently of deliberate speech, potentially consequential through encounter and recognition before any proclamation, and also the ground of the integrity and credibility of what is proclaimed. Seven processes are kept apart: transformation, embodied manifestation, relational encounter, ontological recognition, proclamation, faith through hearing (Romans 10:17) and regeneration by God. They are complementary; the author records no dissonance with Romans 10:17 (revision 2.9.1). Proposed. (Ch 16)
+
+**Wonder.** A creaturely response to coherence that is intelligible and yet exceeds present comprehension. It invites inquiry rather than ending it. (Ch 18)
+
+---
+
+# Appendix D: Notes and Sources
+
+Scripture is quoted from the King James Version throughout.
+
+## Chapter notes
+
+**Chapter 1.**
+
+- On *bara*, *asah* and *yatsar*: F. Brown, S. R. Driver and C. A. Briggs, *A Hebrew and English Lexicon of the Old Testament* (Clarendon Press, 1906), and L. Koehler and W. Baumgartner, *The Hebrew and Aramaic Lexicon of the Old Testament* (Brill, 1994–2000), each under the verbs. The counts given (five occurrences of *bara* at three places in Genesis 1) can be checked in any Hebrew concordance. That the three places mark three creative introductions of capability is the author's interpretation, not a claim of the lexicons.
+- On *nephesh hayyah* ("living creature", "living soul"): Genesis 1:20, 21, 24, 30; 2:7, 19.
+
+**Chapter 2.**
+
+- On GPS relativistic corrections (about 38 microseconds per day): N. Ashby, "Relativity in the Global Positioning System", *Living Reviews in Relativity* 6 (2003).
+- On the first detection of gravitational waves: B. P. Abbott et al. (LIGO Scientific and Virgo Collaborations), *Physical Review Letters* 116, 061102 (2016).
+- On the electron's magnetic moment, measured to 0.13 parts per trillion and agreeing with theory to about one part in a trillion: X. Fan, T. G. Myers, B. A. D. Sukra and G. Gabrielse, *Physical Review Letters* 130, 071801 (2023).
+- On the underdetermination of theory by evidence: P. Duhem, *The Aim and Structure of Physical Theory* (1906; English 1954), and the *Stanford Encyclopedia of Philosophy* entry "Underdetermination of Scientific Theory".
+- On inference to the best explanation: P. Lipton, *Inference to the Best Explanation* (2nd ed., Routledge, 2004).
+- On explanatory coherence: P. Thagard, "Explanatory coherence", *Behavioral and Brain Sciences* 12 (1989).
+- On predictive accounts of perception: A. Clark, "Whatever next? Predictive brains, situated agents, and the future of cognitive science", *Behavioral and Brain Sciences* 36 (2013).
+- On hearing the shape of a drum: M. Kac, "Can one hear the shape of a drum?", *American Mathematical Monthly* 73 (1966), no. 4, part 2, 1–23; C. Gordon, D. Webb and S. Wolpert, "One cannot hear the shape of a drum", *Bulletin of the American Mathematical Society* 27 (1992), 134–138.
+- On positioning single atoms: D. M. Eigler and E. K. Schweizer, "Positioning single atoms with a scanning tunnelling microscope", *Nature* 344, 524 (1990).
+- On why a single unknown quantum state cannot be fully determined: W. K. Wootters and W. H. Zurek, "A single quantum cannot be cloned", *Nature* 299, 802 (1982).
+- On comparative and non-numerical probability: J. M. Keynes, *A Treatise on Probability* (Macmillan, 1921); B. O. Koopman, "The axioms and algebra of intuitive probability", *Annals of Mathematics* 41 (1940); C. H. Kraft, J. W. Pratt and A. Seidenberg, "Intuitive probability on finite sets", *Annals of Mathematical Statistics* 30 (1959), 408–419; T. L. Fine, *Theories of Probability* (Academic Press, 1973). On judgments under imprecise probabilities: P. Walley, *Statistical Reasoning with Imprecise Probabilities* (Chapman and Hall, 1991).
+- "Metaphysical elasticity" is the book's term. It is a relative of the older objection to *ad hoc* auxiliary hypotheses: K. Popper, *The Logic of Scientific Discovery* (1959).
+
+**Chapter 3.**
+
+- On Leibniz's relational view of space: the Leibniz–Clarke correspondence (1715–16).
+- On relational quantum mechanics: C. Rovelli, "Relational quantum mechanics", *International Journal of Theoretical Physics* 35 (1996).
+- On structural realism: J. Ladyman and D. Ross, *Every Thing Must Go* (Oxford University Press, 2007).
+- These are cited to show that relation-first views are live in mainstream thought; the book does not adopt any of them wholesale.
+- On the equality of proton and electron charge (an indirect bound, assuming charge conservation in neutron decay): G. Bressi et al., *Physical Review A* 83, 052101 (2011).
+- On the three routes open to material fundamentality: for capacities intrinsically directed at partners, A. Bird, *Nature's Metaphysics* (Oxford University Press, 2007); for governing laws, D. M. Armstrong, *What Is a Law of Nature?* (Cambridge University Press, 1983); for brute regularity, Lewis (Chapter 10 notes). On identical particles: the *Stanford Encyclopedia of Philosophy* entry "Identity and Individuality in Quantum Theory".
+
+**Chapter 4.**
+
+- The constraint laboratory's Generation 001 report and charter are in the project repository, branch `research/constraint-lab-v0.1`, under `constraint-lab/reports/` and `constraint-lab/docs/`.
+- On forbidding, favouring and persisting absence in the Gravity/Time programme: `gravity-time/docs/ontology-proposals.md` (OP-4, OP-14, OP-15) and `gravity-time/reports/gt-e3-report.md`.
+- On the suitability of the physical environment for life, the classic statement is L. J. Henderson, *The Fitness of the Environment* (Macmillan, 1913). The book cites it for the observation, not for any argument from it to design; Chapter 2 explains why the inference does not run in that direction.
+
+**Chapter 5.**
+
+- On objective-collapse theories, which modify quantum dynamics and are experimentally testable: A. Bassi, M. Dorato and H. Ulbricht, "Collapse models: a theoretical, experimental and philosophical review", *Entropy* 25, 645 (2023).
+
+- On the Born rule and the variety of interpretations of quantum theory: the *Stanford Encyclopedia of Philosophy* entries "Philosophical Issues in Quantum Theory", "Bohmian Mechanics" and "The Many-Worlds Interpretation of Quantum Mechanics".
+- The stochastic calculator's findings, hypotheses and mechanism audit are in the project repository, branch `research/stochastic-calculator`, in `stochastic-calculator/RS_FINDINGS.md`, `HYPOTHESES.md` and `MECHANISMS.md`.
+- On indivisible stochastic processes: J. A. Barandes, "The stochastic-quantum correspondence", *Philosophy of Physics* 3 (2025), doi:10.31389/pop.186 (whole-trajectory probabilities are left unspecified in §2.2; division events in §3.7); "The stochastic-quantum theorem", arXiv:2309.03085; "Quantum systems as indivisible stochastic processes", arXiv:2507.21192. For a reformulation: S. Calvo, "On the stochastic-quantum correspondence", arXiv:2601.18720. The question about continuous configuration spaces is raised in the nLab entry "indivisible stochastic process interpretation of quantum mechanics".
+
+**Chapter 6.**
+
+- On the mass of protons and neutrons arising mainly from the strong interaction: S. Dürr et al., "Ab initio determination of light hadron masses", *Science* 322, 1224 (2008).
+- On causal states: J. P. Crutchfield and K. Young, "Inferring statistical complexity", *Physical Review Letters* 63, 105 (1989); C. R. Shalizi and J. P. Crutchfield, "Computational mechanics: pattern and prediction, structure and simplicity", *Journal of Statistical Physics* 104, 817 (2001).
+- On the solitary wave: J. Scott Russell, "Report on waves", *Report of the Fourteenth Meeting of the British Association for the Advancement of Science* (1844). On magnetic skyrmions: N. Nagaosa and Y. Tokura, "Topological properties and dynamics of magnetic skyrmions", *Nature Nanotechnology* 8, 899 (2013).
+- On a single electron held and studied in a trap: H. Dehmelt, "Experiments with an isolated subatomic particle at rest", *Reviews of Modern Physics* 62, 525 (1990).
+- The constraint laboratory's Generation 1b report (exact kernels within coarse families; "observable equality is not kernel equality") is in the project repository, branch `research/constraint-lab-v0.2`, `constraint-lab/reports/generation-001b-structurally-normalised.md`.
+- The exploratory research on contextual identity and provenance is recorded, with its status, in `books/v2/analysis/conversational-research-import-v2.md`.
+
+- On conservation laws and symmetry: E. Noether, "Invariante Variationsprobleme" (1918).
+- On the July 2026 topological work and its stated limits: `docs/conceptual-phase-completion-2026-07-12.md` and `docs/theta-origin-wpa-2026-07-13.md` in the project repository.
+- On the June 2026 order-effect work: `docs/relational-substrate-validation-status.md`; on its closure as objective drift and the re-anchoring on the vorton: decisions D1 and D2 in `docs/decision-log.md`.
+- On history carried as present state (Generations 8H–8P): the laboratory's reports on branch `research/constraint-lab-v0.8p-stopping-sufficiency`, under `constraint-lab/reports/`, and its scoping of what may enter the books, `constraint-lab/formal/book-integration-map.md`.
+- On direction of change, succession and persistence comparisons in the Gravity/Time programme: `gravity-time/docs/ontology-proposals.md` (OP-5, OP-7, OP-8, OP-10, OP-18 to OP-20) and `gravity-time/reports/` on branch `research/gravity-time-admissibility`.
+
+**Chapter 7.**
+
+- On slow light: L. V. Hau, S. E. Harris, Z. Dutton and C. H. Behroozi, "Light speed reduction to 17 metres per second in an ultracold atomic gas", *Nature* 397, 594–598 (1999).
+- On stopped light and the storage of optical information in atomic coherence: C. Liu, Z. Dutton, C. H. Behroozi and L. V. Hau, "Observation of coherent optical information storage in an atomic medium using halted light pulses", *Nature* 409, 490–493 (2001). The phrases quoted in Chapter 7 are from this paper.
+- On independent storage in warm vapour: D. F. Phillips, A. Fleischhauer, A. Mair, R. L. Walsworth and M. D. Lukin, "Storage of light in atomic vapor", *Physical Review Letters* 86, 783–786 (2001).
+- On transfer between two condensates by a travelling matter wave: N. S. Ginsberg, S. R. Garner and L. V. Hau, "Coherent control of optical information with matter wave dynamics", *Nature* 445, 623–626 (2007). The phrase quoted in Chapter 8 is from this paper.
+- On the standard theory (dark-state polaritons): M. Fleischhauer and M. D. Lukin, "Dark-state polaritons in electromagnetically induced transparency", *Physical Review Letters* 84, 5094–5097 (2000).
+
+**Chapter 8.**
+
+- On instrument acoustics, overtones and the wolf tone: N. H. Fletcher and T. D. Rossing, *The Physics of Musical Instruments* (2nd ed., Springer, 1998). On pitch perception and the missing fundamental: B. C. J. Moore, *An Introduction to the Psychology of Hearing* (6th ed., Brill, 2012).
+- On the dodo's relationships: B. Shapiro et al., "Flight of the dodo", *Science* 295, 1683 (2002). The 2018 scans of the Oxford dodo were reported by the University of Warwick and the Oxford University Museum of Natural History. A whole dodo genome has been reported but, at the time of writing, not fully published.
+- C. Darwin, *On the Origin of Species* (John Murray, 1859), chapter 9, "On the Imperfection of the Geological Record"; the passage quoted is from the first edition. On homology and analogy: R. Owen, *Lectures on the Comparative Anatomy and Physiology of the Invertebrate Animals* (1843).
+- W. H. Zurek, "Quantum Darwinism", *Nature Physics* 5, 181 (2009).
+- H. Haken, *Synergetics: An Introduction* (Springer, 1977).
+- On oscillons: P. B. Umbanhowar, F. Melo and H. L. Swinney, "Localized excitations in a vertically vibrated granular layer", *Nature* 382, 793 (1996). On synchronisation: Y. Kuramoto, *Chemical Oscillations, Waves, and Turbulence* (Springer, 1984).
+
+**Chapter 9.**
+
+- On laws of large numbers for dependent sequences (ergodic and mixing processes): R. Durrett, *Probability: Theory and Examples* (5th ed., Cambridge University Press, 2019), ch. 7.
+- On Bell's theorem and its assumptions: the *Stanford Encyclopedia of Philosophy* entry "Bell's Theorem".
+- The constraint laboratory's Generation 3 report (an independent three-way relation; apparent memory under coarse-graining) is in `constraint-lab/reports/generation-003-independent-triadic-relation.md` on branch `research/constraint-lab-v0.3`.
+- The constraint laboratory's Generation 2 report (occupation-count rules; negative result on constructive reorganisation) is in `constraint-lab/reports/generation-002-occupation-threshold.md` on the same branch.
+
+- On Brownian motion: A. Einstein, *Annalen der Physik* 17 (1905).
+- On deriving fluid equations from kinetic theory: S. Chapman and T. G. Cowling, *The Mathematical Theory of Non-uniform Gases* (Cambridge University Press, 1970).
+- On the Navier–Stokes existence and smoothness problem: C. L. Fefferman's official problem description for the Clay Mathematics Institute Millennium Prize Problems.
+- E. Wigner, "The unreasonable effectiveness of mathematics in the natural sciences", *Communications on Pure and Applied Mathematics* 13 (1960).
+- On relational potentials, gathering, clocks and the negative result on clock rates: `gravity-time/docs/ontology-proposals.md` (OP-1 to OP-4, OP-6, OP-9, OP-12, OP-13, OP-16, OP-17) and the GT reports `gt-e0-report.md`, `gt-e1-report.md`, `gt-e2-report.md` and `gt-e5a-report.md` in `gravity-time/reports/` on branch `research/gravity-time-admissibility`. The programme's results are recorded alongside the laboratory's in the shared research-synthesis layer on `main` (`research-synthesis/`).
+
+**Chapter 10.**
+
+- On powers (dispositional) ontologies: the *Stanford Encyclopedia of Philosophy* entry "Dispositions". On the Humean mosaic view: D. Lewis, *Philosophical Papers* vol. II (Oxford University Press, 1986), introduction. On emergence: the *Stanford Encyclopedia of Philosophy* entry "Emergent Properties".
+- On the descriptive tiers, the comparative audit and fully costed accounts: the book's working record, `analysis/v2.8.2-comparative-evidential-audit.md`, with its sources in `analysis/v2.8.2-research-record.md`.
+
+**Chapter 11.**
+
+- On bacterial chemotaxis by runs and tumbles: H. C. Berg and D. A. Brown, "Chemotaxis in *Escherichia coli* analysed by three-dimensional tracking", *Nature* 239, 500–504 (1972).
+- On a slime mould finding the shortest path through a maze: T. Nakagaki, H. Yamada and Á. Tóth, "Maze-solving by an amoeboid organism", *Nature* 407, 470 (2000).
+- On elastic energy storage in the tendons of hopping kangaroos: R. McN. Alexander and A. Vernon, "The mechanics of hopping by kangaroos (Macropodidae)", *Journal of Zoology* 177, 265–303 (1975).
+- On sponges, which have no neurons yet show coordinated behaviour: S. P. Leys, "Elements of a 'nervous system' in sponges", *Journal of Experimental Biology* 218, 581–591 (2015).
+- On maze-solving chemical droplets: I. Lagzi, S. Soh, P. J. Wesson, K. P. Browne and B. A. Grzybowski, "Maze solving by chemotactic droplets", *Journal of the American Chemical Society* 132, 1198–1199 (2010).
+- On the experimental evolution of multicellularity: W. C. Ratcliff, R. F. Denison, M. Borrello and M. Travisano, *PNAS* 109, 1595–1600 (2012); M. D. Herron et al., "De novo origins of multicellularity in response to predation", *Scientific Reports* 9, 2328 (2019); G. O. Bozdag et al., "De novo evolution of macroscopic multicellularity", *Nature* 617, 747–754 (2023).
+- On the Venus flytrap's counting of touch signals: J. Böhm et al., "The Venus flytrap *Dionaea muscipula* counts prey-induced action potentials to induce sodium uptake", *Current Biology* 26, 286–295 (2016). On the coordinated "sneeze" of freshwater sponges: D. A. Ludeman, N. Farrar, A. Riesgo, J. Paps and S. P. Leys, "Evolutionary origins of sensation in metazoans: functional evidence for a new sensory organ in sponges", *BMC Evolutionary Biology* 14, 3 (2014).
+- On the peregrine's attack and the guidance law of missiles: C. H. Brighton, A. L. R. Thomas and G. K. Taylor, *PNAS* 114, 13495–13500 (2017).
+
+**Chapter 12.**
+
+- On the "hard problem" of consciousness: D. Chalmers, "Facing up to the problem of consciousness", *Journal of Consciousness Studies* 2 (1995).
+- On animal planning: C. R. Raby, D. M. Alexis, A. Dickinson and N. S. Clayton, "Planning for the future by western scrub-jays", *Nature* 445, 919–921 (2007); N. J. Mulcahy and J. Call, "Apes save tools for future use", *Science* 312, 1038–1040 (2006).
+- On metacognition in monkeys: R. R. Hampton, "Rhesus monkeys know when they remember", *PNAS* 98, 5359–5362 (2001).
+- On the adversarial test of two theories of consciousness: Cogitate Consortium, "Adversarial testing of global neuronal workspace and integrated information theories of consciousness", *Nature* 642, 133–142 (2025).
+
+**Chapters 1, 16 and 17 (revision 2.9).**
+
+- Scripture is quoted from the King James Version throughout. Quotations in revision 2.9 were checked against the public-domain Project Gutenberg text of the King James Bible (eBook #10).
+- The Hebrew word studies cited in Chapters 1, 16 and 17 are from the Ed project's research cases, which read every occurrence of the words concerned: light and darkness (אור, חשך, מאור, ערפל and the lesser words for darkness; case `or-hoshekh`, revision `b19470b`); רע (case `ra`, revision `3a3ae20`); the heart, לב and לבב (case `lev`, revision `3a3ae20`). Ed is an independent research instrument: its findings are reached without reference to this book's hypothesis, and its Greek and Septuagint study of these themes had not been done at the time of writing. The project records are not yet public.
+- On the direction of metaphor in embodied cognition (knowing as seeing): G. Lakoff and M. Johnson, *Metaphors We Live By* (University of Chicago Press, 1980).
+- On participation in the divine nature in Eastern Christian theology (*theosis*): Athanasius, *On the Incarnation* 54; V. Lossky, *The Mystical Theology of the Eastern Church* (1944; English translation 1957).
+- On Genesis 1:3, an avenue noted by the author and not examined in this revision: the Vilna Gaon, *Aderet Eliyahu* on Genesis 1:3.
+- The privative account of darkness, as the absence of light, has a long history in Christian thought, associated especially with Augustine. Its relation to Ed's finding that the text treats darkness as more than a lack is not examined in this revision and is recorded as further work.
+
+**Chapters 16 to 18 and Appendix E.14 (revision 2.9.1).**
+
+- The author's written direction of 19 December 2026, after reviewing revision 2.9, is reproduced verbatim in the project's model sources (`meta/iomr-inputs/rs/author-ontological-refinement-2026-12-19.md`). Unlike the earlier directions, it is the author's own text.
+- The extension of the Ed project's mandate to the questions of this revision (hope, capacity to receive, divine covering, heavenly referents, designed representation and the relations between referents) is Ed revision `f361342`. None of that research had been done at the time of writing.
+- Paul counts the heavens as far as a "third" (2 Corinthians 12:2) but does not identify the first two. The traditional identification of the three (the air, the stars, God's dwelling), against which the author's reading of 2 Corinthians 12:2–4 is to be compared, is an interpretive tradition, not a statement of Paul's; its history is not examined in this revision.
+- The author's earlier paper *From Tribulation to Hope* (December 2026): a verbatim copy has not been located, and the book relies on the author's account of it.
+
+## Intellectual debts
+
+The book stands within a long Christian intellectual tradition, and the following debts are the most direct.
+
+- **The parasitic account of evil** (Chapter 14) is Augustine's (*Confessions*, *Enchiridion*), developed by Aquinas (*Summa Theologiae* I).
+- **Creation as good, intelligible and spoken into being through the Word** draws on Irenaeus (*Against Heresies*) and Athanasius (*On the Incarnation*).
+- **The distinction between personhood and embodiment** (Chapter 12) draws on the Cappadocian Fathers' formulation of the Trinity and on Augustine's *On the Trinity*.
+- **Continuous providence and the Creator–creature distinction** are shaped by Calvin's *Institutes* and by Jonathan Edwards.
+- **The hope of new creation rather than escape** (Chapter 15) is indebted to N. T. Wright (*Surprised by Hope*), Anthony Hoekema (*The Bible and the Future*) and Richard Bauckham (*The Bible and Ecology*).
+- **The treatment of the image of God** owes much to Hoekema (*Created in God's Image*) and J. Richard Middleton (*The Liberating Image*).
+- **On the philosophical side,** the recovery of form, purpose and multiple kinds of cause draws on the Aristotelian–Thomistic tradition. The case for the legitimacy of metaphysics within physics draws on Tim Maudlin (*The Metaphysics Within Physics*). The book's account of relation has points of contact with Whitehead's process philosophy, but the book does not adopt process theology's account of God.
+
+Several elements of the Relational Substrate framework have, as far as the project has been able to determine, no direct precedent:
+
+- the use of conditioned possibility, constrained chance and preserved equivalence together as an account of created physical order (the equivalence criterion itself stands in the tradition of computational mechanics; Chapter 6 notes);
+- the T-C-R grammar as a cross-scale account of consequence, and as a candidate form of consequential relation itself;
+- the argument that a relation-first physical ontology removes a metaphysical gulf between the physical world and human moral life.
+
+These are offered as contributions within the tradition, not departures from it.
+
+## A note on method
+
+This framework was developed with substantial help from AI systems, including ChatGPT and Codex (OpenAI), Claude (Anthropic) and Grok (xAI). They were used for surveying literature across physics, philosophy, biology and theology, for building and running the computational experiments, for testing the framework's internal coherence, and in drafting. The second edition was restructured with the help of an explicit concept-dependency analysis and a readability review, revision 2.4 followed a full human reading of the finished book, revision 2.6 developed an ontological brief written by the author, revision 2.7 integrated the author's research conversations of 31 October 2026, revision 2.8 developed the author's brief on anticipatory coherence and the three creative acts of Genesis 1, and revision 2.8.1 refined its epistemology and its account of the second creative act. Those conversations reached the book through assistant-prepared summaries; their content was settled by the author's own recorded decisions, and the full transcripts are not in the repository. Agreement among the AI systems was never counted as independent evidence, since they share training material and were sometimes shown one another's output. The records are kept with the manuscript in the project repository. There is one human author. The AI systems were tools of analysis and drafting, not members of a research team.
+
+What was not delegated is judgement. The positions retained in the book were evaluated, challenged and selected by the author. Where AI assistance produced a claim, it was checked against sources and against the research record, not accepted on trust. Several first-edition claims were withdrawn in this edition precisely because that checking found them unsupported. The honest description of the process is a collaboration between human reasoning and machine-assisted research and synthesis, with responsibility for coherence, theological containment and final judgement kept in human hands.
+
+---
+
+# Appendix E: Current Ontological Reference
+
+This appendix answers one question: *what is the ontology of this book, right now?* It can be read on its own, without the research history. It records the structure of the proposal, the status of each major claim, the questions that remain open, and the readings the book rejects. It is also a governance record. A later revision that changes any entry here should change it here first and say why.
+
+## E.1 The map
+
+The proposal has the shape below. The entries are not all the same kind of thing, and the map is not a stack of layers. Each entry is marked with what it is: a **reality** (something held to exist), a **category** (a kind of reality), a **process**, a **formal handle** (a label for a distinction, used in reasoning), or a **theological reality** (known by revelation).
+
+```text
+CREATOR  (God; not a category within creation)            ......... theological reality
+│   creates, upholds; the Creator–creature distinction is absolute
+▼
+CREATION / CREATED ORDER                                   ......... reality
+│   constituted in view of its culmination (anticipatory coherence; E.11)
+│   realised through three creative acts: B1 → B2 → B3     ......... theological reality (author's reading)
+│
+├── the manifest physical world, as met and experienced    ......... reality
+│     stones, light, bodies; detectable and encounterable
+│
+├── the relational substrate (hypothesised)                ......... reality (RS hypothesis)
+│     the created relational order in which physical things are
+│     constituted and act; spatiality open (E.5)
+│     │
+│     ├── T0  whatever conditions actualisation            ......... formal handle; ontology open (E.3)
+│     ├── T1  actuality: actualised, history-bearing order ......... reality
+│     ├── actualisation (constrained, stochastic)          ......... process (RS hypothesis)
+│     ├── T-C-R  distinction → preserved dependency → consequence
+│     │                                                    ......... grammar of a process (E.4)
+│     └── distinction → relationship → organisation → higher-order identity,
+│           recursively across orders                      ......... grammar of emergence (RS hypothesis, E.9)
+│
+│   consequence-preserving relation between substrate and manifest world
+│   (architecture unknown: E.4, E.5)
+│
+├── material individuals: atoms, the stone, the cello      ......... reality; stable relational form (RS interpretation)
+│     persistent, spatially individuated, manipulable identity (E.9)
+├── material organisation: sound, waves, chords, melodies  ......... reality; organisation of material carriers (E.9)
+├── life: sustained, self-repairing organisation            ......... category (formed within B1; shared by all living things)
+├── animate agency: macroscale integrated agency            ......... repertoire introduced at B2 (E.11)
+├── embodied personhood: dust, breath, living soul          ......... category (and theological reality); creaturely persons introduced at B3
+├── moral agency and consequence                            ......... category
+├── corruption: parasitic misalignment, not ultimate        ......... condition of creation (theological reality)
+├── restoration, resurrection, consummation                 ......... God's act (theological reality)
+└── conformity to the image of the Son: the stated end of    ......... God's purpose for persons (theological reality; E.13)
+      God's transforming work in persons, from new birth to glory
+```
+
+Four cautions govern the map. Relation runs through every category, but relation across categories does not erase category. The arrows from substrate to manifest world are relations of consequence, not a claim that one is transformed into the other. Nothing below the Creator is divine: the substrate, T0, T1, T-C-R, chance, mathematics, information and physical order are all created. And God is prior in being, and the moral truth and purpose grounded in him are prior in purpose, to the material order, which depends on him and by design shows something of him (E.10). Heaven, spiritual creatures and human souls are created (E.15). Dependence is not constitution. The substrate is not spiritual, souls are not configurations of it, and the created runtime order shown here is not all that exists. A fifth caution was added in revision 2.8. The three creative acts (E.11) are not a further layering of this map. They mark where new capability enters creation, they cut across the categories listed here, and the relational substrate, T0, T1 and T-C-R all belong to what the first of them introduced. A fifth caution was added in revision 2.9.1: the hypothesised substrate and the non-manifest foundation of physical order belong to *creation*. They are not heaven, not spiritual creatures and not God, and no heaven contains God (E.13, E.15).
+
+## E.2 Status register
+
+The status vocabulary is small and fixed:
+
+- **Scriptural/theological constraint**: taught by Scripture, or inferred from it and marked as such; sets boundaries.
+- **Empirical observation**: observed or measured.
+- **Mathematical/physical constraint**: a well-tested mathematical relation or model result that any ontology must respect.
+- **Ontological inference**: argued from the above.
+- **RS working hypothesis**: proposed by this book and held as a hypothesis.
+- **Mechanism candidate**: a specific proposed mechanism, not relied on.
+- **Open question**: unresolved.
+- **Rejected reification or category error**: a reading the book refuses.
+
+A definition is not a claim, so it takes no status. Where the register lists one, it is marked as a **working definition**: fixed for the argument, open to refinement, and not to be widened to save a case. A rule for inquiry is not a claim about reality either; where the register lists one, it is marked as a **methodological principle**, as in E.8.
+
+The status vocabulary is epistemic and argumentative, not a publication-permission system. Material the author directs into the CBO IOMR model is authorised for publication, while its status continues to say whether it is a constraint, observation, inference, hypothesis, mechanism candidate, open question or rejected reading. Revision 2.9.4 retires the separate maturity label that earlier revisions added to describe author review; E.17 records why.
+
+| Proposition | Status |
+| --- | --- |
+| God created a real world, distinct from himself, and upholds it | Scriptural/theological constraint |
+| Creation contains distinct categories: material, living, personal, spiritual | Scriptural/theological constraint |
+| Persons are deeper than embodiment; dust, breath and living soul are one creature | Scriptural/theological constraint |
+| Human death is not humanity's intended end; resurrection is God's act | Scriptural/theological constraint |
+| Moral freedom did not require actualised evil (Genesis 2–3) | Scriptural/theological constraint (inference from the text) |
+| Physical description is exact and predictive in its domains | Empirical observation and mathematical/physical constraint |
+| Quantum predictions are probabilistic | Mathematical/physical constraint |
+| Physical description underdetermines ontology | Ontological inference |
+| The metaphysics that commonly travels with physics is a proposal, tested like any other | Ontological inference (the bidirectional coherence standard) |
+| Independently located things share one interaction grammar (universal interoperability) | Empirical observation |
+| Universal interoperability requires an ontological explanation | Ontological inference |
+| Created physical order is relational at its foundation | RS working hypothesis (the central thesis) |
+| Something conditions actualisation (T0, minimal commitment) | Ontological inference |
+| What kind of thing T0 is | Open question |
+| Admissibility (forbidding) is distinct from tendency (favouring) | Mathematical result in models; RS working hypothesis for created order |
+| Actualisation is fundamentally stochastic | RS working hypothesis |
+| Actual history shapes what is currently reachable | RS working hypothesis, with model support |
+| Sameness of kind is the relevant equivalence class, judged by reachable futures | Ontological inference |
+| Individual continuity requires lineage beyond equivalence | Ontological inference |
+| What carries individual continuity physically | Open question |
+| Memory is past distinction embodied in present relation | RS working hypothesis |
+| Material individuals are stable relational forms | RS working hypothesis (ontological interpretation of physics) |
+| **Material**: persistent, spatially individuated identity that can in principle be mechanically manipulated or relocated while preserving its continuity as an identifiable entity | Working definition (stipulated in revision 2.6; E.9) |
+| Material organisation (an organised pattern or process of material carriers, such as a sound wave) is real without being an additional material entity | Ontological inference (E.9) |
+| Handling (relocating an identified entity) differs from perturbation (changing a condition or configuration) | Ontological inference; a useful distinction, not a universal classification (E.9) |
+| Emergence within matter: higher-order identities arise from organised matter | Empirical observation |
+| *That* material existence derives from a non-material foundation | Scriptural/theological constraint (the author's theological premise, revision 2.7; cf. Hebrews 11:3; E.10) |
+| *How* material individuality is constituted within a created relational order that is not itself material (Proposition B) | RS working hypothesis (the central thesis, stated for matter; E.9) |
+| Material fundamentality (A); co-fundamental material and relational orders (C) | Excluded at the level of the theological premise (E.10). Not refuted by the comparative argument of E.9, which stands as independent support |
+| Every ontology is charged for the common structure that explains interoperability; composite interoperability follows from base compatibility in any compositional ontology | Ontological inference (E.9) |
+| A successful description of observable consequences does not by itself establish the ontological nature of their cause | Ontological inference |
+| Metaphysical elasticity: assigning unpriced properties to an explanatory entity whenever an interpretation needs them | Rejected reification or category error (E.9) |
+| A justified qualitative ordering of plausibility does not require a numerical probability | Ontological inference, supported by the mathematics of comparative probability (E.9) |
+| Consequential reception requires compatibility between the preserved organisation and the receiving organisation | Ontological inference |
+| Identity organiser; identity coherer | RS working hypothesis (developing research concepts; functional roles, not substances; E.4) |
+| A compatible receiver can take part in constituting an identity *as consequentially manifested* | RS working hypothesis (candidate; scope open) |
+| Relational identity compatibility | RS working hypothesis (E.6) |
+| Distinction → relationship → organisation → higher-order identity, recursively | RS working hypothesis (working formulation; E.9) |
+| How a higher-order identity enters the next order | Open question (E.9) |
+| A higher-order organisation can constrain the components that sustain it | Mathematical/physical constraint in established physics (the laser); RS working hypothesis across orders |
+| Coupled oscillation, mode relations and localised patterns as what constitutes material individuality | Mechanism candidate (E.9) |
+| Quantum theory as an indivisible stochastic process | Open question; a mathematical connection, not adopted (E.9) |
+| T-C-R is the grammar of consequential manifestation | RS working hypothesis |
+| T-C-R is the form of consequential relation itself, and recursive | RS working hypothesis (stronger) |
+| Cause is a distinction modifying another state's admissible actualisation through a preserved dependency | RS working hypothesis |
+| Whether carriers and lineages arise endogenously from minimal relations | Open question |
+| Aggregation stabilises means; coordination shapes fluctuations and exact conservation | Mathematical/physical constraint |
+| Dependence structure is constitutive of the physical whole | RS working hypothesis |
+| Mathematics describes regularity without being the reality described | Ontological inference |
+| Substrate spatiality | Open question |
+| A present state can carry its history: the same visible configuration can face different futures because of history carried in a richer present | Mathematical result in models; RS working hypothesis for created order (E.6) |
+| Forbidding and favouring differ in the structure of possible histories, though their aggregate statistics can grade into each other | Mathematical result in models (E.8) |
+| A persisting absence is either rate-limited or gate-limited | Mathematical result in models (E.8) |
+| Hard admissibility can arrest all change | Open question for created order (E.8) |
+| A direction of succession needs a non-gradient tendency or a one-way rule | Mechanism candidate, model-scoped (E.8) |
+| Succession (ordered change) and gathering (preference for a reference) are distinct | Mathematical result in models (E.8) |
+| "Attraction" as participation in a relational pattern | Mechanism candidate, model-scoped (E.8) |
+| What ties clock rates to relational structure | Open question; the models' rules do not supply it (E.8) |
+| The vorton (a stable knotted field structure), closure knots, five operations, torsional light | Mechanism candidate (technical volume and modelling programme; not relied on) |
+| A coherent account is thereby true | Rejected (coherence is not truth) |
+| **Revision 2.7 entries** (E.10) | |
+| God is prior in being, and the moral truth and purpose grounded in him are prior in purpose, to the material creation; the created runtime order depends on God and, by design, shows something of him and of his purpose (restated 2.9.2) | Scriptural/theological constraint (the author's premise) |
+| The created runtime order is designed as a medium of moral actualisation, provenance, consequence and restoration | Scriptural/theological constraint (the author's premise about design) |
+| **Created runtime order**: the operating, non-conscious created relational order that expresses itself materially; not all that exists | Working definition |
+| **True logic**: ultimate global coherence, perfectly comprehended and perfectly applicable, inseparable in the personal nature of God | Scriptural/theological constraint (the author's premise) |
+| **Inferential logic**: "the recursive refinement of partial understanding towards true logic through the discovery and application of relational coherence within the boundaries of created runtime order" | Working definition (the author's wording) |
+| **Logic** (necessary relational structure); **reasoning** (its application); **relational inference** (reasoning at higher orders) | Working definitions |
+| **Proof**: sufficient warrant, under declared premises, scope and constraints, for an inferred relation to serve as a coherence factor | Working definition |
+| **Coherence factor**: a relation admitted for reuse with its scope, provenance, uncertainties and revision triggers kept visible | Working definition |
+| Formal proof is conclusive relative to its axioms and rules; empirical, philosophical and theological warrant differ in kind | Ontological inference |
+| Inquiry aims at inferential precision, not possession of exhaustive true logic | Methodological principle |
+| Disciplined confidence: confidence must not outrun warrant, and justified insight must not be discounted for want of exhaustive knowledge | Methodological principle |
+| Independent relational convergence strengthens warrant only as far as the independence is real; separate AI systems are not independent by default | Methodological principle |
+| Intelligible error depends on genuine coherence; an error is a misassigned relation within a structure whose other elements may be sound | Ontological inference |
+| Four respects of accessibility: mechanistically explainable; relationally understandable without a complete mechanism; beyond present means; possibly beyond exhaustive creaturely comprehension | Ontological inference (refines the epistemic boundary, E.9) |
+| An indefinitely deferred chain of dependent grounds cannot constitute ultimate grounding | Ontological inference (the author holds it internally contradictory under the foundational-grounding requirement; not a claim about mathematical infinities) |
+| The primitive created order is fixed for creaturely operation and not immutable to its Creator | Scriptural/theological constraint (inference) |
+| **Explicitly intrinsic** constraints (of the primitive order); **implicitly intrinsic** constraints (following necessarily from an actual configuration) | Working definitions |
+| A stochastically actualised configuration can carry necessary constraints | Ontological inference |
+| Necessary constraint is not determination of the next state | Ontological inference |
+| **Determinism**: given a complete preceding configuration and the applicable governing relations, exactly one subsequent configuration follows | Working definition |
+| **True randomness** (occurrence with no governing admissibility relation or pattern) | Rejected (incompatible with a globally coherent created order) |
+| **Opportunity**: a distinguishable occasion at which present conditions make one or more admissible actualisations available; possibility, opportunity, admissibility and actualisation are distinct | Working definition |
+| How an opportunity that passes without actualisation is individuated | Open question |
+| **Succession**: the directed relational order of actual consequence, fundamental and prior to its measurement | Scriptural/theological constraint and ontological inference (the author's premise) |
+| **Opportunity cadence**, **actualisation cadence** (which can differ), **rhythm** (recurrence with a cadence) | Working definitions |
+| Measured time is a relative quantification of cadence against a reference cadence | Ontological inference |
+| **Time as moral opportunity**: time's significance for persons, relative to capacity, conditions and history | Scriptural/theological constraint (the author's interpretation) |
+| Oscillation as an intrinsic reference cadence | Mechanism candidate (favoured by the author; it would measure succession, not produce it) |
+| Four relations across categories: structural analogy; designed representation; causal connection within embodied personhood; ontological identity (rejected) | Ontological inference |
+| An embodied human act and its moral reality are causally connected, not identical | Scriptural/theological constraint (the author's interpretation); the mechanism is open |
+| Knowing and choosing are actualisations in persons | Ontological inference |
+| History is carried in present relations; there is no separate ledger, and consequence can persist where provenance is unrecoverable | RS working hypothesis (extends memory, E.6) |
+| God knows the whole moral provenance of every act; judgment does not depend on recoverable created traces | Scriptural/theological constraint |
+| God subjected creation after the Fall (Genesis 3:17-19; Romans 8:20) | Scriptural/theological constraint |
+| The subjection is a deliberate divine realignment of the primitive conditions of created runtime order, so that creation remains a truthful instructor | Scriptural/theological constraint (the author's interpretation) |
+| Whether the realignment altered the primitive, changed parameters within it, or actualised a new state under it | Open question (research fork) |
+| Animal mortality was introduced by the post-Fall realignment | Scriptural/theological constraint (the author's interpretation, 31 October 2026; the reading of Genesis 3:21 is interpretive) |
+| How a post-Fall origin of animal mortality relates to the fossil record and its conventional chronology | Open question (cross-domain interface; E.10) |
+| **Beauty**: the apprehensible expression of the relational patterns of goodness, spiritual in origin, within created organisation | Working definition (the author's) |
+| **Wonder**: a creaturely response to coherence that is intelligible and yet exceeds present comprehension | Working definition |
+| Restoration does not erase history | Scriptural/theological constraint |
+| **Revision 2.8 entries** (E.11) | |
+| **Anticipatory coherence**: the intentional constitution of present capabilities, constraints and relationships in view of an intended future whole | Working definition (the author's) |
+| Creation exhibits anticipatory coherence: earlier domains were constituted from their inception in view of later ones, not adapted to them afterwards | Scriptural/theological constraint (the author's premise) |
+| Coherence is a property of creative intention, not only of created reality | Scriptural/theological constraint (the author's premise; joined to true logic, E.10) |
+| The order of creative intention (B3 → B2 → B1) and the order of creative realisation (B0 → B1 → B2 → B3) are distinct, and neither is retrocausal | Ontological inference |
+| In Genesis 1, *bara* occurs five times at three places (1:1; 1:21; 1:27); it overlaps with *asah* and *yatsar* and is used elsewhere of ongoing and renewing acts | Empirical observation (of the text) |
+| The three places mark three creative introductions of capability (B1, B2, B3) | Scriptural/theological constraint (the author's interpretation; the lexicon is consistent with it and does not entail it) |
+| **B0**: the absence of the created material and perceptual order; not the absence of God, spiritual reality or divine intention; not T0 | Working definition |
+| B1 introduces physical existence and its foundational relational capabilities | Scriptural/theological constraint (the author's interpretation) |
+| B2 introduces an integrated repertoire of animate capability (**macroscale integrated agency**) | Scriptural/theological constraint (the author's interpretation) |
+| B3 introduces human personal, relational, spiritual and morally accountable agency; personhood as such is deeper than B3 | Scriptural/theological constraint (the author's interpretation) |
+| Categories (kinds of reality) and capability domains (what creative acts introduce) are distinct and cut across each other | Ontological inference |
+| Life as sustained organisation is formed within B1 (Genesis 1:11-12; 1:30) | Ontological inference (from the author's reading; recorded for confirmation) |
+| **Non-emergence**: emergence is permitted within each domain; the defining capabilities of a later domain do not emerge from the earlier ones | Scriptural/theological constraint (the author's theological and metaphysical premise; not an RS mechanism) |
+| **Capability**, **repertoire**, **configuration closure**, **capability closure**, **creative introduction** | Working definitions (formal; clarify the premise, do not prove it) |
+| Ontological discontinuity within teleological unity; distinct in origin, irreducible in capability, inseparable in intended function | Ontological inference (from the author's premises) |
+| Sufficient to support, not sufficient to originate: B1 supports B2 and B3 without originating their defining capabilities | Ontological inference |
+| Holistic mutual coherence under asymmetric ontological dependence | Ontological inference |
+| Six kinds of relation among domains: ontological origin, capability dependency, operational enablement, relational interoperability, teleological orientation, consequential interaction | Ontological inference (no new primitive) |
+| T-C-R runs through all three domains; the novelty at each boundary shows as what a receiver can receive, integrate and make consequential | RS working hypothesis (interpretive development) |
+| A shared grammar gives interoperability between domains its common form; the compatibility of receivers is explained by anticipatory coherence; neither explains novel capability | Ontological inference |
+| Creation is "a deterministically created theatre of stochasticity": capabilities and constraints determined, outcomes not all fixed | Scriptural/theological constraint (the author's interpretation) |
+| Ontological stochasticity is not moral freedom | Ontological inference |
+| The ultimate purpose of creation is the possibility of free and meaningful personal response to God through Christ | Scriptural/theological constraint (the author's interpretation) |
+| General revelation through creation is distinct from, and ordered toward, particular revelation in Christ | Scriptural/theological constraint |
+| Reflective, morally accountable anticipatory coherence is distinctive of B3 and a finite expression of the image of God | Scriptural/theological constraint (the author's interpretation) |
+| Animals anticipate, plan and solve problems | Empirical observation |
+| Ontological, epistemological and moral coherence are connected and not identical; consistency is not goodness | Ontological inference |
+| The Fall corrupts the orientation of B3 capabilities without removing them | Scriptural/theological constraint (inference) |
+| Creative introduction and post-Fall realignment rest on one principle: the primitive order is fixed for creatures, not for the Creator | Ontological inference (from E.10) |
+| Redemption fulfils the original intention without erasing history; resurrection inaugurates the fulfilment | Scriptural/theological constraint (inference) |
+| How the non-emergence premise is set beside evolutionary accounts of the origin of animal and human capacities | Open question (at the levels of sufficiency and ultimate interpretation; E.11) |
+| Which organisms express which parts of the B2 repertoire | Open question (subordinate, biological) |
+| Three creative acts and the Triune Creator | Outside the status vocabulary: a theological reflection, not relied on |
+| **Revision 2.8.1 entries** | |
+| Creaturely empirical access is mediated by consequential relations compatible with creaturely reception | RS working hypothesis (the epistemic consequence of T-C-R) |
+| Instruments extend reception; they do not give access to intrinsic constitution | Ontological inference |
+| Empirical access, inference and revelation are distinct routes to knowledge | Ontological inference |
+| "Ontological inquiry is the recursive refinement of our understanding towards greater global coherence, under conditions of incomplete and potentially irreducible epistemic access. Its objective is not possession of exhaustive proof, but increasingly warranted understanding." | Working definition (the author's foundational principle) |
+| Four senses of proof: formal proof, empirical demonstration, ontological inference, exhaustive ontological proof | Working definition |
+| No ontology possesses exhaustive ontological proof, and it is not a threshold for legitimate ontological inquiry | Ontological inference |
+| The **ontological proof fallacy**: from an increasingly accurate description of observable behaviour to an established ultimate ontology | Rejected (the inference) |
+| One epistemic standard for every ontology: no proof threshold imposed on one account alone, and no immunity for theological premises | Methodological principle |
+| Experimental reproducibility is required of empirical claims, not of every metaphysical proposition | Methodological principle |
+| Coherence is not certainty; it is a logical rationale contributing to inferential precision | Ontological inference |
+| The central question: what account most coherently explains why this entire arrangement exists as the particular, mutually enabling whole that it is | Methodological principle |
+| Animals interpret their environment operationally; B3 interpretation is reflective, conceptual and accountable | Ontological inference (the author's distinction) |
+| **Revision 2.8.2 entries** (E.12) | |
+| Deductive proof (within axioms and rules) and empirical warrant (observationally constrained, possibly very strong, not exhaustive) are distinct achievements | Methodological principle |
+| A successful mathematical description of behaviour does not by itself establish the intrinsic ontology of what it describes | Ontological inference |
+| **Evidential symmetry**: neither emergence nor non-emergence is privileged by the familiarity of its framework; equal scrutiny is not equal weight | Methodological principle |
+| Seven propositions kept apart: organisational emergence, development and adaptation, historical continuity, expression, mechanism, origination, sufficiency | Methodological principle |
+| That a later domain operates through an earlier one does not establish that the earlier originates it; failure to find an origination mechanism does not establish impossibility | Ontological inference |
+| **Capability**, **conditions of expression**, **origination**; operation and formation explain conditions of expression, origin is origination | Working definitions |
+| **Suitability** (able to support) and **sufficiency** (able to originate) are distinct; earlier domains are suitable for later ones without being sufficient to originate them | Working definitions; the denial of sufficiency is the author's premise (E.11) |
+| Three descriptive tiers: component mechanisms, higher-order organisation, whole-agent capability; levels of investigation, not domains | Methodological principle |
+| The comparative evidential audit: observed, inferred and assumed columns, rows by tier, the same observed column for every account | Methodological principle |
+| Organisational novelty, including macroscopic multicellularity, can originate under laboratory selection | Empirical observation (`analysis/v2.8.2-research-record.md`) |
+| Gradient-following, route-finding and self-propulsion occur in non-living chemical systems | Empirical observation |
+| No established demonstration of the origination of an integrated animal repertoire from non-animal life was found in a bounded search | Empirical observation (scope-limited; not a survey) |
+| Four kinds of absence: not yet made; sought but not obtained; reasonably expected; inaccessible to present methods | Methodological principle |
+| The correspondence between Scripture's distinct creative acts and the persistence of major capability discontinuities in observational knowledge | Candidate coherence factor (weight conditional on the expectation question; E.12) |
+| **Fully costed ontology**: every account declares commitments, support, dependencies, achievements, unresolved questions, added assumptions, and what would weaken it | Methodological principle |
+| Accepting evolutionary mechanisms is not metaphysical naturalism | Ontological inference |
+| Three functional modes of carry: **propagation**, **retention**, **transduction**; complementary, composable, not stages | Working definitions (within the RS working hypothesis) |
+| Light's amplitude and phase relations can be mapped into atomic coherence, retained, moved as a matter wave and written back into light | Empirical observation (Liu et al. 2001; Phillips et al. 2001; Ginsberg et al. 2007) |
+| What survives such changes of embodiment is a relational invariant: a relevant equivalence class, not a continuing material individual | RS working hypothesis (agrees with the established polariton account at the level of mechanism) |
+| The functional modes recur across B1, B2 and B3 as structural analogy, without ontological identity, and explain no origination | RS working hypothesis (interpretive development) |
+| How expected-observation arguments apply to cross-domain origination, given timescales and population sizes | Open question (E.12) |
+| Whether laboratory organisational novelty alters the estimate of B1's reach toward the B2 repertoire | Open question (E.12) |
+| **Revision 2.9 entries** (E.13) | |
+| Author direction into the IOMR model authorises publication; status remains an epistemic and argumentative distinction | Methodological principle (the author's living publication policy, corrected in 2.9.4) |
+| Romans 8:29 states God's purpose: conformity to the image of his Son, that he might be the firstborn among many brethren | Scriptural/theological constraint |
+| How predestination operates, and whether every path to the outcome is determined | Open question (not settled by the stated purpose) |
+| Image, Fall, Christ the image, spiritual birth, transformation and glorification form one purpose of God for the person | Scriptural/theological constraint (inference) |
+| Restoration of the intended humanity and adoption, new creation and union with Christ are related and not identified | Open question |
+| The Incarnation is the embodied revelation of God and of sinless humanity; Christ is exemplar and, through God's work, means | Scriptural/theological constraint (inference) |
+| **Ontological healing**: progressive transformation of the person by God toward conformity to Christ; no promise of physical healing in mortal life | Working definition |
+| Ontological relational influence (principle 1) | Ontological inference (theological) |
+| Ontological recognition of truth, beauty and ontological correctness through retained created constitution (principle 2; refined 2.9.1); not saving faith or acceptance | RS working hypothesis (theological, not a substrate claim) |
+| Transformative conformity (principle 3) | Scriptural/theological constraint (inference) |
+| Ontological propagation through relational influence (principle 4) | RS working hypothesis (theological) |
+| Embodied corroboration of divine truth (principle 5); Scripture's authority does not depend on it | Ontological inference (theological) |
+| Ontological foundation of Christian witness (principle 6; refined 2.9.1): the manifestation of Christ's life is a substantive ontological witness in its own right, and grounds proclamation's credibility; complementary to faith through hearing (Romans 10:17) | Ontological inference (theological) |
+| Romans 5:3–5: tribulation, endurance, tested character, hope; hope not put to shame because of God's love poured out by the Spirit | Scriptural/theological constraint |
+| Ontological growth through endurance may increase the capacity to receive, appreciate and faithfully respond to God's blessings (refined 2.9.1); not earning | RS working hypothesis (theological) |
+| Suffering is good in itself, always required, or an automatic means of transformation; gifts are payment for pain | Rejected |
+| Six relations across categories: linguistic metaphor, structural analogy, typology, designed representation (general or specific), causal connection, ontological identity (rejected) | Ontological inference (refines E.10) |
+| The linguistic direction of metaphor and the ontological direction of representation are distinct and may coincide; language alone cannot discriminate them | Ontological inference |
+| 2 Corinthians 4:6 sets the creative command beside God's shining in hearts | Scriptural/theological constraint (the nature of the correspondence: open question) |
+| Physical light is a designed representation of a reality prior to it, God making himself known | RS working hypothesis |
+| Hebrews 8:5 as proof of universal design | Rejected (change of scope); the verse shows a specific designed pattern |
+| The capability for physical light belongs to B1; Genesis 1:3 is its manifestation | Scriptural/theological constraint (the author's interpretation) |
+| How God brought light into manifestation | Open question |
+| Darkness (1) as optical absence | Empirical observation (physical level) |
+| Darkness (2) as a definite condition of created (manifest) order | Ontological inference (2.8.2; grounds-mapping requested) |
+| Darkness (3) as corresponding to a definite underlying relational state on the non-manifest side of the manifestation interface (refined 2.9.1) | RS working hypothesis (the author's) |
+| Darkness (4) as a possible ontological entity | Open question |
+| (5) Rest or inactivity as a possible characteristic or mechanism of the state in (3) (refined 2.9.1) | Mechanism candidate (not relied on; unresolved, not rejected) |
+| (6) Non-manifestation as a possible recurring structural relationship across categories; not asserted at every level | RS working hypothesis |
+| (7) The manifestation interface between manifest and non-manifest aspects of created physical reality | RS working hypothesis (conceptual); architecture an open question |
+| Darkness is evil as such | Rejected |
+| **Truth**, **reality** (in this inquiry), **understanding**, **coherence** | Working definitions (the author's, contextual) |
+| Some aspects of truth are accessible to creatures and some beyond their capacity to encounter | Scriptural/theological constraint (the author's premise) |
+| Creaturely knowledge has limits; where they lie is a question for inquiry; B1 is a candidate region, not an established cut-off | Scriptural/theological constraint (that limits exist); open question (where) |
+| Commitment without entrenchment; coherence factors as constraints; no numerical confidence scores | Methodological principle |
+| Constraining power, resilience, adaptability, discriminating power | Methodological principle (working framework) |
+| Succession is not originated by B1; the first day expresses the day–night sequence; the fourth appoints the lights; measurable time is provision for finite agency | Scriptural/theological constraint and ontological inference (the author's interpretation; refines E.10) |
+| **Revision 2.9.1 entries** (E.13 and E.14) | |
+| Seven processes of witness: ontological transformation, embodied manifestation, relational encounter, ontological recognition, verbal proclamation, faith through hearing, regeneration by God; complementary, none automatic | Working definition |
+| Observational, ontological and mechanistic equivalence, discrimination and direct access are distinct; lack of direct discrimination justifies neither adoption nor rejection | Methodological principle |
+| Darkness surrounding God and no darkness in God are not contradictory; God's presence does not exclude physical absence of light | Scriptural/theological constraint (inference) |
+| Divine reality, glory as manifested, creaturely capacity to receive, deliberate concealment, physical darkness and moral darkness are distinct | Working definition |
+| Divine covering may be an attenuation, withholding or limitation of manifested glory to creaturely perception; never a diminution of God's glory | RS working hypothesis (theological) |
+| Consolidation of hope: recurrence of comparable pressures, met again in faith, may strengthen and substantiate hope | RS working hypothesis (theological) |
+| Expansion of hope: transformative experience may extend the range of circumstances faced in faith | RS working hypothesis (theological) |
+| Hope's growth in the person is distinct from the fulfilment of what is hoped for; neither process is mechanically guaranteed by suffering | Scriptural/theological constraint (inference) |
+| Heavenly referents distinguished: visible heavens, created cosmos, non-manifest foundation of physical order, heavenly things (the created heavenly realm included), third heaven, God's own nature and presence | Working definition |
+| The third heaven (2 Corinthians 12:2–4) as God's heavenly dwelling | Interpretation under investigation (the author's developing framework) |
+| The substrate or the non-manifest foundation of physical order is heaven, a spiritual creature or God; God is confined to a place | Rejected |
+| Designed representation investigated case by case beyond light and the tabernacle (e.g. bread, marriage) | RS working hypothesis (research programme) |
+| *Alēthinos* ("true") always marks ontological priority | Rejected (John 1:8–9; 1 Thessalonians 1:9); where it does is an open question |
+| The manifestation of light itself (Genesis 1:3) is distinct from the manifestation of other realities through light | Ontological inference |
+| **Revision 2.9.2 entries** (E.15) | |
+| Five senses of *spiritual* kept apart: God's own being; moral truth and purpose grounded in God; the created heavenly realm; spiritual creatures and human persons; God's own work in persons | Working definition |
+| Heaven, spiritual creatures and human souls are created | Scriptural/theological constraint |
+| The whole spiritual realm is uncreated | Rejected |
+| When the heavenly realm was created, and its relation to the three creative acts | Open question |
+
+## E.3 T0
+
+**Minimal commitment.** T0 names whatever is logically prior to, and conditions, actualisation: the constraints, potential, admissibility, organisation or relational conditions according to which an actual state can come to be.
+
+**Working reading.** *Constrained possibility*: the shape of what created order can bear, meaning which configurations and transitions can occur at all (admissibility) and how they are weighted (tendency).
+
+**Live alternatives.** T0 might be better understood as:
+
+- a created potential order;
+- a generative architecture of constraint;
+- the relational state of the substrate itself, considered before a particular actualisation;
+- a formulation not yet found, perhaps one suggested by further work on stochastic processes.
+
+**Not claimed.** T0 is not a realm, a store, a place or a second world. "Possibility space" is a way of speaking. T0 is created, and it is not a divine attribute.
+
+**T0 and T1.** The relation is not a one-way pipeline. *Total admissibility* is everything the created order could ever bear. What is *currently reachable* depends on present state and provenance. Actual history changes what is currently reachable without changing whatever T0 ultimately is.
+
+## E.4 T-C-R
+
+**Formulation.** T-C-R is the grammar of consequential manifestation: the logical structure by which one distinction becomes consequential to another state.
+
+```text
+distinction → preserved dependency → consequence
+```
+
+- **Transmit.** A distinction in one relational condition is capable of constraining something other than itself.
+- **Carry.** The dependency between the distinction and its consequence preserves enough of the distinction for the consequence to depend on it. The carrier need not be a separate object; at the most primitive level the relation itself may be the carrier. Test: if two source states can never make any difference to any consequence, the distinction between them has not been carried.
+- **Receive.** Another state becomes actual, or its admissible actualisation is constrained, because of the source distinction. Reception is consequence, not arrival.
+
+**Not presupposed.** Travel; a metric space; a sequence of locations; an intermediate object; encoding and decoding; a stack of hidden and visible layers; exactly-once reception; consumption of the source. Each occurs in particular cases. None defines the grammar.
+
+**Hypotheses.** T-C-R is the operational form of consequential relation itself, which explains why it recurs from substrate to speech. It is recursive: every receiver can transmit, so consequence forms a network in which present actuality is received history and a source of what comes next.
+
+**Causation.** The working account is that a causal relation exists where a distinction in one relational condition modifies the admissible actualisation, or consequential state, of another through a distinction-preserving dependency. It can do so by excluding, admitting or weighting states, constraining correlations, preserving an invariant, or changing later accessibility.
+
+**Compatibility and identity (revision 2.6).** Reception depends on compatibility. A receiver responds to a distinction only if its own organisation admits that distinction in the form in which it was preserved. A broadcast radio programme makes the point: carrier frequency, modulation, the preserved organisation of the programme, the receiver's demodulating arrangement and the reconstructed programme are five different things. Two functional roles are named for the case where what passes through T-C-R is an organised *identity* rather than a single distinction:
+
+- an **identity organiser** is a relational organisation or process that establishes, structures or constrains distinctions so that they can take part in one coherent, consequential identity. It works chiefly on the transmitting side;
+- an **identity coherer** is a relational organisation able to preserve or reconstruct consequentially relevant identity from variations received through a compatible interface. It works chiefly on the receiving side.
+
+Neither is a substance, a field or an oscillation by definition. The carrier's preservation of distinctions also does cohering work, and one process can organise and cohere at once. The working reading is that organiser and coherer are T-C-R's transmitting and receiving roles specialised to identities. Whether they are anything more basic is open.
+
+**Functional modes (revision 2.8.2).** The grammar does not require travel, a separate carrier or the continuity of one physical vehicle. Within it, three functional modes of *carry* are distinguished. They describe how a consequential distinction is preserved, and they add no new operation to the substrate.
+
+- **Propagation**: the preservation of consequential distinctions across spatial separation. Ripples on a pond, signal fires, light from the stone.
+- **Retention**: the preservation of consequential distinctions across temporal succession without requiring spatial propagation. What is retained stays available for later reception. A footprint, a written page, a memory, an atomic coherence holding the imprint of a stopped light pulse.
+- **Transduction**: the preservation or transformation of consequentially relevant distinctions across changes in their mode of physical embodiment. Voice to current to radio to light, or light to atomic state and back. Transduction requires compatibility between the two forms of embodiment, which joins it to receiver compatibility above.
+
+The modes are complementary. They overlap, compose and recur, and they are not stages in a fixed sequence. A single process can use all three. In the Hau-group experiments (Chapter 7; `analysis/v2.8.2-research-record.md`) the amplitude and phase relations of a light pulse are propagated as light, transduced into collective atomic coherence, retained there, propagated as a travelling matter wave to a second atom cloud, and transduced back into light. T-C-R is not replaced by a pipeline of five or six compulsory steps. **Status:** working definitions (functional vocabulary within the RS working hypothesis). The experiments themselves are empirical observations; the reading of what they preserve as a relational invariant is an RS working hypothesis.
+
+**Manifestation.** A consequence-preserving relationship holds between distinctions in the underlying order and the manifest world. Its architecture is not known. The substrate and the manifest world might be two descriptions of one fact, different resolutions of one order, related by an unknown mapping, or related in a way not yet conceived. The book does not say that the invisible is "transformed" into the visible.
+
+## E.5 Spatiality
+
+Whether the substrate is itself spatial is **open**. Three broad families remain live:
+
+- **intrinsic spatiality**: substrate structure corresponds significantly to experienced physical space;
+- **emergent spatiality**: physical extension arises from a relational organisation that is not itself spatial;
+- **proto-spatial structure**: the substrate has adjacency, ordering, topology or connectivity from which metric space emerges.
+
+There may be others. Scripture's language of heavens stretched out provokes questions about container-space. It supplies no substrate geometry. Words like "transformation", "projection", "mapping" and "passes through" are not used in this book to choose among these families.
+
+## E.6 Identity and provenance
+
+- **Sameness of kind or state**: continuity of the relevant equivalence class through admissible change, judged by what reachable futures could discriminate.
+- **Invariants** certify equivalence in some systems. They are not the whole of identity.
+- **Provenance**, past distinctions surviving in present structure, belongs to identity where some reachable future could draw on it.
+- **Individual continuity** (lineage) is distinct from equivalence. An equivalent replacement is not the same individual.
+- **Four recoveries** are kept apart: of function; of organisation (structural or recursive); of the equivalence class; of the same individual. The first three can occur without the fourth.
+- **Personal identity** resembles physical identity and is not defined by it.
+- **Identity across carriers (revision 2.6).** An organised identity, such as a musical phrase, can persist across different material instantiations. *Relational identity compatibility* is the working principle: a distinguishable identity stays coherent across changes of instantiation when the relationships needed for its consequential recognition or operation are preserved through compatible T-C-R processes. Four things are kept apart: source identity; the identity-relevant distinctions carried; the identity received or reconstructed; and its consequential manifestation. A receiver can take part in the last without the source depending on being received. Preserving identity-relevant information is not the continued existence of the original instantiation, and reconstruction from records yields at most an equivalence class, never the same individual.
+- **Predictive equivalence.** Treating two histories as the same when they imply the same distribution of future consequences is an established construction in the mathematics of stochastic processes (computational mechanics: causal states). The book's criterion of sameness belongs to that tradition. Predictive equivalence is not individual continuity, and it is always relative to a chosen description.
+- **History as present state.** In the project's models, the same visible configuration can face different futures because of history carried by the process. Admitting that history into a richer present state restores the dependence on the present alone. Such history can stay predictive after exact detail is forgotten, and a coarse enough description can hide it completely. This supports the reading of memory as past distinction embodied in present relation. It establishes no physical law of memory and no irreducible time.
+
+## E.7 What the ontology does not currently claim
+
+- Spacetime is not established as a substance, and space is not assumed to be a container.
+- Time is not a flowing thing; it is read as the ordering of actualisation, directed by consequence (succession). Its measurement is not its source, and time as moral opportunity is not a clock unit.
+- Mathematical description is not ontology by default.
+- A successful physical model does not uniquely fix metaphysics.
+- Fields, particles, energy and information are descriptions or candidate structures, not assumed furniture.
+- Laws of nature are not agents.
+- T0 is not established as a literal realm.
+- T-C-R does not imply packet transport or physical travel.
+- Stochasticity is not an agent, and it is not a proof of free will.
+- Stochastic openness is openness with respect to created determination. It is not a claim that God lacks knowledge of the outcome, and the book offers no mechanism for how God's knowledge and action relate to it.
+- Stable statistical regularities, such as gas laws and half-lives, do not by themselves establish that the world is stochastic at bottom.
+- The substrate is not a mind, not a soul, not God, and not a spiritual ontology.
+- Information transfer is not consciousness, and the ontology does not explain consciousness.
+- Structural analogy is not ontological identity.
+- Equivalence is not individual continuity.
+- Physical reconstruction is not personal continuity, and resurrection is not natural substrate reconstruction.
+- Moral evil is not merely physical instability, and redemption is not substrate self-repair.
+- Evil was not necessary.
+- No temporal claim drawn from a model is clock-free. A model's count of steps is not a universal clock.
+- Gathering in a model is not gravity, and a directed order of change in a model is not the arrow of time.
+- A model reference is not a centre of nature, and a held structure in a model is a boundary condition, not something the system made.
+- A mathematical field, or a formalism of quantised excitations, is not shown to be a material substance by its predictive success.
+- "Material" is not widened to rescue a proposition. A field is not made material to save material fundamentality, and the substrate is not given new properties to save RS.
+- An organised identity that persists across carriers is not thereby an immaterial substance. A soul is not a melody played on a body.
+- Taking part in constituting an identity as received is not making the source real. Created things are real before anything receives them.
+- A qualitative comparison of plausibility is not a hidden number, and the absence of a number is not the absence of a comparison.
+- The emergence of higher-order identities within matter is not evidence that matter itself emerges. It supplies analogies, constraints and research questions.
+- A stage in the grammar of emergence is not a layer of reality. T2 is not revived.
+- Coherence is not truth. The book's case for the Relational Substrate has the warrant of a global coherence argument, not of demonstration. Proof, in the book's sense, establishes a warranted commitment within stated conditions; it is never possession of the whole truth.
+- The created runtime order is not all that exists, and it is not conscious. Showing something of God is not being God.
+- An indefinitely deferred chain of grounds is not an ultimate ground.
+- True randomness is not admitted. Constrained stochasticity is not lawlessness, and necessity is not determination.
+- Oscillation is not the source of succession. If it is the created reference cadence, it measures succession.
+- History is not kept in a separate ledger, and the created record of consequence is not moral judgment.
+- The theological premise of a non-material origin for matter does not make Proposition B's mechanism an axiom.
+- B0 is not T0. B0 is not a state of creation, a realm or a time.
+- Anticipatory coherence is not retrocausality. The future does not act on the past; the intention that includes the future is prior.
+- The distribution of *bara* does not by itself establish three introductions of capability. *Bara*, *asah* and *yatsar* are not three dictionary boxes.
+- Emergence within a domain is not evidence that a new domain emerges. Orders of organisation are not capability domains.
+- The formal model of configuration and capability closure clarifies a premise. It is not evidence about nature, and it sets no research requirement.
+- Creative introduction needs no vital fluid, special substance or invented microphysics.
+- Macroscale integrated agency is not one mechanism, substance or anatomical feature, nor a checklist every animal must meet, nor motion, sensing, complexity or size.
+- Sufficient to support is not sufficient to originate. The physical order is fitted to animate creatures and persons without originating them.
+- Observation through T-C-R is not exhaustive access to ontology, and what is not observed is not thereby unreal or unknowable.
+- Coherence is not certainty.
+- No ontology, this one included, is required to supply exhaustive ontological proof, and none is exempt from evidence, logic or criticism.
+- The three creative acts are not Transmit, Carry and Receive. A shared grammar is not a shared mechanism or nature.
+- Determination of the theatre is not determination of the play. Ontological stochasticity is not moral freedom, and the book settles no account of divine foreknowledge.
+- Human anticipatory coherence is not creation from nothing, and animal planning is not denied.
+- Consistency is not goodness.
+- The tidiness of a framework is not evidence of design.
+- Three creative acts do not prove or model the Trinity.
+
+## E.8 Gravity, time and persistence in the simplest models (adopted in revision 2.5)
+
+Revision 2.5 adopts the ontology proposals of the project's Gravity, Temporality and Emergent Spatiality programme (`gravity-time/docs/ontology-proposals.md`, OP-1 to OP-20). Each was written for later review, and each is adopted at the status it proposed for itself. Where a later proposal amends an earlier one, the amended form is adopted. **All are model-scoped**: they describe exact results in finite relational models, at most seven points, whose rules and clocks the experimenter chose. None is a claim about gravity or time in nature.
+
+**Forbidding and favouring (OP-10, OP-14, OP-15; Chapter 4).** In aggregate statistics such as how often, how directed, and how long absent, a hard ban behaves like the extreme of ever-stronger disfavouring. What is new with a ban is the *structure of possible histories*: one-way changes, recovery only by first undoing a supporting relation, and no direct way back. An absence that persists is therefore of two kinds. It is *rate-limited* when return is possible but slow, and *gate-limited* when return is impossible until something else changes. Under hard formation bans nothing is permanently lost. Hard admissibility can also drive a system into a state in which nothing at all is admissible, a total arrest; whether anything in created order corresponds to that is open (OP-4).
+
+**Direction of change (OP-5, OP-7, OP-10; Chapter 6).** Favouring rules come in two kinds. When the rule is the slope of some quantity, a *gradient* tendency, it produces a basin of preferred states with no settled direction of change. A *non-gradient* tendency produces a stationary, directed order of change, which the book calls **succession**. In these models a hard one-way rule can also produce direction, with no favouring at all. The characteristic directed pattern is a *handover*: a relation forms, then the relation that supported it dissolves. The book's reading of time as the ordering of actualisation is untouched. These results concern *direction*, not ordering. **Status:** mechanism candidate, model-scoped.
+
+**Succession is not gathering (OP-8, OP-17; Chapter 9).** **Gathering** is a time-weighted preference for relation to a reference structure. The two separate cleanly. The handover kept its direction in every case tested when the models grew from six to seven points, while the only gathering effect seen alongside it fell to the level of the null comparison. Evidence for one is not evidence for the other. An apparent gathering counts only if it survives adjustment for density; much of it is otherwise density alone.
+
+**Attraction, clocks and potential (OP-1, OP-2, OP-3, OP-6, OP-9; Chapter 9).** In these models a constraint rule defines a *relational potential*: a count of a relational pattern, weighted by the rule's strength. Preferred states follow that potential, and "attraction" toward a structure is participation in the counted pattern, with no named centre and no direction. **Status:** mechanism candidate, model-scoped. But the rules do *not* tie the rate of activity to the potential. The same basin admits very different near and far rates, depending on how a rule's weight is split between forming and dissolving. Under irreversible rules the split changes the preferred states themselves. A relational reading of gravitational clock-rate differences would therefore need a principle these rules do not supply. **Status:** open question, with a negative model result. Every statement that something "attracts" must say which clock is meant, whether it is adjusted for density, and in what density regime. Different clocks can give opposite signs.
+
+**A reference takes part (OP-12, OP-13, OP-16 as qualified; Chapter 9).** A reference made of relations acts on other relations through the same rules, not as a neutral frame. Its internal support is one lever on where new relations form, alongside other structural channels. It is not a general law that support makes a site less available. **Status:** methodological principle; the lever is a mechanism candidate.
+
+**Persistence before reference (OP-18, OP-19, OP-20; Chapter 6).** A structure counts as a reference only once it is shown to outlast its own constituent relations, compared with a matched null, in each clock. *What is likely* and *what lasts* are separate questions. Two systems with the same stationary picture, the same density and the same average activity can differ in lifetime by more than twenty times. A persistence claim must therefore name its comparison and what that comparison matches. It must separate *reaching* a renewed state from *surviving* in it, and it must preserve directed flows rather than averaging them away. **Status:** methodological principles.
+
+**Rejected or excluded.** A size-normalised rule family (not needed; GT, "Not proposed"). Any inference from these models to gravity, physical time, memory, purpose or theology. Any common operator shared with the constraint laboratory, which has not been tested.
+
+## E.9 Materiality, comparative ontology and the grammar of emergence (adopted in revision 2.6)
+
+Revision 2.6 adopts the entries below. Their source is an ontological brief supplied by the author, examined and challenged in `analysis/v2.6-ontological-revision-record.md`. Where established mathematics or science is used, it is cited in Appendix D, and its limits are set out in Appendix B. Several entries make explicit what earlier work held implicitly. The grammar of emergence, in particular, restates the first edition's ordering of levels as a process. It is not a new discovery, and the first edition's levels are not restored as layers.
+
+**Materiality (Chapters 3 and 6).** *Working definition:* a form of reality is **material** when it exhibits persistent, spatially individuated identity that can, in principle, be mechanically manipulated or relocated while preserving its continuity as an identifiable entity. The definition concerns the manifest world. "Spatially individuated" refers to experienced space and does not decide whether the substrate is spatial (E.5). Hands are the reference point; instruments extend them. A single atom moved by the tip of a microscope has been handled.
+
+- **Handling and perturbation.** Handling relocates or manipulates an identifiable entity while preserving its identity. Perturbation changes the condition, behaviour or configuration of something without relocating a separately identifiable entity. The distinction is useful and is not yet a universal classification.
+- **Material organisation.** A real configuration, pattern or process instantiated through material reality, whose organisational identity need not be an additional, independently material entity. A sound wave is the paradigm. Four things are kept apart: the material carrier, its organised activity, the identity of the organisation, and the mathematical description.
+- **Organisational individuals.** Some material organisations acquire entity-like individuality: a solitary wave on a canal, a vortex ring, a magnetic skyrmion. Where that individuality belongs to an organisation of a distinct material carrier, the book classes it as *material organisation with entity-like individuality*, not as an additional material entity. This is a clarifying rule, not a widening of the definition. These cases are also the closest observable analogy to Proposition B.
+- **Regime.** Whether instances of a kind count as material individuals can depend on the regime. A single electron held in a trap is individuated and relocatable. Electrons sharing one collective state in a metal are not separately individuated. Materiality belongs first to individuated configurations, and only derivatively to kinds.
+- **Two emergences.** *Emergence within matter*, of higher-order identities from organised matter, is observed everywhere. *Emergence of matter*, of material individuality from a created order that is not itself material, is the RS working hypothesis. The first does not demonstrate the second. The author's remark that "matter begets matter" names the observed regularity of material continuity and composition. It does not assert that matter must ultimately come from prior matter. Pair production, in which radiation near a nucleus produces an electron and a positron, shows material individuals arising from what physics itself distinguishes from matter. That is consistent with B and does not establish it, since a field ontology describes it equally well. Both emergences belong to the physical domain introduced at B1. Whether a new capability domain can emerge from an earlier one is a third question, answered negatively by the author's premise of non-emergence (E.11).
+
+**Three propositions (Chapter 3).** Definitions stay fixed throughout.
+
+- **A. Material fundamentality.** Material entities are fundamental within creation; their relational capacities belong intrinsically to them; material individuality does not arise from a more fundamental non-material created order.
+- **B. Non-material foundation, emergent matter.** A more fundamental, created, non-material relational reality constitutes and sustains material individuality. Matter is real, and its materiality is emergent rather than self-standing. T-C-R is the grammar through which underlying distinctions become consequential. This is the book's principal hypothesis.
+- **C. Co-fundamental orders.** Material entities and a distinct non-material relational order are both fundamental. The relational order provides or mediates the capacities through which independently fundamental material entities interact. Matter's behaviour depends on that order, but matter is not constituted by it.
+
+| Criterion | A | B | C |
+| --- | --- | --- | --- |
+| Fundamental posits | many kinds of material entity, each with intrinsic capacities | one created relational order | material entities and a relational order |
+| What explains interoperability | mutually matched intrinsic capacities, or an unacknowledged common order | common constitution in one order | the relational order, plus an account of why matter fits it |
+| Definitional integrity under pressure | strained: particle creation and quantum indistinguishability invite calling fields "material", which changes A | stable, provided the substrate gains no unpriced properties | stable |
+| Demonstrated mechanism | ordinary physics within matter | none yet for the emergence of matter (the main debt) | none for the fit between orders |
+| Cross-domain integration | relation is secondary all the way up | relation is primary all the way up, with categories kept | relation is primary for interaction, secondary for being |
+| Theological coherence | compatible with creation; excluded by the author's premise of non-material origin (E.10) | compatible; its *that* is the author's premise (E.10) | compatible with creation; excluded by the same premise |
+| Research fertility | mature | open; adjacent transitions are investigable | limited unless the interface is specified |
+
+Assessment, with its assumptions visible:
+
+- *Robust:* A in its plain form, with material individuals as the fundamental furniture, is under real pressure from physics, in which material individuals are created and annihilated and identical particles are not individually labelled. Rescuing A by declaring a field material changes the proposition.
+- *Explanatory, not logical:* pressed to explain interaction, A takes one of three routes. Its capacities may be intrinsically directed at partners, which is faithful to A but makes relation essential and narrows the gap with B. A separate governing order of law or field may be added, which is C without acknowledgement. Or the matching may be brute regularity, which leaves the fine matching of interoperability unexplained.
+- *B is a family.* Any non-material physical foundation belongs to it, including a realist reading of quantum fields. Considerations from particle physics favour the family, not RS in particular. RS's relational claim is argued separately (Chapter 3; Chapter 10).
+- *Composites.* Newly formed composites interoperate in every compositional ontology, because their behaviour is composed from their constituents'. The burden therefore sits at the base: why every fundamental kind shares one finely matched grammar.
+- *Conditional comparison:* *if* the base capacities of A were specified independently, their exact matching (for example, the equality of proton and electron charge to about one part in 10²¹) would be a coincidence. Physics does not treat it as one. It looks for a common structure that requires it. That is the kind of structure B places at the foundation and C adds alongside matter.
+- *Design* applies to all three and does not choose among them. Stochastic actualisation does not imply an absence of design.
+
+Overall: B is preferred on economy and integration, conditional on its unpaid debt of mechanism. On this comparative argument alone C is not excluded. Revision 2.7 adds a theological premise that excludes A and C at that level (E.10); the comparison is kept as independent support for the same conclusion, reached by a different route. Plain A carries the heaviest burden. No numerical scores are given or implied.
+
+**Qualitative probability (Chapter 2).** Three judgments are distinct: *logical possibility* (no identified contradiction), *qualitative plausibility* (comparatively more or less plausible given observations, constraints, assumptions and alternatives) and *quantitative probability* (a number under a specified model). The absence of the third does not invalidate the second. Each comparison is classed as robust (it survives every reasonable variation of its assumptions), conditional (it holds under stated assumptions) or unavailable (no defensible ordering). Global coherence concerns not only what is logically possible but how naturally an account explains observed relationships without unnecessary independent assumptions. This refines the v2.4 rule that the interoperability argument is "not a pseudo-probability". Numbers are still excluded; reasoned qualitative comparison is admitted.
+
+**Metaphysical elasticity (Chapter 2).** *Definition:* assigning additional, insufficiently justified ontological properties to an explanatory entity whenever they are needed to preserve an interpretation, without acknowledging the added assumptions or evidential burden. It is called colloquially the *Harry Potter problem*. The governing rule is that a successful description of observable consequences does not, by itself, establish the ultimate ontological nature of their cause. The rule binds RS as strictly as its rivals. The substrate, the identity organiser and the identity coherer are defined in advance and may not grow new powers to meet a case.
+
+**The epistemic boundary (Chapter 2).** Knowledge of consequential behaviour is distinct from knowledge of intrinsic ontology, as a function's outputs are distinct from its implementation. Observability and understanding answer different questions: something may be observed without its mechanism being understood, or understood relationally without a complete mechanism, and what cannot be observed may still be inferred from its consequences. The four respects of accessibility are set out in E.10. Neither "it will all become observable" nor "it is permanently hidden" is assumed. Creaturely knowledge is genuine and not exhaustive.
+
+**The grammar of emergence (Chapter 8).** *Working formulation:* distinction → relationship → organisation → higher-order identity. The order is one of articulation, not of priority in being: a distinction is already relational, and at the lowest order the first two stages may be given together. A configuration counts as a higher-order identity, rather than merely a distinguishable pattern, when three things hold. It persists beyond its own constituents against a matched comparison (E.8). It is consequential as a whole, so that some reachable future responds to it as a unit. And it can be realised in more than one way at the level below. The first edition's criteria for a whole that has crossed "from aggregate to body" (shared coupling, disturbance redistributed through the whole, retained properties no single constituent has) are absorbed here. How a higher-order identity at one order enters the next is **open**. It may be a fifth stage, an interface, the first stage of the next order, or a recursive boundary condition. The working reading is that one identity plays two roles: upward, it is a distinction at the next order; downward, it constrains the relations that sustain it. Constraint shapes *potential* consequentiality; a consequence occurs when a difference is actually made, and T-C-R connects the two. Investigation proceeds by adjacent transitions, one pier at a time, without demanding a derivation of established physics from the simplest relations. The grammar works within a capability domain: it generates new identities from available capabilities, never a new kind of capability (E.11). An *order* of organisation is a level in the grammar; a *capability domain* is what a creative act introduces.
+
+**Mathematical connections (Appendix B).** Synergetics (order parameters, the slaving principle); spectral geometry; coupled and nonlinear oscillation, solitons and oscillons; computational mechanics (causal states); information preservation (redundancy, error correction, lossy coding, provenance); indivisible stochastic processes; quantum field theory. Each supplies constraints, analogies or experimental frameworks. None establishes the substrate.
+
+**Rejected or excluded.** Any claim that music, or any other emergence within matter, demonstrates Proposition B. Oscillation as a primitive assumption of the substrate (as a reference cadence it is a mechanism candidate: E.10). The indivisible-stochastic interpretation of quantum theory. Numerical plausibility scores. A new layer of reality or a revived T2. Any inference from a receiver's part in constituting an identity to the view that things exist only when perceived.
+
+## E.10 Knowing, succession and the subjection of creation (adopted in revision 2.7)
+
+Revision 2.7 adopts the entries below. Their source is the author's research conversations of 31 October 2026, reached through assistant-prepared briefs and settled by the author's recorded decisions (`analysis/v2.7-author-questions.md`). The full transcripts are not in the repository, and no entry here is presented as a transcript quotation except the definition of inferential logic, which the author confirmed word for word. The integration is examined in `analysis/v2.7-integration-plan.md` and `analysis/v2.7-correction-and-conflict-register.md`.
+
+**Priority and dependence (Chapters 1, 3, 12).** God is prior in being to all that he made. Moral truth and the purpose of creation are grounded in him, and their ultimate coherence is inseparable from his personal nature; they are prior in purpose to the material creation. The created runtime order depends on God and, by design, shows something of him and of his purpose. (Until revision 2.9.1 this entry spoke of "the spiritual and moral order", which did not say whether heaven, spiritual creatures and souls were included. They are not: they are created. See E.15.) *That* material existence derives from a non-material foundation is the author's theological premise. *How* the created relational substrate constitutes material individuals is Proposition B, which remains an RS working hypothesis. The premise excludes Propositions A and C at its own level. The comparative argument of E.9 is retained as independent support. Dependence is not constitution: the substrate is non-conscious, not God, not a soul and not itself a spiritual ontology, and no soul is a configuration of it.
+
+**Created runtime order (Chapter 3).** *Working definition:* the operating, non-conscious created relational order that expresses itself materially. It is not all that exists. Heaven, spiritual creatures and human souls are created, but they are not members of this order. Creaturely personhood is where it and the spiritual capacity for relation to God meet.
+
+**Knowing and inquiry (Chapters 2, 10, 18).**
+
+- *True logic* is ultimate global coherence, perfectly comprehended and perfectly applicable, inseparable in the personal nature of God. The order of reality is what true logic comprehends, not a rival definition. No creature possesses it exhaustively.
+- *Inferential logic* is, in the author's words, "the recursive refinement of partial understanding towards true logic through the discovery and application of relational coherence within the boundaries of created runtime order".
+- *Logic* is necessary relational structure; *reasoning* is its application, which can be done well or badly; at higher orders reasoning is *relational inference*.
+- *Proof* is sufficient warrant, under declared premises, scope and constraints, for an inferred relation to serve as a *coherence factor* in further reasoning. Formal proof is conclusive relative to its axioms and rules. Empirical, philosophical and theological warrant are different in kind. A coherence factor keeps its scope, provenance, uncertainties and revision triggers visible. The aim of inquiry is inferential precision.
+- *Disciplined confidence* is two-sided: confidence must not outrun warrant, and justified insight must not be discounted for want of exhaustive knowledge.
+- *Independent relational convergence* strengthens warrant only as far as the independence of premises, sources and reasoning is real. Separate AI systems are not independent by default.
+- Intelligible error depends on genuine coherence. A failed claim is analysed by finding the relation that failed, keeping what remains sound and recording what the failure excludes. This is not an account of moral evil.
+- Questions differ in accessibility in four respects: mechanistically explainable; relationally understandable without a complete mechanism; beyond present means; possibly beyond exhaustive creaturely comprehension. These are respects, not kinds of reality.
+- *Grounding.* An indefinitely deferred chain of dependent grounds cannot constitute ultimate grounding: offered as a complete ground, it requires the foundation it never supplies. The author holds this internally contradictory under the book's foundational-grounding requirement. It is not a claim that mathematical infinities are inconsistent.
+
+**Constraint, chance and determination (Chapters 4, 5, 9).** Explicitly intrinsic constraints belong to the primitive created order, which is fixed for creaturely operation and not immutable to its Creator. Implicitly intrinsic constraints follow necessarily from a configuration once it is actual, even when the configuration arose by chance. Necessary constraint is not determination: *determinism* holds only where a complete preceding configuration, under its governing relations, admits exactly one successor, and the governing relations are not properties hidden inside the state. *Constrained stochasticity* is variability within an operative admissible set without unique determination. *True randomness*, occurrence with no governing admissibility relation or pattern, is rejected as incompatible with a coherent created order. *Opportunity* is a distinguishable occasion at which present conditions make admissible actualisations available. The sense of "opportunity" in the project's model reports (removal of competing alternatives) is called *competitive clearance* in this book.
+
+**Succession, cadence and time (Chapters 6, 8, 13).** *Succession* is the directed relational order of actual consequence. It is fundamental, grounded in God and in the purpose grounded in him, and prior to any measurement of it (the author's premise, theological and philosophical). Not every abstract implication is an event in time. *Cadence* is the ordered pattern or relative spacing of opportunities or events, not necessarily periodic. *Opportunity cadence* and *actualisation cadence* can differ. *Rhythm* is recurrence with a cadence, possibly irregular or compound. Measured time is a relative quantification of cadence against a reference cadence. Oscillation is the author's favoured mechanism candidate for an intrinsic reference cadence: it would make comparison and quantification possible, and it would not generate the existence or direction of consequence. *Time as moral opportunity* is time's significance for persons, relative to capacity, conditions and history. These are connected levels of one account, not rival substances. The model result of E.8, that a model needs a non-gradient tendency or a one-way rule to exhibit direction, is a fact about models.
+
+**Bridges across categories (Chapters 1, 7, 12, 14).** Four relations are kept distinct: structural analogy; designed representation (creation as a non-conscious instructor, Romans 1:20); causal and consequential connection within embodied personhood; and ontological identity, which is rejected. An embodied human act and its moral reality are causally connected, not identical. The cross-domain mechanism is open, and T-C-R is a structural research bridge, not an explanation of it. Every claimed correspondence is labelled at the level intended.
+
+**Persons and history (Chapters 6, 12, 14, 15).** Knowing and choosing are actualisations in persons. The created order is designed as a medium of moral actualisation, provenance, consequence and restoration (the author's premise). Consequential history is carried in the actual relations themselves, with no separate ledger. Consequence can persist where provenance is unrecoverable. God's complete knowledge of every act's provenance, motives and consequences is distinct from any recoverable created trace, and judgment does not depend on such traces. Restoration does not erase history.
+
+**The subjection of creation (Chapters 14, 15).** Scripture states that God cursed the ground after human disobedience and subjected creation to vanity in hope (Genesis 3:17-19; Romans 8:20). The author's interpretation is that this was a deliberate, coherent divine realignment of the primitive conditions of created runtime order, so that creation remains a truthful instructor about consequence and restoration. The thesis concerns what changed in creation, not the manner of divine action. Whether the realignment altered the primitive itself, changed parameters within it, or actualised a new state under it, is open. The author's thesis is the first, and the others remain research alternatives, not substitutes. The author holds that animal mortality was introduced by the post-Fall realignment. The author connects this with Genesis 3:21: God made "coats of skins" and clothed Adam and Eve. That the skins express death, cover shame and anticipate sacrificial atonement is the author's interpretation; the verse does not name a lamb, a rite or the first animal death. Earlier revisions left the history of animal mortality open (Chapter 15).
+
+**Beauty and wonder (Chapters 13, 18).** *Beauty* is the apprehensible expression of the relational patterns of goodness, spiritual in origin, within created material or logical organisation. True beauty depends on goodness, and goodness is beautiful. A beautiful thing need not be perfect in every part. Beauty is not reducible to symmetry or preference. *Wonder* is a creaturely response to coherence that is intelligible and yet exceeds present comprehension.
+
+**Open questions added in revision 2.7.**
+
+- How an opportunity that passes without actualisation is individuated; whether opportunities carry probabilities or propensities.
+- Whether opportunity cadence rests on actualisations at a deeper order.
+- Which minimal primitives suffice for a reference cadence; whether oscillation is necessary, sufficient, one candidate or neither.
+- Whether direction can be read from asymmetric propagation of consequence, and irreversibility from persistent consequence.
+- Whether derived constraints are wholly reconstructible from the primitive order and actual history.
+- The Fall mechanism (above).
+- *The interface between a post-Fall origin of animal mortality and the fossil record.* The record shows animal death in strata conventionally dated long before humans. The book's bidirectional coherence standard (Chapter 2) requires this interface to be addressed, not ignored. By the author's decision (31 October 2026), the book states the author's position, names the conflict with the conventional chronology as an open problem, and does not resolve it (Chapters 14 and 15).
+- How spiritual-to-created correspondences are classed and tested; what distinguishes conscious from computational reception; what change makes intentional choice possible.
+- How coherence factors are admitted. The standard is a multidimensional judgment of warrant, coherence, provenance, discrimination, scope and dependencies, with explicit rationale and review triggers, and no universal numerical threshold (OTR v1.1).
+- Whether true logic is best described as structure, act, or both; whether logic governs contingent relations as well as necessary ones.
+- Whether other kinds of consciousness fit the architecture.
+
+**Rejected or excluded.** Any claim that Genesis describes the microphysics of the realignment. Any identification of moral opportunity with a unit of measured time. Any reading of a coherence factor as a constituent of divine knowledge. Any use of the audit's vector scores as evidence of truth. Any claim that the reconstructed definitions of true randomness and rhythm are transcript quotations.
+
+## E.11 Anticipatory coherence and the three creative acts (adopted in revision 2.8)
+
+Revision 2.8 adopts the entries below. Their source is the author's brief of 28 November 2026 (`prompts/v2.8-anticipatory-coherence-brief.md`), which states them as the author's accepted working positions. The integration is recorded in `analysis/v2.8-integration-record.md` and challenged in `analysis/v2.8-coherence-assessment.md`. Nothing here is presented as established by the wording of Scripture alone, by science, or by the formal definitions it uses. Revision 2.8.1 (brief of 28 November 2026, `prompts/v2.8.1-refinement-brief.md`) corrected the formal model to keep capabilities and configurations apart, described B2 as an integrated repertoire instead of a category with disputed boundaries, and restated non-emergence as the author's premise rather than a thesis awaiting proof. It also added the epistemic entries listed at the end of E.2.
+
+**Anticipatory coherence (Chapters 1, 2, 4, 18).** *Working definition (the author's):* the intentional constitution of present capabilities, constraints and relationships in view of an intended future whole. *Premise:* creation exhibits it comprehensively. God established reality with complete knowledge of its intended culmination, including the capabilities later creative acts would introduce. Earlier domains were therefore constituted from their inception in view of later ones, not adapted to them afterwards. Coherence is a property of creative intention, not only of created reality: the created order is coherent because its capabilities and relationships were established within one comprehensive intention. This is purpose-directed, mutually enabling coherence, stronger than compatibility or integration after the fact. Texts the author reads: Isaiah 45:18; Isaiah 46:9-10; Acts 17:24-28; Colossians 1:16; Hebrews 1:2.
+
+**Two orders.**
+
+```text
+ORDER OF CREATIVE INTENTION   (logical and purposive)
+  B3: intended culmination ──informs──▶ B2: enabling requirements ──informs──▶ B1: foundational requirements
+
+ORDER OF CREATIVE REALISATION (progressive)
+  B0 ──▶ B1 ──▶ B2 ──▶ B3
+```
+
+These are not opposed causal flows. The first is the structure of a purpose; the second is the order of its realisation. There is no physical retrocausality.
+
+**The creative acts (Chapters 1, 11, 12).**
+
+| Label | Text | What it introduces | Status |
+| --- | --- | --- | --- |
+| B0 | before Genesis 1:1 | Nothing: B0 is the absence of the created material and perceptual order. It is not the absence of God, of spiritual reality or of divine intention, and it is not a state of creation, a realm or a time | Working definition (conceptual reference) |
+| B1 | Genesis 1:1 | Physical existence and its foundational relational capabilities: material existence, physical interaction, relational actualisation, persistence, coherent organisation. The relational substrate, T0, constrained stochastic actualisation and T-C-R at physical depth belong here | The author's interpretation of the text; the domain's contents carry the statuses given in E.2–E.10 |
+| B2 | Genesis 1:21 | Macroscale integrated agency: an integrated, holistically coherent repertoire of animate capabilities, including specialised morphological structures; skeletal and joint arrangements and musculoskeletal systems; locomotion (walking, jumping, swimming, flight); environmental perception and navigation; integrated sensory and motor coordination; organism-level adaptive behaviour; reproduction and organismic continuity; ecological participation and wide-ranging environmental consequence; interdependent bodily systems sustaining integrated action. Different creatures express different selections; it is not a checklist | The author's interpretation |
+| B3 | Genesis 1:27 | Human personal, relational, spiritual and morally accountable agency: self-understanding, moral responsibility, deliberate interpretation of meaning, personal relationship and communication, conscience, purposeful making, reflective anticipatory coherence, the calling to know and answer God, the image of God | The author's interpretation. Personhood as such is deeper than B3 (God is personal); B3 introduces creaturely, embodied persons |
+
+**B0 is not T0.** T0 is created and conditions actualisation within created order; it belongs to what B1 introduces. B0 is the absence of that order. The labels are never interchanged.
+
+**Lexical precision.** In Genesis 1, *bara* occurs five times at three verse locations (1:1; 1:21; 1:27 three times). In the verbal form used there it takes only God as its subject and never names a material. It overlaps with *asah*, "make", and *yatsar*, "form" (Genesis 1:26-27; 2:3; 2:7; 2:19; Isaiah 43:7; 45:18). It is used beyond Genesis 1 of ongoing and renewing acts (Psalm 104:30; Psalm 51:10). The B-reading is a structural interpretation of Genesis 1, consistent with the lexicon and not entailed by it. Genesis 2:7's "living soul" (*nephesh hayyah*) is the phrase used of animals in 1:20-24 and 2:19; what marks B3 is the image (1:26-27), the personal inbreathing, and address and calling.
+
+**Categories and domains.** Categories (material, living, personal, moral, spiritual) are kinds of reality; capability domains are what creative acts introduce. They cut across each other. Life as sustained organisation, in plants, fungi and micro-organisms and in the cells of animals and persons, is formed within B1 (Genesis 1:11-12; 1:30). That placement is an ontological inference from the author's reading and is recorded for the author's confirmation. None of the acts introduces moral truth, which is grounded in God (E.10); B3 introduces creatures able to know it and answer to it. The *spiritual* category means the spiritual life of creatures. Heaven and spiritual creatures are also created. Which act, if any of the three, is to be connected with their creation is open (E.15).
+
+**Formal model: configurations and capabilities (Chapter 10; corrected in revision 2.8.1).** Revision 2.8 defined a single closure as "everything that can be actualised" from a capability set and then asked whether a capability belonged to it. That mixed two types of thing. The model now keeps three apart:
+
+1. **capabilities**: kinds of consequential operation, what something can receive, integrate and do. They are not substances. Sets of capabilities are written *C*; a repertoire introduced at a creative act is written *R*.
+2. **configurations and actualisations**: particular arrangements and events, such as a crystal, a living cell, a woodlouse at one moment, or a single jump.
+3. the domain's **admissible rules** (E.3), under which configurations change.
+
+Definitions:
+
+- **Configuration closure** Conf(*C*): the configurations and actualisations reachable using the capabilities in *C*, under the domain's admissible rules, deterministic or stochastic, composed recursively under the grammar of emergence (E.9), over any history. It is a set of configurations.
+- **Capability closure** Cap(*C*): the capabilities realisable by configurations in Conf(*C*), operating under the same rules. It is a set of capabilities, and *C* ⊆ Cap(*C*).
+- **Emergence within a domain**: capabilities in Cap(*C*) that are not already in *C*, with the configurations that realise them. A living cell's capacity to repair itself is an example within B1; a society's capacity for law is an example within B3. Permitted.
+- **Formation**: any actualisation within Conf(*C*), whether by ordinary runtime process or by God's formative work within the domain.
+- **Repertoire**: a set of capabilities realised together as an integrated whole. ⟨*R*⟩ denotes the integration: the members available to one creature as coordinated capability. A repertoire is not one indivisible primitive operation, and its constituents need not each be irreducible.
+- **Creative introduction**: the passage from *C* to *C* ∪ *R*, where ⟨*R*⟩ ∉ Cap(*C*).
+
+Each repertoire is fixed first by description (B1 by physics and chemistry; B2 and B3 by the lists in the table above), and the premise then claims something about it. That blocks the circular form "B2's repertoire is whatever B1 cannot produce" together with "B1 cannot produce B2's repertoire".
+
+```text
+types      C, R: sets of capabilities    Conf(C): set of configurations    Cap(C): set of capabilities
+
+C1                         capabilities introduced at B1
+C2 = C1 ∪ R2               R2: the integrated animate repertoire (B2)
+C3 = C2 ∪ R3               R3: personal, moral and spiritual agency (B3)
+
+within-domain emergence    Cap(Cn) \ Cn                                   permitted
+non-emergence (premise)    ⟨R2⟩ ∉ Cap(C1);   ⟨R3⟩ ∉ Cap(C2)
+shared constituents        some r ∈ R2 lie in Cap(C1): motion, chemical sensing, elastic storage
+cumulative                 C1 ⊂ C2 ⊂ C3;   Cap(C1) ⊆ Cap(C2) ⊆ Cap(C3)
+sufficient to support      R2 is exercised through configurations obeying B1's admissible rules
+not sufficient to          ⟨R2⟩ ∉ Cap(C1)
+  originate
+```
+
+The definitions clarify the premise. They do not prove ultimate ontology, and they set no research requirement: nothing in the book depends on computing Conf or Cap, or on showing that no conceivable mechanism could realise ⟨R2⟩. How the creative act stands to the configurations through which R2 operates, whether by making reachable what B1 admits but cannot reach or by adding to what is admissible, the model leaves open. **Status:** working definitions (formal). The two non-membership statements express the author's theological and metaphysical premise.
+
+*What the formalism does and does not do (revision 2.8.2).* The model specifies the author's proposition and draws out its implications. It does not independently demonstrate that ⟨R2⟩ lies outside Cap(C1), or that ⟨R3⟩ lies outside Cap(C2). A rival account can be written in exactly the same notation by asserting ⟨R2⟩ ∈ Cap(C1), and the notation cannot decide between the two. What decides between them, so far as anything does, is the comparative audit of E.12. The formalism's value is that it makes the two claims precise enough to compare. It also shows where each account carries its explanatory debt: the author's account at the creative act, and the emergentist account at a demonstration of sufficiency. The admissibility/reachability question above remains open. It is listed among the author's decisions in `analysis/v2.8.2-author-decisions.md`, and it is not settled here.
+
+**Principles (Chapters 4 and 10).**
+
+- *Non-emergence:* emergence is permitted within each domain; the defining capabilities of a later domain do not emerge from the earlier ones.
+- *Ontological discontinuity within teleological unity:* the domains differ in what they are fundamentally able to do, and they belong to one intention.
+- *Distinct in origin, irreducible in capability, inseparable in intended function.*
+- *Holistic mutual coherence under asymmetric ontological dependence:* each domain depends on those before it for its possibilities, while all were shaped together by one intention.
+- *Sufficient to support, not sufficient to originate:* the physical order supports animate creatures and persons without originating their defining capabilities; likewise B2 for B3.
+
+**Relations among the domains (Chapter 18).** Six kinds of relation hold at once. No new primitive is added: every node already appears in E.1, and every relation names one the book already uses.
+
+```text
+ontological origin           CREATOR ──▶ B1     CREATOR ──▶ B2     CREATOR ──▶ B3
+capability dependency        B1 ──▶ B2 ──▶ B3                (the later needs the earlier to exist)
+operational enablement       B1 ──▶ B2 ──▶ B3                (the later acts through the earlier)
+teleological orientation     B1 ◀── B2 ◀── B3 ◀── culmination: persons in relationship
+                                                             with God, through Christ
+relational interoperability  B1 ◀──▶ B2 ◀──▶ B3,  B1 ◀──▶ B3  (shared T-C-R grammar)
+consequential interaction    any domain ──▶ any domain       (wrong done by persons reaches the land)
+```
+
+Capability dependency and operational enablement run in the order of realisation. Teleological orientation runs in the order of intention. Interoperability and consequential interaction run in every direction. The structure is neither a stack nor a tree.
+
+**T-C-R across the domains (Chapter 7).** The grammar runs through all three: *registration* and consequential interaction (B1); integrated organismic *perception*, environmental interpretation and adaptive action (B2); *reflective interpretation*, meaning reflective understanding, conceptual interpretation, moral judgment and responsible personal agency (B3). Animal behaviour is not treated as mechanical, and awareness is not assumed to begin at B3. The novelty at each boundary shows as what a receiver can receive, integrate and make consequential, which joins receiver compatibility (E.4), the identity coherer (E.4) and recursive T-C-R. The three acts do not correspond to Transmit, Carry and Receive. The shared grammar gives interoperability between domains its common form; why receivers on each side are compatible with what reaches them is explained by anticipatory coherence, not by the grammar. Neither explains the domains' novel capabilities. **Status:** RS working hypothesis (interpretive development, not a physical theory).
+
+**A theatre of stochasticity (Chapters 5 and 13).** In the author's phrase, creation is "a deterministically created theatre of stochasticity". God's creative acts determine capabilities and constraints, the theatre; within them actualisation is constrained-stochastic, and persons act. *Determined* here is not the determinism of E.10, in which a configuration admits exactly one successor. Ontological stochasticity is not moral freedom. The created order is purposefully constituted to accommodate genuine consequential choice, and its ultimate purpose, on the author's interpretation, is the possibility of a free and meaningful personal response to God through Christ (John 3:16-21). General revelation through creation (Romans 1:19-20) is distinct from, and ordered toward, particular revelation in Christ. **Status:** the author's theological interpretation. It settles no account of freedom or of divine foreknowledge.
+
+**Human anticipatory coherence (Chapter 12).** The author's proposition: reflective, morally accountable anticipatory coherence is distinctive of B3 and a finite, derivative expression of the image of God. It has six moments: conceive a future; understand the relations it requires; reason backwards to enabling conditions; establish capabilities and constraints; realise progressively; evaluate and refine (Luke 14:28-30; Exodus 31:1-5). It is not creation from nothing. Animal anticipation and planning are acknowledged (Proverbs 6:6-8; Jeremiah 8:7; observed food-caching and tool-saving). What is proposed as distinctive is anticipation held in concepts, accountable for its ends, communicable, and oriented to the coherence of the whole. Rudiments of some of these may be found in animals; accountability, being addressed by God and answerable for one's ends, is the mark not treated as a matter of degree. Three coherences are distinguished: *ontological* (the relational constitution of reality), *epistemological* (human recognition and recursive refinement of understanding) and *moral* (responsible orientation toward truth, goodness and right relationship). They are connected and not identical. Logical consistency is not moral goodness.
+
+**Fall and restoration (Chapters 14 and 15).** The Fall corrupts the orientation of B3 capabilities without removing them (Genesis 6:5, where "imagination" is *yetser*, from the root of *yatsar*; Genesis 9:6; Genesis 11:4-6). God's creative introductions at B2 and B3 and his realignment of primitive conditions after the Fall (E.10) rest on one principle: the primitive order is fixed for creatures, not for the Creator. Judgment is given "in hope" (Romans 8:20). Redemption fulfils the original comprehensive intention without erasing history (Ephesians 1:9-10; 2 Timothy 1:9; Matthew 25:34; 1 Peter 1:20). Resurrection inaugurates the fulfilment (1 Corinthians 15:20-23). The image is renewed in knowledge, righteousness and holiness (Colossians 3:10; Ephesians 4:24). Renewal is a creative act (Psalm 51:10), not the system repairing itself.
+
+**Trinitarian reflection (Chapter 18).** Three creative acts issue in one inseparable created reality. Its correspondence with the Triune Creator is offered as a suggestive theological reflection only. The structures differ: the divine Persons are coequal and coeternal, one in being; the domains are created, ordered and unequally dependent. Number proves nothing.
+
+**Open questions (added in revision 2.8; revised in 2.8.1).**
+
+- Whether B2 perception involves awareness, and of what kind (compare E.10: "whether other kinds of consciousness fit the architecture").
+- Whether the author's position on post-Fall animal mortality concerns the death of B2 creatures (*nephesh hayyah*) specifically. The fossil-record interface (E.10) remains open either way.
+- How the non-emergence premise is best set beside evolutionary accounts of the origin of animal and human capacities. Chapter 10 distinguishes five levels: observations, theoretical explanation, historical reconstruction, inference to sufficient mechanism, and ultimate interpretation. The disagreement lies at the last two and has not been settled empirically.
+- How God's comprehensive intention relates to the occurrence of the Fall. This is left to the traditions.
+
+*Subordinate research questions, not defects in the model:* which organisms express which parts of the B2 repertoire; how the repertoire differs from engineered control in machines.
+
+**Rejected or excluded.** Physical retrocausality. Any identification of B0 with T0. Any one-to-one dictionary mapping of *bara*, *asah* and *yatsar*. Any use of the formal model as evidence of discontinuity in nature. Any vital fluid, special substance or invented microphysics for creative introduction. Any single anatomical or behavioural characteristic, or any checklist, as the test of B2. Locomotion, sensing, complexity or size as its criterion. Any demand that the non-emergence premise wait on proof that no conceivable mechanism could realise B2. Any requirement to compute closures. Any correspondence between B1, B2, B3 and Transmit, Carry, Receive. Any claim that stochastic openness proves libertarian freedom. Any inference from the tidiness of the framework to divine design. Any argument for the Trinity from the number of creative acts. Any new ontological primitive added to make the diagram symmetrical.
+
+## E.12 Evidential symmetry, capability and the comparative audit (adopted in revision 2.8.2)
+
+Revision 2.8.2 adopts the entries below. Their source is the author's brief of 6 December 2026 (`prompts/v2.8.2-evidential-symmetry-brief.md`), which arose from the author's research discussion of 5–6 December 2026 and the optical investigation of 2 December 2026. The supplementary direction supplied with it (`prompts/v2.8.2-readability-direction.md`) removes every length budget from this revision. The research is recorded in `analysis/v2.8.2-research-record.md`, the audit in `analysis/v2.8.2-comparative-evidential-audit.md`, the integration in `analysis/v2.8.2-integration-record.md`, and the challenge in `analysis/v2.8.2-coherence-assessment.md`. Decisions left to the author are listed in `analysis/v2.8.2-author-decisions.md`.
+
+The occasion was a correction. In the collaborative discussion the author's non-emergence premise was at first held to a standard of evidential justification that was not being applied to the competing emergentist accounts. That asymmetry was recognised and corrected. The entries below make the correction part of the book's method, so that it binds the Relational Substrate as strictly as its rivals.
+
+**Empirical warrant and deductive proof (Chapter 2).** These are different achievements. *Deductive proof* establishes a conclusion within stated axioms, definitions and rules; it is the first of the four senses of proof (E.2, revision 2.8.1). *Empirical warrant* is observationally constrained knowledge. It can become extremely strong, strong enough for engineering, prediction and everyday reliance, without amounting to exhaustive ontological knowledge. A successful mathematical description of physical behaviour does not, by itself, establish the intrinsic ontology of what it describes. Not all physical processes are claimed to be stochastic, and not all scientific confidence can be expressed as a number. The book's account of proof as bounded warrant for admitting coherence factors (E.10) is unchanged.
+
+**Evidential symmetry (Chapters 2, 3 and 10).** Neither emergence nor non-emergence receives preferential ontological status merely because it belongs to a familiar scientific, philosophical or theological framework. Seven propositions are kept apart, because they have different kinds and strengths of warrant:
+
+1. observed organisational emergence;
+2. observed development and adaptation;
+3. inferred evolutionary and historical continuity;
+4. observed expression of a capability;
+5. the mechanism through which a capability operates;
+6. the origination of a capability;
+7. the ontological sufficiency of an earlier domain to originate a later capability.
+
+That B2 operates through B1 does not by itself establish that B1 originates B2. That B3 operates through B1 and B2 does not by itself establish that they originate B3. Conversely, failure to establish an origination mechanism does not establish that origination is impossible. The author's premise, that the distinct creative acts introduce capabilities not previously generable within created order, is theological in origin. It is not an argument from scientific ignorance, and the book does not present it as one. Any claim that the capabilities of later domains are wholly derivable from earlier ones receives equivalent scrutiny. Symmetry of scrutiny is not equality of weight: two accounts examined by the same standard may still differ greatly in plausibility, and the audit is how the difference is found.
+
+**Capability, conditions of expression, origination (Chapters 4, 10, 11 and 12).**
+
+- **Capability**: what a domain or entity is able to do.
+- **Conditions of expression**: the configurations, mechanisms and circumstances through which a capability becomes consequential.
+- **Origination**: how the capability first became available within created order.
+
+Chapter 10's three questions map onto these. *Operation* and *formation* are the two ways of explaining a capability's conditions of expression: how it is exercised through mechanisms, and how the configurations that exercise it come to be. *Origin* is origination. An explanation of the conditions of expression is not necessarily an explanation of origination. An observed developmental acquisition of a capability within an existing domain, such as a young bird learning to fly, is not necessarily the introduction of a new capability domain.
+
+**Suitability and sufficiency (Chapter 4).** An earlier domain may be comprehensively *suitable* to support later capabilities without being *sufficient* to originate them. This refines E.11's "sufficient to support, not sufficient to originate", using one word for each half. Suitability is what anticipatory coherence predicts. Sufficiency to originate is what the non-emergence premise denies. **Status:** working definitions; the denial is the author's premise (E.11).
+
+**Three descriptive tiers (Chapters 10, 11 and 12).** Evidence about a capability is sorted by the level it describes:
+
+- **Tier 1, component mechanisms**: individual physical, chemical, biological or neurological processes, such as molecular signalling, chemotaxis in a single cell, muscular action, neural activation and elastic energy storage;
+- **Tier 2, higher-order organisation**: the coordination of many components, including collective behaviour, feedback, self-organisation, multicellular development and functional integration. Genuine organisational emergence belongs here;
+- **Tier 3, whole-agent capability**: the consequential operation of an integrated agent as a whole, exercising a repertoire of mutually coordinated capabilities. At B2 this is macroscale integrated agency; at B3, embodied personal, relational, reflective and morally accountable agency.
+
+The tiers are levels of investigation. They are not further ontological domains and not further creative acts. Observations at different tiers are not interchangeable evidence for the origination of an integrated capability. Nor is a Tier 1 or Tier 2 observation dismissed because it does not by itself establish a whole transition; its cumulative significance is assessed.
+
+**The comparative evidential audit (Chapters 10, 11 and 12).** For each creative boundary, each account is set out in three columns: what is **observed** (measured or seen), what is **inferred** from the observations, and what is **assumed** (the further ontological, theological or philosophical commitments the account requires). Rows follow the three tiers, and historical evidence (fossil, genetic, developmental, comparative-anatomical) has its own row, as evidence for historical continuity. The observed column is identical for every account. Evidence is not allocated selectively to the ontology it favours. The audit for B1→B2 and B2→B3 is in `analysis/v2.8.2-comparative-evidential-audit.md`, and Chapters 11 and 12 summarise it. Its purpose is to expose explanatory debts, not to conceal them. The author's guiding observation: "A claim that survives being placed alongside uncomfortable evidence is worth more than one that only survives being kept away from it."
+
+**Four kinds of absence (Chapters 2 and 18).**
+
+1. an observation **not yet made**;
+2. an observation **actively sought but not obtained**;
+3. an observation that a hypothesis would lead us **reasonably to expect** under specified investigative conditions;
+4. an observation that existing methods **cannot adequately access**.
+
+The absence of an expected observation may legitimately bear on comparative plausibility when the expectation, genuine investigative access and the sensitivity of detection are all sufficiently warranted. Absence is not automatically evidence of impossibility. Technological advance does not by itself guarantee that a historical or ontological transition should already have been reproduced. The author's observation concerns the correspondence between Scripture's distinction of creative acts and the apparent persistence of major capability discontinuities in observational knowledge. It is admitted as a *candidate coherence factor* (E.10), with a weight the audit's absence analysis sets. It is not admitted as evidence of discontinuity. **Status:** methodological principle (the four kinds); candidate coherence factor (the correspondence), conditional on the expectation question recorded as open below.
+
+**A fully costed ontology (Chapters 3 and 10).** Every competing account declares: its foundational commitments; its observational support; its inferential dependencies; its explanatory achievements; its unresolved questions; its additional ontological assumptions; and what would materially weaken its comparative plausibility. The accounts examined include physicalist emergence, non-reductive physicalism, powers ontologies, field-first ontologies, theological accounts that permit natural emergence, and the author's. Accepting evolutionary mechanisms is not metaphysical naturalism, and the two are never run together. Chapter 3's comparison of Propositions A, B and C, which concerns what physical reality is founded on, is a different question from cross-domain capability emergence, and the two comparisons are kept apart.
+
+**T-C-R across the domains, with the functional modes (Chapter 7).** Propagation, retention and transduction (E.4) recur at each domain. In B1 they appear as optical storage, physical propagation, material memory and signal conversion. In B2 they appear as sensory transduction, biological memory, integrated perception and adaptive action. In B3 they appear as the retention of meaning, communication, reflective interpretation and personal relationship. Four relations are kept apart (E.10): structural analogy, representation, causal connection and ontological identity. A common relational grammar does not make physical information, biological perception, conscious understanding and spiritual reality one kind of thing. Neither T-C-R nor its modes explains the origination of B2 or B3. **Status:** RS working hypothesis (interpretive development).
+
+**Open questions (added in revision 2.8.2).**
+
+- Whether laboratory origination of substantial organisational novelty (Tier 2; for example macroscopic multicellularity evolved under selection) should alter the comparative estimate of how far B1 reaches toward the B2 repertoire.
+- What expectation, if any, a sufficiency hypothesis generates for laboratory or field observation of the origination of integrated agency, given the timescales and population sizes involved. The weight of the absence-based coherence factor depends on the answer.
+- How engineered autonomous systems bear on the B2 criteria, given that they are designed and introduced by persons.
+- How a creative act is best represented in the admissibility/reachability distinction (E.11; carried forward).
+
+**Rejected or excluded.** Any use of the audit to manufacture proof for the author's ontology. Any claim that continued non-observation demonstrates impossibility. Any numerical probability for cross-domain origination, for or against. Any claim that the optical experiments show information existing without embodiment, the survival of an original material individual, or the unique necessity of the Relational Substrate. Any new substrate operation for retention or transduction. Any compulsory multi-stage pipeline in place of T-C-R. Any definition of B2 as whatever B1 cannot produce, or of B3 as whatever animals cannot do. Any reduction of personhood to the observable performance of capabilities.
+
+## E.13 Divine ontological intent, representation across the orders, and the living model (recorded in revision 2.9)
+
+Revision 2.9 is the first revision written under the author's **living publication policy** (19 December 2026). The book is a living representation of the current understanding. It includes the substantive current model, including hypotheses, contested readings, open questions and rejected readings as rejected. The author's direction that material be represented in the model authorises its publication. Publication does not change its epistemic status or supply evidence for it.
+
+The sources are the author's directions of 9 December (foundation; B1 light; temporal order), 10 December (truth and accessible reality), 12 December (limits of creaturely inquiry) and 19 December (divine ontological intent; cross-ontological representation; darkness), in `meta/iomr-inputs/rs/`. All are assistant-prepared syntheses of voice discussions that the author confirmed, not transcripts. They are recorded in the project's IOMR model. The reconciled view (504 operations) was validated through the SCL service on a disposable copy of the model and found structurally valid; that result concerns model structure, not the author's authority to publish his own work. The exact revisions and the traceability of every record to this book are in `analysis/v2.9-model-to-manuscript-register.md`. Revision 2.9.1 refines these entries following the author's own written direction of 19 December 2026 after reviewing revision 2.9; where an entry below was refined, it says so, and E.14 records what changed and keeps the superseded 2.9 readings as history.
+
+**Status and publication authority (Chapter 2).** Each entry keeps its *status* from the vocabulary of E.2: what kind of claim it is and what limits belong to it. Author direction into the model supplies publication authority. It does not turn a hypothesis into a constraint, an inference into a quotation from Scripture, or an open question into a conclusion. Superseded material remains history rather than current teaching. The authority of Scripture does not depend on the status of an interpretation.
+
+### Divine ontological intent (Chapter 16)
+
+**The stated purpose.** Romans 8:29 states that those God foreknew he "did predestinate to be conformed to the image of his Son, that he might be the firstborn among many brethren". The purpose and its outcome are explicit in the text. How predestination operates, and whether every path to the outcome is determined, is a separate question that the purpose does not settle and the book does not decide. **Status:** scriptural/theological constraint (the purpose); open question (the mechanism).
+
+**A connected framework.** The original image of God (Genesis 1:26–27), the corruption of the orientation of B3 capability in the Fall without its removal (E.11), Christ as "the image of the invisible God" (Colossians 1:15), spiritual birth (John 3:3–6), progressive transformation (2 Corinthians 3:18; Colossians 3:10; Ephesians 4:24), and glorification (Romans 8:30; 1 John 3:2; Philippians 3:20–21) form one purpose of God for the person, not a self-repair of created order. Restoration of the intended humanity and the further realities of adoption, new creation and union with Christ are related and not yet identified with each other. Creatures are not divinised: the Creator–creature distinction holds through glorification. **Status:** scriptural/theological constraint (inference).
+
+**Christ as embodied revelation.** The Incarnation is the embodied revelation of God and of sinless humanity, in one who is truly human and fully divine. Christ is the exemplar of conformity and, through the work of God, its means. His whole earthly life, including years Scripture does not narrate, belongs to that revelation, distinct from and inseparable from his death and resurrection. Scripture establishes his supernatural conception, not its biological mechanism, and does not state the exact length of his earthly life. **Status:** scriptural/theological constraint (inference).
+
+**Ontological healing.** *Working definition:* the progressive transformation of the person, by God, toward conformity to Christ. It concerns the whole embodied person. Emotional, relational, cognitive and bodily consequences are possible, because the whole person is transformed, but no empirical generalisation about them is asserted (refined in 2.9.1), it is not a promise of physical healing in mortal life, and it identifies no biological, nervous-system or substrate mechanism. Spiritual reality is ontological, not a figure of speech, and it is not a configuration of the substrate. **Status:** working definition.
+
+**Six proposed principles.** Each keeps its own status and limit.
+
+| Principle | Status | Principal anchor | Limit |
+| --- | --- | --- | --- |
+| 1. Ontological relational influence: influence arises not only from intention and accomplishment but from the quality and coherence of being as encountered | Ontological inference (theological) | 1 Peter 3:1–2; 1 Thessalonians 1:5 | Ordinary human influence is not extrapolated into a quantified supernatural mechanism |
+| 2. Ontological recognition: encounter with greater coherence may elicit recognition of its truth, beauty and ontological correctness through retained created constitution (conscience, image), possibly before any teaching (refined in 2.9.1) | RS working hypothesis (theological, not a substrate claim) | 2 Corinthians 4:2; Romans 2:14–15 | Recognition is not acceptance. Light can expose and provoke refusal (John 3:19–20), and minds can be blinded (2 Corinthians 4:4). The Spirit's conviction (John 16:8) is distinct |
+| 3. Transformative conformity: conformity concerns the transformation of the person by God, not only the imitation of behaviour | Scriptural/theological constraint (inference) | 2 Corinthians 3:18; Romans 12:2; Galatians 4:19 | God's work in a person and that person's embodied life are distinct but consequentially connected (E.10) |
+| 4. Ontological propagation: transformation may increase a person's capacity to manifest truth, affecting the setting in which others meet it | RS working hypothesis (theological) | 2 Corinthians 2:14–16; 1 Corinthians 3:6–7 | No automatic transmission of regeneration, divinity or salvation |
+| 5. Embodied corroboration: transformed existence can make the consequences of scriptural truth visible without deliberate speech | Ontological inference (theological) | 2 Corinthians 3:2–3; Titus 2:10 | Scripture's authority does not depend on anyone's witness; experience and coherence do not prove it |
+| 6. Ontological foundation of witness (refined in 2.9.1): the manifestation of the life of Christ in a person is itself a substantive ontological witness, independently of deliberate speech, potentially consequential through encounter and recognition before any proclamation; it also grounds the integrity and credibility of proclamation and works; persons and churches shine as light | Ontological inference (theological; the author's stated position) | 1 Peter 3:1–2; Matthew 5:14–16; 2 Corinthians 4:10–11; John 17:20–23; 1 Thessalonians 1:5 | Seven processes are distinguished and complementary: ontological transformation, embodied manifestation, relational encounter, ontological recognition, verbal proclamation, faith through hearing (Romans 10:17) and regeneration by God. Recognition is not saving faith or acceptance. No dissonance with Romans 10:17 (the author; the 2.9 reading is superseded, E.14). Spiritual birth remains God's work. The church's present witness is not the future renewal of creation |
+
+**The river and its banks.** Scripture gives authoritative direction and boundaries; the Spirit-led transformation of life within them corroborates the course in lived experience. **Status:** bounded metaphor (the banks are not made by the river).
+
+**Malachi 4:2.** The promise of healing "in his wings" and of going forth "as calves of the stall" invites inquiry into healing and flourishing within the conditions creatures live in. The English association of "Sun" and "Son" is not a Hebrew lexical equivalence, and animals' freedom from human moral corruption is not a guarantee of their health. **Status:** open question.
+
+### Transformative endurance: from tribulation to hope (Chapter 16)
+
+**The textual sequence.** Romans 5:3–5 names a sequence for "we", the justified (5:1): tribulation works patience (steadfast endurance), patience experience (tested and proven character), experience hope; and hope "maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost". Hope is already present in 5:2, so the sequence proves and deepens hope rather than producing it from nothing. Its ground is God's love given, not the endurance. Six things are kept apart (refined in 2.9.1): hope already held through faith; the circumstances in which it is tested; steadfast endurance through them; tested character; the subsequent development of hope; and divine love as the ground of hope's not putting to shame. **Status:** scriptural/theological constraint (the sequence and its ground).
+
+**Consolidation and expansion of hope (added in 2.9.1).** *Consolidation*: when comparable pressures recur, previous experience of enduring them in faith may strengthen and substantiate hope, so that the person meets the later circumstance with a different experiential constitution and a more stable expectation of God's faithfulness (1 Samuel 17:37; 2 Corinthians 1:8–10). *Expansion*: transformative experience may extend the range of circumstances a person can face in faith (Philippians 4:11–13; 2 Timothy 2:3). Growth extends capacity; consolidation establishes and integrates it; repeated experience may consolidate and qualitatively new experience may expand. Neither is mechanically guaranteed by suffering or a universal psychological law, and the growth of hope in the person is distinct from the fulfilment of what is hoped for. **Status:** RS working hypotheses (theological, not substrate claims).
+
+**Endurance and capacity to receive.** Ontological growth through transformative endurance may increase a person's capacity to receive, appreciate and faithfully respond to God's blessings, with joy and thanksgiving rather than entitlement. Scripture states sequences in promissory scope (Hebrews 10:36; James 1:12; Hebrews 12:10–11), and 2 Timothy 2:3 frames endurance as formed capacity (restored in 2.9.1). "Capacity to receive" is the hypothesis's own wording. It is not earning, meriting or causing God's gifts (James 1:17; Romans 6:23). **Status:** RS working hypothesis (theological).
+
+**Rejected.** That suffering is good in itself, required in every case, or an automatic means of transformation. That God's gifts are payment for pain. That anyone has a duty to remain in abusive or dangerous circumstances. Trial, tribulation, discipline, persecution, everyday pressure and avoidable harm are kept distinct.
+
+### Representation across the orders (Chapters 1 and 17)
+
+**The relations, refined.** E.10 kept four relations apart. Revision 2.9 refines them, without removing any:
+
+1. **Linguistic metaphor**: one thing described in terms of another. Its direction is from the familiar to the less familiar.
+2. **Structural analogy**: a likeness of relations across kinds, without identity.
+3. **Typology**: a textually warranted anticipation and fulfilment.
+4. **Designed representation**: a created form constituted so as to show something of another reality. It has a direction (from what is represented to what represents it) and needs evidence of design. Two strengths are kept apart: the *general* disclosure of God and his purpose by created order (E.10, the author's premise; Romans 1:20) and a *specific* designed pattern (Hebrews 8:5, the tabernacle).
+5. **Causal or consequential connection**: influence or dependency, not mere resemblance.
+6. **Ontological identity**: rejected across categories.
+
+Structural correspondence never establishes identity or a common mechanism. **Status:** ontological inference.
+
+**The heavenly referent (added in 2.9.1).** Not every biblical "heaven" names the same referent. Six are kept apart: the visible heavens; the created physical cosmos; the non-manifest foundation of physical creation (created, not spiritual); heavenly things, including the created heavenly realm and its hosts; the third heaven of 2 Corinthians 12:2–4 (also "paradise"), which the author's developing framework reads as God's heavenly dwelling; and God's own nature and presence, which no heaven contains (1 Kings 8:27). The substrate is never identified with the heavenly order, and God is not confined to a place. **Status:** working definition (the distinctions); interpretation under investigation (the third heaven as God's dwelling; supported by "paradise" and Hebrews 9:24's "heaven itself… in the presence of God", not explicit).
+
+**A research programme (added in 2.9.1).** Light and the tabernacle may be examples of a wider relationship between realities within physical creation and prior heavenly realities. This is investigated case by case, as a programme and not a universal assertion: for each candidate, its direction, nature, purpose, warrant and precise heavenly referent. Scripture-warranted candidates include the manna and "the true bread from heaven" (John 6:32) and marriage (Ephesians 5:31–32). Scripture may use an earthly phenomenon to communicate a heavenly reality precisely because the phenomenon was constituted to correspond to it; that ontological hypothesis stays distinct from the ordinary linguistic direction of metaphor. **Status:** RS working hypothesis.
+
+**Two directions.** The *linguistic* direction (familiar physical light used to explain spiritual illumination) and a candidate *ontological* direction (a reality prior in being and purpose represented by created light) are distinct, and may coexist. One does not entail the other. The assessment for this revision adds a consequence. If God made human understanding in view of the realities it was to grasp (anticipatory coherence, E.11), the two directions coincide, and so language alone cannot tell designed representation from rich metaphor. Its warrant must come from explicit texts and the premise. **Status:** RS working hypothesis (the ontological direction); ontological inference (the consequence).
+
+**2 Corinthians 4:6.** The verse explicitly sets God's command that light shine out of darkness beside his shining in hearts "to give the light of the knowledge of the glory of God in the face of Jesus Christ". The verse states the correspondence; it does not itself state that the correspondence is designed representation or which way being runs (refined in 2.9.1). **Status:** scriptural/theological constraint (the correspondence is in the text); open question (its nature).
+
+**Physical light as designed representation.** Created light may be deliberately constituted to represent something of a reality prior to it, God making himself known. The general premise of E.10 makes this a reasoned candidate. It is not entailed, and no shared mechanism is implied. A possible discriminator is whether Scripture consistently calls the prior reality "true" (*alēthinos*). Revision 2.9.1 qualifies it: Hebrews 8:2, 9:24 and John 6:32 fit the pattern, but John 1:9's "true Light" is contrasted with John the Baptist (1:8), not with created light, and in 1 Thessalonians 1:9 "true" means genuine as against false. The adjective does not reliably mark ontological priority. Ed's first examination of the Greek reaches the same limit (E.15). **Status:** RS working hypothesis.
+
+**Hebrews 8:5 and Ezekiel.** Hebrews 8:5 is explicit precedent for a specific heavenly pattern directing one earthly structure. It is not proof of universal design, and the inference from it to all creation is rejected as a change of scope. Ezekiel 1:26–28, 10:1 and 43:2 report real visionary encounters through layered likeness ("the appearance of the likeness of the glory of the LORD"); figurative or visionary language can communicate genuine reality. The identification of the figure with Christ is an interpretation, not explicit in every passage. **Status:** scriptural/theological constraint (the texts); rejected (the generalisation).
+
+### Light, darkness and manifestation (Chapters 1, 6, 14 and 17)
+
+**B1 light: capability and manifestation.** The physical capability for light belongs to B1, introduced in Genesis 1:1. Genesis 1:3 describes its manifestation, not a further introduction of physical capability, and no *bara* stands between them. This is the author's interpretation within the three-act reading, not an entailment of the Hebrew. The manifestation *of light itself* is distinct from the manifestation *of other realities through light* (refined in 2.9.1). How God brought light into manifestation is open. No energy injection, source, energy budget or physical process is adopted, and the lightbulb illustration is not a proposal. **Status:** scriptural/theological constraint (the author's interpretation); open question (the mechanism).
+
+**Darkness: seven concepts, kept apart (refined in 2.9.1).** The levels (physical, epistemic, moral, and divine hiddenness or covering) are not merged. Revision 2.9 listed six candidates and, in doing so, folded the author's hypothesis of an underlying non-manifest state into the reading of darkness as a condition of the manifest world. The author's direction restores it. The seven concepts are not necessarily mutually exclusive, and none is conflated with another.
+
+| # | Concept | Status | Assessment |
+| --- | --- | --- | --- |
+| 1 | **Optical absence**: the observable absence or insufficiency of illumination | Empirical observation (physical level) | Ed: חשך, "obscurity, where there is too little light to see by". As an account of what the *text* says of darkness, "nothing but a lack" goes too far, since darkness is divided, named, and given a place and a border. Its observational adequacy does not settle the deeper concepts either way |
+| 2 | **A definite condition of created order**: darkness, at least in Genesis 1:2, as a real, nameable, bounded condition of the manifest created world | Ontological inference (Chapter 1, 2.8.2) | The text treats darkness as real, nameable and bounded, and the LORD is its creator (Isaiah 45:7). Being named and bounded does not by itself separate a definite state from a condition of a region; further mapping of the grounds was requested on 9 December |
+| 3 | **A definite underlying non-manifest relational state**: physical darkness may correspond to a particular relational state on the invisible side of the manifestation interface, of which darkness is the manifestation or perceptible consequence | RS working hypothesis (the author's) | Distinct from 1 (what is observed), 2 (a condition of the manifest world), 4 (an entity), 5 (a possible characteristic of this state) and 6 (a cross-category structure). No text locates darkness in the substrate; Job 38:19–20, Genesis 1:2–5, Isaiah 45:7 and Hebrews 11:3 motivate the inquiry. Observational equivalence with 1 would not establish ontological equivalence (below). Open question for precision: for which receiver darkness is the manifestation, since physical darkness is relative to a receiver's band |
+| 4 | **A possible ontological entity** | Open question | No textual anchor found. Grammatical agency is not entity: God sends famine as he sends darkness (Psalm 105:16, 28). If an entity, it is created, never co-eternal (Appendix A) |
+| 5 | **Rest or inactivity as a possible characteristic or mechanism of the state in 3** | Mechanism candidate (not relied on) | The hypothesis is that a particular underlying state, possibly characterised by rest, has darkness as its perceptible consequence. It does not propose that all substrate activity ceases where it is dark, that dark environments contain no physical activity, or merely that a conventional light-bearing mode is unexcited. It is unresolved, not rejected: the 2.9 verdict ("conflicts with physics") applied only to a reading the author did not propose (E.14) |
+| 6 | **Non-manifestation as a possible recurring structural relationship across categories** | RS working hypothesis (structural correspondence; not identity or mechanism) | Promising but provisional, and not asserted to hold necessarily at every level. It accommodates God's covering (Psalm 18:11; 1 Kings 8:12), moral concealment on the text's own terms (John 3:20–21), and Job's limits of access. Exodus 10:21 is the hardest case |
+| 7 | **The manifestation interface** between the manifest and non-manifest aspects of created physical reality | RS working hypothesis (conceptual); open question (architecture) | "Non-manifest" names different things, the created basis of physical order on one side and God or heavenly things on the other, and must always say which |
+
+**Equivalence, discrimination and access (added in 2.9.1).** Observational equivalence (the same observations), ontological equivalence (the same reality) and mechanistic equivalence (the same mechanism) are distinct, and so are the ability to discriminate between competing accounts and the ability to access an underlying ontology directly. Observational equivalence does not establish ontological equivalence. The absence of direct empirical discrimination justifies neither the adoption nor the rejection of an ontological hypothesis; an inferred ontology may acquire warrant through coherence, constraining relationships, indirect consequences and scriptural revelation without direct experimental access. Whether some aspects of the non-manifest order are intrinsically inaccessible to creatures is a possibility to investigate, not an established boundary, and an unresolved question is not converted into a negative verdict because its mechanism cannot presently be demonstrated. **Status:** methodological principle.
+
+**Darkness and evil.** Darkness is not evil as such. God makes darkness his secret place (Psalm 18:11) and gives the night to the beasts of the forest (Psalm 104:20). Psalm 18:11 and 1 John 1:5 ("in him is no darkness at all") are not contradictory even before senses or categories are distinguished, since darkness *around* God and darkness *in* God are different relations; distinguishing the moral sense of 1 John adds clarity (refined in 2.9.1). God's presence within darkness does not exclude the physical absence of illumination. **Status:** scriptural/theological constraint.
+
+**Divine covering as attenuation (added in 2.9.1).** An open hypothesis: the darkness associated with divine covering (Exodus 20:21; Psalm 18:11; 1 Kings 8:12) might represent an attenuation, withholding or limitation, perhaps extreme, of the manifestation of divine glory to creaturely perception. Six things are distinguished: divine reality itself; divine glory as manifested; the capacity of a creature to receive that manifestation; deliberate divine concealment or limitation of manifestation; physical darkness; moral darkness. Scripture explicitly records God limiting the manifestation of his glory for a creature's sake (Exodus 33:20–23) and the attenuation of reflected glory by Moses' veil (Exodus 34:29–35; 2 Corinthians 3:13). On this hypothesis, the "light which no man can approach unto" (1 Timothy 6:16) and the "thick darkness" in which God dwells (1 Kings 8:12) describe the same God as he is and as he is met by creatures. That the darkness of Psalm 18:11 belongs to the pattern of Exodus 33 is an inference. It is never a diminution of God's intrinsic glory or nature, and its mechanism, magnitude and constitution are not established. **Status:** RS working hypothesis (theological; not a substrate claim).
+
+### Truth, inquiry and its limits (Chapters 2 and 18)
+
+- *Truth*: the totality of what is true, including what creatures cannot reach. *Reality* (in this inquiry): the domain of truth creatures can encounter in some way, through experience, awareness and revelation; not only what is known or measurable. *Understanding*: our evolving and incomplete grasp of that reality. *Coherence*: the governing discipline by which understanding is pursued and refined, not a guarantee of truth. Truth governs the purpose of inquiry; coherence governs its pursuit. **Status:** working definitions (contextual, not imposed on other uses).
+- Some aspects of truth are accessible to creatures and some are beyond their capacity to encounter. What is currently inaccessible differs from what is intrinsically so. **Status:** scriptural/theological constraint (the author's metaphysical premise).
+- Scripture affirms limits to creaturely knowledge, and inquiry may help to locate them. Identifying a limit is a legitimate result of inquiry. B1 is the primary candidate region of concern, not an established cut-off, and perhaps a grey zone. **Status:** scriptural/theological constraint (that limits exist); open question (where and what they are).
+- Coherence factors are first-class constraints. *Commitment without entrenchment*: inhabit the adopted constraints wholeheartedly and develop them; stay open to refinement; expose dissonance; apply the same scrutiny to every domain. No numerical confidence or importance scores. **Status:** methodological principle.
+- Four characteristics of maturing understanding: *constraining power*, *resilience*, *adaptability*, *discriminating power*. **Status:** methodological principle (working framework, not scores).
+
+### Succession and measured time (Chapter 6)
+
+Succession is not originated by B1. Genesis 1:1 establishes the physical order and does not specify the onset of physical temporality. The first day (Genesis 1:3–5) expresses the day–night sequence; the fourth (Genesis 1:14–19) appoints the lights for signs, seasons, days and years. Measurable time is a divine provision for finite agency, and an instance of anticipatory coherence: the lights are appointed before humanity is made. Divine and angelic activity may have succession without physical clocks. The mechanism of the first days, the onset of physical cadence, any pre-B1 metric and the chronology of the angelic rebellion are unspecified. **Status:** scriptural/theological constraint and ontological inference (the author's interpretation; refines E.10).
+
+### Historical inquiry records (Appendix B)
+
+These record positions the author stated in earlier research conversations (November and December 2026), with their status in the model. They are history and context; where a later decision differs, the later decision governs. Constraints primarily organise creation, and stochasticity operates within them (author-stated; consistent with E.11). Stochastic processes are nested and coupled across physics, chemistry, organisms and ecosystems (working hypothesis). Whether deterministic and tightly bounded stochastic processes differ fundamentally (open). The boundary between direct divine sustenance and what emerges within sustained order (open). Moral agency is not a stochastic domain (author-stated; E.11). Creaturely restorative responsibility is distinct from moral responsibility and from divine restoration (inference). God is not dependent on chance and may establish or redefine boundaries to reach intended outcomes (author-stated). Divine assessment of creation ("it was good") does not imply discovery or lack of foreknowledge (inference). Rapid fossilisation under particular conditions is pertinent but cannot by itself establish the geological chronology (inference; E.10's open interface). Earlier language of physical impossibility and the later admissibility-versus-reachability question are kept distinguishable (recorded dissonance).
+
+### Independent evidence: Ed
+
+Ed is an independent, Scripture-first research instrument. Its findings constrain this book; the book does not constrain them, and agreement with the book is never a measure of Ed's fidelity. Revision 2.9.1 proposes extending Ed's mandate (E.14), without making Ed dependent on the RS framework. This revision relies on Ed's completed Hebrew cases: light and darkness (אור, חשך and the lesser darkness words), רע, לב, and breath, spirit and life. The NT Greek and Septuagint study of light and darkness, the transformation network, Romans 5 and the typing of cross-domain relations (Ed's mandate of 19 December, Work A and B) have not been done. Every claim that depends on them is held as a question or hypothesis.
+
+### Open questions added in revision 2.9
+
+- How restoration of the original image, regeneration, adoption, new creation and glorification differ and relate.
+- The grounds and limits of recognition through retained created constitution.
+- Which parts of the Romans 5 sequence, and of its proposed links to reception and joy, are explicit, contextual or inferred.
+- What distinguishes designed representation from metaphor, structural likeness, typology and causal connection in a given case, and whether Scripture's "true/figure" language marks the direction.
+- Whether darkness can be distinguished as entity, condition, optical absence, rest or non-manifestation; what would distinguish an inaccessible underlying condition from ordinary optical absence. (Refined in 2.9.1 into two questions; see E.14.)
+- What a manifestation interface is, if anything, and where creaturely access ends.
+- The significance of Christ's whole earthly life, without speculative physiology or undocumented detail.
+- ~~In what sense manifestation of Christ is "foundational" to witness, given Romans 10:17.~~ Answered by the author in revision 2.9.1: witness from being and faith through hearing are complementary processes, not rival explanations, and there is no dissonance (E.13, principle 6; E.14).
+- How canonical and pending model records are reconciled into one status-aware manuscript view (the SCL governance barrier below).
+- *Carried from the model's earlier review questions:* the intended scope of "actualisation is fundamentally stochastic" (E.2). E.12 already says that not all physical processes are claimed to be stochastic; which ones are, and whether the claim concerns every actualisation or the foundational level only, is open.
+
+**Governance barriers recorded.** The live project model cannot yet validate any proposal: its semantic projection is missing (SCL #103), and its legacy view pins are refused by the reviewed service. Candidate inputs were therefore validated on a disposable copy, with the disclosed repair the service itself plans. Six reconciliation amendments were needed and are recorded separately: one empty question field, four citation anchors, and one inferred link of the coverage requirement to the book's tracing interaction.
+
+**Rejected or excluded.** Any claim that darkness is a material substance, that the optical absence of light reveals hidden structure, or that Job 38:19–20 locates darkness in the substrate. Any assertion of a subatomic scale, substrate rest mechanism or physical mechanism for darkness. Any equation of all darkness with evil. Any inference of identity or common mechanism from correspondence. Any reading of Hebrews 8:5 as proof of universal design. Any divinisation of creatures. Any promise of physical healing, any physiology of the Incarnation, any account of undocumented years. Any treatment of witness as transmitting regeneration. Any reversal of Romans 5:5's ground.
+
+**Revision triggers.** Ed's Greek results on φῶς, σκότος, ἀληθινός and their Septuagint correspondences (they may strengthen or remove the "true/figure" discriminator, already qualified in 2.9.1); Ed's typing of relations; further author correction or development of the twenty 19 December propositions; and resolution of the SCL projection barrier, which would allow live structural validation of the current model view.
+
+## E.14 The author's refinement (recorded in revision 2.9.1)
+
+After reviewing revision 2.9, the author gave a written direction on 19 December 2026 (`meta/iomr-inputs/rs/author-ontological-refinement-2026-12-19.md`, reproduced verbatim). Unlike the earlier directions, it is the author's own text, not an assistant's synthesis of a discussion. The author accepted the general direction, structure and development of revision 2.9, and asked for greater semantic precision, ontological depth and fidelity at nine points. The model view was refined first (`meta/iomr-inputs/rs/cbo291-author-refinement-candidate-input.json`: 13 revisions of existing records, keeping their identities and earlier evidence; 12 new records; 17 relationships; 7 questions). The reconciled view (554 operations) was validated through the SCL service on the same disposable copy as in revision 2.9: structurally valid, no findings. The reasoning is in `analysis/v2.9.1-coherence-reassessment.md`. The traceability of every record to this book is in `analysis/v2.9.1-model-to-manuscript-register.md`, which also checks, for the 25 records revised or added in 2.9.1 and only for those, that the words carrying the meaning are present where the link points. (E.15 states the limits of this more exactly.)
+
+**What changed, and why.** Each change below corrects how revision 2.9 represented the author's meaning, or adds what the author newly directed. The superseded 2.9 readings are kept here as history; they are not current.
+
+| Point | Revision 2.9 (superseded) | Revision 2.9.1 (current) | Kind of change |
+| --- | --- | --- | --- |
+| Witness from being (principle 6) | "Foundation" read only as the ground of the integrity and credibility of proclamation; a dissonance with Romans 10:17 recorded | The manifestation of Christ's life is itself a substantive ontological witness, potentially consequential through encounter and recognition before proclamation, and *also* the ground of credibility. Seven processes distinguished; no dissonance with Romans 10:17 | The author's stated position; 2.9 misread the principle as a claim about how faith arises |
+| Darkness as an underlying non-manifest state | Folded into "a definite condition of created order" | Concept 3 of seven, a hypothesis in its own right | Restores the meaning of the model record `proposition-rs-darkness-hidden-state`, which 2.9 had attenuated |
+| Rest at substrate depth | "Strong form conflicts with physics; weak form adds nothing" | A possible characteristic or mechanism of the state in concept 3; unresolved, not rejected | 2.9 tested a reading the author did not propose |
+| Darkness around God | Covering "cannot be about absence"; Psalm 18:11 and 1 John 1:5 conflict "only if darkness has one sense" | Presence does not exclude physical absence of light; the verses are not contradictory even before senses are distinguished | Two corrections of reasoning |
+| Divine covering | Covering read as non-manifestation in its purest form | Also an open hypothesis of attenuation of manifested glory to creaturely perception; six distinctions | New, the author's exploratory question |
+| Hope | Sequence and ground; capacity to receive as a hypothesis | Six elements of the sequence distinguished; consolidation and expansion of hope proposed; capacity to receive developed; 2 Timothy 2:3 restored | New, the author's direction |
+| Representation | Six relations; light as the case in question | A research programme beyond light and the tabernacle; precise heavenly referents, including the third heaven; *alēthinos* qualified (John 1:9) | New direction; new evidence |
+| Precision | Genesis 1:3 and manifestation through light run together in places; healing consequences stated as "often"; the paper said not to survive | Distinguished; no empirical generalisation; "a verbatim copy has not been located" | Corrections |
+
+**Open questions added in revision 2.9.1.**
+
+- How the seven darkness concepts bear on one another, and which combinations are coherent.
+- If an underlying relational state were observationally equivalent to optical absence, what indirect consequences, constraining relationships or scriptural warrant could bear on it.
+- Whether divine covering represents an attenuation, withholding or limitation of manifested glory, and how it relates to the creature's capacity to receive.
+- How the growth (expansion) and consolidation of hope are related, and how they bear on capacity to receive, joy, thanksgiving and embodied witness.
+- Which biblical uses of "heaven" denote which referents, and what the third heaven means for the heavenly referent of designed representation.
+- Which material realities beyond light and the tabernacle Scripture warrants as designed representations, and whether *alēthinos* marks ontological priority.
+- Whether Ed's cross-domain mandate should extend to these questions (below).
+
+**Ed.** The author asks that Ed's cross-domain correspondence mandate extend to: the growth and consolidation of hope; transformative capacity to receive; divine covering and the attenuation of manifestation; heavenly referents and the third heaven; designed representation across categories; and the semantics of relationships between biblical referents. Ed remains independent of the RS framework, and must keep apart what Scripture explicitly states, lexical interpretation, theological inference and ontological hypothesis. The extension is recorded as a routing question in the RS model and as an addendum to the mandate in Ed's own repository (`research/mandates/cross-domain-correspondence-2026-12-19-addendum-2026-12-19.md`, Ed revision f361342): questions A5 to A9 and a relationship-semantics acceptance, B8. None of that work has been done yet. The living book does not wait for Ed: propositions that depend on the work keep their present status until it is done.
+
+**Rejected or excluded, in addition to E.13.** Any claim that recognition is saving faith, or that witness from being replaces proclamation. Any treatment of the attenuation hypothesis as a diminution of God's glory or as an established mechanism or magnitude. Any universal psychological law of hope, or any claim that suffering mechanically produces growth. Any identification of the substrate, or of the non-manifest foundation of physical order, with heaven, spiritual creatures or God. Any claim that God is confined to a place. Any reading of "true" as always marking ontological priority.
+
+## E.15 Corrections after a review of the whole book (recorded in revision 2.9.2)
+
+A review of the complete manuscript, the model and the register was accepted on 19 December 2026 (`analysis/v2.9.1-comprehensive-review-findings.md`). It found the structure of the book sound and asked for five corrections. The exact changes, commands and results are in `analysis/v2.9.2-revision-record.md`.
+
+**The word *spiritual* (Chapters 1, 3, 10, 16, 17 and 18).** Earlier revisions used *spiritual order* and *spiritual and moral order* for several different things. Read naturally, some sentences placed heaven, spiritual creatures and even souls outside creation, which the book denies elsewhere. Five senses are now kept apart.
+
+| Sense | Created? | How the book speaks of it |
+| --- | --- | --- |
+| 1. God's own being | No | Prior in being to everything else; not a category within creation |
+| 2. Moral truth and purpose | Grounded in God; neither a creature nor a realm beside him | Prior in purpose to the material creation |
+| 3. The heavenly realm | Yes (Nehemiah 9:6) | Not physical creation, and not the basis of it |
+| 4. Spiritual creatures and human persons, soul as well as body | Yes | Not configurations of the substrate |
+| 5. God's own work in persons, as in new birth | The act is God's; the person is a creature | Real, and not a process of the substrate |
+
+What the author's premise claimed for "the spiritual and moral order" is kept for the first two senses only. **Status:** working definition (the five senses); scriptural/theological constraint (that heaven, spiritual creatures and souls are created).
+
+**Untested goodness (Chapter 15).** The book no longer says that innocence which has never been tested is "unowned". That could suggest that the first human goodness was not personal, willing or embodied. It was. It had not yet been proven under trial or reaffirmed against opposition. Evil remains unnecessary to mature goodness, and what restoration gains does not make the wound good.
+
+**What the model register does and does not show.** Every current record and relationship of the project's model has a recorded place or disposition. That is an inventory. It does not show that each has been explained in the chapters, or that its meaning has been checked. The register now reports four things separately: *inventoried*, *narratively developed*, *semantically checked* and *relationship checked*. The second counts records located in a chapter or the glossary. The last two are selective, and the register says how far they reach.
+
+**One book.** The Beginner, Intermediate and A-level editions are retired. This is the only maintained edition.
+
+**Scripture.** Eleven quotations that gave part of a verse now give the whole of it.
+
+**Open questions added in revision 2.9.2.**
+
+- When the heavenly realm and its hosts were created, and how their creation stands to the three acts of Genesis 1. Genesis 1:1 says that God created "the heaven and the earth". The book's reading of the three acts concerns physical existence, animate life and human persons.
+- What Hebrews means by a tabernacle "not of this building", that is, not of this creation:
+
+> `But Christ being come an high priest of good things to come, by a greater and more perfect tabernacle, not made with hands, that is to say, not of this building;`
+> *Hebrews 9:11*
+
+The book reads this as not belonging to the present, physical creation, and not as uncreated. The verse does not say so in as many words, and the reading is open to challenge.
+
+**Provisional positions: Abigail.** Weighing what many passages mean together belongs to the Abigail project. Ed is a reference system for the text and its languages, and supplies the evidence (author's decision, 20 December 2026). Two positions that bear on this book were first drafted within Ed and are now Abigail's. The reading of the third heaven as God's dwelling rests on three unstated steps: that the third is the highest, that this paradise is that of Revelation 2:7, and that God dwells where that paradise is. And Hebrews 11:3 is compatible with the relational substrate and does not state it. Both are provisional, and Abigail has not yet weighed them. That a step is not stated does not show that a coherent inference to it is unwarranted.
+
+**Independent evidence: Ed.** Ed keeps the word study of *alēthinos*: it read all 25 New Testament verses that use the word, and the word alone does not mark a heavenly original. Ed also keeps the searches and the wording behind the two positions above (Ed revision `ec58bb0`).
+
+**Rejected or excluded, in addition to E.14.** Any claim that the whole spiritual realm is uncreated. Any claim that heaven, a spiritual creature or a human soul is divine by nature. Any claim that moral truth is a created thing, or a reality independent of God.
+
+## E.16 Explaining each distinction where it is needed (recorded in revision 2.9.3)
+
+Revision 2.9.3 is editorial. The author asked for the book to be explained with the least effort its reader needs to follow and assess the argument, and for each idea the book uses more than once to be traced from where it is first taught to every later use. The method, the map of those ideas and every change are in `analysis/shared-descriptors-editorial-pilot.md`; the commands and results are in `analysis/v2.9.3-revision-record.md`.
+
+**Nothing in this appendix changed in revision 2.9.3.** No claim, status, citation or quotation of Scripture was altered, added or removed. The project's model was unchanged, and the model-to-manuscript register of revision 2.9.2 remained current.
+
+**What changed for the reader.**
+
+- *Explained where it is first needed.* Chapter 1 now gives the limit of its reading of darkness ("real, nameable and bounded", not a thing) where the reading is first drawn, and explains the light of the first day, with the two senses of *manifestation*, only after the three creative acts have been introduced. A note that anticipated Chapter 17 was removed. Chapter 2 names the difference between observational and ontological equivalence where its example, the two drums, is given.
+- *Brought back where a later chapter depends on it.* Chapter 17 opens by recalling the four earlier distinctions it uses, including Chapter 7's account of manifestation, and gives a footnote with links back to Chapter 7. Chapters 6, 7, 10, 14 and 17 recall the earlier passage they rely on by name. Where a reminder states a claim, it states it with its limit and status.
+- *Not anticipated before it is argued.* Chapter 14 no longer states Chapter 17's conclusion about darkness in advance.
+- *Dates kept to status lines.* Chapters 6, 14 and 18 no longer open passages with the date of a revision. Where a date bears on the status or provenance of a claim, it remains with that claim.
+- *Routes corrected.* One pointer in Chapter 7 named Chapter 18 for a question that Chapter 17 takes up; it now names both. The glossary entry for *manifestation* lists the chapters that teach it.
+
+**Decided by the author.** The footnote in Chapter 17, the first in the book, is kept (21 December 2026). It gives the exact sections of Chapter 7, with links, for a reader who wants the earlier argument back. The Ed project is named in Chapter 1, where its study of the Hebrew word for darkness is first used, as well as in Chapter 17, which reports it (21 December 2026).
+
+**Decisions open for the author.**
+
+1. John 3:19–21 is quoted in full in Chapters 13, 16 and 17. All three quotations are kept. Whether Chapters 16 and 17 should refer back to Chapter 13 instead is open.
+2. Two passages keep a revision history in the text on purpose, because they show the method at work: Chapter 16's reconciliation with Romans 10, and Chapter 17's "How this book's own reading changed". Whether they should stay in the main text is open.
+
+## E.17 Publication authority and claim status (recorded in revision 2.9.4)
+
+Revision 2.9.4 corrects a governance mistake introduced in revision 2.9. The book had treated authorial publication authority, epistemic status and SCL's internal model lifecycle as though they were one problem. They are not.
+
+When the author directs material into the CBO IOMR model, that direction authorises its publication in this book. No second approval ceremony is required. The claim's status still governs how it is presented: Scripture, inference, hypothesis, mechanism candidate, open question, rejection and superseded history remain distinct. Publication authority does not make a hypothesis true or close an open question; it means the author has authorised the material, with its stated limits, to appear.
+
+The separate *maturity* label is therefore retired. It duplicated status, encouraged procedural disclaimers in reader-facing prose and repeatedly described author-directed material as unreviewed or unapproved. Every maturity label has been removed from the maintained manuscript. No substantive claim has been promoted, weakened, adopted or rejected by that removal.
+
+The IOMR correction is recorded in `meta/iomr-inputs/rs/author-publication-authority-2026-12-21.md` and `meta/iomr-inputs/rs/cbo294-publication-authority-input.json`. It revises the living-model policy, coverage requirement, status requirement, release requirement and governance outcome and interaction. SCL validation remains useful evidence about model structure. It is not an authority over what the author may publish, and its operational lifecycle is not displayed to the reader as an apology for the book's contents.
